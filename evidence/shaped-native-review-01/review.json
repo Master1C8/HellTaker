@@ -1,0 +1,135 @@
+{
+  "status": "native-line-glyph-approach-failed",
+  "runs": [
+    {
+      "path": "evidence/shaped-dialogue-runtime-01-ar",
+      "disposition": "preflight-failed: missing asset metadata; no game launch",
+      "pid": null,
+      "processAbsent": null,
+      "files": {}
+    },
+    {
+      "path": "evidence/shaped-dialogue-runtime-02-ar",
+      "disposition": "launcher AX action returned error during Unity initialization; no accepted next-state receipt",
+      "pid": 74223,
+      "processAbsent": true,
+      "files": {
+        "state.json": "a691625e7338cfc3ad36509e7603ecbb586b5f0ebce13d326347970b6c85ba60",
+        "configuration-action.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "readonly.sb": "03f45c292f378b20fa1f6d95ac55ec80862238a986241499f2f16132c96c901f",
+        "failure-windows.txt": "d218e37d11695a8a3488080ef6f4c3e804ffcb4d966a9ff17a02b2d1483d7144",
+        "configuration-stderr.txt": "14450f491531c48afdf3180ab996d85dc64fb170d5460773bcdf56036022c62d",
+        "unity.log": "be66f8196eab8026daccbadbf6e84f2a4a6bbdde9cbd2a07893056dd0e988917",
+        "launcher.log": "b45d7b3a5aea124582464bdc8a957f4205a2dbe437bd4d036838c13b75c9524f"
+      }
+    },
+    {
+      "path": "evidence/shaped-dialogue-runtime-03-ar",
+      "disposition": "one Play action AX error reconciled by actual game window; opening guard rejected changed title-bar geometry before Return",
+      "pid": 74291,
+      "processAbsent": true,
+      "files": {
+        "native-window-windows.json": "b36ee48fa0aecb4ef5f4c7e72c4404b52f2c3b4587c76814599ab85f6c59a542",
+        "state.json": "a2fdbd99434f56a26f370064f8416259043d21b721b1a2575152dc50cba3048a",
+        "configuration-action.txt": "587bd11536742c27029d1bdc95034f6644b00873ab40d34fafdca7aac4986216",
+        "readonly.sb": "623edc4ed5b573bec741c645a77b559501670127a46a82aaf4b1d1448bd84565",
+        "capture.json": "87f888a3e21addc6ee5d5fc0afb817826733b09101b8471829a712d6a6a0c32e",
+        "failure-windows.txt": "b36ee48fa0aecb4ef5f4c7e72c4404b52f2c3b4587c76814599ab85f6c59a542",
+        "windows.json": "b36ee48fa0aecb4ef5f4c7e72c4404b52f2c3b4587c76814599ab85f6c59a542",
+        "configuration-stderr.txt": "5c5baf9a42fa7acbaf281bd09165b91f6841482ab6c73f2c731739e28a9c788c",
+        "unity.log": "140cc8cb31f57555588cdad21f923c1634282ae2885d6de5308f391beb3cf596",
+        "launcher.log": "61f9dcd4eb3f4c6fc66a38b86e9e52fa8fccd0aac537e84aee7587d8214a6040",
+        "native-window.png": "343b53fe8e539a961352adac4367edf12b647b9148204b28c4361d4d9d91b2c0"
+      }
+    },
+    {
+      "path": "evidence/shaped-dialogue-runtime-04-ar",
+      "disposition": "opening image guard passed; foreground guard stopped before Return",
+      "pid": 74383,
+      "processAbsent": true,
+      "files": {
+        "native-window-windows.json": "5b89a1370f4e4fbb6fabe5be09bac6ef88e5c86ab0e9fe7eeba69e72b6c24608",
+        "state.json": "4020cca4958a980ee7a5fd36af05dda03f5a9698cb93b35afd23c7d7718cf21b",
+        "configuration-action.txt": "189223d2dd8cbada7f97bdaaea921e9778434fa7490cc6f6311500fa176f9a45",
+        "readonly.sb": "175e40cf51161bef490d288ac80b47da01e3235a2afbeda33027e005e86ba725",
+        "capture.json": "a0885939080fd2471bfb79a19b8df69d7abd84192f127f9011498abcd413e6ab",
+        "opening-guard.json": "c665f4f15aa2b609b2d95dd484c5918adcb6530c3e9d8db767ffb1be6915898d",
+        "failure-windows.txt": "5b89a1370f4e4fbb6fabe5be09bac6ef88e5c86ab0e9fe7eeba69e72b6c24608",
+        "windows.json": "5b89a1370f4e4fbb6fabe5be09bac6ef88e5c86ab0e9fe7eeba69e72b6c24608",
+        "configuration-stderr.txt": "b9b2a96e2ed264948784217bc329df530274c322c46a0f9f0834111860809e82",
+        "unity.log": "e6b89a52622a2373e767eb3ea95efed928806c2239c51a5f3f7f00668f64e6c2",
+        "launcher.log": "d56681bbfecdec2a6e9afea048464c11e110279dcc81ca796cf7894205744a02",
+        "native-window.png": "c4cc694e948267a588525e2d79e4e42267bb401e9096edfdd831e3861ce2ee32"
+      }
+    },
+    {
+      "path": "evidence/shaped-opening-runtime-01-ar",
+      "disposition": "capture succeeded; first baked line absent and Unity dynamic font atlas allocation failed",
+      "pid": 74510,
+      "processAbsent": true,
+      "files": {
+        "native-window-windows.json": "c9a3056e13b13a935d4134b61e141ed14f9d3e5fa2d3eef36aa00023aa76967a",
+        "state.json": "39bc4595a62676d5509afbe43c428792e4ec16b1b0c53a3bd6521d1bd49ab985",
+        "configuration-action.txt": "549450ceacbd566b867edade7da9644c98d87d6f81b0db3e5aa78e838b7a30ef",
+        "readonly.sb": "11dedb5d6fa3d5882acc958d51cfb4a9b5ccc1562a82163bd3192616bde8c4c8",
+        "capture.json": "0411e50e2f5e689ed4ee0dd50c90dfd0ce3bc3a93639d68e65b4d377b328b0ad",
+        "windows.json": "c9a3056e13b13a935d4134b61e141ed14f9d3e5fa2d3eef36aa00023aa76967a",
+        "configuration-stderr.txt": "936840857953b4c44acd9f340acdee6c52028783df046ff782a2301387f58e7f",
+        "unity.log": "af37f0b67c8304dde6c022d824a1fba84c8b2482e1932f042deb36c425998c1a",
+        "launcher.log": "72e69428e982da9e122d6e2e44160c6890245d393737430ce217f579afbdc936",
+        "native-window.png": "acb63d312b8d382720f0d22d256001b302059c92716dd0affb7dd1c36412d303"
+      }
+    }
+  ],
+  "nativeFinding": "Whole-line PUA glyph absent; original English prompt visible. Unity reports needed characters cannot fit a single dynamic-font texture (maximum 4096). This does not identify the internal packing calculation or establish a universal numeric glyph-width limit.",
+  "nextHypothesis": "Bake smaller HarfBuzz clusters in the resolved visual sequence; preserve advances, marks and source mappings. Do not increase atlas limits or modify textures/engine.",
+  "staticNativeBinding": {
+    "body": "level0:458",
+    "rectangle": "level0:300",
+    "font": "sharedassets0.assets:358",
+    "width": 960,
+    "height": 120,
+    "fontSize": 36,
+    "lineSpacing": 1,
+    "expandedHheaLineHeightHypothesis": 57.796875,
+    "status": "Bound to source bytes; two-line native behavior remains unverified."
+  },
+  "harnessChanges": [
+    "One AXPress followed by semantic game-window verification, even after AX error; actual -25204 recovery observed without a second press.",
+    "Opening/sample and menu guards recognize observed 1280x776 and 1280x748 windows by title-bar offset only, preserving 1280x720 content pixels.",
+    "Direct menu-helper import fixed after --help exposed missing project module path.",
+    "Foreground protection retained; activation failure now prints diagnostics before exiting without a key. New diagnostic version compiled, not yet exercised live."
+  ],
+  "tests": {
+    "guardTestsPassed": 12,
+    "boundary": "Actual opening image plus constructed menu-coordinate fixture and existing guard regressions. These do not validate a font renderer.",
+    "newAdvanceHelper": "swiftc compile passed; no live input test of diagnostics-only change."
+  },
+  "unlaunchedCandidates": [
+    "build/shaped-dialogue-ar-01: rejected static font-level bounding metadata before runtime; corrected with maxp/hhea recalculation.",
+    "build/shaped-dialogue-fa-01: statically built only; not launched after Arabic native failure."
+  ],
+  "limits": [
+    "No new translated game content or texture changes.",
+    "No acceptance of shaped dialogue continuation, second baked line, Persian rendering or complete font metrics.",
+    "Chapter/phase-specific guards retain their earlier geometry restrictions.",
+    "Foreground activation cause remains undiagnosed; no input guard was disabled."
+  ],
+  "restoration": {
+    "original": {
+      "nativeFiles": 258,
+      "tables": 47
+    },
+    "preview": {
+      "nativeFiles": 258,
+      "tables": 47
+    }
+  },
+  "currentRecipes": {
+    "tools/build_shaped_dialogue_probe.py": "155af94b0faabe0efe5d2f5fe5a12ebdbff150b5fdb9ee3bbae825ead4d96cf9",
+    "tools/probe_start_configuration.swift": "8abe2cca4166dcd89b8b746efbef95f2a9bb8690c3b7101b12545f4d57856e8b",
+    "tools/probe_opening_guard.py": "cb1ca5adfe0cd7d6dfaec69ad4848d79b4137b91f2fca56e4bd0c366076e24ff",
+    "tools/probe_menu_guard.py": "062991bff1c88ba0838ed42fb020147024b2934eb2dd8fde4d335883f0d04871",
+    "tools/probe_advance_opening.swift": "1e4e1b097873f801c712ee5cf9cfe4d5383e32699da3ef4b36d51c7e1840bec5"
+  }
+}

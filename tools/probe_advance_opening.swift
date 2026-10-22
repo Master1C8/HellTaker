@@ -21,7 +21,11 @@ let activationDeadline = Date().addingTimeInterval(1.5)
 repeat {
     _ = RunLoop.main.run(mode: .default, before: Date().addingTimeInterval(0.05))
 } while !running.isActive && Date() < activationDeadline
-guard running.isActive else { fatalError("Task-owned game is not active") }
+guard running.isActive else {
+    let foreground = NSWorkspace.shared.frontmostApplication?.processIdentifier ?? 0
+    FileHandle.standardError.write(Data("Activation deadline expired: expected PID \(pid), AppKit foreground PID \(foreground), active \(running.isActive), hidden \(running.isHidden), policy \(running.activationPolicy.rawValue); no key sent\n".utf8))
+    exit(2)
+}
 let app = AXUIElementCreateApplication(pid)
 let windowDeadline = Date().addingTimeInterval(3)
 var gameWindows: [AXUIElement] = []

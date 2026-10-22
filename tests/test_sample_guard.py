@@ -58,6 +58,17 @@ class SampleGuardTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'Menu label'):
                 compare_menu(dialogue, menu, 0)
 
+    def test_menu_guard_uses_content_coordinates_for_both_title_bars(self):
+        run = core.PROJECT / 'evidence/sample-continuation-01-ja'
+        with Image.open(run / 'sample-menu.png') as menu:
+            # A test fixture, never a replacement for the saved native screenshot.
+            short = Image.new('RGB', (1280, 748))
+            short.paste(menu.crop((0, 56, 1280, 776)), (0, 28))
+            self.assertEqual(compare_menu(short, menu, 0)['labelMaskErrors'], [0, 0, 0])
+            short.paste((0, 0, 0), (540, 582, 744, 606))
+            with self.assertRaisesRegex(ValueError, 'Menu label'):
+                compare_menu(short, menu, 0)
+
 
 if __name__ == '__main__':
     unittest.main()

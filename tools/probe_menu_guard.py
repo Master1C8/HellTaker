@@ -3,7 +3,10 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import sys
 from PIL import Image, ImageChops, ImageStat
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from tools.probe_opening_guard import content_crop
 
 ROOT = Path(__file__).resolve().parents[1]
 REFERENCE = ROOT / 'evidence/cyrillic-font-runtime-04-ru-menu/main-menu.png'
@@ -13,7 +16,7 @@ ROWS = [(320, 590, 960, 649), (320, 650, 960, 703), (320, 704, 960, 752)]
 
 
 def label_mask(frame, box):
-    red = frame.convert('RGB').crop(box).getchannel('R')
+    red = content_crop(frame, box).getchannel('R')
     low, high = red.getextrema()
     if high - low < 50:
         raise ValueError('Menu label lacks text contrast')
@@ -21,7 +24,7 @@ def label_mask(frame, box):
 
 
 def compare_menu(frame, reference, selection):
-    if frame.size != (1280, 776) or reference.size != frame.size:
+    if frame.size not in ((1280, 776), (1280, 748)) or reference.size not in ((1280, 776), (1280, 748)):
         raise ValueError('Unexpected menu dimensions')
     if selection not in (0, 1):
         raise ValueError('Unsupported menu selection')
@@ -33,7 +36,7 @@ def compare_menu(frame, reference, selection):
             raise ValueError('Menu label shape mismatch')
         errors.append(error)
     counts = [sum(r > 200 and g < 130 and r > 1.5*g
-                  for r, g, b in frame.convert('RGB').crop(box).getdata()) for box in ROWS]
+                  for r, g, b in content_crop(frame, box).getdata()) for box in ROWS]
     if counts[selection] < 500 or any(n > 50 for i, n in enumerate(counts) if i != selection):
         raise ValueError('Unexpected highlighted menu row')
     return {'labelMaskErrors': errors, 'redBorderPixels': counts}

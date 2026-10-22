@@ -26,11 +26,21 @@ RUSSIAN_INTRO = (
 )
 
 
-def compare(frame, reference, crop=PROMPT):
-    if frame.size != (1280, 776) or reference.size != frame.size:
+def content_crop(frame, crop):
+    # Both observed window formats contain an unchanged 1280x720 game surface.
+    # Only native title-bar height differs (56 vs 28); never rescale game pixels.
+    if frame.size not in ((1280, 776), (1280, 748)):
         raise ValueError('Unexpected capture scale or dimensions')
-    actual = frame.convert('RGB').crop(crop)
-    expected = reference.convert('RGB').crop(crop)
+    offset = frame.height - 776
+    x0, y0, x1, y1 = crop
+    if y0 < 56 or y1 > 776:
+        raise ValueError('Guard crop must stay within the game content')
+    return frame.convert('RGB').crop((x0, y0 + offset, x1, y1 + offset))
+
+
+def compare(frame, reference, crop=PROMPT):
+    actual = content_crop(frame, crop)
+    expected = content_crop(reference, crop)
     difference = ImageStat.Stat(ImageChops.difference(actual, expected))
     error = sum(difference.mean) / 3
     if error > 1.0:

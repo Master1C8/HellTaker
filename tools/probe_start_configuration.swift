@@ -51,7 +51,22 @@ func walk(_ element: AXUIElement, _ depth: Int) {
 }
 walk(candidates[0], 0)
 guard buttons.count == 1 else { fatalError("Expected one observed Play! button") }
-guard AXUIElementPerformAction(buttons[0], kAXPressAction as CFString) == .success else {
-    fatalError("Play! action failed")
+let pressResult = AXUIElementPerformAction(buttons[0], kAXPressAction as CFString)
+FileHandle.standardError.write(Data("Play! AX result: \(pressResult.rawValue); reconciling next window without repeating input\n".utf8))
+// AX can time out while Unity initializes after accepting Play!. An error does
+// not prove that no input reached the app. Reconcile the semantic postcondition;
+// never press again merely because the synchronous call reported an error.
+let launchDeadline = Date().addingTimeInterval(20)
+var gameWindows: [AXUIElement] = []
+repeat {
+    let windows = attribute(app, kAXWindowsAttribute as CFString) as? [AXUIElement] ?? []
+    observedTitles = windows.map { attribute($0, kAXTitleAttribute as CFString) as? String ?? "<untitled>" }
+    gameWindows = windows.filter { attribute($0, kAXTitleAttribute as CFString) as? String == "Helltaker" }
+    if gameWindows.count == 1 { break }
+    RunLoop.main.run(until: Date().addingTimeInterval(0.1))
+} while Date() < launchDeadline
+guard gameWindows.count == 1 else {
+    FileHandle.standardError.write(Data("Play! postcondition missing; AX result \(pressResult.rawValue), windows: \(observedTitles)\n".utf8))
+    exit(2)
 }
-print("Pressed Play! in Helltaker Configuration for PID \(pid)")
+print("Observed Helltaker game window after one Play! action for PID \(pid); AX result \(pressResult.rawValue)")

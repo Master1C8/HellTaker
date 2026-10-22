@@ -762,3 +762,23 @@ font. `evidence/display-layout-foundation-01/report.json` retains real Arabic an
 Persian outputs and an accepted/rejected height pair. Native metric binding,
 remaining scripts, font baking and renderer integration are still pending; the
 earlier in-game Turkish truncation is not claimed fixed by these static tests.
+
+`evidence/shaped-native-review-01/review.json` records a failed native integration:
+complete shaped lines baked as single PUA glyphs fail Unity's dynamic font atlas
+allocation (reported maximum 4096). The first line is absent while the original
+English control prompt remains visible. This route is rejected; smaller positioned
+clusters are the next concrete hypothesis. Original outlines/advances were preserved,
+font-level bounds were corrected before the accepted build, and only native font
+object 358 changed. No texture assets were modified. The untouched original and
+restored preview each match 258 native files and 47 tables.
+
+Five attempts are accounted for separately: missing report metadata stopped before
+launch; a launcher action error stopped the next run; semantic reconciliation then
+proved that AX error -25204 can still lead to the game window; changed native title
+bar geometry stopped the opening guard; the corrected geometry passed before a
+foreground guard stopped Return; finally a capture-only opening route exposed the
+font-atlas failure. No failed attempt is treated as rendering or progression success.
+The launcher now checks the resulting game window after one Play action without
+repeating input. Opening/sample/menu guards handle the two observed native title
+bar heights without rescaling content. Twelve guard tests pass. Chapter/phase
+guards retain their earlier size restrictions; foreground checks remain mandatory.

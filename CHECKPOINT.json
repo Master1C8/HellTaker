@@ -935,7 +935,7 @@
     "textureChanges": false,
     "ownerReply": "Да, разработать обработчик по плану",
     "implementationEvidence": "evidence/display-shaping-foundation-01/report.json",
-    "remaining": "Bind native width/baseline/line-cell height, implement remaining script itemization/fonts and PUA/native resource integration, then actual renderer QA.",
+    "remaining": "Whole-line native baking rejected by actual atlas failure. Implement smaller shaped clusters, then verify native metrics, continuation and remaining scripts.",
     "layoutEvidence": "evidence/display-layout-foundation-01/report.json",
     "layoutStatus": "Static Arabic/Persian paragraph-aware layout and whole-block budget checks passed; native renderer unverified."
   },
@@ -944,6 +944,25 @@
     "evidence": "evidence/latin-layout-review-01/review.json",
     "matrixLocalesStaticallyCovered": 15,
     "fullCorpusAccepted": false,
+    "textureChanges": false
+  },
+  "nativeCompilerProbe": {
+    "status": "native-line-glyph-approach-failed",
+    "review": "evidence/shaped-native-review-01/review.json",
+    "sha256": "d27f22a05715012c498cdd76cc73fbc7b462b0c9a2405fe3f670f11577169203",
+    "runtime": "First whole-line PUA absent; original English prompt visible; Unity reports dynamic font atlas allocation failure (maximum 4096).",
+    "next": "Bake smaller shaped clusters and verify actual renderer before dependent translation.",
+    "preservation": {
+      "original": {
+        "nativeFiles": 258,
+        "tables": 47
+      },
+      "preview": {
+        "nativeFiles": 258,
+        "tables": 47
+      }
+    },
+    "newTranslation": false,
     "textureChanges": false
   }
 }

@@ -553,6 +553,25 @@
         "sha256": "8e2913b7bdfb96220ae0d35153f2bf0120334a826f66f025bf11645d9467e82f",
         "nativeMetrics": "unverified",
         "runtime": "not-run"
+      },
+      "nativeCompilerProbe": {
+        "status": "native-line-glyph-approach-failed",
+        "review": "evidence/shaped-native-review-01/review.json",
+        "sha256": "d27f22a05715012c498cdd76cc73fbc7b462b0c9a2405fe3f670f11577169203",
+        "runtime": "First whole-line PUA absent; original English prompt visible; Unity reports dynamic font atlas allocation failure (maximum 4096).",
+        "next": "Bake smaller shaped clusters and verify actual renderer before dependent translation.",
+        "preservation": {
+          "original": {
+            "nativeFiles": 258,
+            "tables": 47
+          },
+          "preview": {
+            "nativeFiles": 258,
+            "tables": 47
+          }
+        },
+        "newTranslation": false,
+        "textureChanges": false
       }
     },
     {
@@ -662,6 +681,11 @@
         "sha256": "8e2913b7bdfb96220ae0d35153f2bf0120334a826f66f025bf11645d9467e82f",
         "nativeMetrics": "unverified",
         "runtime": "not-run"
+      },
+      "nativeCompilerProbe": {
+        "status": "static-only; native run not attempted after Arabic candidate failed",
+        "review": "evidence/shaped-native-review-01/review.json",
+        "fullLocaleAccepted": false
       }
     },
     {

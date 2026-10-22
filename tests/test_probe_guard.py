@@ -4,6 +4,18 @@ from tools.probe_opening_guard import compare, REFERENCE, PROMPT, REFERENCES, RU
 
 
 class OpeningGuardTests(unittest.TestCase):
+    def test_observed_short_native_title_bar_preserves_content_guard(self):
+        from pathlib import Path
+        path = Path(__file__).resolve().parents[1] / 'evidence/shaped-dialogue-runtime-03-ar/native-window.png'
+        with Image.open(path) as actual, Image.open(REFERENCE) as reference:
+            self.assertLess(compare(actual, reference), 1.0)
+            changed = actual.convert('RGB')
+            changed.paste((0, 0, 0), (480, 586, 802, 612))
+            with self.assertRaisesRegex(ValueError, 'Opening prompt mismatch'):
+                compare(changed, reference)
+            with self.assertRaisesRegex(ValueError, 'Unexpected capture scale'):
+                compare(actual.resize((1279, 748)), reference)
+
     def test_uk_probe_requires_letter_sample_and_prompt(self):
         path, _, crop, _ = REFERENCES['uk-probe']
         with Image.open(path) as reference, Image.open(REFERENCES['ru'][0]) as russian:

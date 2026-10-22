@@ -61,6 +61,21 @@ font and static positive/negative cases. Its explicit numeric line-cell budgets
 are not yet verified against native Unity baseline and line metrics. That binding
 and actual packaged rendering remain required before treating truncation as fixed.
 
+The first native integration is rejected: `tools/build_shaped_dialogue_probe.py`
+bakes complete lines into PUA glyphs, preserves original glyphs/advances and changes
+only font object 358. It binds the actual 960x120 body rectangle, size 36 and line
+spacing 1. A capture-only opening route exercised the first baked line on that
+same text component. The line was absent, with an explicit Unity dynamic-font
+atlas allocation error at its 4096 limit. See
+`evidence/shaped-native-review-01/review.json` for all five attempts, static repairs,
+exact artifacts and restoration. The line-glyph path is not a usable compiler.
+
+Next, retain the paragraph layout and bake smaller shaped clusters instead of
+whole lines, preserving their resolved positions and advances. Do not enlarge the
+atlas or change engine/texture assets. Repeat actual rendering before any dependent
+translation. The failure establishes this candidate's rejection, not a universal
+glyph-width threshold or a proof that cluster baking cannot work.
+
 `evidence/latin-layout-review-01/review.json` establishes a layout regression:
 extending the first body record to wrap onto two lines hides the unchanged next
 record. The compiler must validate assembled native dialogue blocks against both
