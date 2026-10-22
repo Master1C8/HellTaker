@@ -641,6 +641,11 @@
   "ritualContract": {
     "report": "evidence/ritual-contract-02.json",
     "recipe": "tools/inspect_ritual_contract.py",
-    "status": "26 hash-bound components; 13 forward transitions to abyssPortal; 12 reset transitions and one inactive null-target component; clue mapping and runtime remain open"
+    "status": "26 hash-bound components; 13 forward transitions to abyssPortal; 12 reset transitions and one inactive null-target component; clue mapping and runtime remain open",
+    "clueMapping": {
+      "report": "evidence/encoded-clue-review-01/contract-all-menus.json",
+      "visual": "evidence/encoded-clue-review-01/visual-review.json",
+      "status": "Three tablets match three menu strips and 12 movement deltas; all 30 menu sprite bindings checked; preserve all seven encoded textures; runtime pending"
+    }
   }
 }

@@ -1,0 +1,1101 @@
+{
+  "schemaVersion": 1,
+  "game": "helltaker",
+  "steamBuildId": "6791993",
+  "recipeSha256": "cd05073df495a736bba01f3c3588327d8d39af41ad85d4e650451e1efa5ea1d9",
+  "sourceFiles": {
+    "level4": "4c2d3ee3fdc70de934c9775363f43fc3fad5597342881913cd253f1d765522c3",
+    "sharedassets4.assets": "923e160e1967ce4129bc10a2b835e7c6ada98d210bbf700eee3f2ccaff8e114b",
+    "level5": "2cc46dce6e4bded7754e5f6447c7bb4de875feb78c22140764740f731bffcf38",
+    "sharedassets5.assets": "e374bda1493c654b0aeee98f82ce503a1b60728baf707f84d7ea34af14f792f3",
+    "level6": "66b0f7701f9e92c7180a240e7b4924a6d467ffe9ae7e728754da85cccf788f1b",
+    "sharedassets6.assets": "e498e6eb69ba676be2397d8d4f3792842660a4bcfc1c9b34d911e99b237b3db5",
+    "level16": "d674d94c72d48dfbce81100468881e76127f5a4ffb8145057f2d525c652ca010",
+    "sharedassets0.assets": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+    "level0": "bab7d65cd7fcec18f622738dc378488d640b14629c1f5cc881fb82f7938ed4d8",
+    "level1": "c88648e8402d124b4602f4ca68c8feab35fdb15c62173cb1b7ef2e45cc4f5173",
+    "level10": "6b7016b13d05cbcc346a216877b36a1bf3dc2dfc29cd3d44613f95efb0ecfb65",
+    "level11": "ae7845f0d5861a03641fb7cce2121fadbe4d1b73e25e88469529ffc0b996d7d2",
+    "level12": "ee164af6e9b8135902155931d95010aced73dd47136aa1a9dfbbbbe9e77d1d1b",
+    "level13": "0b4cf51271d00366ad76b97b233c269e21adaddfc69cb0e8510b5e7e7537c365",
+    "level14": "486e450c30ed0e0c6bf2a408a7da016801da4bb39c59b6f7098bd04f8942ff92",
+    "level15": "8e99c8bac2dbf74c897c359240fb966f676c90aca8ae7406f8fa4086a72221d1",
+    "level17": "d092febbd6a13556d04ac652bb7dbcbbbefb43367545b08a29cc4518b1fc2e66",
+    "level18": "a7e0eb9e0bc98ee07b83a46fb8ea911b8d02bd912a473f0d0bde4329e64b901d",
+    "level19": "e2fb0477585ae86faaf45f1ce54cbe7ebd51a3b767e41e3105d3c2b3c3c732d6",
+    "level2": "9d9eba0e5ff0040f9db15ab6b831ef930189d00c6dc5cc4c90e8d06db79508bb",
+    "level20": "b6a9cb36110e8ca2eab474e53d81414dce286560c96d6f7efc843fff77c39176",
+    "level21": "977d477dce57a84cc6e79e4340115a7bc6c4afcbb07d919c5ac570c531e0de40",
+    "level22": "678ec25b63c42b0c7b3d77dc6e4e3e92e369334173d264ad8f7d588b90b94d79",
+    "level23": "6dcd34b5f55f8e58020d1cc563bc7a8e2955d1ca54de1ecc28c0a93b2f06ac3d",
+    "level24": "8ebb0c57e0d38d00a214d2c2316d476e3e0203473132410d6d993db55ee0ba31",
+    "level25": "dd83c877b4c56cf2800fc501ed263cc40c46ecf1372a00c4e245b05fe0181e40",
+    "level26": "6e03d4d54627616f49330a589984e78875dbf09b51401cfef4486978ec0c4144",
+    "level27": "0bfa5f743051aa0464c91deec3fca6c980c2db3a946ddba808acbcc60e48da3c",
+    "level28": "eb4975a767e4069d39756054ab74d42c2eefafb4d582fdc65a20a02c22fe8e8d",
+    "level29": "8ca4792627bcf1b8bd42d1ffb1f289a69ddbce5a819eefa006fb195225a7d4dc",
+    "level3": "06f2bb9c004edcbdc27511f6ca2c80ec9376a2a297fe7d38ca65f4d4998a53cb",
+    "level7": "f3bb9a563dfed4614f67d84f1fd74ce634728918ee8ce40503689459b9ebac67",
+    "level8": "20e9208332c40094d5d462099f55cc614377f56bbffdb2debe9940a59d08b4f4",
+    "level9": "b39f5c5543852d586e368395c15627e395be79ddfde862b418b109df877c3bc2"
+  },
+  "decodedObjectsSha256": "820dde366944785b34a7ba5eaca0349e882afa40c33a3b883e08106224380f9c",
+  "graphSha256": "63c8e3df22319f03867c627ef2f33b3d5ccd857c53e2d37cbd0040f71bbd7675",
+  "clues": [
+    {
+      "component": "level4:692",
+      "rawSha256": "7b879c54bf4cb7a3cf689ccfe9f1988030b6f67aa4f85fe4e7f58dd5247d2ce5",
+      "saveKey": "Alfa",
+      "epilogueNumber": 666,
+      "outcome": [
+        888
+      ],
+      "display": {
+        "sprite": "sharedassets4.assets:37",
+        "name": "penta1",
+        "texture": "sharedassets4.assets:13",
+        "spriteRawSha256": "0674b5a1ae78114b5f3a6053ec12e57e1cd21550b32bf97320a810ef8627a2c2"
+      },
+      "reviewedSymbolDirections": [
+        "down",
+        "up",
+        "right",
+        "up"
+      ]
+    },
+    {
+      "component": "level5:715",
+      "rawSha256": "45926dbd0330ca66753a4af2d5f398b75bbef253e8393f788516bde52c3afeab",
+      "saveKey": "Beta",
+      "epilogueNumber": 666,
+      "outcome": [
+        888
+      ],
+      "display": {
+        "sprite": "sharedassets5.assets:35",
+        "name": "penta2",
+        "texture": "sharedassets5.assets:16",
+        "spriteRawSha256": "2a408bfadcbb046ac9700cfbd34f9d058d7075719fec2fadc872aef99081cbf7"
+      },
+      "reviewedSymbolDirections": [
+        "left",
+        "down",
+        "down",
+        "left"
+      ]
+    },
+    {
+      "component": "level6:809",
+      "rawSha256": "bf1c6c72ae7eb7321eba9d46a164b0ba15fe54cb9f84319af7e7ff4f8dc81757",
+      "saveKey": "Gamma",
+      "epilogueNumber": 666,
+      "outcome": [
+        888
+      ],
+      "display": {
+        "sprite": "sharedassets6.assets:30",
+        "name": "penta3",
+        "texture": "sharedassets6.assets:10",
+        "spriteRawSha256": "55a2618397436b06012a6fd83fde2e387393f754a0ba618b96037ae90c5cc462"
+      },
+      "reviewedSymbolDirections": [
+        "up",
+        "down",
+        "right",
+        "up"
+      ]
+    }
+  ],
+  "pauseMenu": {
+    "component": "level16:1613",
+    "rawSha256": "65ead701d575551b8f3ec941a3c3ba32eb553e533428e01193fe5ce3265b7198",
+    "sprites": {
+      "doneCode01": {
+        "sprite": "sharedassets0.assets:479",
+        "name": "ritCode0001",
+        "texture": "sharedassets0.assets:127",
+        "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+      },
+      "doneCode02": {
+        "sprite": "sharedassets0.assets:431",
+        "name": "ritCode0002",
+        "texture": "sharedassets0.assets:79",
+        "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+      },
+      "doneCode03": {
+        "sprite": "sharedassets0.assets:498",
+        "name": "ritCode0003",
+        "texture": "sharedassets0.assets:147",
+        "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+      },
+      "emptyCode": {
+        "sprite": "sharedassets0.assets:459",
+        "name": "ritCode0004",
+        "texture": "sharedassets0.assets:107",
+        "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+      }
+    }
+  },
+  "allPauseMenus": [
+    {
+      "component": "level0:411",
+      "rawSha256": "6398bd0f4cf1416b503d6cb948dc4c3cd0c063137d89e032745827707b9dddb2",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level1:646",
+      "rawSha256": "aaab7fef933acba3eb4c46fdd2ac378124f74f3e27328cbc3b97010895803339",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level10:380",
+      "rawSha256": "42a946140b374fd038531c2bfa009887e88983c70c56abdb184d0d3278e93756",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level11:4113",
+      "rawSha256": "7585bdfc1c5cfc6107fb6bef53e37c1db1e9ec6f1e11858f9469266da6dcbdbb",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level12:4108",
+      "rawSha256": "d04cf00743a3811dc8ff6ab7529d5c3ed12a83bb38d6a440761ad40073d6f18c",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level13:4108",
+      "rawSha256": "d04cf00743a3811dc8ff6ab7529d5c3ed12a83bb38d6a440761ad40073d6f18c",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level14:4130",
+      "rawSha256": "7f0f564d9b0f66e3e049b43a937ad96e66ee99933561f5418f38ae16a419dc90",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level15:380",
+      "rawSha256": "42a946140b374fd038531c2bfa009887e88983c70c56abdb184d0d3278e93756",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level16:1613",
+      "rawSha256": "65ead701d575551b8f3ec941a3c3ba32eb553e533428e01193fe5ce3265b7198",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level17:410",
+      "rawSha256": "3673f4819596600b1b52a446a45011c1b2e6a683449115479593fa9ec88eeb43",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level18:445",
+      "rawSha256": "abb392809ccb526fd9b0db251244d5c9ac93b6f68ce79d5ce854263ab3bb54e3",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level19:407",
+      "rawSha256": "77d64019ee6b2bdcb878c752fa033f22d9bc5f85438a5a926d8060a288a7e5ee",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level2:670",
+      "rawSha256": "cf8254e35580d046543eb8fc0e82d2062f1669a9449a93cb91687a240d80721d",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level20:393",
+      "rawSha256": "00aacb425d622d1bf220109b88f34a0593cc42df6803860cdbfe291f789af456",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level21:885",
+      "rawSha256": "9687d4d1381d3c87c6c9cf86a36fc0b0229418cae9e7dcd6c7a8c9bb965a97c6",
+      "DLC": true,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level22:1134",
+      "rawSha256": "ba7dc434a20e5090da635c4e9d46e368d5fb30d183de49dd77d169ee75699292",
+      "DLC": true,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level23:1036",
+      "rawSha256": "8b9d5fb06cc382e53f10a75a1eecf0e7afc5274df4115899ab0b9b26afca6708",
+      "DLC": true,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level24:1245",
+      "rawSha256": "c1a148ae1053fafed4e8e95f9ac697ae6759d3305dcb320908f01561b07b52aa",
+      "DLC": true,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level25:1054",
+      "rawSha256": "d39e8ce11b1ea533676a27450a2ef110440d80f076b87d5d317512036170daba",
+      "DLC": true,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level26:1655",
+      "rawSha256": "8dfed49d00137cb4601b4929efd622e18aad635c18b76912c1578da514a38da1",
+      "DLC": true,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level27:2851",
+      "rawSha256": "0c8a4e99e1712679a62c54b43161835736502b5323478615d01bc0d654f32acb",
+      "DLC": true,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level28:393",
+      "rawSha256": "00aacb425d622d1bf220109b88f34a0593cc42df6803860cdbfe291f789af456",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level29:437",
+      "rawSha256": "e427dd4a4f81ad2b592bb630debd9623dd6abe9d15beb8f74a7c917489abdabe",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level3:798",
+      "rawSha256": "88caeec9d22974a33b88c8bea71f0eadf8014d03822bfe89394902a5a1e2d995",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level4:652",
+      "rawSha256": "2fc951135bb962b811fc68a2f9ba4e18eca0c5fab9c8c38fca27d88e35edd6ae",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level5:677",
+      "rawSha256": "fab4e3881e303fb8ec395ca6c0e78482fc2a10b91dec3ac3daa2630e76bda96d",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level6:761",
+      "rawSha256": "e0cda235e6b96c8999af45a65f7deb73ba30ac8e78e4a58725a646a2ff5d9b67",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level7:709",
+      "rawSha256": "fc72d665f326d103e29c166ad4a0168a41e1015bab866f26881c5b92cf660f81",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level8:959",
+      "rawSha256": "f1d31a4da42caddc0e4dba019666fff97e2a9853361b0c9e8c99257a909d9729",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    },
+    {
+      "component": "level9:770",
+      "rawSha256": "70a44c6ba22c74351f41e762731dec20e6ecaf8acf47f361c9a0e6dea8287863",
+      "DLC": false,
+      "sprites": {
+        "doneCode01": {
+          "sprite": "sharedassets0.assets:479",
+          "name": "ritCode0001",
+          "texture": "sharedassets0.assets:127",
+          "spriteRawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+        },
+        "doneCode02": {
+          "sprite": "sharedassets0.assets:431",
+          "name": "ritCode0002",
+          "texture": "sharedassets0.assets:79",
+          "spriteRawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+        },
+        "doneCode03": {
+          "sprite": "sharedassets0.assets:498",
+          "name": "ritCode0003",
+          "texture": "sharedassets0.assets:147",
+          "spriteRawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+        },
+        "emptyCode": {
+          "sprite": "sharedassets0.assets:459",
+          "name": "ritCode0004",
+          "texture": "sharedassets0.assets:107",
+          "spriteRawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+        }
+      }
+    }
+  ],
+  "staticMovementDirections": [
+    "down",
+    "up",
+    "right",
+    "up",
+    "left",
+    "down",
+    "down",
+    "left",
+    "up",
+    "down",
+    "right",
+    "up"
+  ],
+  "symbolCorrespondence": "passed for three native tablet images and three menu strips; exact match to 12 successive collider-center deltas after entry",
+  "preserveExactly": [
+    "Alfa",
+    "Beta",
+    "Gamma",
+    "player"
+  ],
+  "adaptation": "Keep all seven ritual textures and technical identifiers unchanged in every locale. Symbols encode directions, not ordinary text. Empty strip has four diamond placeholders.",
+  "positiveScenario": "With the three clues collected, the three menu strips must match the tablets; entering the 12 directions after the entry tile must reveal the portal.",
+  "negativeScenario": "A wrong move must return to the initial stage. Uncollected clues must keep placeholder strips; localization must not reveal them early.",
+  "limits": [
+    "Runtime scenarios not executed.",
+    "All 30 decoded pauseMenu sprite bindings agree; runtime activation is not inferred from bindings.",
+    "Save-key consumer semantics inspected in IL separately; no preferences were written."
+  ],
+  "gameWrites": false
+}

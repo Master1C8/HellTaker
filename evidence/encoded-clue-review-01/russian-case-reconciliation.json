@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "sourceRegistry": "data/games/helltaker/review/special-scenes-ru-draft.json",
+  "sourceRegistrySha256": "cc9e6e8283b276530a0b09a3d2b9f5701a6e79814e35465be25023cac78c299c",
+  "caseId": "abyss-ritual",
+  "newEmbeddedDependencies": {
+    "sourceContract": "evidence/encoded-clue-review-01/contract-all-menus.json",
+    "visualReview": "evidence/encoded-clue-review-01/visual-review.json",
+    "textureIds": [
+      "sharedassets0.assets:79",
+      "sharedassets0.assets:107",
+      "sharedassets0.assets:127",
+      "sharedassets0.assets:147",
+      "sharedassets4.assets:13",
+      "sharedassets5.assets:16",
+      "sharedassets6.assets:10"
+    ],
+    "adaptation": "Preserve these encoded images exactly. Three groups of four directional symbols match the 12 collider transitions after entry. Keep Alfa/Beta/Gamma save keys and player tag unchanged.",
+    "sourceAnalysis": "Static correspondence verified across all 30 decoded pause menus; runtime pickup/reveal/reset/portal checks pending."
+  },
+  "affectedLocales": [
+    "all 30 target locales"
+  ],
+  "russianEditorialStatus": "Existing table draft retained; image preservation decision resolved. Full special-scene and independent editorial acceptance still pending."
+}

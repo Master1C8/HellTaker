@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "scope": "Native-size inspection of seven title-letter sprites, four menu strips and three tablets on a dark diagnostic background. Original PNGs unchanged.",
+  "sourceFindingsSha256": "0c87ed52772e8bbaafb72d0e10f0853ed3e47376dd340da14b08cf7ce52b063c",
+  "assets": [
+    {
+      "id": "sharedassets18.assets:2",
+      "path": "evidence/texture-discovery-v1/images/sharedassets18.assets-2.png",
+      "sha256": "64e9981dab0fc1dff5bd56f949638b3cd5dc67e5b009f2b63b2ff5ffa6fe5096"
+    },
+    {
+      "id": "sharedassets18.assets:3",
+      "path": "evidence/texture-discovery-v1/images/sharedassets18.assets-3.png",
+      "sha256": "7b3cca12442762e6079d4aea46686301897d91442fa00c9062b2e285ddafd2f9"
+    },
+    {
+      "id": "sharedassets18.assets:4",
+      "path": "evidence/texture-discovery-v1/images/sharedassets18.assets-4.png",
+      "sha256": "ba3794b6d3e0ccc92862bb68ff4183d75201034edb255051f35d81e0a4e2f28b"
+    },
+    {
+      "id": "sharedassets18.assets:5",
+      "path": "evidence/texture-discovery-v1/images/sharedassets18.assets-5.png",
+      "sha256": "93ca33e5005efb2167221a8bbdd62bcbdba2d6c2a1f8c7d0cea9f4392acde997"
+    },
+    {
+      "id": "sharedassets18.assets:6",
+      "path": "evidence/texture-discovery-v1/images/sharedassets18.assets-6.png",
+      "sha256": "b5a37d93594a6f8f9709d1de6b9231d62150afe900c17b8a85ef5e673132e0b9"
+    },
+    {
+      "id": "sharedassets18.assets:7",
+      "path": "evidence/texture-discovery-v1/images/sharedassets18.assets-7.png",
+      "sha256": "115e07082a2449dcdf4d52efd1647174b3e4c2b296cb1b6c26c3f244fef70eec"
+    },
+    {
+      "id": "sharedassets18.assets:8",
+      "path": "evidence/texture-discovery-v1/images/sharedassets18.assets-8.png",
+      "sha256": "8523ff8fa04f6962fbbe2248fac808d368fe4a6abbe624dcf07b227e09ec7419"
+    },
+    {
+      "id": "sharedassets0.assets:79",
+      "path": "evidence/texture-discovery-v1/images/sharedassets0.assets-79.png",
+      "sha256": "cf0b433ad2ebb98c8b81be3ac70b7ddab08cfeeb3871d97f45d71c3eb36f7745"
+    },
+    {
+      "id": "sharedassets0.assets:107",
+      "path": "evidence/texture-discovery-v1/images/sharedassets0.assets-107.png",
+      "sha256": "fae60c5a993c68c6ec745a48f3f7c790d230d06eaa8348eb6a476432dd0cc864"
+    },
+    {
+      "id": "sharedassets0.assets:127",
+      "path": "evidence/texture-discovery-v1/images/sharedassets0.assets-127.png",
+      "sha256": "8b73d5fa376b83302c22f7efd3b94a5d166ff7367bfcac3da8cac16bd24c810a"
+    },
+    {
+      "id": "sharedassets0.assets:147",
+      "path": "evidence/texture-discovery-v1/images/sharedassets0.assets-147.png",
+      "sha256": "e1a8f684fbf097a65512ffe834e393010999c04589ea117273c176e5461aca49"
+    },
+    {
+      "id": "sharedassets4.assets:13",
+      "path": "evidence/texture-discovery-v1/images/sharedassets4.assets-13.png",
+      "sha256": "83504b92ec1e31cc4de623ebba67d060e7f3be37795a6bef83e47f28d8e8765e"
+    },
+    {
+      "id": "sharedassets5.assets:16",
+      "path": "evidence/texture-discovery-v1/images/sharedassets5.assets-16.png",
+      "sha256": "4f4f46752102208545c33ff1a3a13a199f14bcf36296818e1a5bdb3e9bcf6d2a"
+    },
+    {
+      "id": "sharedassets6.assets:10",
+      "path": "evidence/texture-discovery-v1/images/sharedassets6.assets-10.png",
+      "sha256": "8e49d53175ca8663bd32809d58fed5c71698e5724d757731a3ef453e1a00273a"
+    }
+  ],
+  "titleLetters": {
+    "sharedassets18.assets:2": "H",
+    "sharedassets18.assets:3": "E",
+    "sharedassets18.assets:4": "K",
+    "sharedassets18.assets:5": "R",
+    "sharedassets18.assets:6": "A",
+    "sharedassets18.assets:7": "L",
+    "sharedassets18.assets:8": "T"
+  },
+  "observations": [
+    "Four menu strips: down/up/right/up; left/down/down/left; up/down/right/up; four diamond placeholders.",
+    "Each tablet repeats its respective four menu symbols.",
+    "Directional interpretation matches independently extracted collider-center differences; no plaintext decoding or translation needed."
+  ],
+  "diagnosticRendering": {
+    "background": "#303039",
+    "scale": 1,
+    "method": "Pillow alpha compositing for inspection only; original RGBA pixels never overwritten.",
+    "files": [
+      {
+        "path": "evidence/encoded-clue-review-01/native-alpha-sheet.png",
+        "sha256": "8ec607ae97dbaa6fedc8fee9d759ffc94e66672513ba8b39e8f2284d5ff98f02"
+      },
+      {
+        "path": "evidence/encoded-clue-review-01/sharedassets4.assets-13.png",
+        "sha256": "846013dd9d18377f3a6b233be979f2eeb9898174d03fb55f08a07784a2743a90"
+      },
+      {
+        "path": "evidence/encoded-clue-review-01/sharedassets5.assets-16.png",
+        "sha256": "42a51bf415aef2e9a92274dc8d814e2b185227a11f0a96c698e0da07ea2ed2c3"
+      },
+      {
+        "path": "evidence/encoded-clue-review-01/sharedassets6.assets-10.png",
+        "sha256": "f2450fc3046fe25e81c88210903480a29ccc2f91e8fc5f7e0dff89d9ae1f66a5"
+      }
+    ]
+  },
+  "contract": "evidence/encoded-clue-review-01/contract-all-menus.json",
+  "runtime": "not-run",
+  "titleComposition": "Individual glyphs confirmed; composed branding animation not verified"
+}
