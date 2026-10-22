@@ -721,5 +721,27 @@
     "status": "Titles EX and VIII-X visually verified. With earlier I-VI evidence, VII is the only unverified standard chapter title. Gameplay remains unverified.",
     "lastFailure": "Focus lost before next input; same foreground guard as prior run. No automatic rerun without changed execution condition.",
     "restoration": "passed"
+  },
+  "consolidatedSourceInventory": {
+    "manifest": "resources/localization-inventory.json",
+    "fingerprint": "ab0eef30db2d798f8e8b4f3292d3e9c4ed932ebcddc2f9de01694c9eadfe3b6a",
+    "recipe": "tools/assemble_source_inventory.py",
+    "status": "Discovered source surfaces consolidated; source handoff remains needs-review.",
+    "counts": {
+      "external-visible": 565,
+      "external-preserve": 21,
+      "initial-visible": 404,
+      "initial-preserve": 331,
+      "managed-preserve": 177,
+      "custom-string-preserve": 799
+    },
+    "textureObjectsPreserved": 1000,
+    "sourceExceptions": {
+      "source-index-out-of-range": 16,
+      "unresolved-table": 1,
+      "source-path-anomaly": 1
+    },
+    "verification": "Two builds of consolidated inventory matched exactly; all installed source hashes and cross-surface IDs checked.",
+    "remaining": "Resolve original reference availability/reachability and special-scene acceptance before source handoff."
   }
 }

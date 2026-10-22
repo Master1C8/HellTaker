@@ -367,3 +367,36 @@ Runtime 02 shows the existing Russian draft opening with both lines visible.
 These prove the opening dialogue role only; the second text font, all smaller
 UI roles, long lines and Examtaker remain unaccepted. Corpus changes require a
 fresh coverage build. The builder does not import donor kerning.
+
+## Consolidated source inventory and texture exclusion
+
+The owner's subsequent instruction is to leave textures unchanged in every
+locale. This supersedes earlier texture-production plans. Preserve all 1000
+original Texture2D objects and streamed resource files, including English
+wording on artwork; these are intentional exclusions, not translated units.
+`resources/embedded-text-policy.json` records that decision.
+
+`resources/localization-inventory.json` binds the currently discovered surfaces
+to one shared fingerprint for every target locale: 565 external visible rows,
+404 initial display fields, 21 protected external rows, 331 protected initial
+fields, 177 managed literals and 799 custom component strings. The 969 visible
+occurrences include repeated placeholders; they are not unique phrases or
+evidence of completed translation. Canonical source wording and exact protected
+values remain in the input manifests named and hashed by the inventory.
+
+Reproduce into a new path with:
+
+```sh
+python3 tools/assemble_source_inventory.py \
+  --game-root '/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker' \
+  --output build/localization-inventory-recheck.json
+```
+
+The command checks all 47 installed source tables and 258 native files, source
+object bindings, managed assembly/IL identity, stable-ID disjointness and texture
+coverage. It makes no game writes. Source handoff remains `needs-review`: the
+original scene data has 16 out-of-range table references, one missing table
+(`localHM/hm_7a.json`) and one Windows-style path. No missing English text is
+invented, no reference is silently removed, and no global unreachability is
+claimed. Resolving these findings and the special-scene gate remains separate
+from successful mechanical inventory assembly.
