@@ -1,0 +1,77 @@
+{
+  "status": "shipped Mono row preservation verified; Unity rendering unverified",
+  "inputs": {
+    "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Frameworks/MonoBleedingEdge/MonoEmbedRuntime/osx/libmonobdwgc-2.0.dylib": "f7eff022dbaea73dec4f00997692cb071e46caf1914a9b10ce9e9225098b3822",
+    "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data/Managed/mscorlib.dll": "3234fc453651acd323f9f72006775717659595d34a63d2f982a0342d6d31b5e2",
+    "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/MonoBleedingEdge/etc/mono/config": "f23ecc36be723349a2226cbe50b92cd3587dbba52e046b96c700c0e0d5c22d58",
+    "/opt/homebrew/Cellar/dotnet@8/8.0.131/libexec/sdk/8.0.131/Roslyn/bincore/csc.dll": "5cc4b5e636b53fb967a75d827e2c37f4aa16d75bf7adf8cd017423833f30ef36",
+    "/Users/antonkrutov/Desktop/HellTaker/tools/mono_file_path_probe.c": "2debe775b7cb5ae64e4ba4f5934870aeeed9eae78369620f06b637a27aeb5a4c",
+    "/Users/antonkrutov/Desktop/HellTaker/tools/mono_table_separator_probe.cs": "2295437976f69a44af945bfaea6e65c2fd2ff836d964fa590890a414df9aa9bd",
+    "/Users/antonkrutov/Desktop/HellTaker/tools/run_mono_separator_probe.py": "7bc629fd3291430b6b1c1c72a177afed83aa55b17ffd7ac15095d7084d64a4ae"
+  },
+  "fixtures": {
+    "plain": "f6bc405f35d2621f0a282cd43e3590602e56b07b0004620c53ed665c05699f3b",
+    "lf": "f8f341757048316afe857721b91b01c042493d5293e07c81c3947a1a06f6e098",
+    "cr": "e5f6b7d59f6feb5159fc5b8b66775231eeca9736817d57e64b214ebb16c74ccd",
+    "crlf": "3a360bf827259be0a56a8e546f73c8b1553d690b8484e1ec72c203f3e203b67c",
+    "nel": "4e9ddb1ef7fcabd29fba4d6ad53647a62b29bd631228670a23b1c5243f9100f4",
+    "ls": "34b5460e84fd50f07fe9b859af468e655973ebb8c635950db4e718b98ab498d7",
+    "ps": "b2d835020080c622bce5b34f3ceca1cdd6ddac161c191fb6253c5ed177abb4f0",
+    "vt": "a8e0e62c55074c8c1b9bb7b793045a786fbd54cd94721533da80271cc920cf29",
+    "ff": "7d5b2e2e5e185c3b10fa836bb2f701293e1c8494c291a423b67a3fd2c623d18f"
+  },
+  "compilationCommands": [
+    [
+      "clang",
+      "-arch",
+      "x86_64",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "/Users/antonkrutov/Desktop/HellTaker/tools/mono_file_path_probe.c",
+      "-o",
+      "/Users/antonkrutov/Desktop/HellTaker/build/mono-separator-probe-02/probe"
+    ],
+    [
+      "dotnet",
+      "/opt/homebrew/Cellar/dotnet@8/8.0.131/libexec/sdk/8.0.131/Roslyn/bincore/csc.dll",
+      "-nologo",
+      "-noconfig",
+      "-nostdlib",
+      "-target:exe",
+      "-reference:/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data/Managed/mscorlib.dll",
+      "-out:/Users/antonkrutov/Desktop/HellTaker/build/mono-separator-probe-02/probe.exe",
+      "/Users/antonkrutov/Desktop/HellTaker/tools/mono_table_separator_probe.cs"
+    ]
+  ],
+  "probeCommand": [
+    "/Users/antonkrutov/Desktop/HellTaker/build/mono-separator-probe-02/probe",
+    "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Frameworks/MonoBleedingEdge/MonoEmbedRuntime/osx/libmonobdwgc-2.0.dylib",
+    "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data/Managed",
+    "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/MonoBleedingEdge/etc/mono/config",
+    "/Users/antonkrutov/Desktop/HellTaker/build/mono-separator-probe-02/probe.exe",
+    "/Users/antonkrutov/Desktop/HellTaker/build/mono-separator-probe-02"
+  ],
+  "exitCode": 0,
+  "actual": [
+    "plain:3:0048004500410044:004100200042:005400410049004C",
+    "lf:4:0048004500410044:0041:0042:005400410049004C",
+    "cr:4:0048004500410044:0041:0042:005400410049004C",
+    "crlf:4:0048004500410044:0041:0042:005400410049004C",
+    "nel:3:0048004500410044:004100850042:005400410049004C",
+    "ls:3:0048004500410044:004120280042:005400410049004C",
+    "ps:3:0048004500410044:004120290042:005400410049004C",
+    "vt:3:0048004500410044:0041000B0042:005400410049004C",
+    "ff:3:0048004500410044:0041000C0042:005400410049004C"
+  ],
+  "executableSha256": "55f21f53168baa5ef5799421a431a97f466316293afdd25820b17af8d5ce781e",
+  "managedProbeSha256": "2afe2617f85e235f296c7f71c08f6b459948909fb2c10a3a82cac544a8e1d7a7",
+  "gameWrites": false,
+  "packagerExactByteRoundtrip": true,
+  "limits": [
+    "LF, CR and CRLF split the fixture into four rows; unsuitable for within-record wrapping.",
+    "NEL, LS, PS, VT and FF preserve all three rows and their exact UTF-16 content.",
+    "Preserving a separator does not prove Unity renders it as a line break.",
+    "No separator is approved for production output by this probe."
+  ]
+}

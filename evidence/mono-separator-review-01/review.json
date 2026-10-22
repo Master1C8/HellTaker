@@ -1,0 +1,24 @@
+{
+  "status": "reader and packager boundary verified; renderer gate remains open",
+  "report": "report.json",
+  "attempts": [
+    {
+      "path": "build/mono-separator-probe-01",
+      "exitCode": 0,
+      "scope": "Shipped Mono, nine fixtures."
+    },
+    {
+      "path": "build/mono-separator-probe-02",
+      "exitCode": 0,
+      "scope": "Explicit UTF-16LE fixtures; exact packager byte roundtrip and shipped Mono row/content comparison."
+    }
+  ],
+  "next": "Test U+2028 in an isolated native Unity display sample before integrating any encoded line separator. Do not infer rendered line breaks from File.ReadAllLines.",
+  "unchanged": [
+    "Game installation",
+    "Textures",
+    "Engine",
+    "Authored translations",
+    "Production encoding policy"
+  ]
+}
