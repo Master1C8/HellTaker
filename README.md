@@ -511,3 +511,34 @@ one ID across transitions; that final revision has not yet reached live capture.
 Do not count these failed attempts as gameplay acceptance or repeat an unchanged
 launch without new evidence. Original repair-only secret-scene evidence remains
 valid for its earlier, narrower payload.
+
+## Shared special-scene source registry
+
+`resources/special-scene-plan.json` records the authored source discovery decisions.
+`resources/special-scenes.json` binds its 15 groups to the shared inventory, exact
+external/initial field values, complete intersecting dialogue components, ordered
+choices/outcomes, original findings and preserved ritual/visual contracts. It is
+locale-independent; the old Russian draft registry is historical discovery input,
+not proof of a passed pretranslation decision gate.
+
+The groups cover anonymous Subject labels and the 666 joke; sin-chain labels;
+romance inversion; skip/menu references; the abyss ritual and narrator reveal;
+maid-role callbacks; Justice's name/idioms; service/coffee reversal; gaming double
+meaning; angel self-deception; food bargains; blindness/shades; domestic epilogue;
+initial UI variants; and recruitment choice consequences. Routine credit/version
+and protected rows have separate explicit dispositions. All 586 external physical
+IDs and 404 initial display occurrences are accounted for without changing the
+translation denominator or treating repeated occurrences as unique phrases.
+
+Rebuild with `python3 tools/build_special_scene_registry.py --output <new-path>`;
+verify the canonical artifact with `--verify resources/special-scenes.json`.
+`tests/test_special_scene_registry.py` verifies current bindings and rejects a
+swapped choice outcome even with a recomputed fingerprint, or an omitted initial
+display field. These checks establish binding integrity, not semantic acceptance.
+
+Source handoff remains `needs-review`: audio content/timing dependencies and full
+runtime reachability are not established by this text review. The registry retains
+all dormant component nodes and original source findings; it does not infer global
+reachability or invent missing source words. Locale decisions must bind actual
+reviewed target groups before new ordinary translation. No target wording, game
+data, audio or texture was modified while preparing this registry.

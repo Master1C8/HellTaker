@@ -1,0 +1,22 @@
+{
+  "registryFingerprint": "c7c8238132a5ca15f5b81578098572a77c1d390e2a01621d26540c9abf4fca8d",
+  "registrySha256": "92006ff46c4f6770cf222e105ef1699c32c6115642212d4d8c81997da2a28a69",
+  "sourceReview": {
+    "method": "Complete external source read in three consecutive file-order batches; all unique native initial values reviewed with occurrence multiplicity. Prior Russian case registry reused as discovery evidence only.",
+    "externalFiles": 47,
+    "externalPhysicalIds": 586,
+    "externalVisibleIds": 565,
+    "initialDisplayOccurrences": 404,
+    "reviewType": "source semantic discovery; not target editorial acceptance"
+  },
+  "bindingCheck": "passed",
+  "testsPassed": 3,
+  "editorialAcceptance": false,
+  "runtimeAcceptance": false,
+  "newTranslationAuthored": false,
+  "textureChanges": false,
+  "remaining": [
+    "AudioClip content and timing semantics have not been established by this source-text review.",
+    "Full runtime reachability and secret ritual pickup/reveal/reset/portal execution remain unverified."
+  ]
+}

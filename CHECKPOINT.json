@@ -796,5 +796,22 @@
     "unchangedVisibleOccurrences": 969,
     "textures": "all original identities preserved",
     "next": "Complete final shared source handoff and compose the two bounded native repair exceptions into localized build validation before new translation."
+  },
+  "specialSceneSourceRegistry": {
+    "plan": "resources/special-scene-plan.json",
+    "registry": "resources/special-scenes.json",
+    "fingerprint": "c7c8238132a5ca15f5b81578098572a77c1d390e2a01621d26540c9abf4fca8d",
+    "recipe": "tools/build_special_scene_registry.py",
+    "status": "source groups and exact bindings reviewed; shared source handoff and locale decisions remain needs-review",
+    "cases": 15,
+    "externalPhysicalIdsAccountedFor": 586,
+    "initialDisplayOccurrencesAccountedFor": 404,
+    "tests": "Three tests passed: current source/closure bindings, swapped branch outcomes rejected despite fresh fingerprint, omitted initial display rejected.",
+    "pending": [
+      "AudioClip content and timing semantics have not been established by this source-text review.",
+      "Full runtime reachability and secret ritual pickup/reveal/reset/portal execution remain unverified.",
+      "Actual reviewed target groups and independent editorial acceptance for each locale."
+    ],
+    "ownerScope": "No texture changes; no new translation authored. Original-error dispositions retained."
   }
 }
