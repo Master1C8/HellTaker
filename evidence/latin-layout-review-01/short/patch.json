@@ -1,0 +1,1802 @@
+{
+  "status": "static Latin sample coverage passed; paired layout runtime pending",
+  "locale": "tr",
+  "samples": {
+    "local/m1.json:L0001": "•  İı Şş Ğğ Çç Öö Üü  •",
+    "local/m1.json:L0002": "İı Şş Ğğ Çç Öö Üü — İstanbul İzmir Iğdır Türkçe",
+    "local/m1.json:L0003": "Helltaker — END"
+  },
+  "logicalSamples": {
+    "local/m1.json:L0001": "•  İı Şş Ğğ Çç Öö Üü  •",
+    "local/m1.json:L0002": "İı Şş Ğğ Çç Öö Üü — İstanbul İzmir Iğdır Türkçe",
+    "local/m1.json:L0003": "Helltaker — END"
+  },
+  "displayNormalization": "none",
+  "unicodeVersion": "13.0.0",
+  "asset": "sharedassets0.assets",
+  "sourceSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+  "patchSha256": "41cbc898bd6b9e51ceaae8bbcdbf5073f6335a6e85e6e7b85ff105a5c57aa877",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "fonts": [
+    {
+      "family": "VN Revival Serif Alphabet Probe",
+      "weight": 500,
+      "donorScale": 0.8221288515406162,
+      "sourceSha256": "e9dcb2b502a53610381e2c55b2b5e334ba7ebb3a11da6210ab772f8ab814d21e",
+      "fontSha256": "5571771896eb0928fde330cee11771d30e7bb8d6c154afce40493fa6762af5e0",
+      "added": [
+        {
+          "codepoint": 912,
+          "glyph": "vnAlphabet0390",
+          "advance": 250,
+          "bounds": [
+            -43,
+            -7,
+            277,
+            665
+          ]
+        },
+        {
+          "codepoint": 913,
+          "glyph": "vnAlphabet0391",
+          "advance": 590,
+          "bounds": [
+            1,
+            0,
+            591,
+            587
+          ]
+        },
+        {
+          "codepoint": 914,
+          "glyph": "vnAlphabet0392",
+          "advance": 542,
+          "bounds": [
+            29,
+            0,
+            497,
+            587
+          ]
+        },
+        {
+          "codepoint": 915,
+          "glyph": "vnAlphabet0393",
+          "advance": 484,
+          "bounds": [
+            29,
+            0,
+            451,
+            587
+          ]
+        },
+        {
+          "codepoint": 917,
+          "glyph": "vnAlphabet0395",
+          "advance": 519,
+          "bounds": [
+            29,
+            0,
+            487,
+            587
+          ]
+        },
+        {
+          "codepoint": 918,
+          "glyph": "vnAlphabet0396",
+          "advance": 467,
+          "bounds": [
+            31,
+            0,
+            469,
+            587
+          ]
+        },
+        {
+          "codepoint": 919,
+          "glyph": "vnAlphabet0397",
+          "advance": 658,
+          "bounds": [
+            29,
+            0,
+            629,
+            587
+          ]
+        },
+        {
+          "codepoint": 920,
+          "glyph": "vnAlphabet0398",
+          "advance": 620,
+          "bounds": [
+            46,
+            -8,
+            574,
+            596
+          ]
+        },
+        {
+          "codepoint": 921,
+          "glyph": "vnAlphabet0399",
+          "advance": 309,
+          "bounds": [
+            29,
+            0,
+            281,
+            587
+          ]
+        },
+        {
+          "codepoint": 922,
+          "glyph": "vnAlphabet039A",
+          "advance": 624,
+          "bounds": [
+            29,
+            0,
+            590,
+            587
+          ]
+        },
+        {
+          "codepoint": 923,
+          "glyph": "vnAlphabet039B",
+          "advance": 570,
+          "bounds": [
+            1,
+            0,
+            570,
+            587
+          ]
+        },
+        {
+          "codepoint": 924,
+          "glyph": "vnAlphabet039C",
+          "advance": 774,
+          "bounds": [
+            29,
+            0,
+            745,
+            587
+          ]
+        },
+        {
+          "codepoint": 925,
+          "glyph": "vnAlphabet039D",
+          "advance": 633,
+          "bounds": [
+            29,
+            0,
+            613,
+            587
+          ]
+        },
+        {
+          "codepoint": 926,
+          "glyph": "vnAlphabet039E",
+          "advance": 542,
+          "bounds": [
+            32,
+            0,
+            510,
+            587
+          ]
+        },
+        {
+          "codepoint": 927,
+          "glyph": "vnAlphabet039F",
+          "advance": 620,
+          "bounds": [
+            46,
+            -8,
+            574,
+            596
+          ]
+        },
+        {
+          "codepoint": 928,
+          "glyph": "vnAlphabet03A0",
+          "advance": 649,
+          "bounds": [
+            29,
+            0,
+            621,
+            587
+          ]
+        },
+        {
+          "codepoint": 929,
+          "glyph": "vnAlphabet03A1",
+          "advance": 504,
+          "bounds": [
+            29,
+            0,
+            477,
+            587
+          ]
+        },
+        {
+          "codepoint": 932,
+          "glyph": "vnAlphabet03A4",
+          "advance": 513,
+          "bounds": [
+            14,
+            1,
+            499,
+            588
+          ]
+        },
+        {
+          "codepoint": 933,
+          "glyph": "vnAlphabet03A5",
+          "advance": 529,
+          "bounds": [
+            -3,
+            0,
+            531,
+            587
+          ]
+        },
+        {
+          "codepoint": 934,
+          "glyph": "vnAlphabet03A6",
+          "advance": 713,
+          "bounds": [
+            38,
+            -8,
+            674,
+            595
+          ]
+        },
+        {
+          "codepoint": 935,
+          "glyph": "vnAlphabet03A7",
+          "advance": 559,
+          "bounds": [
+            7,
+            0,
+            552,
+            587
+          ]
+        },
+        {
+          "codepoint": 936,
+          "glyph": "vnAlphabet03A8",
+          "advance": 714,
+          "bounds": [
+            13,
+            0,
+            702,
+            587
+          ]
+        },
+        {
+          "codepoint": 940,
+          "glyph": "vnAlphabet03AC",
+          "advance": 531,
+          "bounds": [
+            47,
+            -8,
+            517,
+            669
+          ]
+        },
+        {
+          "codepoint": 941,
+          "glyph": "vnAlphabet03AD",
+          "advance": 413,
+          "bounds": [
+            43,
+            -8,
+            381,
+            669
+          ]
+        },
+        {
+          "codepoint": 942,
+          "glyph": "vnAlphabet03AE",
+          "advance": 515,
+          "bounds": [
+            17,
+            -197,
+            457,
+            669
+          ]
+        },
+        {
+          "codepoint": 943,
+          "glyph": "vnAlphabet03AF",
+          "advance": 250,
+          "bounds": [
+            55,
+            -7,
+            244,
+            669
+          ]
+        },
+        {
+          "codepoint": 944,
+          "glyph": "vnAlphabet03B0",
+          "advance": 459,
+          "bounds": [
+            11,
+            -8,
+            410,
+            665
+          ]
+        },
+        {
+          "codepoint": 945,
+          "glyph": "vnAlphabet03B1",
+          "advance": 531,
+          "bounds": [
+            47,
+            -8,
+            517,
+            449
+          ]
+        },
+        {
+          "codepoint": 946,
+          "glyph": "vnAlphabet03B2",
+          "advance": 478,
+          "bounds": [
+            56,
+            -197,
+            439,
+            633
+          ]
+        },
+        {
+          "codepoint": 947,
+          "glyph": "vnAlphabet03B3",
+          "advance": 435,
+          "bounds": [
+            -5,
+            -185,
+            396,
+            447
+          ]
+        },
+        {
+          "codepoint": 948,
+          "glyph": "vnAlphabet03B4",
+          "advance": 474,
+          "bounds": [
+            39,
+            -9,
+            435,
+            629
+          ]
+        },
+        {
+          "codepoint": 949,
+          "glyph": "vnAlphabet03B5",
+          "advance": 413,
+          "bounds": [
+            43,
+            -8,
+            381,
+            449
+          ]
+        },
+        {
+          "codepoint": 950,
+          "glyph": "vnAlphabet03B6",
+          "advance": 354,
+          "bounds": [
+            39,
+            -175,
+            368,
+            661
+          ]
+        },
+        {
+          "codepoint": 951,
+          "glyph": "vnAlphabet03B7",
+          "advance": 513,
+          "bounds": [
+            17,
+            -197,
+            457,
+            450
+          ]
+        },
+        {
+          "codepoint": 952,
+          "glyph": "vnAlphabet03B8",
+          "advance": 501,
+          "bounds": [
+            47,
+            -8,
+            454,
+            633
+          ]
+        },
+        {
+          "codepoint": 953,
+          "glyph": "vnAlphabet03B9",
+          "advance": 250,
+          "bounds": [
+            55,
+            -7,
+            244,
+            441
+          ]
+        },
+        {
+          "codepoint": 954,
+          "glyph": "vnAlphabet03BA",
+          "advance": 452,
+          "bounds": [
+            39,
+            -6,
+            452,
+            445
+          ]
+        },
+        {
+          "codepoint": 955,
+          "glyph": "vnAlphabet03BB",
+          "advance": 485,
+          "bounds": [
+            43,
+            -5,
+            487,
+            633
+          ]
+        },
+        {
+          "codepoint": 957,
+          "glyph": "vnAlphabet03BD",
+          "advance": 435,
+          "bounds": [
+            -5,
+            0,
+            396,
+            447
+          ]
+        },
+        {
+          "codepoint": 958,
+          "glyph": "vnAlphabet03BE",
+          "advance": 374,
+          "bounds": [
+            39,
+            -175,
+            362,
+            661
+          ]
+        },
+        {
+          "codepoint": 959,
+          "glyph": "vnAlphabet03BF",
+          "advance": 483,
+          "bounds": [
+            43,
+            -8,
+            439,
+            450
+          ]
+        },
+        {
+          "codepoint": 961,
+          "glyph": "vnAlphabet03C1",
+          "advance": 478,
+          "bounds": [
+            44,
+            -197,
+            439,
+            450
+          ]
+        },
+        {
+          "codepoint": 962,
+          "glyph": "vnAlphabet03C2",
+          "advance": 404,
+          "bounds": [
+            39,
+            -175,
+            376,
+            450
+          ]
+        },
+        {
+          "codepoint": 963,
+          "glyph": "vnAlphabet03C3",
+          "advance": 498,
+          "bounds": [
+            39,
+            -8,
+            484,
+            441
+          ]
+        },
+        {
+          "codepoint": 964,
+          "glyph": "vnAlphabet03C4",
+          "advance": 423,
+          "bounds": [
+            12,
+            -7,
+            396,
+            441
+          ]
+        },
+        {
+          "codepoint": 965,
+          "glyph": "vnAlphabet03C5",
+          "advance": 457,
+          "bounds": [
+            11,
+            -8,
+            410,
+            447
+          ]
+        },
+        {
+          "codepoint": 966,
+          "glyph": "vnAlphabet03C6",
+          "advance": 602,
+          "bounds": [
+            39,
+            -195,
+            563,
+            451
+          ]
+        },
+        {
+          "codepoint": 967,
+          "glyph": "vnAlphabet03C7",
+          "advance": 478,
+          "bounds": [
+            17,
+            -203,
+            480,
+            444
+          ]
+        },
+        {
+          "codepoint": 968,
+          "glyph": "vnAlphabet03C8",
+          "advance": 606,
+          "bounds": [
+            11,
+            -197,
+            558,
+            625
+          ]
+        },
+        {
+          "codepoint": 969,
+          "glyph": "vnAlphabet03C9",
+          "advance": 663,
+          "bounds": [
+            48,
+            -8,
+            615,
+            449
+          ]
+        },
+        {
+          "codepoint": 972,
+          "glyph": "vnAlphabet03CC",
+          "advance": 483,
+          "bounds": [
+            43,
+            -8,
+            439,
+            669
+          ]
+        },
+        {
+          "codepoint": 973,
+          "glyph": "vnAlphabet03CD",
+          "advance": 459,
+          "bounds": [
+            11,
+            -8,
+            410,
+            669
+          ]
+        },
+        {
+          "codepoint": 974,
+          "glyph": "vnAlphabet03CE",
+          "advance": 661,
+          "bounds": [
+            48,
+            -8,
+            615,
+            669
+          ]
+        }
+      ],
+      "existingOutlinesAndMetrics": "exactly preserved",
+      "copyright": "Copyright 2018 The Crimson Pro Project Authors (https://github.com/Fonthausen/CrimsonPro)\nCopyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
+      "donorKerning": "not imported",
+      "pathId": 358,
+      "baselineMissing": "ΐΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΤΥΦΧΨάέήίΰαβγδεζηθικλνξορςστυφχψωόύώ"
+    },
+    {
+      "family": "VN Revival Display Alphabet Probe",
+      "weight": 400,
+      "donorScale": 1.8683473389355743,
+      "sourceSha256": "f3615b08cc3d78409474c28ed7c9e0fb5cc42435e12080a385e1a4163ab46708",
+      "fontSha256": "4af5a5b253632a8dd6e34650acd0ade22b95e785f930fb73784aa8f0056e2698",
+      "added": [
+        {
+          "codepoint": 431,
+          "glyph": "vnAlphabet01AF",
+          "advance": 1454,
+          "bounds": [
+            28,
+            -19,
+            1435,
+            1439
+          ]
+        },
+        {
+          "codepoint": 432,
+          "glyph": "vnAlphabet01B0",
+          "advance": 1263,
+          "bounds": [
+            43,
+            -19,
+            1285,
+            1173
+          ]
+        },
+        {
+          "codepoint": 536,
+          "glyph": "vnAlphabet0218",
+          "advance": 1016,
+          "bounds": [
+            90,
+            -413,
+            921,
+            1353
+          ]
+        },
+        {
+          "codepoint": 537,
+          "glyph": "vnAlphabet0219",
+          "advance": 843,
+          "bounds": [
+            84,
+            -413,
+            760,
+            1018
+          ]
+        },
+        {
+          "codepoint": 538,
+          "glyph": "vnAlphabet021A",
+          "advance": 1145,
+          "bounds": [
+            37,
+            -413,
+            1108,
+            1334
+          ]
+        },
+        {
+          "codepoint": 539,
+          "glyph": "vnAlphabet021B",
+          "advance": 658,
+          "bounds": [
+            35,
+            -413,
+            615,
+            1231
+          ]
+        },
+        {
+          "codepoint": 912,
+          "glyph": "vnAlphabet0390",
+          "advance": 534,
+          "bounds": [
+            -97,
+            -15,
+            622,
+            1511
+          ]
+        },
+        {
+          "codepoint": 913,
+          "glyph": "vnAlphabet0391",
+          "advance": 1317,
+          "bounds": [
+            0,
+            0,
+            1317,
+            1334
+          ]
+        },
+        {
+          "codepoint": 914,
+          "glyph": "vnAlphabet0392",
+          "advance": 1222,
+          "bounds": [
+            71,
+            0,
+            1108,
+            1334
+          ]
+        },
+        {
+          "codepoint": 915,
+          "glyph": "vnAlphabet0393",
+          "advance": 1084,
+          "bounds": [
+            71,
+            0,
+            1003,
+            1334
+          ]
+        },
+        {
+          "codepoint": 916,
+          "glyph": "vnAlphabet0394",
+          "advance": 1186,
+          "bounds": [
+            19,
+            0,
+            1168,
+            1334
+          ]
+        },
+        {
+          "codepoint": 917,
+          "glyph": "vnAlphabet0395",
+          "advance": 1164,
+          "bounds": [
+            71,
+            0,
+            1086,
+            1334
+          ]
+        },
+        {
+          "codepoint": 918,
+          "glyph": "vnAlphabet0396",
+          "advance": 1022,
+          "bounds": [
+            67,
+            0,
+            1028,
+            1334
+          ]
+        },
+        {
+          "codepoint": 919,
+          "glyph": "vnAlphabet0397",
+          "advance": 1482,
+          "bounds": [
+            71,
+            0,
+            1411,
+            1334
+          ]
+        },
+        {
+          "codepoint": 920,
+          "glyph": "vnAlphabet0398",
+          "advance": 1386,
+          "bounds": [
+            105,
+            -19,
+            1280,
+            1355
+          ]
+        },
+        {
+          "codepoint": 921,
+          "glyph": "vnAlphabet0399",
+          "advance": 686,
+          "bounds": [
+            71,
+            0,
+            615,
+            1334
+          ]
+        },
+        {
+          "codepoint": 922,
+          "glyph": "vnAlphabet039A",
+          "advance": 1411,
+          "bounds": [
+            71,
+            0,
+            1330,
+            1334
+          ]
+        },
+        {
+          "codepoint": 923,
+          "glyph": "vnAlphabet039B",
+          "advance": 1280,
+          "bounds": [
+            0,
+            0,
+            1280,
+            1334
+          ]
+        },
+        {
+          "codepoint": 924,
+          "glyph": "vnAlphabet039C",
+          "advance": 1753,
+          "bounds": [
+            71,
+            0,
+            1682,
+            1334
+          ]
+        },
+        {
+          "codepoint": 925,
+          "glyph": "vnAlphabet039D",
+          "advance": 1426,
+          "bounds": [
+            71,
+            0,
+            1373,
+            1334
+          ]
+        },
+        {
+          "codepoint": 926,
+          "glyph": "vnAlphabet039E",
+          "advance": 1216,
+          "bounds": [
+            78,
+            0,
+            1138,
+            1334
+          ]
+        },
+        {
+          "codepoint": 927,
+          "glyph": "vnAlphabet039F",
+          "advance": 1386,
+          "bounds": [
+            105,
+            -19,
+            1280,
+            1355
+          ]
+        },
+        {
+          "codepoint": 928,
+          "glyph": "vnAlphabet03A0",
+          "advance": 1463,
+          "bounds": [
+            71,
+            0,
+            1392,
+            1334
+          ]
+        },
+        {
+          "codepoint": 929,
+          "glyph": "vnAlphabet03A1",
+          "advance": 1128,
+          "bounds": [
+            71,
+            0,
+            1056,
+            1334
+          ]
+        },
+        {
+          "codepoint": 931,
+          "glyph": "vnAlphabet03A3",
+          "advance": 1130,
+          "bounds": [
+            67,
+            0,
+            1052,
+            1334
+          ]
+        },
+        {
+          "codepoint": 932,
+          "glyph": "vnAlphabet03A4",
+          "advance": 1145,
+          "bounds": [
+            37,
+            0,
+            1108,
+            1334
+          ]
+        },
+        {
+          "codepoint": 933,
+          "glyph": "vnAlphabet03A5",
+          "advance": 1168,
+          "bounds": [
+            -9,
+            0,
+            1173,
+            1334
+          ]
+        },
+        {
+          "codepoint": 934,
+          "glyph": "vnAlphabet03A6",
+          "advance": 1553,
+          "bounds": [
+            86,
+            -19,
+            1465,
+            1353
+          ]
+        },
+        {
+          "codepoint": 935,
+          "glyph": "vnAlphabet03A7",
+          "advance": 1233,
+          "bounds": [
+            15,
+            0,
+            1218,
+            1334
+          ]
+        },
+        {
+          "codepoint": 936,
+          "glyph": "vnAlphabet03A8",
+          "advance": 1558,
+          "bounds": [
+            28,
+            0,
+            1530,
+            1334
+          ]
+        },
+        {
+          "codepoint": 937,
+          "glyph": "vnAlphabet03A9",
+          "advance": 1407,
+          "bounds": [
+            78,
+            0,
+            1328,
+            1355
+          ]
+        },
+        {
+          "codepoint": 940,
+          "glyph": "vnAlphabet03AC",
+          "advance": 1194,
+          "bounds": [
+            112,
+            -19,
+            1160,
+            1513
+          ]
+        },
+        {
+          "codepoint": 941,
+          "glyph": "vnAlphabet03AD",
+          "advance": 921,
+          "bounds": [
+            103,
+            -19,
+            848,
+            1513
+          ]
+        },
+        {
+          "codepoint": 942,
+          "glyph": "vnAlphabet03AE",
+          "advance": 1147,
+          "bounds": [
+            43,
+            -448,
+            1020,
+            1513
+          ]
+        },
+        {
+          "codepoint": 943,
+          "glyph": "vnAlphabet03AF",
+          "advance": 534,
+          "bounds": [
+            127,
+            -15,
+            519,
+            1513
+          ]
+        },
+        {
+          "codepoint": 944,
+          "glyph": "vnAlphabet03B0",
+          "advance": 1011,
+          "bounds": [
+            24,
+            -19,
+            899,
+            1511
+          ]
+        },
+        {
+          "codepoint": 945,
+          "glyph": "vnAlphabet03B1",
+          "advance": 1194,
+          "bounds": [
+            112,
+            -19,
+            1160,
+            1020
+          ]
+        },
+        {
+          "codepoint": 946,
+          "glyph": "vnAlphabet03B2",
+          "advance": 1065,
+          "bounds": [
+            127,
+            -448,
+            972,
+            1439
+          ]
+        },
+        {
+          "codepoint": 947,
+          "glyph": "vnAlphabet03B3",
+          "advance": 985,
+          "bounds": [
+            -13,
+            -420,
+            891,
+            1016
+          ]
+        },
+        {
+          "codepoint": 948,
+          "glyph": "vnAlphabet03B4",
+          "advance": 1059,
+          "bounds": [
+            93,
+            -21,
+            966,
+            1429
+          ]
+        },
+        {
+          "codepoint": 949,
+          "glyph": "vnAlphabet03B5",
+          "advance": 921,
+          "bounds": [
+            103,
+            -19,
+            848,
+            1018
+          ]
+        },
+        {
+          "codepoint": 950,
+          "glyph": "vnAlphabet03B6",
+          "advance": 796,
+          "bounds": [
+            93,
+            -390,
+            826,
+            1502
+          ]
+        },
+        {
+          "codepoint": 951,
+          "glyph": "vnAlphabet03B7",
+          "advance": 1147,
+          "bounds": [
+            43,
+            -448,
+            1020,
+            1020
+          ]
+        },
+        {
+          "codepoint": 952,
+          "glyph": "vnAlphabet03B8",
+          "advance": 1119,
+          "bounds": [
+            112,
+            -19,
+            1007,
+            1439
+          ]
+        },
+        {
+          "codepoint": 953,
+          "glyph": "vnAlphabet03B9",
+          "advance": 534,
+          "bounds": [
+            127,
+            -15,
+            519,
+            1001
+          ]
+        },
+        {
+          "codepoint": 954,
+          "glyph": "vnAlphabet03BA",
+          "advance": 990,
+          "bounds": [
+            90,
+            -11,
+            992,
+            1011
+          ]
+        },
+        {
+          "codepoint": 955,
+          "glyph": "vnAlphabet03BB",
+          "advance": 1089,
+          "bounds": [
+            103,
+            -11,
+            1093,
+            1439
+          ]
+        },
+        {
+          "codepoint": 956,
+          "glyph": "vnAlphabet03BC",
+          "advance": 1097,
+          "bounds": [
+            127,
+            -448,
+            1063,
+            1001
+          ]
+        },
+        {
+          "codepoint": 957,
+          "glyph": "vnAlphabet03BD",
+          "advance": 985,
+          "bounds": [
+            -13,
+            0,
+            891,
+            1016
+          ]
+        },
+        {
+          "codepoint": 958,
+          "glyph": "vnAlphabet03BE",
+          "advance": 833,
+          "bounds": [
+            93,
+            -390,
+            807,
+            1500
+          ]
+        },
+        {
+          "codepoint": 959,
+          "glyph": "vnAlphabet03BF",
+          "advance": 1078,
+          "bounds": [
+            103,
+            -19,
+            975,
+            1020
+          ]
+        },
+        {
+          "codepoint": 960,
+          "glyph": "vnAlphabet03C0",
+          "advance": 1211,
+          "bounds": [
+            26,
+            -11,
+            1149,
+            1001
+          ]
+        },
+        {
+          "codepoint": 961,
+          "glyph": "vnAlphabet03C1",
+          "advance": 1069,
+          "bounds": [
+            99,
+            -448,
+            975,
+            1020
+          ]
+        },
+        {
+          "codepoint": 962,
+          "glyph": "vnAlphabet03C2",
+          "advance": 899,
+          "bounds": [
+            93,
+            -390,
+            835,
+            1020
+          ]
+        },
+        {
+          "codepoint": 963,
+          "glyph": "vnAlphabet03C3",
+          "advance": 1114,
+          "bounds": [
+            93,
+            -19,
+            1080,
+            1001
+          ]
+        },
+        {
+          "codepoint": 964,
+          "glyph": "vnAlphabet03C4",
+          "advance": 945,
+          "bounds": [
+            26,
+            -15,
+            884,
+            1001
+          ]
+        },
+        {
+          "codepoint": 965,
+          "glyph": "vnAlphabet03C5",
+          "advance": 1011,
+          "bounds": [
+            24,
+            -19,
+            899,
+            1016
+          ]
+        },
+        {
+          "codepoint": 966,
+          "glyph": "vnAlphabet03C6",
+          "advance": 1340,
+          "bounds": [
+            93,
+            -448,
+            1246,
+            1020
+          ]
+        },
+        {
+          "codepoint": 967,
+          "glyph": "vnAlphabet03C7",
+          "advance": 1054,
+          "bounds": [
+            43,
+            -460,
+            1057,
+            1007
+          ]
+        },
+        {
+          "codepoint": 968,
+          "glyph": "vnAlphabet03C8",
+          "advance": 1349,
+          "bounds": [
+            24,
+            -448,
+            1237,
+            1420
+          ]
+        },
+        {
+          "codepoint": 969,
+          "glyph": "vnAlphabet03C9",
+          "advance": 1491,
+          "bounds": [
+            112,
+            -19,
+            1379,
+            1020
+          ]
+        },
+        {
+          "codepoint": 972,
+          "glyph": "vnAlphabet03CC",
+          "advance": 1078,
+          "bounds": [
+            103,
+            -19,
+            975,
+            1513
+          ]
+        },
+        {
+          "codepoint": 973,
+          "glyph": "vnAlphabet03CD",
+          "advance": 1011,
+          "bounds": [
+            24,
+            -19,
+            899,
+            1513
+          ]
+        },
+        {
+          "codepoint": 974,
+          "glyph": "vnAlphabet03CE",
+          "advance": 1491,
+          "bounds": [
+            112,
+            -19,
+            1379,
+            1513
+          ]
+        },
+        {
+          "codepoint": 7844,
+          "glyph": "vnAlphabet1EA4",
+          "advance": 1317,
+          "bounds": [
+            0,
+            0,
+            1317,
+            1825
+          ]
+        },
+        {
+          "codepoint": 7845,
+          "glyph": "vnAlphabet1EA5",
+          "advance": 1052,
+          "bounds": [
+            93,
+            -19,
+            1005,
+            1517
+          ]
+        },
+        {
+          "codepoint": 7854,
+          "glyph": "vnAlphabet1EAE",
+          "advance": 1317,
+          "bounds": [
+            0,
+            0,
+            1317,
+            1885
+          ]
+        },
+        {
+          "codepoint": 7855,
+          "glyph": "vnAlphabet1EAF",
+          "advance": 1052,
+          "bounds": [
+            93,
+            -19,
+            972,
+            1577
+          ]
+        },
+        {
+          "codepoint": 7870,
+          "glyph": "vnAlphabet1EBE",
+          "advance": 1164,
+          "bounds": [
+            71,
+            0,
+            1087,
+            1825
+          ]
+        },
+        {
+          "codepoint": 7871,
+          "glyph": "vnAlphabet1EBF",
+          "advance": 1000,
+          "bounds": [
+            103,
+            -19,
+            1000,
+            1517
+          ]
+        },
+        {
+          "codepoint": 7878,
+          "glyph": "vnAlphabet1EC6",
+          "advance": 1164,
+          "bounds": [
+            71,
+            -342,
+            1086,
+            1739
+          ]
+        },
+        {
+          "codepoint": 7879,
+          "glyph": "vnAlphabet1EC7",
+          "advance": 1000,
+          "bounds": [
+            103,
+            -342,
+            906,
+            1431
+          ]
+        },
+        {
+          "codepoint": 7896,
+          "glyph": "vnAlphabet1ED8",
+          "advance": 1386,
+          "bounds": [
+            105,
+            -342,
+            1280,
+            1739
+          ]
+        },
+        {
+          "codepoint": 7897,
+          "glyph": "vnAlphabet1ED9",
+          "advance": 1078,
+          "bounds": [
+            103,
+            -342,
+            975,
+            1431
+          ]
+        }
+      ],
+      "existingOutlinesAndMetrics": "exactly preserved",
+      "copyright": "Copyright (c) 2010-2016, Khaled Hosny <khaledhosny@eglug.org>.\nPortions copyright (c) 2010, Sebastian Kosch <sebastian@aldusleaf.org>.\nCopyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
+      "donorKerning": "not imported",
+      "pathId": 359,
+      "baselineMissing": "ƯưȘșȚțΐΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩάέήίΰαβγδεζηθικλμνξοπρςστυφχψωόύώẤấẮắẾếỆệỘộ"
+    }
+  ],
+  "changedObjects": [
+    358,
+    359
+  ],
+  "verifiedNativeObjects": 735,
+  "requiredCodepoints": [
+    32,
+    49,
+    53,
+    58,
+    65,
+    68,
+    69,
+    70,
+    72,
+    73,
+    75,
+    77,
+    78,
+    80,
+    82,
+    84,
+    86,
+    90,
+    97,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    114,
+    115,
+    116,
+    117,
+    119,
+    121,
+    122,
+    161,
+    191,
+    193,
+    194,
+    196,
+    197,
+    199,
+    206,
+    209,
+    211,
+    214,
+    220,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    241,
+    242,
+    243,
+    245,
+    246,
+    249,
+    250,
+    252,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    268,
+    269,
+    271,
+    272,
+    273,
+    280,
+    281,
+    283,
+    286,
+    287,
+    304,
+    305,
+    307,
+    321,
+    322,
+    323,
+    324,
+    328,
+    336,
+    337,
+    339,
+    345,
+    346,
+    347,
+    350,
+    351,
+    353,
+    357,
+    367,
+    369,
+    377,
+    378,
+    379,
+    380,
+    382,
+    431,
+    432,
+    536,
+    537,
+    538,
+    539,
+    769,
+    774,
+    912,
+    913,
+    914,
+    915,
+    916,
+    917,
+    918,
+    919,
+    920,
+    921,
+    922,
+    923,
+    924,
+    925,
+    926,
+    927,
+    928,
+    929,
+    931,
+    932,
+    933,
+    934,
+    935,
+    936,
+    937,
+    940,
+    941,
+    942,
+    943,
+    944,
+    945,
+    946,
+    947,
+    948,
+    949,
+    950,
+    951,
+    952,
+    953,
+    954,
+    955,
+    956,
+    957,
+    958,
+    959,
+    960,
+    961,
+    962,
+    963,
+    964,
+    965,
+    966,
+    967,
+    968,
+    969,
+    972,
+    973,
+    974,
+    7844,
+    7845,
+    7854,
+    7855,
+    7870,
+    7871,
+    7878,
+    7879,
+    7896,
+    7897,
+    8212,
+    8226
+  ],
+  "donorProvenance": {
+    "repository": "https://github.com/google/fonts",
+    "revision": "8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+    "files": {
+      "METADATA.pb": {
+        "url": "https://raw.githubusercontent.com/google/fonts/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/notoserif/METADATA.pb",
+        "sha256": "659cf6a2475eabfa3e3bbb92e3ed15c604e6fb035b3b1057d469cc88e67357bb",
+        "bytes": 29397
+      },
+      "OFL.txt": {
+        "url": "https://raw.githubusercontent.com/google/fonts/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/notoserif/OFL.txt",
+        "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+        "bytes": 4396
+      },
+      "NotoSerif-variable.ttf": {
+        "url": "https://raw.githubusercontent.com/google/fonts/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/notoserif/NotoSerif%5Bwdth,wght%5D.ttf",
+        "sha256": "4d8e6761424656867019081a1a01336f3cb086982682698714054fc33f782713",
+        "bytes": 1887192
+      }
+    }
+  },
+  "matrixSha256": "f70a1a84246192854e3435a37c3f24e29204be2b2a4fd1c108896e772d1145c0",
+  "builderSha256": "c7f81cce317ea7de2965b464b8600ae61adf523834b2558ce0431084ddda3a9e",
+  "extensionRecipeSha256": "3ac854652d70ec1902eb3170bee356096f451328e4aaf5cf4214ef812c8fd6e3",
+  "limits": [
+    "Exact reused alphabet font bytes; no new font or texture mutation.",
+    "Matrix sample coverage is not full target-corpus coverage or runtime acceptance.",
+    "Only Turkish short/dense runtime samples are authored here.",
+    "Dense variant intentionally challenges wrapping and trailing END visibility."
+  ],
+  "variant": "short",
+  "reusedFontReportSha256": "bcc631cd55b01a989e713a75a3bf5b0ae7d030fea0d3fe13a19f40bf30bae23e",
+  "latinMatrixCoverage": [
+    {
+      "locale": "es",
+      "sample": "Español áéíóú ñ ¿¡ Helltaker 5:15pm",
+      "missingByFont": {
+        "358": [],
+        "359": []
+      }
+    },
+    {
+      "locale": "es-419",
+      "sample": "Español latinoamericano áéíóú ñ ¿¡ Helltaker 5:15pm",
+      "missingByFont": {
+        "358": [],
+        "359": []
+      }
+    },
+    {
+      "locale": "pt-BR",
+      "sample": "Português ãõ ç Áé Helltaker 5:15pm",
+      "missingByFont": {
+        "358": [],
+        "359": []
+      }
+    },
+    {
+      "locale": "de",
+      "sample": "Deutsch ÄÖÜ äöü ß Helltaker 5:15pm",
+      "missingByFont": {
+        "358": [],
+        "359": []
+      }
+    },
+    {
+      "locale": "fr",
+      "sample": "Français éèêë àù ç œ Helltaker 5:15pm",
+      "missingByFont": {
+        "358": [],
+        "359": []
+      }
+    },
+    {
+      "locale": "tr",
+      "sample": "Türkçe İı Şş Ğğ Çç Helltaker 5:15pm",
+      "missingByFont": {
+        "358": [],
+        "359": []
+      }
+    },
+    {
+      "locale": "pl",
+      "sample": "Polski Ąą Ćć Ęę Łł Ńń Óó Śś Źź Żż Helltaker 5:15pm",
+      "missingByFont": {
+        "358": [],
+        "359": []
+      }
+    },
+    {
+      "locale": "it",
+      "sample": "Italiano àèéìòù Helltaker 5:15pm",
+      "missingByFont": {
+        "358": [],
+        "359": []
+      }
+    },
+    {
+      "locale": "id",
+      "sample": "Indonesia Aa Zz Helltaker 5:15pm",
+      "missingByFont": {
+        "358": [],
+        "359": []
+      }
+    },
+    {
+      "locale": "cs",
+      "sample": "Čeština čďěňřšťůž Helltaker 5:15pm",
+      "missingByFont": {
+        "358": [],
+        "359": []
+      }
+    },
+    {
+      "locale": "hu",
+      "sample": "Magyar áéíóöőúüű Helltaker 5:15pm",
+      "missingByFont": {
+        "358": [],
+        "359": []
+      }
+    },
+    {
+      "locale": "nl",
+      "sample": "Nederlands ëéï ĳ Helltaker 5:15pm",
+      "missingByFont": {
+        "358": [],
+        "359": []
+      }
+    },
+    {
+      "locale": "ro",
+      "sample": "•  Ăă Ââ Îî Șș Țț  • / Ăă Ââ Îî Șș Țț / Helltaker — café Åå Čč Őő",
+      "missingByFont": {
+        "358": [],
+        "359": []
+      }
+    },
+    {
+      "locale": "fil",
+      "sample": "Filipino Ññ ng Helltaker 5:15pm",
+      "missingByFont": {
+        "358": [],
+        "359": []
+      }
+    },
+    {
+      "locale": "sw",
+      "sample": "Kiswahili Aa Zz Helltaker 5:15pm",
+      "missingByFont": {
+        "358": [],
+        "359": []
+      }
+    }
+  ]
+}

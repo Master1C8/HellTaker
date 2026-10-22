@@ -1,0 +1,9 @@
+test_digits_and_latin_keep_order_inside_rtl_paragraph (tests.test_display_shaping.DisplayShapingTests) ... ok
+test_joining_control_retained_and_affects_shaping (tests.test_display_shaping.DisplayShapingTests) ... ok
+test_unsupported_inputs_rejected (tests.test_display_shaping.DisplayShapingTests) ... ok
+test_utf16_offsets_do_not_split_supplementary_characters (tests.test_display_shaping.DisplayShapingTests) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.192s
+
+OK

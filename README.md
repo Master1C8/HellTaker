@@ -720,10 +720,28 @@ paragraph fix. The artifact-bound result is retained in
 `evidence/arabic-number-boundary-01.json`; no font or game files are written.
 
 `docs/COMPLEX_SCRIPT_RENDERING_PLAN.md` defines the proposed build-time compiler
-and required runtime evidence. Its substantial expansion beyond the diagnostic
-recipe awaits the owner's decision under the early-feasibility workflow. The
+and required runtime evidence. The owner approved that implementation boundary;
+development is now in progress. The
 existing failed Persian/Hebrew/Hindi baseline reviews are now linked directly
 from the shared matrix; they were previously misleadingly labeled not-run.
 The seven accepted sample continuation entries now also update their primary
 progression and next-action fields. No failed mechanism is accepted by this
 record reconciliation, and no target locale is removed.
+
+`helltaker_localization/display_shaping.py` implements the initial directional
+shaping component: ICU visual runs retain logical text and UTF-16 source ranges;
+HarfBuzz receives the resolved run direction and explicit locale. Four tests
+exercise Arabic/Persian numbers and Latin fragments, visible joining-form changes
+with ZWNJ, supplementary-codepoint boundaries, and unsupported inputs. See
+`evidence/display-shaping-foundation-01/report.json` for exact font, library and
+code versions. This component has no native resource or runtime integration yet.
+The C API boundary follows the [ICU bidi documentation](https://unicode-org.github.io/icu-docs/apidoc/released/icu4c/ubidi_8h.html).
+
+`tools.build_latin_layout_probe` reuses the exact reviewed alphabet font bytes.
+All 15 Latin matrix locale samples have cmap coverage in both roles. This is
+static sample coverage, not full-corpus readability. Its Turkish short/dense pair
+differs only at `local/m1.json:L0002`: the short case shows the unchanged trailing
+`Helltaker — END`; the dense case wraps and hides that record. The paired native
+captures and restored-installation hashes are bound in
+`evidence/latin-layout-review-01/review.json`. Validate the assembled dialogue
+block against both width and height before accepting production display output.

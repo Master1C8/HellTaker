@@ -37,12 +37,25 @@ preview. Verify unchanged original assets and restoration after each run. If the
 build-time path cannot represent an actual dynamic consumer safely, document the
 exact boundary before proposing any executable/engine change.
 
-This is a substantial extension beyond the current four-word diagnostic recipe.
-Owner decision is required before implementing it under the font workflow's
-early-feasibility stop rule. It does not authorize engine replacement, texture
-changes, publication, deployment or exclusion of any target language. While that
-decision is pending, independent Latin/Cyrillic coverage/layout checks remain
-possible; they cannot accept the failed complex-script paths.
+The owner approved this implementation boundary in the current chat: “Да,
+разработать обработчик по плану”. The earlier approval prerequisite is satisfied.
+It does not authorize engine replacement, texture
+changes, publication, deployment or exclusion of any target language. Independent
+Latin/Cyrillic checks do not accept the failed complex-script paths.
+
+The first component is `helltaker_localization/display_shaping.py`. It resolves
+visual runs through macOS ICU and shapes each logical run with its resolved
+direction. Arabic/Persian digit order, retained Latin text, ZWNJ joining effects,
+UTF-16 index boundaries and explicit rejection paths have static tests. The
+artifact-bound report is `evidence/display-shaping-foundation-01/report.json`.
+It is not yet connected to font baking or native resources. Multiline layout,
+script itemization and the remaining scripts are still implementation work.
+
+`evidence/latin-layout-review-01/review.json` establishes a layout regression:
+extending the first body record to wrap onto two lines hides the unchanged next
+record. The compiler must validate assembled native dialogue blocks against both
+width and height; coverage of individual strings is insufficient. Retain this
+paired short/dense case when implementing that check.
 
 ## Evidence and completion conditions
 

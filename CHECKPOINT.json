@@ -920,7 +920,7 @@
     "next": "Complete remaining writing-system feasibility and production rendering mechanisms before new game translation; preserve owner texture exclusion."
   },
   "complexScriptDecision": {
-    "status": "owner-decision-pending-before-substantial-compiler-extension",
+    "status": "owner-approved; implementation in progress",
     "plan": "docs/COMPLEX_SCRIPT_RENDERING_PLAN.md",
     "numericBoundary": "evidence/arabic-number-boundary-01.json",
     "failedBaselineLocales": [
@@ -932,6 +932,16 @@
     "additionalUnverifiedMechanism": "Thai mark placement and line breaking",
     "independentWorkAvailable": "Other locale coverage and layout checks; no removal of target locales or global goal suspension.",
     "newTranslation": false,
+    "textureChanges": false,
+    "ownerReply": "Да, разработать обработчик по плану",
+    "implementationEvidence": "evidence/display-shaping-foundation-01/report.json",
+    "remaining": "Line breaking and composed-block height budget, script itemization/fonts, PUA/native integration, actual renderer QA."
+  },
+  "latinLayoutReview": {
+    "status": "short-pass; dense-truncation-reproduced",
+    "evidence": "evidence/latin-layout-review-01/review.json",
+    "matrixLocalesStaticallyCovered": 15,
+    "fullCorpusAccepted": false,
     "textureChanges": false
   }
 }

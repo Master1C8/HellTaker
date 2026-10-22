@@ -1,0 +1,70 @@
+{
+  "status": "short-sample-pass; dense-block-truncation-confirmed",
+  "fontPatchSha256": "41cbc898bd6b9e51ceaae8bbcdbf5073f6335a6e85e6e7b85ff105a5c57aa877",
+  "observations": {
+    "short": "Header/body Turkish pairs readable; trailing Helltaker — END visible.",
+    "dense": "Same header/font. First body record wraps onto two lines; unchanged trailing Helltaker — END absent. Not accepted as a complete visible block."
+  },
+  "boundary": "Only L0002 differs between paired payload tables. Validate the assembled dialogue against width/height. Continuation out of these new samples was not tested.",
+  "runs": [
+    {
+      "variant": "short",
+      "run": "evidence/latin-layout-runtime-01-tr-short",
+      "pid": 71916,
+      "evidenceSha256": {
+        "native-window-windows.json": "419db11b51883488fd38bd6a68e425ef739108f8a23f48443f942776b6575a32",
+        "state.json": "1b9a48750d95afae362aacd136a574ae611ded547217f0f1e2f27da2366386ea",
+        "configuration-action.txt": "229ebb77c6b695e12abec3377cd4d6d2092a14fd073965edf884f9c31246ec55",
+        "readonly.sb": "ffcbfa7bbc8b95b96d2f896b03fa82005d448f7d53c860b3a506e7740816b045",
+        "advance-action.json": "eace00f06976f5752aab1e82587397dcfa8c27e26b5e85c87adaeda67dff0822",
+        "capture.json": "b5dbc8dfc270271ed00a41e7906885f530a0bb9d03e230cc0d3921189b5e15d6",
+        "opening-guard.json": "fe72bd34e9a651ac163ebe7b1148adb289b33bc8a8a1307971996b0da25adb67",
+        "windows.json": "419db11b51883488fd38bd6a68e425ef739108f8a23f48443f942776b6575a32",
+        "after-advance.png": "ce63d30fc02d9d4c402eadebddca6b11f6bc6eef64c3bb001272c760056463bb",
+        "configuration-stderr.txt": "979618fc21c263be56779e87eb7cfe0f57bff87f9fbe4da4f3f6360e46f75c0f",
+        "unity.log": "b0579a9ea64e79ec2b2a7c5cb8b1e32f9530c2d7b627bcc070fa1cdd877f8b75",
+        "launcher.log": "dd8cbb972f1558ef0f702d2b17757ceeaf4726dad172038e677bd2d65ff872c0",
+        "after-advance-windows.json": "419db11b51883488fd38bd6a68e425ef739108f8a23f48443f942776b6575a32",
+        "native-window.png": "4e2d159d63f7ba741f8e3949dd5734bcaa50487246c5dee580726d0491d4a307"
+      }
+    },
+    {
+      "variant": "dense",
+      "run": "evidence/latin-layout-runtime-02-tr-dense",
+      "pid": 72146,
+      "evidenceSha256": {
+        "native-window-windows.json": "1e013d9b98311235090620971c908f74a4f03c1e9d9edf8d01f5b58bd7d3be7f",
+        "state.json": "e8081a97472f8cfd8b7613788692f0047864e456ef98e2fb20af34e8448db3c7",
+        "configuration-action.txt": "354d65baa1aef8f1779b11e5caf33f0bb37b2999025519a9c5d8dde6379687ca",
+        "readonly.sb": "d72ea7e45023dfea458c91a0547f1576803c696c454dbd81133a23e033e1cf0c",
+        "advance-action.json": "d8e6348f51f710112a76b8879cf27b57bde482cdb8dd1f048564c3b9eff36a0a",
+        "capture.json": "0a7945957c602601e8bc15c34b9479be2e272f16d17b23f26ff7ba8a30b63b63",
+        "opening-guard.json": "3ea4bdf0386593e23f59dccb307f17d065e5b326d5b4c56571149adb69f96d83",
+        "windows.json": "1e013d9b98311235090620971c908f74a4f03c1e9d9edf8d01f5b58bd7d3be7f",
+        "after-advance.png": "c643266e1e9769836c125e945ab616019d8b4b28025ca958688cd75f504e68de",
+        "configuration-stderr.txt": "eb043dc0c1b03f4e3bac255e17133d9dae96ca6eb99b85285da5275107ad8e5b",
+        "unity.log": "e139f8faa9e524862c8231067a9fe1f7f7080635e6eed433daaa0b11bc02d1d7",
+        "launcher.log": "0d07b6ac1702d03749441048630a8c5098acde160ba76a2a88934b489ed60fcc",
+        "after-advance-windows.json": "1e013d9b98311235090620971c908f74a4f03c1e9d9edf8d01f5b58bd7d3be7f",
+        "native-window.png": "99e8bf7d3dd54b94278ed80c0c336413f6f2bae8989878efdfbb5fe1f4860d6f"
+      }
+    }
+  ],
+  "evidencePreparation": "Initial receipt-copy attempt used nonexistent pack/local/m1.json; corrected to verified pack/files/local/m1.json. No game rerun or game mutation resulted.",
+  "staticCoverage": {
+    "locales": 15,
+    "evidence": "short/patch.json:latinMatrixCoverage",
+    "scope": "Current Latin matrix samples in both font objects, not full corpus or runtime proof for 15 locales."
+  },
+  "restoration": {
+    "original": {
+      "native": 258,
+      "tables": 47
+    },
+    "preview": {
+      "native": 258,
+      "tables": 47
+    }
+  },
+  "taskProcessesAbsent": true
+}
