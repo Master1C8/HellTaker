@@ -12,7 +12,7 @@ ap.add_argument('--composed-bundle',type=Path,help='Verified Russian draft bundl
 ap.add_argument('--test-failure-after-bundle-writes',type=int,help='Inject failure after this many bundle writes; never launches')
 ap.add_argument('--advance-once',action='store_true')
 ap.add_argument('--initial-screen',choices=['opening-prompt','beelzebub-intro','auto'],default='opening-prompt')
-ap.add_argument('--opening-reference-locale',choices=['en','ru'],default='en')
+ap.add_argument('--opening-reference-locale',choices=['en','ru','uk-probe'],default='en')
 ap.add_argument('--advance-to-main-menu',action='store_true',help='One additional guarded Return after the reviewed Russian introduction')
 ap.add_argument('--open-chapter-selection',action='store_true')
 ap.add_argument('--review-chapter-titles',action='store_true')

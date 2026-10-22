@@ -14,6 +14,9 @@ REFERENCES = {
     'ru': (ROOT / 'evidence/cyrillic-font-runtime-02-ru/native-window.png',
            '0b9a7fe29f15e11b8e457dbcf65b9e6a00373cfc675ab929746c2a01f9003683',
            (430, 614, 850, 640), 'Нажми [ENTER or A], чтобы продолжить.'),
+    'uk-probe': (ROOT / 'evidence/cyrillic-feasibility-runtime-01-uk/native-window.png',
+                 'aafc30f408b7a713d250e15091e24c2e2b260d99e4485450e28f53e6ebdcc25d',
+                 (510, 580, 790, 642), 'Reviewed Ukrainian letter pairs and Helltaker [ENTER or A] synthetic opening'),
 }
 RUSSIAN_INTRO = (
     ROOT / 'evidence/cyrillic-font-runtime-03-ru-progress/after-advance.png',

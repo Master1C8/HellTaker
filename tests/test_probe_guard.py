@@ -4,6 +4,18 @@ from tools.probe_opening_guard import compare, REFERENCE, PROMPT, REFERENCES, RU
 
 
 class OpeningGuardTests(unittest.TestCase):
+    def test_uk_probe_requires_letter_sample_and_prompt(self):
+        path, _, crop, _ = REFERENCES['uk-probe']
+        with Image.open(path) as reference, Image.open(REFERENCES['ru'][0]) as russian:
+            self.assertEqual(compare(reference.copy(), reference, crop), 0)
+            with self.assertRaisesRegex(ValueError, 'Opening prompt mismatch'):
+                compare(russian, reference, crop)
+            altered = reference.convert('RGB')
+            # Keep the shared Latin control line while removing the script sample.
+            altered.paste((2, 2, 26), (510, 580, 790, 612))
+            with self.assertRaisesRegex(ValueError, 'Opening prompt mismatch'):
+                compare(altered, reference, crop)
+
     def test_intro_guard_accepts_intro_but_rejects_opening(self):
         path, _, crop, _ = RUSSIAN_INTRO
         with Image.open(path) as intro, Image.open(REFERENCES['ru'][0]) as opening:

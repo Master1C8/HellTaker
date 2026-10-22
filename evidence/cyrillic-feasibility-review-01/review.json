@@ -1,0 +1,95 @@
+{
+  "status": "limited-cyrillic-sample-acceptance",
+  "fontPatchSha256": "2cc0ed41d331ece4c6923d377af5f867c8287dc67656777dce52ac18369bc23b",
+  "patches": {
+    "uk": {
+      "build": "build/cyrillic-feasibility-uk-02",
+      "patchReportSha256": "0d94ef72fe33d61f7130ab8028ac5b967d70db064a71c64d9cb8417f6d691368",
+      "packManifestSha256": "852bf7558afafa4748fa79fe3f608b202b8c617894ee9b69f38493df322577c1"
+    },
+    "bg": {
+      "build": "build/cyrillic-feasibility-bg-01",
+      "patchReportSha256": "edde97481ece8b02b6a4d2f87d58679b20bfa8aa74119bfdb721c68224ab1e6e",
+      "packManifestSha256": "5d62c9194375d39f9161d35d8ddc9474ed8229183f6ee10b3c1b73a1a01a304c"
+    },
+    "sr": {
+      "build": "build/cyrillic-feasibility-sr-01",
+      "patchReportSha256": "0d825557b4205e11f77d0a6d4d865e92b758fb4fab840ca0f7ee403aacc11cef",
+      "packManifestSha256": "534a4c77dca7a5af4add02204bcd6a6c57cab269a2bf0fc2b9202d278311d164"
+    }
+  },
+  "attempts": [
+    {
+      "run": "cyrillic-feasibility-runtime-01-uk",
+      "stateSha256": "fec248f2319efe7ef2a67104dd29e6333ad2eaa18e30f8da66c8cee3e901d581",
+      "status": "limited-visual-pass",
+      "processExitCode": -15,
+      "frames": {
+        "native-window.png": "aafc30f408b7a713d250e15091e24c2e2b260d99e4485450e28f53e6ebdcc25d"
+      }
+    },
+    {
+      "run": "cyrillic-feasibility-runtime-02-uk-progress",
+      "stateSha256": "db632e2167eaf228ddf98f97aecca759a1eccf6eeb599b53df0e7d2b1b593fa4",
+      "status": "limited-visual-pass",
+      "processExitCode": -15,
+      "frames": {
+        "after-advance.png": "160e3afdb58043c25aa8fb67d7dfcffbd8d5adb7fe2974f703e00f96a3a170ef",
+        "native-window.png": "308f2cd0201b71796588e91b07122810b4805d40c74b563544f61c14e53b6a92"
+      }
+    },
+    {
+      "run": "cyrillic-feasibility-runtime-03-bg",
+      "stateSha256": "6983583f586e02ee4137156421b1afef83635283318b741fb69457fb54ea8940",
+      "status": "limited-visual-pass",
+      "processExitCode": -15,
+      "frames": {
+        "native-window.png": "71f244bafabf41dddefedf786dfdff5f99da936cb5d04adda1a97db12285ee26"
+      }
+    },
+    {
+      "run": "cyrillic-feasibility-runtime-04-sr",
+      "stateSha256": "0a2d3b40ff9c8f1e441a774ce7bb7ff68751b78e123a0640d11a7f5b01265ea3",
+      "status": "limited-visual-pass",
+      "processExitCode": -15,
+      "frames": {
+        "native-window.png": "4334a84db14019c3cf2ddef0c10f6b8c88e72b9c84797156017513637732513c"
+      }
+    }
+  ],
+  "visualReview": {
+    "uk": "Reviewed capital/lowercase Ukrainian-specific letters with diacritics, common Cyrillic pairs, space and mixed Latin control line; readable without clipped marks or notification overlays. Repeated opening followed by original English Beelzebub dialogue after one guarded Return.",
+    "bg": "Reviewed grave-accented I, short I, shcha, hard/soft signs and other pairs at the opening size; no observed missing glyphs or clipped marks. Latin line matches the Ukrainian probe pixel-for-pixel. No input in this run.",
+    "sr": "Reviewed Dje, Je, Lje, Nje, Tshe, Dzhe and common Cyrillic pairs; no observed missing glyphs or clipped marks. No input in this run."
+  },
+  "staticChecks": [
+    "Each candidate adds the same 88 Cyrillic glyphs to font objects 358 and 359, using pinned Noto Serif with existing cap-height scaling.",
+    "Original glyph outlines, advances, cmap assignments and vertical bounds preserved by the reused extension recipe; new outlines fit preserved Win metrics; positive space advance checked.",
+    "All 735 native objects read back; exactly font objects 358 and 359 changed. No texture changes.",
+    "Three explicit-locale builds produced byte-identical font assets; each probe pack validates source identities and protected controls."
+  ],
+  "tests": {
+    "openingGuard": 6,
+    "newRegression": "Ukrainian reference accepts its exact frame; Russian opening and missing Ukrainian line with preserved Latin prompt are rejected."
+  },
+  "failedBuild": {
+    "output": "build/cyrillic-feasibility-uk-01",
+    "reason": "Protected-value validator rejected introducing 123 into an originally number-free line. Removed the synthetic digits; guard was preserved. No game launch or game writes for this build."
+  },
+  "restoration": {
+    "originalNative": 258,
+    "originalTables": 47,
+    "previewNative": 258,
+    "previewTables": 47,
+    "allTaskPidsAbsent": true,
+    "saveProtection": "Existing deny-write sandbox and cfprefsd isolation"
+  },
+  "limits": [
+    "Not full-locale feasibility or release acceptance: only bounded synthetic letter pairs, not actual target corpus.",
+    "Runtime Cyrillic observations exercise body font 358; display font 359 only has static added-glyph coverage. Original English header still renders.",
+    "Ukrainian sample progression verified; Bulgarian/Serbian progression not run.",
+    "No imported Cyrillic kerning or locale-specific locl substitutions; dense text, wrapping, small UI, full punctuation and other roles remain pending.",
+    "Existing accepted Russian candidate remains unchanged; this shared sample font does not supersede it.",
+    "No new game/glossary translation, texture editing, publication or deployment."
+  ]
+}

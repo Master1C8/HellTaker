@@ -608,3 +608,26 @@ The original source installation was rechecked and its consolidated inventory
 rebuilt byte-for-byte. All seven native TextMesh initial values were checked and
 are already retained as protected numeric fields. No source rows, translation
 wording, textures, audio or original game files were changed for this handoff.
+
+## Shared Cyrillic feasibility samples
+
+`tools/build_cyrillic_feasibility_probe.py --locale uk --output <new-directory>`
+builds an explicit-locale diagnostic for `ru`, `uk`, `bg` or `sr`. It reuses the
+verified outline-extension recipe and pinned Noto Serif donor, adding 88 Cyrillic
+glyphs to font objects 358 and 359 while preserving original glyphs and metrics.
+These samples are not target translations or final corpus fonts. The accepted
+Russian draft candidate remains separate and unchanged.
+
+`evidence/cyrillic-feasibility-review-01/review.json` binds three byte-identical
+font builds, four isolated runs and five reviewed frames. Ukrainian letter pairs
+and mixed Latin controls render and advance to the original English introduction.
+Bulgarian and Serbian pairs have opening-frame evidence only. Body font 358 is
+observed; added glyphs in display font 359 remain statically checked only.
+Dense text, small UI, wrapping, locale-specific shaping and full corpus coverage
+remain pending. The shared `evidence/feasibility-matrix.json` records these bounds
+alongside earlier Russian and Arabic runtime evidence.
+
+The Ukrainian opening guard matches both the script sample and the control line.
+Its regression rejects a Russian opening and a missing script line even when the
+Latin control line is retained. Six opening-guard tests pass. All runtime swaps
+were restored; original and preview native trees and tables were checked afterward.

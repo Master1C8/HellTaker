@@ -858,5 +858,20 @@
     "remainingRuntimeIssue": "Intermittent early AppKit registration failure remains unresolved; diagnostics retained. AppKit/AX agreement now polled with a fixed deadline before input.",
     "newTranslation": false,
     "textureChanges": false
+  },
+  "sharedCyrillicFeasibility": {
+    "status": "limited-sample-pass; shared gate remains open",
+    "review": "evidence/cyrillic-feasibility-review-01/review.json",
+    "sha256": "11b2ffc4625da48df3cc851bf40f21e10f324cc243b492b092c2da8f53510a1f",
+    "matrix": "evidence/feasibility-matrix.json",
+    "fontPatchSha256": "2cc0ed41d331ece4c6923d377af5f867c8287dc67656777dce52ac18369bc23b",
+    "addedGlyphsPerFont": 88,
+    "runtime": "Ukrainian opening plus one guarded advance; Bulgarian and Serbian opening frames. Five frames reviewed across four runs.",
+    "static": "Two font objects changed; existing outlines/metrics preserved. Three locale builds share exact font bytes.",
+    "remaining": "Display-font Cyrillic, small UI, dense wrapping, final corpus and other scripts; Bulgarian/Serbian progression unrun.",
+    "tests": "Six opening-guard tests passed, including changed-locale and missing-script-line rejection.",
+    "preservation": "Original/preview 258 native files and 47 tables match baseline; four game PIDs absent. Existing Russian candidate unchanged.",
+    "newTranslation": false,
+    "textureChanges": false
   }
 }
