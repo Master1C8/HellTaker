@@ -1,0 +1,24 @@
+{
+  "status": "partial-pass-run-stopped",
+  "locale": "ru",
+  "reviewedImages": {
+    "chapter-title-10.png": "2cccb92076ed698a210079281fb3996f25ae2a5ef7dc7203a2c20e49b0f4ef7f",
+    "chapter-title-09.png": "01805689a3cbe79729be822947f1e034bab2087118d6786d8961a4aefd72d6f9",
+    "chapter-title-08.png": "9f82dbfae7da993917ae2043289e56a6ec30fa4404d4575a7fdd86b28f418326",
+    "chapter-title-07.png": "08a4ce844add99baae43f476b3d2da02aac87f6c06e06ec02ec1bbfa019cbb91"
+  },
+  "observations": "Selected EX, X, IX and VIII each show the correct Russian title, readable and unclipped. EX mixed Latin/Cyrillic title retains Examtaker as intended.",
+  "route": "I -> EX -> X -> IX -> VIII; attempted next action toward VII was rejected before key delivery because game was not active.",
+  "boundaries": "Title/menu navigation only; no gameplay or Examtaker scene entered. Chapter VII title remains unverified.",
+  "restoration": "All installed 47 source tables and 258 native files unchanged; preview 47 draft tables and 258 native baseline files restored; no game process remains.",
+  "runtimeRecipeHashes": {
+    "tools/run_guarded_renderer_probe.py": "d62bdbfe20bcc0004b2440d0f45fb142d46c3079a13ae11c6f69aa9e16b30068",
+    "tools/probe_advance_opening.swift": "d34245dd315e9336bc2649fe09be0c5d05e4617eb492cb6293c0d55c1cf746d1",
+    "tools/probe_chapter_guard.py": "b38e3d94aef162ed0bf25a42cf51feb53706af053d01f14c3c892683b0e024c4",
+    "tools/probe_menu_guard.py": "c6c033130929c1d9ac434625df2845fd39a540e6595179c5f57ac95ff7c542d7"
+  },
+  "fontAssetSha256": "b38e5d1313fb5b1f2b5bf63148aae665f94b4304d51e91c49af6e7c107a3c658",
+  "translationSha256": "4031615a02251231d61e0e0cf0e2d63c17ce88979bc444bcfb04648cda173cb3",
+  "targetedTests": "4 menu/chapter guard tests passed, including real selected EX positive and inactive EX negative.",
+  "nextAction": "Preserve verified screenshots and stop repeating focus-sensitive navigation until a materially changed execution condition. Continue static source/editorial preparation."
+}

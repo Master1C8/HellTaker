@@ -715,5 +715,11 @@
     "lastRunStop": "Game lost active status before the next key; guard stopped input; restoration passed.",
     "tests": 56,
     "gameplay": "not tested in these runs"
+  },
+  "russianChapterTitleFollowup": {
+    "evidence": "evidence/cyrillic-font-runtime-07-ru-titles-reverse/review.json",
+    "status": "Titles EX and VIII-X visually verified. With earlier I-VI evidence, VII is the only unverified standard chapter title. Gameplay remains unverified.",
+    "lastFailure": "Focus lost before next input; same foreground guard as prior run. No automatic rerun without changed execution condition.",
+    "restoration": "passed"
   }
 }

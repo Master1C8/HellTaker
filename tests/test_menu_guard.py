@@ -5,12 +5,21 @@ from tools.probe_chapter_guard import compare_chapters
 
 
 class MenuGuardTests(unittest.TestCase):
+    def test_selected_examtaker_is_distinct_from_inactive_ex_tile(self):
+        path = REFERENCE.parents[1] / 'cyrillic-font-runtime-07-ru-titles-reverse/chapter-title-10.png'
+        with Image.open(path) as frame:
+            compare_chapters(frame, 10)
+            with self.assertRaisesRegex(ValueError, 'Unexpected active chapter'):
+                compare_chapters(frame, 0)
+
     def test_chapter_strip_wrong_index_and_missing_box(self):
         path = REFERENCE.parents[1] / 'cyrillic-font-runtime-05-ru-chapters/chapter-selection.png'
         with Image.open(path) as frame:
             compare_chapters(frame, 0)
             with self.assertRaisesRegex(ValueError, 'Unexpected active chapter'):
                 compare_chapters(frame, 1)
+            with self.assertRaisesRegex(ValueError, 'Unexpected active chapter'):
+                compare_chapters(frame, 10)
             altered = frame.convert('RGB')
             altered.paste((0, 0, 0), (1056, 607, 1128, 659))
             with self.assertRaisesRegex(ValueError, 'Complete chapter strip not visible'):
