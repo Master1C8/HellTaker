@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build an explicit regional CJK CFF-to-glyf sample for both dialogue font roles."""
+"""Build an explicit regional CJK CFF-to-glyf sample for both font assets; dialogue fields exercise font 358."""
 import argparse
 import json
 import sys
@@ -60,6 +60,7 @@ def build(locale, output):
                         'Cu2Qu requested error is one target font unit before integer glyf rounding, with contour reversal; this is not pixel parity proof.',
                         'No imported shaping/kerning or vertical layout tables; existing Latin glyphs and metrics preserved.',
                         'Bounded glyph sample, not full corpus, wrapping or final resource acceptance.',
+                        'Dialogue header and body both use font 358; this route does not exercise added font 359 glyphs.',
                         'No game writes, translations or texture changes.'])
     (output/'patch.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     return dict(output=str(output),addedGlyphs=[len(f['added']) for f in fonts])

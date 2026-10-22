@@ -125,6 +125,25 @@ Arabic builds are byte-identical. This does not establish full-corpus or runtime
 atlas capacity. `--reuse-clusters` remains opt-in until actual native QA; existing
 reviewed unpooled candidates are preserved.
 
+The native layout inventory now covers all 735 text renderers; see
+`evidence/native-layout-review-01.json`. It identifies 15 static UI profiles and
+corrects the earlier assumption that the dialogue header uses font 359. In all
+60 GoalSprite components, the header uses font 358 bold at size 40 and body uses
+font 358 regular at size 36. Verify font identity from scene pointers and actual
+consumer fields, never from a visual role or a builder's family label. Regression:
+header/body screenshots cannot satisfy acceptance for a second font asset when
+both fields point to the same asset. Existing seven-locale dialogue evidence does
+not accept added glyphs in font 359.
+
+External tables are loaded as line records. The current adapter correctly rejects
+newlines that would shift runtime row indices. A wrapped static layout therefore
+needs a verified native serialization mechanism before production integration;
+do not insert newlines or disable protected-value validation to make it fit.
+All UI fields enable rich text, which the plain synthetic compiler has not yet
+handled generally. For 535 overflow-enabled fields, local rectangle dimensions
+also do not establish visible safe bounds. Preserve these distinctions when
+joining source records to native budgets.
+
 `evidence/latin-layout-review-01/review.json` establishes a layout regression:
 extending the first body record to wrap onto two lines hides the unchanged next
 record. The compiler must validate assembled native dialogue blocks against both

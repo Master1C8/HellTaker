@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Probe Greek and Latin diacritics in both actual dialogue font roles."""
+"""Probe Greek and Latin diacritics in dialogue header/body fields sharing font 358."""
 import argparse
 import json
 import sys
@@ -83,7 +83,7 @@ def build(locale, output, normalization='none'):
                 donorProvenance=provenance,matrixSha256=sha((core.PROJECT/'evidence/feasibility-matrix.json').read_bytes()),
                 builderSha256=sha(Path(__file__).read_bytes()),extensionRecipeSha256=sha((core.PROJECT/'tools/build_cyrillic_font_patch.py').read_bytes()),
                 limits=['Diagnostic glyph pairs only; no target translation or final corpus font.',
-                        'Original opening remains unchanged; one guarded advance exposes both font roles.',
+                        'Original opening remains unchanged; one guarded advance exposes font 358 regular body and bold header; font 359 remains static-only.',
                         'No imported donor kerning or shaping tables; combining-mark placement needs runtime review.',
                         'No game writes or texture changes. Existing Cyrillic candidate remains separate.'])
     (output/'patch.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')

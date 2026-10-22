@@ -883,10 +883,11 @@
     "coverage": "Greek, Romanian and NFC Vietnamese glyph pairs observed in body and header; four runs and eight reviewed frames.",
     "finding": "Raw Vietnamese a+breve+acute marks drift right. NFC serialization with unchanged font bytes fixes the bounded sample; not a general shaping solution.",
     "tests": "Three font-range/normalization tests passed; default Cyrillic build byte-identical to accepted prior candidate.",
-    "remaining": "Continuation out of sample, narrow/dense UI, final corpus, production NFC integration and remaining scripts.",
+    "remaining": "Actual font 359 consumers, small/dense UI, full corpus and remaining scripts. Prior header/body samples cover font 358 only; exact sample continuation is recorded separately. Production NFC integration remains pending.",
     "preservation": "Both original and preview 258 native files plus 47 tables match baselines; all four game PIDs absent.",
     "newTranslation": false,
-    "textureChanges": false
+    "textureChanges": false,
+    "fontRoleCorrection": "All 60 GoalSprite components bind body/header to font 358, with regular/bold styles. Earlier header/body frames do not accept font 359."
   },
   "regionalCJKFeasibility": {
     "status": "limited-regional-CJK-role-sample-pass",
@@ -896,10 +897,11 @@
     "coverage": "JP, SC, TC and KR synthetic samples observed in header/body; four runs, eight frames.",
     "fonts": "Pinned Noto Sans CJK 2.004 regional originals with OFL; only missing sample glyphs converted from CFF and appended. Original glyphs and all non-font native objects preserved.",
     "tests": "Four font-scope tests passed; current recipe reproduces Japanese asset/pack and default Cyrillic font bytes remain identical.",
-    "remaining": "Continuation from samples, dense wrapping and small UI, full corpus, final style/weight and remaining complex scripts.",
+    "remaining": "Actual font 359 consumers, small/dense UI, full corpus and remaining scripts. Prior header/body samples cover font 358 only; exact sample continuation is recorded separately. Final serif/style/weight matching remains pending.",
     "preservation": "Original and preview 258 native files plus 47 tables match baselines; four task PIDs absent.",
     "newTranslation": false,
-    "textureChanges": false
+    "textureChanges": false,
+    "fontRoleCorrection": "All 60 GoalSprite components bind body/header to font 358, with regular/bold styles. Earlier header/body frames do not accept font 359."
   },
   "sampleContinuationReview": {
     "status": "passed-bounded-seven-samples",
@@ -1009,6 +1011,17 @@
     "testsPassed": 19,
     "scope": "Optional per-font exact outline/advance reuse; five serialized sample geometries preserved. Full-corpus and native pooled encoding acceptance pending.",
     "next": "Verify pooled encoding in the game when foreground input is available; integrate stable source IDs, font roles and actual consumer budgets into the full display compiler.",
+    "newTranslation": false,
+    "textureChanges": false
+  },
+  "nativeLayoutInventory": {
+    "status": "corrected-runtime-font-coverage; layout inventory complete statically",
+    "review": "evidence/native-layout-review-01.json",
+    "sha256": "b9264fb9cae325462a6efeaf8a303848b2842471a0a06f9dea1dc70f6fdfc867",
+    "renderers": 735,
+    "uiProfiles": 15,
+    "runtimeFontCorrection": "All 60 GoalSprite components bind body/header to font 358, with regular/bold styles. Earlier header/body frames do not accept font 359.",
+    "next": "Join source records to native consumers and validate actual font 359 routes, overflow-safe bounds, rich text and row-preserving wrapped serialization.",
     "newTranslation": false,
     "textureChanges": false
   }

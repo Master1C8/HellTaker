@@ -35,13 +35,13 @@
         "local/m1.json:L0003"
       ],
       "sample": "•  简体中文 汉字 龙 门  • / 汉字 骨 直 令 门 / Helltaker「汉字」，。",
-      "textSurface": "Legacy Unity dialogue header font 359 and body font 358",
+      "textSurface": "Legacy Unity dialogue body font 358 regular, header font 358 bold; font 359 not exercised by this route",
       "staticEncodingAndReadback": "passed",
       "fontGlyphCoverage": "15 regional CJK sample additions per font; original glyphs/metrics preserved; full corpus not covered.",
-      "shapingBidiLayout": "Precomposed regional sample and mixed Latin punctuation visually reviewed in both roles; dense wrapping/line-breaking unverified.",
+      "shapingBidiLayout": "Precomposed regional sample and mixed Latin punctuation visually reviewed in both dialogue fields using font 358; dense wrapping/line-breaking unverified.",
       "runtimeAndProgression": "Original English opening advanced into the registered synthetic sample, then into the original English menu; exact sample only.",
       "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
-      "nextAction": "Verify dense wrapping and small UI; choose final style/weight and cover final target corpus. Sample continuation is recorded separately.",
+      "nextAction": "Verify actual font 359 consumers, narrow/dense UI and final corpus. Preserve bounded font 358 dialogue evidence.",
       "initialSerializationProbe": {
         "packFingerprint": "c06669a72106d6cb7da62ad03fa04b8eaca40159c5b046c45b83dea2a2e27686",
         "sampleIds": [
@@ -62,6 +62,11 @@
         "evidence": "evidence/sample-continuation-batch-01/review.json",
         "run": "evidence/sample-continuation-05-zh",
         "scope": "Reviewed synthetic dialogue to original English menu only"
+      },
+      "fontRoleCorrection": {
+        "review": "evidence/native-layout-review-01.json",
+        "runtimeFont359": "unverified; earlier inference from header/body revoked",
+        "retained": "Bounded header/body readability and exact sample continuation remain accepted."
       }
     },
     {
@@ -170,13 +175,13 @@
         "local/m1.json:L0003"
       ],
       "sample": "•  日本語 漢字 龍 髙  • / ひらがな カタカナ がぱヴァ / Helltaker「が・ぱ」、。",
-      "textSurface": "Legacy Unity dialogue header font 359 and body font 358",
+      "textSurface": "Legacy Unity dialogue body font 358 regular, header font 358 bold; font 359 not exercised by this route",
       "staticEncodingAndReadback": "passed",
       "fontGlyphCoverage": "22 regional CJK sample additions per font; original glyphs/metrics preserved; full corpus not covered.",
-      "shapingBidiLayout": "Precomposed regional sample and mixed Latin punctuation visually reviewed in both roles; dense wrapping/line-breaking unverified.",
+      "shapingBidiLayout": "Precomposed regional sample and mixed Latin punctuation visually reviewed in both dialogue fields using font 358; dense wrapping/line-breaking unverified.",
       "runtimeAndProgression": "Original English opening advanced into the registered synthetic sample, then into the original English menu; exact sample only.",
       "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
-      "nextAction": "Verify dense wrapping and small UI; choose final style/weight and cover final target corpus. Sample continuation is recorded separately.",
+      "nextAction": "Verify actual font 359 consumers, narrow/dense UI and final corpus. Preserve bounded font 358 dialogue evidence.",
       "initialSerializationProbe": {
         "packFingerprint": "fd64472a336ac0cb88f679e978af9f78effb8c2e66720b61dcf5192635dc671d",
         "sampleIds": [
@@ -196,6 +201,11 @@
         "status": "passed-bounded",
         "evidence": "evidence/sample-continuation-01-ja/review.json",
         "scope": "Reviewed synthetic dialogue to original English menu only"
+      },
+      "fontRoleCorrection": {
+        "review": "evidence/native-layout-review-01.json",
+        "runtimeFont359": "unverified; earlier inference from header/body revoked",
+        "retained": "Bounded header/body readability and exact sample continuation remain accepted."
       }
     },
     {
@@ -233,13 +243,13 @@
         "local/m1.json:L0003"
       ],
       "sample": "•  한국어 한글 가각 값 읽  • / 가 각 값 읽 한글 / Helltaker「한글」，。",
-      "textSurface": "Legacy Unity dialogue header font 359 and body font 358",
+      "textSurface": "Legacy Unity dialogue body font 358 regular, header font 358 bold; font 359 not exercised by this route",
       "staticEncodingAndReadback": "passed",
       "fontGlyphCoverage": "12 regional CJK sample additions per font; original glyphs/metrics preserved; full corpus not covered.",
-      "shapingBidiLayout": "Precomposed regional sample and mixed Latin punctuation visually reviewed in both roles; dense wrapping/line-breaking unverified.",
+      "shapingBidiLayout": "Precomposed regional sample and mixed Latin punctuation visually reviewed in both dialogue fields using font 358; dense wrapping/line-breaking unverified.",
       "runtimeAndProgression": "Original English opening advanced into the registered synthetic sample, then into the original English menu; exact sample only.",
       "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
-      "nextAction": "Verify dense wrapping and small UI; choose final style/weight and cover final target corpus. Sample continuation is recorded separately.",
+      "nextAction": "Verify actual font 359 consumers, narrow/dense UI and final corpus. Preserve bounded font 358 dialogue evidence.",
       "initialSerializationProbe": {
         "packFingerprint": "483b405cfb31d58cf52c06bfda03198b70aeb21a6e14c24256174bd89dca167d",
         "sampleIds": [
@@ -260,6 +270,11 @@
         "evidence": "evidence/sample-continuation-batch-01/review.json",
         "run": "evidence/sample-continuation-07-ko",
         "scope": "Reviewed synthetic dialogue to original English menu only"
+      },
+      "fontRoleCorrection": {
+        "review": "evidence/native-layout-review-01.json",
+        "runtimeFont359": "unverified; earlier inference from header/body revoked",
+        "retained": "Bounded header/body readability and exact sample continuation remain accepted."
       }
     },
     {
@@ -349,13 +364,13 @@
         "local/m1.json:L0003"
       ],
       "sample": "•  繁體中文 漢字 龍 門  • / 漢字 骨 直 令 門 / Helltaker「漢字」，。",
-      "textSurface": "Legacy Unity dialogue header font 359 and body font 358",
+      "textSurface": "Legacy Unity dialogue body font 358 regular, header font 358 bold; font 359 not exercised by this route",
       "staticEncodingAndReadback": "passed",
       "fontGlyphCoverage": "15 regional CJK sample additions per font; original glyphs/metrics preserved; full corpus not covered.",
-      "shapingBidiLayout": "Precomposed regional sample and mixed Latin punctuation visually reviewed in both roles; dense wrapping/line-breaking unverified.",
+      "shapingBidiLayout": "Precomposed regional sample and mixed Latin punctuation visually reviewed in both dialogue fields using font 358; dense wrapping/line-breaking unverified.",
       "runtimeAndProgression": "Original English opening advanced into the registered synthetic sample, then into the original English menu; exact sample only.",
       "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
-      "nextAction": "Verify dense wrapping and small UI; choose final style/weight and cover final target corpus. Sample continuation is recorded separately.",
+      "nextAction": "Verify actual font 359 consumers, narrow/dense UI and final corpus. Preserve bounded font 358 dialogue evidence.",
       "initialSerializationProbe": {
         "packFingerprint": "4182a4052051752a467ef10ef6227e779f76e1766b547114db0ee0de088e742e",
         "sampleIds": [
@@ -376,6 +391,11 @@
         "evidence": "evidence/sample-continuation-batch-01/review.json",
         "run": "evidence/sample-continuation-06-zh-TW",
         "scope": "Reviewed synthetic dialogue to original English menu only"
+      },
+      "fontRoleCorrection": {
+        "review": "evidence/native-layout-review-01.json",
+        "runtimeFont359": "unverified; earlier inference from header/body revoked",
+        "retained": "Bounded header/body readability and exact sample continuation remain accepted."
       }
     },
     {
@@ -435,13 +455,13 @@
         "local/m1.json:L0003"
       ],
       "sample": "•  Ắắ Ấấ Ếế Ệệ Ộộ Ưư Đđ ắ  • / Ắắ Ấấ Ếế Ệệ Ộộ Ưư Đđ ắ / Helltaker — café Åå Čč Őő",
-      "textSurface": "Legacy Unity dialogue header font 359 and body font 358",
+      "textSurface": "Legacy Unity dialogue body font 358 regular, header font 358 bold; font 359 not exercised by this route",
       "staticEncodingAndReadback": "passed",
-      "fontGlyphCoverage": "53 additions in body and 74 in header font; original glyphs preserved; bounded Latin/Greek sample corpus.",
-      "shapingBidiLayout": "NFC diagnostic sample visually reviewed in both roles; raw Vietnamese decomposed marks fail placement.",
+      "fontGlyphCoverage": "53 additions in font 358 and 74 in font 359 (static); original glyphs preserved; bounded Latin/Greek sample corpus.",
+      "shapingBidiLayout": "NFC diagnostic sample visually reviewed in both dialogue fields using font 358; raw Vietnamese decomposed marks fail placement.",
       "runtimeAndProgression": "Original English opening advanced into the registered synthetic sample, then into the original English menu; exact sample only.",
       "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
-      "nextAction": "Verify dense/narrow UI and full corpus; preserve logical text separately from any normalized display payload. Sample continuation is recorded separately. Integrate the tested NFC policy into production serialization with exact source/target bindings.",
+      "nextAction": "Verify actual font 359 consumers, narrow/dense UI and final corpus. Preserve bounded font 358 dialogue evidence.",
       "initialSerializationProbe": {
         "packFingerprint": "c646ba663eeb3f103edcb1e69683edc72db65a51e03b4cf20c3576e5da9aef6c",
         "sampleIds": [
@@ -461,6 +481,11 @@
         "evidence": "evidence/sample-continuation-batch-01/review.json",
         "run": "evidence/sample-continuation-02-vi",
         "scope": "Reviewed synthetic dialogue to original English menu only"
+      },
+      "fontRoleCorrection": {
+        "review": "evidence/native-layout-review-01.json",
+        "runtimeFont359": "unverified; earlier inference from header/body revoked",
+        "retained": "Bounded header/body readability and exact sample continuation remain accepted."
       }
     },
     {
@@ -751,13 +776,13 @@
         "local/m1.json:L0003"
       ],
       "sample": "•  Ăă Ââ Îî Șș Țț  • / Ăă Ââ Îî Șș Țț / Helltaker — café Åå Čč Őő",
-      "textSurface": "Legacy Unity dialogue header font 359 and body font 358",
+      "textSurface": "Legacy Unity dialogue body font 358 regular, header font 358 bold; font 359 not exercised by this route",
       "staticEncodingAndReadback": "passed",
-      "fontGlyphCoverage": "53 additions in body and 74 in header font; original glyphs preserved; bounded Latin/Greek sample corpus.",
+      "fontGlyphCoverage": "53 additions in font 358 and 74 in font 359 (static); original glyphs preserved; bounded Latin/Greek sample corpus.",
       "shapingBidiLayout": "Reviewed selected precomposed diacritics and letter pairs in header/body; full layout pending.",
       "runtimeAndProgression": "Original English opening advanced into the registered synthetic sample, then into the original English menu; exact sample only.",
       "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
-      "nextAction": "Verify dense/narrow UI and full corpus; preserve logical text separately from any normalized display payload. Sample continuation is recorded separately.",
+      "nextAction": "Verify actual font 359 consumers, narrow/dense UI and final corpus. Preserve bounded font 358 dialogue evidence.",
       "initialSerializationProbe": {
         "packFingerprint": "c85052a36f955075acd630db793c156d375aece1715ff201016708569014ff8c",
         "sampleIds": [
@@ -783,6 +808,11 @@
         "evidence": "evidence/latin-layout-review-01/short/patch.json",
         "fontPatchSha256": "41cbc898bd6b9e51ceaae8bbcdbf5073f6335a6e85e6e7b85ff105a5c57aa877",
         "scope": "Matrix samples only; not full corpus or runtime acceptance."
+      },
+      "fontRoleCorrection": {
+        "review": "evidence/native-layout-review-01.json",
+        "runtimeFont359": "unverified; earlier inference from header/body revoked",
+        "retained": "Bounded header/body readability and exact sample continuation remain accepted."
       }
     },
     {
@@ -849,13 +879,13 @@
         "local/m1.json:L0003"
       ],
       "sample": "•  Αα Εε Ηη Ιι Οο Υυ Ωω άέήίόύώ ΐΰ  • / Αα Εε Ηη Ιι Οο Υυ Ωω άέήίόύώ ΐΰ / Helltaker — café Åå Čč Őő",
-      "textSurface": "Legacy Unity dialogue header font 359 and body font 358",
+      "textSurface": "Legacy Unity dialogue body font 358 regular, header font 358 bold; font 359 not exercised by this route",
       "staticEncodingAndReadback": "passed",
-      "fontGlyphCoverage": "53 additions in body and 74 in header font; original glyphs preserved; bounded Latin/Greek sample corpus.",
+      "fontGlyphCoverage": "53 additions in font 358 and 74 in font 359 (static); original glyphs preserved; bounded Latin/Greek sample corpus.",
       "shapingBidiLayout": "Reviewed selected precomposed diacritics and letter pairs in header/body; full layout pending.",
       "runtimeAndProgression": "Original English opening advanced into the registered synthetic sample, then into the original English menu; exact sample only.",
       "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
-      "nextAction": "Verify dense/narrow UI and full corpus; preserve logical text separately from any normalized display payload. Sample continuation is recorded separately.",
+      "nextAction": "Verify actual font 359 consumers, narrow/dense UI and final corpus. Preserve bounded font 358 dialogue evidence.",
       "initialSerializationProbe": {
         "packFingerprint": "854c553ce987c4e985b4f203b00f8fb1847fe5fd647e28a07d18c83a02ff80a5",
         "sampleIds": [
@@ -875,6 +905,11 @@
         "evidence": "evidence/sample-continuation-batch-01/review.json",
         "run": "evidence/sample-continuation-03-el",
         "scope": "Reviewed synthetic dialogue to original English menu only"
+      },
+      "fontRoleCorrection": {
+        "review": "evidence/native-layout-review-01.json",
+        "runtimeFont359": "unverified; earlier inference from header/body revoked",
+        "retained": "Bounded header/body readability and exact sample continuation remain accepted."
       }
     },
     {

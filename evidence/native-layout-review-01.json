@@ -1,0 +1,1187 @@
+{
+  "status": "corrected-runtime-font-coverage; layout inventory complete statically",
+  "inventory": "evidence/native-layout-inventory-01.json",
+  "inventorySha256": "fb9738909fe6942e6dc29516bbe9d23dd1bc09aab7601aaae886afd4dea9ee5c",
+  "counts": {
+    "renderers": 735,
+    "uiText": 728,
+    "textMesh": 7,
+    "fixedAnchor": 728,
+    "fontSizes": {
+      "36": 190,
+      "130": 60,
+      "30": 368,
+      "40": 60,
+      "60": 12,
+      "50": 21,
+      "180": 3,
+      "100": 14
+    },
+    "bestFit": {
+      "False": 728
+    },
+    "richText": {
+      "True": 728
+    },
+    "horizontalOverflow": {
+      "1": 535,
+      "0": 193
+    },
+    "verticalOverflow": {
+      "1": 535,
+      "0": 193
+    },
+    "fontBindings": {
+      "sharedassets0.assets:358": 406,
+      "sharedassets0.assets:359": 308,
+      "sharedassets21.assets:125": 21
+    }
+  },
+  "layoutProfiles": [
+    {
+      "font": "sharedassets0.assets:358",
+      "style": 0,
+      "size": 30,
+      "width": 160.0,
+      "height": 30.0,
+      "horizontalOverflow": 1,
+      "verticalOverflow": 1,
+      "renderers": 218
+    },
+    {
+      "font": "sharedassets0.assets:359",
+      "style": 0,
+      "size": 30,
+      "width": 160.0,
+      "height": 30.0,
+      "horizontalOverflow": 1,
+      "verticalOverflow": 1,
+      "renderers": 150
+    },
+    {
+      "font": "sharedassets0.assets:359",
+      "style": 1,
+      "size": 36,
+      "width": 110.0,
+      "height": 80.0,
+      "horizontalOverflow": 0,
+      "verticalOverflow": 0,
+      "renderers": 91
+    },
+    {
+      "font": "sharedassets0.assets:359",
+      "style": 0,
+      "size": 130,
+      "width": 410.0,
+      "height": 470.0,
+      "horizontalOverflow": 1,
+      "verticalOverflow": 1,
+      "renderers": 60
+    },
+    {
+      "font": "sharedassets0.assets:358",
+      "style": 1,
+      "size": 36,
+      "width": 160.0,
+      "height": 30.0,
+      "horizontalOverflow": 1,
+      "verticalOverflow": 1,
+      "renderers": 60
+    },
+    {
+      "font": "sharedassets0.assets:358",
+      "style": 1,
+      "size": 40,
+      "width": 160.0,
+      "height": 30.0,
+      "horizontalOverflow": 1,
+      "verticalOverflow": 1,
+      "renderers": 30
+    },
+    {
+      "font": "sharedassets0.assets:358",
+      "style": 1,
+      "size": 40,
+      "width": 2000.0,
+      "height": 100.0,
+      "horizontalOverflow": 0,
+      "verticalOverflow": 0,
+      "renderers": 30
+    },
+    {
+      "font": "sharedassets0.assets:358",
+      "style": 0,
+      "size": 36,
+      "width": 960.0,
+      "height": 120.0,
+      "horizontalOverflow": 0,
+      "verticalOverflow": 0,
+      "renderers": 30
+    },
+    {
+      "font": "sharedassets21.assets:125",
+      "style": 0,
+      "size": 100,
+      "width": 300.0,
+      "height": 300.0,
+      "horizontalOverflow": 0,
+      "verticalOverflow": 0,
+      "renderers": 14
+    },
+    {
+      "font": "sharedassets0.assets:358",
+      "style": 0,
+      "size": 50,
+      "width": 960.0,
+      "height": 120.0,
+      "horizontalOverflow": 0,
+      "verticalOverflow": 0,
+      "renderers": 12
+    },
+    {
+      "font": "sharedassets0.assets:358",
+      "style": 0,
+      "size": 36,
+      "width": 100.0,
+      "height": 100.0,
+      "horizontalOverflow": 1,
+      "verticalOverflow": 1,
+      "renderers": 9
+    },
+    {
+      "font": "sharedassets0.assets:358",
+      "style": 1,
+      "size": 50,
+      "width": 960.0,
+      "height": 120.0,
+      "horizontalOverflow": 0,
+      "verticalOverflow": 0,
+      "renderers": 9
+    },
+    {
+      "font": "sharedassets21.assets:125",
+      "style": 0,
+      "size": 60,
+      "width": 300.0,
+      "height": 300.0,
+      "horizontalOverflow": 0,
+      "verticalOverflow": 0,
+      "renderers": 7
+    },
+    {
+      "font": "sharedassets0.assets:358",
+      "style": 0,
+      "size": 60,
+      "width": 160.0,
+      "height": 30.0,
+      "horizontalOverflow": 1,
+      "verticalOverflow": 1,
+      "renderers": 5
+    },
+    {
+      "font": "sharedassets0.assets:358",
+      "style": 0,
+      "size": 180,
+      "width": 100.0,
+      "height": 100.0,
+      "horizontalOverflow": 1,
+      "verticalOverflow": 1,
+      "renderers": 3
+    }
+  ],
+  "dialogueRoles": [
+    {
+      "component": "level0:414",
+      "field": ".nameText",
+      "renderer": "level0:404",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level0:414",
+      "field": ".dialogueText",
+      "renderer": "level0:458",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level1:683",
+      "field": ".nameText",
+      "renderer": "level1:639",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level1:684",
+      "field": ".nameText",
+      "renderer": "level1:639",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level1:683",
+      "field": ".dialogueText",
+      "renderer": "level1:697",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level1:684",
+      "field": ".dialogueText",
+      "renderer": "level1:697",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level10:383",
+      "field": ".nameText",
+      "renderer": "level10:373",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level10:383",
+      "field": ".dialogueText",
+      "renderer": "level10:423",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level11:4144",
+      "field": ".nameText",
+      "renderer": "level11:4103",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level11:4144",
+      "field": ".dialogueText",
+      "renderer": "level11:4265",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level12:4139",
+      "field": ".nameText",
+      "renderer": "level12:4101",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level12:4139",
+      "field": ".dialogueText",
+      "renderer": "level12:4265",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level13:4139",
+      "field": ".nameText",
+      "renderer": "level13:4101",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level13:4139",
+      "field": ".dialogueText",
+      "renderer": "level13:4265",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level14:4161",
+      "field": ".nameText",
+      "renderer": "level14:4123",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level14:4161",
+      "field": ".dialogueText",
+      "renderer": "level14:4291",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level15:383",
+      "field": ".nameText",
+      "renderer": "level15:373",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level15:383",
+      "field": ".dialogueText",
+      "renderer": "level15:423",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level16:1693",
+      "field": ".nameText",
+      "renderer": "level16:1606",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level16:1694",
+      "field": ".nameText",
+      "renderer": "level16:1606",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level16:1697",
+      "field": ".nameText",
+      "renderer": "level16:1606",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level16:1698",
+      "field": ".nameText",
+      "renderer": "level16:1606",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level16:1699",
+      "field": ".nameText",
+      "renderer": "level16:1606",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level16:1700",
+      "field": ".nameText",
+      "renderer": "level16:1606",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level16:1701",
+      "field": ".nameText",
+      "renderer": "level16:1606",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level16:1702",
+      "field": ".nameText",
+      "renderer": "level16:1606",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level16:1703",
+      "field": ".nameText",
+      "renderer": "level16:1606",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level16:1704",
+      "field": ".nameText",
+      "renderer": "level16:1606",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level16:1705",
+      "field": ".nameText",
+      "renderer": "level16:1606",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level16:1706",
+      "field": ".nameText",
+      "renderer": "level16:1606",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level16:1693",
+      "field": ".dialogueText",
+      "renderer": "level16:1753",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level16:1694",
+      "field": ".dialogueText",
+      "renderer": "level16:1753",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level16:1697",
+      "field": ".dialogueText",
+      "renderer": "level16:1753",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level16:1698",
+      "field": ".dialogueText",
+      "renderer": "level16:1753",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level16:1699",
+      "field": ".dialogueText",
+      "renderer": "level16:1753",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level16:1700",
+      "field": ".dialogueText",
+      "renderer": "level16:1753",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level16:1701",
+      "field": ".dialogueText",
+      "renderer": "level16:1753",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level16:1702",
+      "field": ".dialogueText",
+      "renderer": "level16:1753",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level16:1703",
+      "field": ".dialogueText",
+      "renderer": "level16:1753",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level16:1704",
+      "field": ".dialogueText",
+      "renderer": "level16:1753",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level16:1705",
+      "field": ".dialogueText",
+      "renderer": "level16:1753",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level16:1706",
+      "field": ".dialogueText",
+      "renderer": "level16:1753",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level17:413",
+      "field": ".nameText",
+      "renderer": "level17:403",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level17:413",
+      "field": ".dialogueText",
+      "renderer": "level17:454",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level18:449",
+      "field": ".nameText",
+      "renderer": "level18:437",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level18:449",
+      "field": ".dialogueText",
+      "renderer": "level18:497",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level19:410",
+      "field": ".nameText",
+      "renderer": "level19:400",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level19:410",
+      "field": ".dialogueText",
+      "renderer": "level19:458",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level2:705",
+      "field": ".nameText",
+      "renderer": "level2:662",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level2:706",
+      "field": ".nameText",
+      "renderer": "level2:662",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level2:705",
+      "field": ".dialogueText",
+      "renderer": "level2:719",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level2:706",
+      "field": ".dialogueText",
+      "renderer": "level2:719",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level20:396",
+      "field": ".nameText",
+      "renderer": "level20:386",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level20:396",
+      "field": ".dialogueText",
+      "renderer": "level20:440",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level21:909",
+      "field": ".nameText",
+      "renderer": "level21:878",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level21:910",
+      "field": ".nameText",
+      "renderer": "level21:878",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level21:909",
+      "field": ".dialogueText",
+      "renderer": "level21:926",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level21:910",
+      "field": ".dialogueText",
+      "renderer": "level21:926",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level22:1164",
+      "field": ".nameText",
+      "renderer": "level22:1127",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level22:1165",
+      "field": ".nameText",
+      "renderer": "level22:1127",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level22:1164",
+      "field": ".dialogueText",
+      "renderer": "level22:1185",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level22:1165",
+      "field": ".dialogueText",
+      "renderer": "level22:1185",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level23:1062",
+      "field": ".nameText",
+      "renderer": "level23:1029",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level23:1063",
+      "field": ".nameText",
+      "renderer": "level23:1029",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level23:1062",
+      "field": ".dialogueText",
+      "renderer": "level23:1081",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level23:1063",
+      "field": ".dialogueText",
+      "renderer": "level23:1081",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level24:1274",
+      "field": ".nameText",
+      "renderer": "level24:1238",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level24:1275",
+      "field": ".nameText",
+      "renderer": "level24:1238",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level24:1274",
+      "field": ".dialogueText",
+      "renderer": "level24:1299",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level24:1275",
+      "field": ".dialogueText",
+      "renderer": "level24:1299",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level25:1079",
+      "field": ".nameText",
+      "renderer": "level25:1047",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level25:1080",
+      "field": ".nameText",
+      "renderer": "level25:1047",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level25:1079",
+      "field": ".dialogueText",
+      "renderer": "level25:1098",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level25:1080",
+      "field": ".dialogueText",
+      "renderer": "level25:1098",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level26:1698",
+      "field": ".nameText",
+      "renderer": "level26:1648",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level26:1699",
+      "field": ".nameText",
+      "renderer": "level26:1648",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level26:1698",
+      "field": ".dialogueText",
+      "renderer": "level26:1724",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level26:1699",
+      "field": ".dialogueText",
+      "renderer": "level26:1724",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level27:2886",
+      "field": ".nameText",
+      "renderer": "level27:2828",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level27:2887",
+      "field": ".nameText",
+      "renderer": "level27:2828",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level27:2886",
+      "field": ".dialogueText",
+      "renderer": "level27:3033",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level27:2887",
+      "field": ".dialogueText",
+      "renderer": "level27:3033",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level28:396",
+      "field": ".nameText",
+      "renderer": "level28:386",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level28:396",
+      "field": ".dialogueText",
+      "renderer": "level28:440",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level29:440",
+      "field": ".nameText",
+      "renderer": "level29:430",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level29:440",
+      "field": ".dialogueText",
+      "renderer": "level29:497",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level3:839",
+      "field": ".nameText",
+      "renderer": "level3:791",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level3:840",
+      "field": ".nameText",
+      "renderer": "level3:791",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level3:839",
+      "field": ".dialogueText",
+      "renderer": "level3:858",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level3:840",
+      "field": ".dialogueText",
+      "renderer": "level3:858",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level4:690",
+      "field": ".nameText",
+      "renderer": "level4:645",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level4:691",
+      "field": ".nameText",
+      "renderer": "level4:645",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level4:692",
+      "field": ".nameText",
+      "renderer": "level4:645",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level4:690",
+      "field": ".dialogueText",
+      "renderer": "level4:706",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level4:691",
+      "field": ".dialogueText",
+      "renderer": "level4:706",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level4:692",
+      "field": ".dialogueText",
+      "renderer": "level4:706",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level5:713",
+      "field": ".nameText",
+      "renderer": "level5:670",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level5:714",
+      "field": ".nameText",
+      "renderer": "level5:670",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level5:715",
+      "field": ".nameText",
+      "renderer": "level5:670",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level5:713",
+      "field": ".dialogueText",
+      "renderer": "level5:735",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level5:714",
+      "field": ".dialogueText",
+      "renderer": "level5:735",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level5:715",
+      "field": ".dialogueText",
+      "renderer": "level5:735",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level6:808",
+      "field": ".nameText",
+      "renderer": "level6:754",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level6:809",
+      "field": ".nameText",
+      "renderer": "level6:754",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level6:810",
+      "field": ".nameText",
+      "renderer": "level6:754",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level6:808",
+      "field": ".dialogueText",
+      "renderer": "level6:826",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level6:809",
+      "field": ".dialogueText",
+      "renderer": "level6:826",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level6:810",
+      "field": ".dialogueText",
+      "renderer": "level6:826",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level7:749",
+      "field": ".nameText",
+      "renderer": "level7:702",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level7:750",
+      "field": ".nameText",
+      "renderer": "level7:702",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level7:749",
+      "field": ".dialogueText",
+      "renderer": "level7:767",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level7:750",
+      "field": ".dialogueText",
+      "renderer": "level7:767",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level8:1020",
+      "field": ".nameText",
+      "renderer": "level8:951",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level8:1021",
+      "field": ".nameText",
+      "renderer": "level8:951",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level8:1020",
+      "field": ".dialogueText",
+      "renderer": "level8:1038",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level8:1021",
+      "field": ".dialogueText",
+      "renderer": "level8:1038",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level9:821",
+      "field": ".nameText",
+      "renderer": "level9:763",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level9:822",
+      "field": ".nameText",
+      "renderer": "level9:763",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 40,
+      "fontStyle": 1
+    },
+    {
+      "component": "level9:821",
+      "field": ".dialogueText",
+      "renderer": "level9:836",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    },
+    {
+      "component": "level9:822",
+      "field": ".dialogueText",
+      "renderer": "level9:836",
+      "font": "sharedassets0.assets:358",
+      "fontSize": 36,
+      "fontStyle": 0
+    }
+  ],
+  "managedBoundary": {
+    "il": "evidence/scene-fields-v2/all-game-qualified-v2.il.txt",
+    "sha256": "69a1cedd8c67db38ffd22be3934b4f6be63433a64aad274b693615319aba5e2e",
+    "finding": "No Text::set_font call in the pinned game assembly listing. The GoalSprite coroutine changes dialogueText.fontStyle for speaker control 666; that is not a font asset replacement."
+  },
+  "correction": {
+    "affectedLocales": [
+      "vi",
+      "el",
+      "ro",
+      "ja",
+      "zh",
+      "zh-TW",
+      "ko"
+    ],
+    "historicalReports": [
+      "evidence/alphabet-feasibility-review-01/review.json",
+      "evidence/cjk-feasibility-review-01/review.json"
+    ],
+    "retained": "Actual header/body sample readability, NFC comparison and guarded continuation to original menu remain bounded evidence. Font assets 358 and 359 were both statically patched and read back.",
+    "withdrawn": "Header/body screenshots do not establish native rendering of added glyphs in font 359. Both fields bind font 358 (body regular 36, header bold 40).",
+    "remaining": "Exercise actual font 359 consumers with each affected script; include their sizes, geometry and truncation behavior. No locale gains full font-role acceptance from the old dialogue captures."
+  },
+  "tests": {
+    "passed": 3,
+    "boundary": "Pinned level0 bytes establish font, style and layout parsing; mutated boolean/overflow reject; all 735 IDs accounted for and all 60 GoalSprite components bind both fields to font 358."
+  },
+  "tableBoundary": "External tables are UTF-16 line records loaded with File.ReadAllLines. Newlines in derived display records cannot be inserted through the existing adapter without shifting source rows. A static wrapped layout does not prove a valid serialized/native wrapped output. No workaround is accepted here.",
+  "limits": [
+    "All 728 UI rectangles have fixed anchors, but 535 enable horizontal and vertical overflow; their local rectangle is not a clipping limit. Canvas, hierarchy scale, sibling overlap and runtime layout still need verification.",
+    "All UI fields enable rich text and disable best fit. Current synthetic plain-text compiler does not establish general rich-text handling.",
+    "No game launch, source translation, texture or engine changes."
+  ]
+}

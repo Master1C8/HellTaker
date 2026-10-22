@@ -645,11 +645,12 @@ outlines and metrics. The extension helper now accepts explicit ranges; its
 default remains Cyrillic-only and produces the same earlier Cyrillic asset bytes.
 
 `evidence/alphabet-feasibility-review-01/review.json` retains all four runs and
-eight reviewed frames. Raw Vietnamese decomposed marks drift right in both roles.
+eight reviewed frames. Raw Vietnamese decomposed marks drift right in both dialogue fields.
 With the same font bytes, NFC converts the diagnostic value to canonically
 equivalent precomposed characters and the marks render attached. Greek and
 Romanian sample pairs render in both header and body. This is limited role
-acceptance: continuation out of the sample, dense/narrow UI and full corpus
+acceptance for font 358 regular body and bold header; font 359 is not exercised
+by this route. Continuation out of the sample, dense/narrow UI and full corpus
 coverage remain pending. NFC is currently a probe option, not an implemented
 production policy, and does not repair arbitrary shaping or bidi requirements.
 
@@ -678,7 +679,8 @@ payloads remain byte-identical after this extension.
 
 `evidence/cjk-feasibility-review-01/review.json` binds four runs and eight reviewed
 frames. Each regional sample renders in header and body after the guarded original
-English opening. The Japanese candidate also rebuilds byte-for-byte with the
+English opening. Both fields use font 358, with different styles; these frames do
+not verify added glyphs in font 359. The Japanese candidate also rebuilds byte-for-byte with the
 regional recipe. This is bounded technical feasibility only: continuation from the
 sample, dense line breaking, small UI, final corpus coverage and final serif/weight
 matching are still pending. A Japanese pass is not substituted for Chinese or
@@ -814,3 +816,16 @@ and preservation of secondary Unicode cmap reservations. Final Arabic builds are
 byte-identical. Pooled native rendering and full-corpus capacity remain unverified;
 the previously reviewed unpooled candidates are unchanged. No game was launched
 while the read-only foreground check still identified the owner's other game.
+
+`evidence/native-layout-inventory-01.json` binds all 735 text renderers to original
+scene bytes: 728 UI.Text fields and seven numeric TextMesh fields. The UI fields
+form 15 static font/style/size/rectangle/overflow profiles. All have fixed anchors,
+rich text enabled and best fit disabled; 535 allow overflow, so their serialized
+rectangle must not be treated as a clipping limit. Canvas and runtime layout remain
+separate checks.
+
+`evidence/native-layout-review-01.json` corrects earlier font-role coverage claims:
+all 60 GoalSprite components reference font 358 for both nameText and dialogueText.
+Header/body readability and sample continuation remain valid bounded evidence;
+native added-glyph coverage of font 359 remains unverified. The current matrix and
+probe recipe descriptions reflect this correction; historical receipts are retained.
