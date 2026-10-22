@@ -28,19 +28,35 @@
       "locale": "zh",
       "requirements": "cjk",
       "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
-      "packFingerprint": "c06669a72106d6cb7da62ad03fa04b8eaca40159c5b046c45b83dea2a2e27686",
+      "packFingerprint": "26aa2b90fcb0d7c432c3c59ec3ca5ea44a469d67d0d01670a1ac7d3730ea3e24",
       "sampleIds": [
-        "local/10_pm.json:L0012",
-        "local/m.json:L0014"
+        "local/m1.json:L0001",
+        "local/m1.json:L0002",
+        "local/m1.json:L0003"
       ],
-      "sample": "简体中文 汉字 龍 汉 Helltaker 5:15pm",
-      "textSurface": "legacy UnityEngine.UI.Text; one menu label and one dialogue line",
+      "sample": "•  简体中文 汉字 龙 门  • / 汉字 骨 直 令 门 / Helltaker「汉字」，。",
+      "textSurface": "Legacy Unity dialogue header font 359 and body font 358",
       "staticEncodingAndReadback": "passed",
-      "fontGlyphCoverage": "not-run",
-      "shapingBidiLayout": "not-run",
-      "runtimeAndProgression": "not-run",
-      "feasibility": "unverified",
-      "nextAction": "Test this exact probe on the actual game renderer, including wrapping and progression; inspect its font assets."
+      "fontGlyphCoverage": "15 regional CJK sample additions per font; original glyphs/metrics preserved; full corpus not covered.",
+      "shapingBidiLayout": "Precomposed regional sample and mixed Latin punctuation visually reviewed in both roles; dense wrapping/line-breaking unverified.",
+      "runtimeAndProgression": "Original English opening advanced into synthetic sample; continuation out of sample not run.",
+      "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
+      "nextAction": "Verify sample continuation, dense wrapping and small UI; choose final style/weight and cover final target corpus.",
+      "initialSerializationProbe": {
+        "packFingerprint": "c06669a72106d6cb7da62ad03fa04b8eaca40159c5b046c45b83dea2a2e27686",
+        "sampleIds": [
+          "local/10_pm.json:L0012",
+          "local/m.json:L0014"
+        ],
+        "sample": "简体中文 汉字 龍 汉 Helltaker 5:15pm",
+        "textSurface": "legacy UnityEngine.UI.Text; one menu label and one dialogue line"
+      },
+      "runtimeEvidence": {
+        "path": "evidence/cjk-feasibility-review-01/review.json",
+        "sha256": "2201737832d28a42a89410b4748d8514964c471479fd1cf495c3da3ba1b99071",
+        "fontPatchSha256": "b9b5e745bee189d3cf534886c3e1da7ab0746226fd2fd4d0a5043a07eade89ca",
+        "regionalFace": "SC"
+      }
     },
     {
       "locale": "ru",
@@ -123,19 +139,35 @@
       "locale": "ja",
       "requirements": "cjk",
       "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
-      "packFingerprint": "fd64472a336ac0cb88f679e978af9f78effb8c2e66720b61dcf5192635dc671d",
+      "packFingerprint": "37ecd8d0c8f0e1f76defcef30dab89959f410bcb4afa7dd610759f2dc4cb18f4",
       "sampleIds": [
-        "local/10_pm.json:L0012",
-        "local/m.json:L0014"
+        "local/m1.json:L0001",
+        "local/m1.json:L0002",
+        "local/m1.json:L0003"
       ],
-      "sample": "日本語 ひらがな カタカナ 漢字 Helltaker 5:15pm",
-      "textSurface": "legacy UnityEngine.UI.Text; one menu label and one dialogue line",
+      "sample": "•  日本語 漢字 龍 髙  • / ひらがな カタカナ がぱヴァ / Helltaker「が・ぱ」、。",
+      "textSurface": "Legacy Unity dialogue header font 359 and body font 358",
       "staticEncodingAndReadback": "passed",
-      "fontGlyphCoverage": "not-run",
-      "shapingBidiLayout": "not-run",
-      "runtimeAndProgression": "not-run",
-      "feasibility": "unverified",
-      "nextAction": "Test this exact probe on the actual game renderer, including wrapping and progression; inspect its font assets."
+      "fontGlyphCoverage": "22 regional CJK sample additions per font; original glyphs/metrics preserved; full corpus not covered.",
+      "shapingBidiLayout": "Precomposed regional sample and mixed Latin punctuation visually reviewed in both roles; dense wrapping/line-breaking unverified.",
+      "runtimeAndProgression": "Original English opening advanced into synthetic sample; continuation out of sample not run.",
+      "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
+      "nextAction": "Verify sample continuation, dense wrapping and small UI; choose final style/weight and cover final target corpus.",
+      "initialSerializationProbe": {
+        "packFingerprint": "fd64472a336ac0cb88f679e978af9f78effb8c2e66720b61dcf5192635dc671d",
+        "sampleIds": [
+          "local/10_pm.json:L0012",
+          "local/m.json:L0014"
+        ],
+        "sample": "日本語 ひらがな カタカナ 漢字 Helltaker 5:15pm",
+        "textSurface": "legacy UnityEngine.UI.Text; one menu label and one dialogue line"
+      },
+      "runtimeEvidence": {
+        "path": "evidence/cjk-feasibility-review-01/review.json",
+        "sha256": "2201737832d28a42a89410b4748d8514964c471479fd1cf495c3da3ba1b99071",
+        "fontPatchSha256": "7f36a94ae1bc85d353d2d8c639295f6160226f1133291690938b69066f99f650",
+        "regionalFace": "JP"
+      }
     },
     {
       "locale": "de",
@@ -159,19 +191,35 @@
       "locale": "ko",
       "requirements": "hangul",
       "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
-      "packFingerprint": "483b405cfb31d58cf52c06bfda03198b70aeb21a6e14c24256174bd89dca167d",
+      "packFingerprint": "6097ec49814db9f3885871e90d10f3b8acf8a31880586b96e3f216c12959e1aa",
       "sampleIds": [
-        "local/10_pm.json:L0012",
-        "local/m.json:L0014"
+        "local/m1.json:L0001",
+        "local/m1.json:L0002",
+        "local/m1.json:L0003"
       ],
-      "sample": "한국어 한글 가각 가나다 Helltaker 5:15pm",
-      "textSurface": "legacy UnityEngine.UI.Text; one menu label and one dialogue line",
+      "sample": "•  한국어 한글 가각 값 읽  • / 가 각 값 읽 한글 / Helltaker「한글」，。",
+      "textSurface": "Legacy Unity dialogue header font 359 and body font 358",
       "staticEncodingAndReadback": "passed",
-      "fontGlyphCoverage": "not-run",
-      "shapingBidiLayout": "not-run",
-      "runtimeAndProgression": "not-run",
-      "feasibility": "unverified",
-      "nextAction": "Test this exact probe on the actual game renderer, including wrapping and progression; inspect its font assets."
+      "fontGlyphCoverage": "12 regional CJK sample additions per font; original glyphs/metrics preserved; full corpus not covered.",
+      "shapingBidiLayout": "Precomposed regional sample and mixed Latin punctuation visually reviewed in both roles; dense wrapping/line-breaking unverified.",
+      "runtimeAndProgression": "Original English opening advanced into synthetic sample; continuation out of sample not run.",
+      "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
+      "nextAction": "Verify sample continuation, dense wrapping and small UI; choose final style/weight and cover final target corpus.",
+      "initialSerializationProbe": {
+        "packFingerprint": "483b405cfb31d58cf52c06bfda03198b70aeb21a6e14c24256174bd89dca167d",
+        "sampleIds": [
+          "local/10_pm.json:L0012",
+          "local/m.json:L0014"
+        ],
+        "sample": "한국어 한글 가각 가나다 Helltaker 5:15pm",
+        "textSurface": "legacy UnityEngine.UI.Text; one menu label and one dialogue line"
+      },
+      "runtimeEvidence": {
+        "path": "evidence/cjk-feasibility-review-01/review.json",
+        "sha256": "2201737832d28a42a89410b4748d8514964c471479fd1cf495c3da3ba1b99071",
+        "fontPatchSha256": "fc12e5dc8d664f5930c26a8d623b56dec281f6492270023fb22749d0f5339c94",
+        "regionalFace": "KR"
+      }
     },
     {
       "locale": "fr",
@@ -231,19 +279,35 @@
       "locale": "zh-TW",
       "requirements": "cjk",
       "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
-      "packFingerprint": "4182a4052051752a467ef10ef6227e779f76e1766b547114db0ee0de088e742e",
+      "packFingerprint": "e6e10a13bd2b95fddb98d6f34d168405a3d8ca88f2bddcb968befb9de9beaf32",
       "sampleIds": [
-        "local/10_pm.json:L0012",
-        "local/m.json:L0014"
+        "local/m1.json:L0001",
+        "local/m1.json:L0002",
+        "local/m1.json:L0003"
       ],
-      "sample": "繁體中文 龍 臺灣 漢字 Helltaker 5:15pm",
-      "textSurface": "legacy UnityEngine.UI.Text; one menu label and one dialogue line",
+      "sample": "•  繁體中文 漢字 龍 門  • / 漢字 骨 直 令 門 / Helltaker「漢字」，。",
+      "textSurface": "Legacy Unity dialogue header font 359 and body font 358",
       "staticEncodingAndReadback": "passed",
-      "fontGlyphCoverage": "not-run",
-      "shapingBidiLayout": "not-run",
-      "runtimeAndProgression": "not-run",
-      "feasibility": "unverified",
-      "nextAction": "Test this exact probe on the actual game renderer, including wrapping and progression; inspect its font assets."
+      "fontGlyphCoverage": "15 regional CJK sample additions per font; original glyphs/metrics preserved; full corpus not covered.",
+      "shapingBidiLayout": "Precomposed regional sample and mixed Latin punctuation visually reviewed in both roles; dense wrapping/line-breaking unverified.",
+      "runtimeAndProgression": "Original English opening advanced into synthetic sample; continuation out of sample not run.",
+      "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
+      "nextAction": "Verify sample continuation, dense wrapping and small UI; choose final style/weight and cover final target corpus.",
+      "initialSerializationProbe": {
+        "packFingerprint": "4182a4052051752a467ef10ef6227e779f76e1766b547114db0ee0de088e742e",
+        "sampleIds": [
+          "local/10_pm.json:L0012",
+          "local/m.json:L0014"
+        ],
+        "sample": "繁體中文 龍 臺灣 漢字 Helltaker 5:15pm",
+        "textSurface": "legacy UnityEngine.UI.Text; one menu label and one dialogue line"
+      },
+      "runtimeEvidence": {
+        "path": "evidence/cjk-feasibility-review-01/review.json",
+        "sha256": "2201737832d28a42a89410b4748d8514964c471479fd1cf495c3da3ba1b99071",
+        "fontPatchSha256": "c0a65c700d16b0db688b9b3b399c631db74d453e10e0171b33d41cde4e35ee46",
+        "regionalFace": "TC"
+      }
     },
     {
       "locale": "it",

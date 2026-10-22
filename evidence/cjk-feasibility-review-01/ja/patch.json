@@ -1,0 +1,603 @@
+{
+  "status": "static-sample-pass; runtime pending",
+  "locale": "ja",
+  "samples": {
+    "local/m1.json:L0001": "•  日本語 漢字 龍 髙  •",
+    "local/m1.json:L0002": "ひらがな カタカナ がぱヴァ",
+    "local/m1.json:L0003": "Helltaker「が・ぱ」、。"
+  },
+  "asset": "sharedassets0.assets",
+  "sourceSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+  "patchSha256": "7f36a94ae1bc85d353d2d8c639295f6160226f1133291690938b69066f99f650",
+  "fonts": [
+    {
+      "family": "VN Revival Body JP Probe",
+      "weight": 500,
+      "donorScale": 0.800818553888131,
+      "sourceSha256": "e9dcb2b502a53610381e2c55b2b5e334ba7ebb3a11da6210ab772f8ab814d21e",
+      "fontSha256": "7936d9a9d41e9a86b5d8deff945a8437766835d29bde69f0035cacf77c637835",
+      "added": [
+        {
+          "codepoint": 12289,
+          "glyph": "vnJP3001",
+          "advance": 801,
+          "bounds": [
+            42,
+            -45,
+            273,
+            179
+          ]
+        },
+        {
+          "codepoint": 12290,
+          "glyph": "vnJP3002",
+          "advance": 801,
+          "bounds": [
+            34,
+            -49,
+            278,
+            195
+          ]
+        },
+        {
+          "codepoint": 12300,
+          "glyph": "vnJP300C",
+          "advance": 801,
+          "bounds": [
+            521,
+            159,
+            774,
+            677
+          ]
+        },
+        {
+          "codepoint": 12301,
+          "glyph": "vnJP300D",
+          "advance": 801,
+          "bounds": [
+            27,
+            -69,
+            280,
+            449
+          ]
+        },
+        {
+          "codepoint": 12364,
+          "glyph": "vnJP304C",
+          "advance": 801,
+          "bounds": [
+            51,
+            -28,
+            780,
+            677
+          ]
+        },
+        {
+          "codepoint": 12394,
+          "glyph": "vnJP306A",
+          "advance": 801,
+          "bounds": [
+            75,
+            -41,
+            746,
+            642
+          ]
+        },
+        {
+          "codepoint": 12401,
+          "glyph": "vnJP3071",
+          "advance": 801,
+          "bounds": [
+            73,
+            -38,
+            782,
+            673
+          ]
+        },
+        {
+          "codepoint": 12402,
+          "glyph": "vnJP3072",
+          "advance": 801,
+          "bounds": [
+            87,
+            -40,
+            758,
+            592
+          ]
+        },
+        {
+          "codepoint": 12425,
+          "glyph": "vnJP3089",
+          "advance": 801,
+          "bounds": [
+            143,
+            -40,
+            682,
+            628
+          ]
+        },
+        {
+          "codepoint": 12449,
+          "glyph": "vnJP30A1",
+          "advance": 801,
+          "bounds": [
+            142,
+            -63,
+            693,
+            440
+          ]
+        },
+        {
+          "codepoint": 12459,
+          "glyph": "vnJP30AB",
+          "advance": 801,
+          "bounds": [
+            87,
+            -22,
+            685,
+            630
+          ]
+        },
+        {
+          "codepoint": 12479,
+          "glyph": "vnJP30BF",
+          "advance": 801,
+          "bounds": [
+            74,
+            -35,
+            699,
+            652
+          ]
+        },
+        {
+          "codepoint": 12490,
+          "glyph": "vnJP30CA",
+          "advance": 801,
+          "bounds": [
+            78,
+            -30,
+            738,
+            620
+          ]
+        },
+        {
+          "codepoint": 12532,
+          "glyph": "vnJP30F4",
+          "advance": 801,
+          "bounds": [
+            91,
+            -38,
+            758,
+            678
+          ]
+        },
+        {
+          "codepoint": 12539,
+          "glyph": "vnJP30FB",
+          "advance": 801,
+          "bounds": [
+            316,
+            219,
+            485,
+            389
+          ]
+        },
+        {
+          "codepoint": 23383,
+          "glyph": "vnJP5B57",
+          "advance": 801,
+          "bounds": [
+            57,
+            -62,
+            746,
+            674
+          ]
+        },
+        {
+          "codepoint": 26085,
+          "glyph": "vnJP65E5",
+          "advance": 801,
+          "bounds": [
+            141,
+            -55,
+            666,
+            618
+          ]
+        },
+        {
+          "codepoint": 26412,
+          "glyph": "vnJP672C",
+          "advance": 801,
+          "bounds": [
+            25,
+            -64,
+            778,
+            672
+          ]
+        },
+        {
+          "codepoint": 28450,
+          "glyph": "vnJP6F22",
+          "advance": 801,
+          "bounds": [
+            30,
+            -66,
+            772,
+            673
+          ]
+        },
+        {
+          "codepoint": 35486,
+          "glyph": "vnJP8A9E",
+          "advance": 801,
+          "bounds": [
+            30,
+            -64,
+            772,
+            645
+          ]
+        },
+        {
+          "codepoint": 39641,
+          "glyph": "vnJP9AD9",
+          "advance": 801,
+          "bounds": [
+            48,
+            -66,
+            750,
+            673
+          ]
+        },
+        {
+          "codepoint": 40845,
+          "glyph": "vnJP9F8D",
+          "advance": 801,
+          "bounds": [
+            34,
+            -63,
+            774,
+            673
+          ]
+        }
+      ],
+      "existingOutlinesAndMetrics": "exactly preserved",
+      "copyright": "Copyright 2018 The Crimson Pro Project Authors (https://github.com/Fonthausen/CrimsonPro)\n© 2014-2021 Adobe (http://www.adobe.com/).",
+      "donorKerning": "not imported",
+      "donorWeight": 400,
+      "curveConversion": {
+        "kind": "cubic-to-quadratic",
+        "maxErrorTargetUnits": 1.0,
+        "reverseDirection": true
+      },
+      "pathId": 358
+    },
+    {
+      "family": "VN Revival Display JP Probe",
+      "weight": 400,
+      "donorScale": 1.819918144611187,
+      "sourceSha256": "f3615b08cc3d78409474c28ed7c9e0fb5cc42435e12080a385e1a4163ab46708",
+      "fontSha256": "3e691b1f5c7f25430531acabb1f583c13db52a9b4dfab4a0ec28156df358ef89",
+      "added": [
+        {
+          "codepoint": 12289,
+          "glyph": "vnJP3001",
+          "advance": 1820,
+          "bounds": [
+            95,
+            -102,
+            621,
+            408
+          ]
+        },
+        {
+          "codepoint": 12290,
+          "glyph": "vnJP3002",
+          "advance": 1820,
+          "bounds": [
+            76,
+            -111,
+            632,
+            444
+          ]
+        },
+        {
+          "codepoint": 12300,
+          "glyph": "vnJP300C",
+          "advance": 1820,
+          "bounds": [
+            1183,
+            362,
+            1758,
+            1540
+          ]
+        },
+        {
+          "codepoint": 12301,
+          "glyph": "vnJP300D",
+          "advance": 1820,
+          "bounds": [
+            62,
+            -157,
+            637,
+            1021
+          ]
+        },
+        {
+          "codepoint": 12364,
+          "glyph": "vnJP304C",
+          "advance": 1820,
+          "bounds": [
+            116,
+            -64,
+            1773,
+            1540
+          ]
+        },
+        {
+          "codepoint": 12394,
+          "glyph": "vnJP306A",
+          "advance": 1820,
+          "bounds": [
+            171,
+            -93,
+            1696,
+            1460
+          ]
+        },
+        {
+          "codepoint": 12401,
+          "glyph": "vnJP3071",
+          "advance": 1820,
+          "bounds": [
+            166,
+            -87,
+            1776,
+            1531
+          ]
+        },
+        {
+          "codepoint": 12402,
+          "glyph": "vnJP3072",
+          "advance": 1820,
+          "bounds": [
+            198,
+            -91,
+            1722,
+            1345
+          ]
+        },
+        {
+          "codepoint": 12425,
+          "glyph": "vnJP3089",
+          "advance": 1820,
+          "bounds": [
+            324,
+            -85,
+            1551,
+            1427
+          ]
+        },
+        {
+          "codepoint": 12449,
+          "glyph": "vnJP30A1",
+          "advance": 1820,
+          "bounds": [
+            322,
+            -144,
+            1574,
+            999
+          ]
+        },
+        {
+          "codepoint": 12459,
+          "glyph": "vnJP30AB",
+          "advance": 1820,
+          "bounds": [
+            198,
+            -49,
+            1556,
+            1432
+          ]
+        },
+        {
+          "codepoint": 12479,
+          "glyph": "vnJP30BF",
+          "advance": 1820,
+          "bounds": [
+            167,
+            -80,
+            1589,
+            1481
+          ]
+        },
+        {
+          "codepoint": 12490,
+          "glyph": "vnJP30CA",
+          "advance": 1820,
+          "bounds": [
+            177,
+            -69,
+            1678,
+            1409
+          ]
+        },
+        {
+          "codepoint": 12532,
+          "glyph": "vnJP30F4",
+          "advance": 1820,
+          "bounds": [
+            207,
+            -87,
+            1722,
+            1541
+          ]
+        },
+        {
+          "codepoint": 12539,
+          "glyph": "vnJP30FB",
+          "advance": 1820,
+          "bounds": [
+            717,
+            499,
+            1103,
+            884
+          ]
+        },
+        {
+          "codepoint": 23383,
+          "glyph": "vnJP5B57",
+          "advance": 1820,
+          "bounds": [
+            129,
+            -142,
+            1696,
+            1532
+          ]
+        },
+        {
+          "codepoint": 26085,
+          "glyph": "vnJP65E5",
+          "advance": 1820,
+          "bounds": [
+            320,
+            -126,
+            1514,
+            1405
+          ]
+        },
+        {
+          "codepoint": 26412,
+          "glyph": "vnJP672C",
+          "advance": 1820,
+          "bounds": [
+            56,
+            -146,
+            1769,
+            1527
+          ]
+        },
+        {
+          "codepoint": 28450,
+          "glyph": "vnJP6F22",
+          "advance": 1820,
+          "bounds": [
+            69,
+            -149,
+            1754,
+            1529
+          ]
+        },
+        {
+          "codepoint": 35486,
+          "glyph": "vnJP8A9E",
+          "advance": 1820,
+          "bounds": [
+            69,
+            -146,
+            1754,
+            1465
+          ]
+        },
+        {
+          "codepoint": 39641,
+          "glyph": "vnJP9AD9",
+          "advance": 1820,
+          "bounds": [
+            109,
+            -149,
+            1703,
+            1529
+          ]
+        },
+        {
+          "codepoint": 40845,
+          "glyph": "vnJP9F8D",
+          "advance": 1820,
+          "bounds": [
+            76,
+            -144,
+            1760,
+            1529
+          ]
+        }
+      ],
+      "existingOutlinesAndMetrics": "exactly preserved",
+      "copyright": "Copyright (c) 2010-2016, Khaled Hosny <khaledhosny@eglug.org>.\nPortions copyright (c) 2010, Sebastian Kosch <sebastian@aldusleaf.org>.\n© 2014-2021 Adobe (http://www.adobe.com/).",
+      "donorKerning": "not imported",
+      "donorWeight": 400,
+      "curveConversion": {
+        "kind": "cubic-to-quadratic",
+        "maxErrorTargetUnits": 1.0,
+        "reverseDirection": true
+      },
+      "pathId": 359
+    }
+  ],
+  "requiredCodepoints": [
+    32,
+    72,
+    97,
+    101,
+    107,
+    108,
+    114,
+    116,
+    8226,
+    12289,
+    12290,
+    12300,
+    12301,
+    12364,
+    12394,
+    12401,
+    12402,
+    12425,
+    12449,
+    12459,
+    12479,
+    12490,
+    12532,
+    12539,
+    23383,
+    26085,
+    26412,
+    28450,
+    35486,
+    39641,
+    40845
+  ],
+  "changedObjects": [
+    358,
+    359
+  ],
+  "verifiedNativeObjects": 735,
+  "donorProvenance": {
+    "originProject": "/Users/antonkrutov/Desktop/The Murder of Sonic the Hedgehog Localization/LocalizationAssets/Fonts",
+    "originManifestSha256": "442f1cb94b93bb7a78dad5aa2ff5de6499f35106eca99f8ebf825291e7f8e551",
+    "files": {
+      "NotoSansCJKjp-Regular.otf": {
+        "sha256": "68a3fc98800b2a27b371f2fb79991daf3633bd89309d4ffaa6946fd587f375b5",
+        "bytes": 16467736,
+        "upstreamUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/OTF/Japanese/NotoSansCJKjp-Regular.otf",
+        "face": "NotoSansCJKjp-Regular",
+        "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+        "copyright": "© 2014-2021 Adobe (http://www.adobe.com/).",
+        "embeddedLicense": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+      },
+      "OFL-1.1.txt": {
+        "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb"
+      }
+    },
+    "scope": "Verified local redistribution source, not proof of Helltaker renderer compatibility or final style acceptance."
+  },
+  "builderSha256": "21effb8e6f75ae7868239025ce9da41df433ca6a2087a97fce63d993af844519",
+  "extensionRecipeSha256": "64579350055ac2a2c064fd9eaf9d06d0e65b7e7b568bf8b68dfc2a03e8cf9854",
+  "limits": [
+    "Japanese regional face only; no Chinese/Korean face equivalence claimed.",
+    "Static regular donor weight 400; body source weight 500 is not synthesized. Final style matching remains pending.",
+    "Cubic outlines approximated with at most one target-font-unit conversion error and contour reversal.",
+    "No imported shaping/kerning or vertical layout tables; existing Latin glyphs and metrics preserved.",
+    "Bounded glyph sample, not full corpus, wrapping or final resource acceptance.",
+    "No game writes, translations or texture changes."
+  ]
+}

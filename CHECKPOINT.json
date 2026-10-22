@@ -887,5 +887,18 @@
     "preservation": "Both original and preview 258 native files plus 47 tables match baselines; all four game PIDs absent.",
     "newTranslation": false,
     "textureChanges": false
+  },
+  "regionalCJKFeasibility": {
+    "status": "limited-regional-CJK-role-sample-pass",
+    "review": "evidence/cjk-feasibility-review-01/review.json",
+    "sha256": "2201737832d28a42a89410b4748d8514964c471479fd1cf495c3da3ba1b99071",
+    "matrix": "evidence/feasibility-matrix.json",
+    "coverage": "JP, SC, TC and KR synthetic samples observed in header/body; four runs, eight frames.",
+    "fonts": "Pinned Noto Sans CJK 2.004 regional originals with OFL; only missing sample glyphs converted from CFF and appended. Original glyphs and all non-font native objects preserved.",
+    "tests": "Four font-scope tests passed; current recipe reproduces Japanese asset/pack and default Cyrillic font bytes remain identical.",
+    "remaining": "Continuation from samples, dense wrapping and small UI, full corpus, final style/weight and remaining complex scripts.",
+    "preservation": "Original and preview 258 native files plus 47 tables match baselines; four task PIDs absent.",
+    "newTranslation": false,
+    "textureChanges": false
   }
 }

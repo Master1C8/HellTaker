@@ -658,3 +658,28 @@ script and preservation of controls and compatibility characters under NFC.
 Keep logical and displayed values bound separately when adopting this mechanism;
 never use NFKC, strip marks or change wording to conceal renderer failures.
 Original game and restored preview hashes were verified after every run group.
+
+## Regional CJK role probes
+
+`tools/build_cjk_feasibility_probe.py --locale ja --output <new-directory>`
+supports explicit `ja`, `zh`, `zh-TW` and `ko` probes with their respective
+JP, SC, TC and KR Noto Sans CJK 2.004 faces. Local originals were verified against
+the Sonic project's retained manifest before copying; their hashes, embedded
+copyright/license metadata, source locations and OFL are retained under
+`resources/fonts/vendor/noto-cjk`. No reference-project files were changed.
+
+The extension helper requires explicit static-donor and CFF-conversion opt-in.
+Only missing sample glyphs are converted to quadratic outlines and added; original
+glyphs, advances and source vertical bounds remain preserved. Cu2Qu requests one
+target font unit of approximation tolerance before integer glyf rounding; this
+does not establish raster parity. Four focused tests pass, including rejection of
+an unapproved static/CFF path and checking quadratic output. Default Cyrillic font
+payloads remain byte-identical after this extension.
+
+`evidence/cjk-feasibility-review-01/review.json` binds four runs and eight reviewed
+frames. Each regional sample renders in header and body after the guarded original
+English opening. The Japanese candidate also rebuilds byte-for-byte with the
+regional recipe. This is bounded technical feasibility only: continuation from the
+sample, dense line breaking, small UI, final corpus coverage and final serif/weight
+matching are still pending. A Japanese pass is not substituted for Chinese or
+Korean evidence. The original installation and restored preview remain unchanged.

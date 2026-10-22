@@ -1,0 +1,109 @@
+{
+  "status": "limited-CJK-role-sample-acceptance",
+  "builds": {
+    "ja": {
+      "path": "build/cjk-feasibility-ja-01",
+      "patchSha256": "7f36a94ae1bc85d353d2d8c639295f6160226f1133291690938b69066f99f650",
+      "reportSha256": "ff026637f95f95c7c9e6b9e3ee3e4fe648102fd128487ce3be171d9c925544c0",
+      "addedGlyphsPerFont": 22
+    },
+    "zh": {
+      "path": "build/cjk-feasibility-zh-01",
+      "patchSha256": "b9b5e745bee189d3cf534886c3e1da7ab0746226fd2fd4d0a5043a07eade89ca",
+      "reportSha256": "bcd0c61bbd8828ecba5d3d42cd5cca676b3ad2ce45beb25df4702dce78f4da6a",
+      "addedGlyphsPerFont": 15
+    },
+    "zh-TW": {
+      "path": "build/cjk-feasibility-zh-TW-01",
+      "patchSha256": "c0a65c700d16b0db688b9b3b399c631db74d453e10e0171b33d41cde4e35ee46",
+      "reportSha256": "bcecd0ad49e30dcb14fc9642c0be2731f6d2237d7fb2b78115e1c95b39acbf57",
+      "addedGlyphsPerFont": 15
+    },
+    "ko": {
+      "path": "build/cjk-feasibility-ko-01",
+      "patchSha256": "fc12e5dc8d664f5930c26a8d623b56dec281f6492270023fb22749d0f5339c94",
+      "reportSha256": "cf76607f56a4e7dfa5f7567d8a7ca080ee7f17e0a944d1772cc90b2559ef6e8f",
+      "addedGlyphsPerFont": 12
+    }
+  },
+  "runs": [
+    {
+      "run": "cjk-feasibility-runtime-01-ja",
+      "stateSha256": "9a65ce1a0681e78a3c755e964dbdb9cad9864c55d242193e955e446cb18c148c",
+      "visualReview": "passed-bounded-header-and-body-sample",
+      "frames": {
+        "after-advance.png": "d57ceeae0ab143ea8e932f728f42e7ceeaa57184edc3261682b1c703b20eaf85",
+        "native-window.png": "e1d94a746309e2f47757de1ed8c3dd33f1263ad8b99cebf8a6fec57091023b07"
+      },
+      "processExitCode": -15
+    },
+    {
+      "run": "cjk-feasibility-runtime-02-zh",
+      "stateSha256": "bbb65464911ecdcfe232b9a651092ae0ee57e90df86772662afded60ef68f399",
+      "visualReview": "passed-bounded-header-and-body-sample",
+      "frames": {
+        "after-advance.png": "d25e2ad39d9fc616fab421bc37b2996f0b6f1882a1efa41645b085027bae1e79",
+        "native-window.png": "ed7157a3f5fd3180a299d9bfcef11e099ec4b11896b39bbb50131366176e333e"
+      },
+      "processExitCode": -15
+    },
+    {
+      "run": "cjk-feasibility-runtime-03-zh-TW",
+      "stateSha256": "0dd4cbd2db72bdbf132b76414ec9b012f8cd8538d58d4cbb2ee64c947e9229c3",
+      "visualReview": "passed-bounded-header-and-body-sample",
+      "frames": {
+        "after-advance.png": "5c3a98c4d460ae2335dfd2152161a17f33a9aaa8ecaf5277706abbc47e5d01b6",
+        "native-window.png": "9d546342b5ec59697cad63affdbbead379b2a2269e7685fa8b6af7b647a56f45"
+      },
+      "processExitCode": -15
+    },
+    {
+      "run": "cjk-feasibility-runtime-04-ko",
+      "stateSha256": "8b97cc932eac4ba2f338813e067d9d770881762a10fa29a6a44f032e1a1e3698",
+      "visualReview": "passed-bounded-header-and-body-sample",
+      "frames": {
+        "after-advance.png": "a0403d6abc53e50615c88fbd42cf10e7b0d34a36691b27dd39049bfc0034c217",
+        "native-window.png": "2beec2a287f82dd7072445e0188b036a680f15a4625e74cf8d1dfd5ee463e29a"
+      },
+      "processExitCode": -15
+    }
+  ],
+  "versions": {
+    "UnityPy": "1.25.4",
+    "fonttools": "4.60.2"
+  },
+  "provenance": "Pinned local Noto Sans CJK 2.004 regional JP/SC/TC/KR originals verified against source-project manifest; copyrights and OFL retained under resources/fonts/vendor/noto-cjk.",
+  "visualReview": {
+    "ja": "Kana including voiced/semi-voiced precomposed forms, kanji, regional high variant and Japanese punctuation readable in header/body; Latin companion preserved.",
+    "zh": "Simplified characters and region-sensitive bone/straight/order samples visible in SC-derived header/body; no observed missing glyphs or clipping.",
+    "zh-TW": "Traditional characters and corresponding regional samples visible in TC-derived header/body; no observed missing glyphs or clipping.",
+    "ko": "Precomposed Hangul syllables including final clusters visible in header/body; no observed missing glyphs or clipping."
+  },
+  "staticChecks": [
+    "Exactly font objects 358/359 changed among all 735 native objects; every other raw object unchanged.",
+    "Existing outlines, cmap mappings and advances preserved; positive space advance and added-glyph vertical bounds checked.",
+    "CFF conversion explicitly enabled; Cu2Qu tolerance parameter is 1 target unit before glyf integer rounding, not a proof of pixel parity or final total geometric error.",
+    "Current regional recipe reproduces first Japanese asset, pack manifest and sample table byte-exactly.",
+    "Both default Cyrillic font payloads reproduce earlier hashes: b77beeeb51ac392a9fc4cb92e2f97cfacb20fcaf864299c5c169791ce498184f and 0877b3dd2ef1d13469d666fb8b6decaaeffce6114c319a0c88da5c053dafcc1e."
+  ],
+  "tests": {
+    "count": 4,
+    "scope": "Font range opt-in, unrelated-script rejection, NFC preservation and explicit static/CFF opt-in with quadratic-glyph output; see tests.txt"
+  },
+  "restoration": {
+    "originalNative": 258,
+    "originalTables": 47,
+    "previewNative": 258,
+    "previewTables": 47,
+    "allFourGamePidsAbsent": true,
+    "saveProtection": "Existing deny-write sandbox with only per-run Unity log and blocked cfprefsd"
+  },
+  "limits": [
+    "All eight raw frames reviewed; no notification overlays observed.",
+    "Original English opening advances into each sample; continuation out of the localized sample is not tested.",
+    "No full character corpus, dense wrapping/line-breaking, small UI, vertical text or decomposed Hangul Jamo acceptance.",
+    "Regular sans CJK donor weight 400 is a diagnostic candidate; body source weight 500 and serif style matching remain final-resource decisions.",
+    "No imported donor shaping/kerning tables; no unified final font combining every script.",
+    "Existing Russian/font candidates unchanged. No new game/glossary translation, textures, publication or deployment."
+  ]
+}

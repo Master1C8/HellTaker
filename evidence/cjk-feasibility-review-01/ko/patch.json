@@ -1,0 +1,402 @@
+{
+  "status": "static-sample-pass; runtime pending",
+  "locale": "ko",
+  "region": "kr",
+  "donorFile": "NotoSansCJKkr-Regular.otf",
+  "samples": {
+    "local/m1.json:L0001": "•  한국어 한글 가각 값 읽  •",
+    "local/m1.json:L0002": "가 각 값 읽 한글",
+    "local/m1.json:L0003": "Helltaker「한글」，。"
+  },
+  "asset": "sharedassets0.assets",
+  "sourceSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+  "patchSha256": "fc12e5dc8d664f5930c26a8d623b56dec281f6492270023fb22749d0f5339c94",
+  "fonts": [
+    {
+      "family": "VN Revival Body KR Probe",
+      "weight": 500,
+      "donorScale": 0.800818553888131,
+      "sourceSha256": "e9dcb2b502a53610381e2c55b2b5e334ba7ebb3a11da6210ab772f8ab814d21e",
+      "fontSha256": "5f49a536ed0b2259de50c0ded98190ed2e4570a5d3a7f6c2f6a3e82278a9f509",
+      "added": [
+        {
+          "codepoint": 12290,
+          "glyph": "vnKR3002",
+          "advance": 801,
+          "bounds": [
+            34,
+            -49,
+            278,
+            195
+          ]
+        },
+        {
+          "codepoint": 12300,
+          "glyph": "vnKR300C",
+          "advance": 801,
+          "bounds": [
+            521,
+            159,
+            774,
+            677
+          ]
+        },
+        {
+          "codepoint": 12301,
+          "glyph": "vnKR300D",
+          "advance": 801,
+          "bounds": [
+            27,
+            -69,
+            280,
+            449
+          ]
+        },
+        {
+          "codepoint": 44032,
+          "glyph": "vnKRAC00",
+          "advance": 737,
+          "bounds": [
+            44,
+            -62,
+            712,
+            662
+          ]
+        },
+        {
+          "codepoint": 44033,
+          "glyph": "vnKRAC01",
+          "advance": 737,
+          "bounds": [
+            38,
+            -62,
+            709,
+            662
+          ]
+        },
+        {
+          "codepoint": 44050,
+          "glyph": "vnKRAC12",
+          "advance": 737,
+          "bounds": [
+            42,
+            -59,
+            709,
+            662
+          ]
+        },
+        {
+          "codepoint": 44397,
+          "glyph": "vnKRAD6D",
+          "advance": 737,
+          "bounds": [
+            40,
+            -62,
+            697,
+            628
+          ]
+        },
+        {
+          "codepoint": 44544,
+          "glyph": "vnKRAE00",
+          "advance": 737,
+          "bounds": [
+            40,
+            -54,
+            697,
+            631
+          ]
+        },
+        {
+          "codepoint": 50612,
+          "glyph": "vnKRC5B4",
+          "advance": 737,
+          "bounds": [
+            53,
+            -63,
+            636,
+            662
+          ]
+        },
+        {
+          "codepoint": 51069,
+          "glyph": "vnKRC77D",
+          "advance": 737,
+          "bounds": [
+            56,
+            -57,
+            633,
+            662
+          ]
+        },
+        {
+          "codepoint": 54620,
+          "glyph": "vnKRD55C",
+          "advance": 737,
+          "bounds": [
+            42,
+            -46,
+            709,
+            661
+          ]
+        },
+        {
+          "codepoint": 65292,
+          "glyph": "vnKRFF0C",
+          "advance": 801,
+          "bounds": [
+            108,
+            -86,
+            264,
+            188
+          ]
+        }
+      ],
+      "existingOutlinesAndMetrics": "exactly preserved",
+      "copyright": "Copyright 2018 The Crimson Pro Project Authors (https://github.com/Fonthausen/CrimsonPro)\n© 2014-2021 Adobe (http://www.adobe.com/).",
+      "donorKerning": "not imported",
+      "donorWeight": 400,
+      "curveConversion": {
+        "kind": "cubic-to-quadratic",
+        "maxErrorTargetUnits": 1.0,
+        "reverseDirection": true
+      },
+      "pathId": 358
+    },
+    {
+      "family": "VN Revival Display KR Probe",
+      "weight": 400,
+      "donorScale": 1.819918144611187,
+      "sourceSha256": "f3615b08cc3d78409474c28ed7c9e0fb5cc42435e12080a385e1a4163ab46708",
+      "fontSha256": "e966f01899d69d1070a02994baeadb4a143c67963ddcbac35c17a0251d8006fe",
+      "added": [
+        {
+          "codepoint": 12290,
+          "glyph": "vnKR3002",
+          "advance": 1820,
+          "bounds": [
+            76,
+            -111,
+            632,
+            444
+          ]
+        },
+        {
+          "codepoint": 12300,
+          "glyph": "vnKR300C",
+          "advance": 1820,
+          "bounds": [
+            1183,
+            362,
+            1758,
+            1540
+          ]
+        },
+        {
+          "codepoint": 12301,
+          "glyph": "vnKR300D",
+          "advance": 1820,
+          "bounds": [
+            62,
+            -157,
+            637,
+            1021
+          ]
+        },
+        {
+          "codepoint": 44032,
+          "glyph": "vnKRAC00",
+          "advance": 1674,
+          "bounds": [
+            100,
+            -140,
+            1618,
+            1505
+          ]
+        },
+        {
+          "codepoint": 44033,
+          "glyph": "vnKRAC01",
+          "advance": 1674,
+          "bounds": [
+            87,
+            -142,
+            1611,
+            1505
+          ]
+        },
+        {
+          "codepoint": 44050,
+          "glyph": "vnKRAC12",
+          "advance": 1674,
+          "bounds": [
+            95,
+            -135,
+            1611,
+            1505
+          ]
+        },
+        {
+          "codepoint": 44397,
+          "glyph": "vnKRAD6D",
+          "advance": 1674,
+          "bounds": [
+            91,
+            -142,
+            1583,
+            1427
+          ]
+        },
+        {
+          "codepoint": 44544,
+          "glyph": "vnKRAE00",
+          "advance": 1674,
+          "bounds": [
+            91,
+            -122,
+            1583,
+            1434
+          ]
+        },
+        {
+          "codepoint": 50612,
+          "glyph": "vnKRC5B4",
+          "advance": 1674,
+          "bounds": [
+            120,
+            -144,
+            1445,
+            1505
+          ]
+        },
+        {
+          "codepoint": 51069,
+          "glyph": "vnKRC77D",
+          "advance": 1674,
+          "bounds": [
+            127,
+            -129,
+            1438,
+            1505
+          ]
+        },
+        {
+          "codepoint": 54620,
+          "glyph": "vnKRD55C",
+          "advance": 1674,
+          "bounds": [
+            95,
+            -106,
+            1611,
+            1503
+          ]
+        },
+        {
+          "codepoint": 65292,
+          "glyph": "vnKRFF0C",
+          "advance": 1820,
+          "bounds": [
+            246,
+            -195,
+            601,
+            428
+          ]
+        }
+      ],
+      "existingOutlinesAndMetrics": "exactly preserved",
+      "copyright": "Copyright (c) 2010-2016, Khaled Hosny <khaledhosny@eglug.org>.\nPortions copyright (c) 2010, Sebastian Kosch <sebastian@aldusleaf.org>.\n© 2014-2021 Adobe (http://www.adobe.com/).",
+      "donorKerning": "not imported",
+      "donorWeight": 400,
+      "curveConversion": {
+        "kind": "cubic-to-quadratic",
+        "maxErrorTargetUnits": 1.0,
+        "reverseDirection": true
+      },
+      "pathId": 359
+    }
+  ],
+  "requiredCodepoints": [
+    32,
+    72,
+    97,
+    101,
+    107,
+    108,
+    114,
+    116,
+    8226,
+    12290,
+    12300,
+    12301,
+    44032,
+    44033,
+    44050,
+    44397,
+    44544,
+    50612,
+    51069,
+    54620,
+    65292
+  ],
+  "changedObjects": [
+    358,
+    359
+  ],
+  "verifiedNativeObjects": 735,
+  "donorProvenance": {
+    "originProject": "/Users/antonkrutov/Desktop/The Murder of Sonic the Hedgehog Localization/LocalizationAssets/Fonts",
+    "originManifestSha256": "442f1cb94b93bb7a78dad5aa2ff5de6499f35106eca99f8ebf825291e7f8e551",
+    "files": {
+      "NotoSansCJKjp-Regular.otf": {
+        "sha256": "68a3fc98800b2a27b371f2fb79991daf3633bd89309d4ffaa6946fd587f375b5",
+        "bytes": 16467736,
+        "upstreamUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/OTF/Japanese/NotoSansCJKjp-Regular.otf",
+        "face": "NotoSansCJKjp-Regular",
+        "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+        "copyright": "© 2014-2021 Adobe (http://www.adobe.com/).",
+        "embeddedLicense": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+      },
+      "OFL-1.1.txt": {
+        "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb"
+      },
+      "NotoSansCJKsc-Regular.otf": {
+        "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+        "bytes": 16437364,
+        "upstreamUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Regular.otf",
+        "face": "NotoSansCJKsc-Regular",
+        "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+        "copyright": "© 2014-2021 Adobe (http://www.adobe.com/).",
+        "embeddedLicense": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+      },
+      "NotoSansCJKtc-Regular.otf": {
+        "sha256": "661161a320cfecc88b013bcda4868f462c92e19dbecc77438ca5ae13846a8533",
+        "bytes": 16554668,
+        "upstreamUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/OTF/TraditionalChinese/NotoSansCJKtc-Regular.otf",
+        "face": "NotoSansCJKtc-Regular",
+        "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+        "copyright": "© 2014-2021 Adobe (http://www.adobe.com/).",
+        "embeddedLicense": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+      },
+      "NotoSansCJKkr-Regular.otf": {
+        "sha256": "6bcb2a0703aa137e874fc2dffa85f6c21ba9a67fa329e81b8c801663af7e992a",
+        "bytes": 16433112,
+        "upstreamUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/OTF/Korean/NotoSansCJKkr-Regular.otf",
+        "face": "NotoSansCJKkr-Regular",
+        "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+        "copyright": "© 2014-2021 Adobe (http://www.adobe.com/).",
+        "embeddedLicense": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+      }
+    },
+    "scope": "Verified local redistribution source, not proof of Helltaker renderer compatibility or final style acceptance."
+  },
+  "builderSha256": "ea3fe496d22f153c71b623a717c78fa3eedb8cf947753daf7b34ccd9828f8e2d",
+  "extensionRecipeSha256": "64579350055ac2a2c064fd9eaf9d06d0e65b7e7b568bf8b68dfc2a03e8cf9854",
+  "limits": [
+    "Explicit regional face; no cross-region glyph equivalence claimed.",
+    "Static regular donor weight 400; body source weight 500 is not synthesized. Final style matching remains pending.",
+    "Cubic outlines approximated with at most one target-font-unit conversion error and contour reversal.",
+    "No imported shaping/kerning or vertical layout tables; existing Latin glyphs and metrics preserved.",
+    "Bounded glyph sample, not full corpus, wrapping or final resource acceptance.",
+    "No game writes, translations or texture changes."
+  ]
+}

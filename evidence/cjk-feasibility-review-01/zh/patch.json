@@ -1,0 +1,471 @@
+{
+  "status": "static-sample-pass; runtime pending",
+  "locale": "zh",
+  "region": "sc",
+  "donorFile": "NotoSansCJKsc-Regular.otf",
+  "samples": {
+    "local/m1.json:L0001": "•  简体中文 汉字 龙 门  •",
+    "local/m1.json:L0002": "汉字 骨 直 令 门",
+    "local/m1.json:L0003": "Helltaker「汉字」，。"
+  },
+  "asset": "sharedassets0.assets",
+  "sourceSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+  "patchSha256": "b9b5e745bee189d3cf534886c3e1da7ab0746226fd2fd4d0a5043a07eade89ca",
+  "fonts": [
+    {
+      "family": "VN Revival Body SC Probe",
+      "weight": 500,
+      "donorScale": 0.800818553888131,
+      "sourceSha256": "e9dcb2b502a53610381e2c55b2b5e334ba7ebb3a11da6210ab772f8ab814d21e",
+      "fontSha256": "de426a58ce72917c380b12d0e1b797771f6c26218882b0efe632ed6ef9e3de9a",
+      "added": [
+        {
+          "codepoint": 12290,
+          "glyph": "vnSC3002",
+          "advance": 801,
+          "bounds": [
+            34,
+            -49,
+            278,
+            195
+          ]
+        },
+        {
+          "codepoint": 12300,
+          "glyph": "vnSC300C",
+          "advance": 801,
+          "bounds": [
+            521,
+            159,
+            774,
+            677
+          ]
+        },
+        {
+          "codepoint": 12301,
+          "glyph": "vnSC300D",
+          "advance": 801,
+          "bounds": [
+            27,
+            -69,
+            280,
+            449
+          ]
+        },
+        {
+          "codepoint": 20013,
+          "glyph": "vnSC4E2D",
+          "advance": 801,
+          "bounds": [
+            77,
+            -63,
+            722,
+            673
+          ]
+        },
+        {
+          "codepoint": 20196,
+          "glyph": "vnSC4EE4",
+          "advance": 801,
+          "bounds": [
+            28,
+            -68,
+            780,
+            676
+          ]
+        },
+        {
+          "codepoint": 20307,
+          "glyph": "vnSC4F53",
+          "advance": 801,
+          "bounds": [
+            24,
+            -62,
+            779,
+            670
+          ]
+        },
+        {
+          "codepoint": 23383,
+          "glyph": "vnSC5B57",
+          "advance": 801,
+          "bounds": [
+            55,
+            -63,
+            745,
+            678
+          ]
+        },
+        {
+          "codepoint": 25991,
+          "glyph": "vnSC6587",
+          "advance": 801,
+          "bounds": [
+            29,
+            -62,
+            774,
+            678
+          ]
+        },
+        {
+          "codepoint": 27721,
+          "glyph": "vnSC6C49",
+          "advance": 801,
+          "bounds": [
+            34,
+            -63,
+            778,
+            660
+          ]
+        },
+        {
+          "codepoint": 30452,
+          "glyph": "vnSC76F4",
+          "advance": 801,
+          "bounds": [
+            37,
+            -34,
+            766,
+            673
+          ]
+        },
+        {
+          "codepoint": 31616,
+          "glyph": "vnSC7B80",
+          "advance": 801,
+          "bounds": [
+            39,
+            -62,
+            745,
+            675
+          ]
+        },
+        {
+          "codepoint": 38376,
+          "glyph": "vnSC95E8",
+          "advance": 801,
+          "bounds": [
+            74,
+            -64,
+            730,
+            673
+          ]
+        },
+        {
+          "codepoint": 39592,
+          "glyph": "vnSC9AA8",
+          "advance": 801,
+          "bounds": [
+            63,
+            -64,
+            738,
+            638
+          ]
+        },
+        {
+          "codepoint": 40857,
+          "glyph": "vnSC9F99",
+          "advance": 801,
+          "bounds": [
+            27,
+            -52,
+            770,
+            673
+          ]
+        },
+        {
+          "codepoint": 65292,
+          "glyph": "vnSCFF0C",
+          "advance": 801,
+          "bounds": [
+            108,
+            -86,
+            264,
+            188
+          ]
+        }
+      ],
+      "existingOutlinesAndMetrics": "exactly preserved",
+      "copyright": "Copyright 2018 The Crimson Pro Project Authors (https://github.com/Fonthausen/CrimsonPro)\n© 2014-2021 Adobe (http://www.adobe.com/).",
+      "donorKerning": "not imported",
+      "donorWeight": 400,
+      "curveConversion": {
+        "kind": "cubic-to-quadratic",
+        "maxErrorTargetUnits": 1.0,
+        "reverseDirection": true
+      },
+      "pathId": 358
+    },
+    {
+      "family": "VN Revival Display SC Probe",
+      "weight": 400,
+      "donorScale": 1.819918144611187,
+      "sourceSha256": "f3615b08cc3d78409474c28ed7c9e0fb5cc42435e12080a385e1a4163ab46708",
+      "fontSha256": "31c918a362a516dc4af8f02ac39573f306a05939f2b83dabc69a46d41f713824",
+      "added": [
+        {
+          "codepoint": 12290,
+          "glyph": "vnSC3002",
+          "advance": 1820,
+          "bounds": [
+            76,
+            -111,
+            632,
+            444
+          ]
+        },
+        {
+          "codepoint": 12300,
+          "glyph": "vnSC300C",
+          "advance": 1820,
+          "bounds": [
+            1183,
+            362,
+            1758,
+            1540
+          ]
+        },
+        {
+          "codepoint": 12301,
+          "glyph": "vnSC300D",
+          "advance": 1820,
+          "bounds": [
+            62,
+            -157,
+            637,
+            1021
+          ]
+        },
+        {
+          "codepoint": 20013,
+          "glyph": "vnSC4E2D",
+          "advance": 1820,
+          "bounds": [
+            175,
+            -144,
+            1642,
+            1529
+          ]
+        },
+        {
+          "codepoint": 20196,
+          "glyph": "vnSC4EE4",
+          "advance": 1820,
+          "bounds": [
+            64,
+            -155,
+            1773,
+            1536
+          ]
+        },
+        {
+          "codepoint": 20307,
+          "glyph": "vnSC4F53",
+          "advance": 1820,
+          "bounds": [
+            55,
+            -142,
+            1771,
+            1523
+          ]
+        },
+        {
+          "codepoint": 23383,
+          "glyph": "vnSC5B57",
+          "advance": 1820,
+          "bounds": [
+            126,
+            -144,
+            1693,
+            1541
+          ]
+        },
+        {
+          "codepoint": 25991,
+          "glyph": "vnSC6587",
+          "advance": 1820,
+          "bounds": [
+            66,
+            -142,
+            1760,
+            1541
+          ]
+        },
+        {
+          "codepoint": 27721,
+          "glyph": "vnSC6C49",
+          "advance": 1820,
+          "bounds": [
+            76,
+            -144,
+            1767,
+            1500
+          ]
+        },
+        {
+          "codepoint": 30452,
+          "glyph": "vnSC76F4",
+          "advance": 1820,
+          "bounds": [
+            84,
+            -78,
+            1740,
+            1531
+          ]
+        },
+        {
+          "codepoint": 31616,
+          "glyph": "vnSC7B80",
+          "advance": 1820,
+          "bounds": [
+            89,
+            -142,
+            1693,
+            1534
+          ]
+        },
+        {
+          "codepoint": 38376,
+          "glyph": "vnSC95E8",
+          "advance": 1820,
+          "bounds": [
+            169,
+            -146,
+            1660,
+            1531
+          ]
+        },
+        {
+          "codepoint": 39592,
+          "glyph": "vnSC9AA8",
+          "advance": 1820,
+          "bounds": [
+            144,
+            -146,
+            1676,
+            1450
+          ]
+        },
+        {
+          "codepoint": 40857,
+          "glyph": "vnSC9F99",
+          "advance": 1820,
+          "bounds": [
+            62,
+            -118,
+            1749,
+            1529
+          ]
+        },
+        {
+          "codepoint": 65292,
+          "glyph": "vnSCFF0C",
+          "advance": 1820,
+          "bounds": [
+            246,
+            -195,
+            601,
+            428
+          ]
+        }
+      ],
+      "existingOutlinesAndMetrics": "exactly preserved",
+      "copyright": "Copyright (c) 2010-2016, Khaled Hosny <khaledhosny@eglug.org>.\nPortions copyright (c) 2010, Sebastian Kosch <sebastian@aldusleaf.org>.\n© 2014-2021 Adobe (http://www.adobe.com/).",
+      "donorKerning": "not imported",
+      "donorWeight": 400,
+      "curveConversion": {
+        "kind": "cubic-to-quadratic",
+        "maxErrorTargetUnits": 1.0,
+        "reverseDirection": true
+      },
+      "pathId": 359
+    }
+  ],
+  "requiredCodepoints": [
+    32,
+    72,
+    97,
+    101,
+    107,
+    108,
+    114,
+    116,
+    8226,
+    12290,
+    12300,
+    12301,
+    20013,
+    20196,
+    20307,
+    23383,
+    25991,
+    27721,
+    30452,
+    31616,
+    38376,
+    39592,
+    40857,
+    65292
+  ],
+  "changedObjects": [
+    358,
+    359
+  ],
+  "verifiedNativeObjects": 735,
+  "donorProvenance": {
+    "originProject": "/Users/antonkrutov/Desktop/The Murder of Sonic the Hedgehog Localization/LocalizationAssets/Fonts",
+    "originManifestSha256": "442f1cb94b93bb7a78dad5aa2ff5de6499f35106eca99f8ebf825291e7f8e551",
+    "files": {
+      "NotoSansCJKjp-Regular.otf": {
+        "sha256": "68a3fc98800b2a27b371f2fb79991daf3633bd89309d4ffaa6946fd587f375b5",
+        "bytes": 16467736,
+        "upstreamUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/OTF/Japanese/NotoSansCJKjp-Regular.otf",
+        "face": "NotoSansCJKjp-Regular",
+        "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+        "copyright": "© 2014-2021 Adobe (http://www.adobe.com/).",
+        "embeddedLicense": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+      },
+      "OFL-1.1.txt": {
+        "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb"
+      },
+      "NotoSansCJKsc-Regular.otf": {
+        "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+        "bytes": 16437364,
+        "upstreamUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Regular.otf",
+        "face": "NotoSansCJKsc-Regular",
+        "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+        "copyright": "© 2014-2021 Adobe (http://www.adobe.com/).",
+        "embeddedLicense": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+      },
+      "NotoSansCJKtc-Regular.otf": {
+        "sha256": "661161a320cfecc88b013bcda4868f462c92e19dbecc77438ca5ae13846a8533",
+        "bytes": 16554668,
+        "upstreamUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/OTF/TraditionalChinese/NotoSansCJKtc-Regular.otf",
+        "face": "NotoSansCJKtc-Regular",
+        "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+        "copyright": "© 2014-2021 Adobe (http://www.adobe.com/).",
+        "embeddedLicense": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+      },
+      "NotoSansCJKkr-Regular.otf": {
+        "sha256": "6bcb2a0703aa137e874fc2dffa85f6c21ba9a67fa329e81b8c801663af7e992a",
+        "bytes": 16433112,
+        "upstreamUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/OTF/Korean/NotoSansCJKkr-Regular.otf",
+        "face": "NotoSansCJKkr-Regular",
+        "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+        "copyright": "© 2014-2021 Adobe (http://www.adobe.com/).",
+        "embeddedLicense": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+      }
+    },
+    "scope": "Verified local redistribution source, not proof of Helltaker renderer compatibility or final style acceptance."
+  },
+  "builderSha256": "ea3fe496d22f153c71b623a717c78fa3eedb8cf947753daf7b34ccd9828f8e2d",
+  "extensionRecipeSha256": "64579350055ac2a2c064fd9eaf9d06d0e65b7e7b568bf8b68dfc2a03e8cf9854",
+  "limits": [
+    "Explicit regional face; no cross-region glyph equivalence claimed.",
+    "Static regular donor weight 400; body source weight 500 is not synthesized. Final style matching remains pending.",
+    "Cubic outlines approximated with at most one target-font-unit conversion error and contour reversal.",
+    "No imported shaping/kerning or vertical layout tables; existing Latin glyphs and metrics preserved.",
+    "Bounded glyph sample, not full corpus, wrapping or final resource acceptance.",
+    "No game writes, translations or texture changes."
+  ]
+}

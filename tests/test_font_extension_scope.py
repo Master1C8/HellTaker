@@ -38,6 +38,20 @@ class FontExtensionScopeTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'Unknown display normalization'):
             display_values(values,'NFKC')
 
+    def test_static_cff_requires_explicit_conversion_and_keeps_quadratic_glyphs(self):
+        donor=(core.PROJECT/'resources/fonts/vendor/noto-cjk/NotoSansCJKjp-Regular.otf').read_bytes()
+        args=(self.original,donor,{ord('日'),0x20},'CFF Scope Test')
+        options=dict(allowed_ranges=((0x4E00,0x9FFF),),glyph_prefix='vnJP')
+        with self.assertRaisesRegex(ValueError,'Static donor requires explicit'):
+            extend(*args,**options)
+        with self.assertRaisesRegex(ValueError,'CFF donor requires explicit conversion'):
+            extend(*args,**options,allow_static_donor=True)
+        payload,report=extend(*args,**options,allow_static_donor=True,cubic_error=1.0)
+        font=TTFont(BytesIO(payload));glyph=font['glyf'][font.getBestCmap()[ord('日')]]
+        self.assertGreater(glyph.numberOfContours,0)
+        self.assertFalse(any(flag & 0x80 for flag in glyph.flags))
+        self.assertEqual(report['curveConversion']['maxErrorTargetUnits'],1.0)
+
 
 if __name__=='__main__':
     unittest.main()

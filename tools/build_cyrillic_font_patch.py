@@ -18,6 +18,7 @@ from fontTools.varLib.instancer import instantiateVariableFont
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.pens.recordingPen import DecomposingRecordingPen, RecordingPen
 from fontTools.pens.transformPen import TransformPen
+from fontTools.pens.cu2quPen import Cu2QuPen
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from helltaker_localization import core
 
@@ -34,13 +35,19 @@ def outlines(font):
     return result
 
 
-def extend(original, donor_bytes, required, family, *, allowed_ranges=((0x400, 0x52F),), glyph_prefix='vnCyrl'):
+def extend(original, donor_bytes, required, family, *, allowed_ranges=((0x400, 0x52F),), glyph_prefix='vnCyrl', allow_static_donor=False, cubic_error=None):
     font = TTFont(BytesIO(original))
     original_outlines = outlines(font)
     original_metrics = dict(font['hmtx'].metrics)
     cmap = dict(font.getBestCmap())
     weight = font['OS/2'].usWeightClass
-    donor = instantiateVariableFont(TTFont(BytesIO(donor_bytes)), {'wght': weight, 'wdth': 100}, inplace=True)
+    donor = TTFont(BytesIO(donor_bytes))
+    if 'fvar' in donor:
+        donor = instantiateVariableFont(donor, {'wght': weight, 'wdth': 100}, inplace=True)
+    elif not allow_static_donor:
+        raise ValueError('Static donor requires explicit approval in the recipe')
+    if 'CFF ' in donor and (cubic_error is None or not 0 < cubic_error <= 1):
+        raise ValueError('CFF donor requires explicit conversion error of at most one target font unit')
     donor_cmap = donor.getBestCmap()
     glyphs = donor.getGlyphSet()
     scale = font['OS/2'].sCapHeight / donor['OS/2'].sCapHeight
@@ -57,7 +64,8 @@ def extend(original, donor_bytes, required, family, *, allowed_ranges=((0x400, 0
         recording = DecomposingRecordingPen(glyphs)
         glyphs[donor_name].draw(recording)
         pen = TTGlyphPen(None)
-        recording.replay(TransformPen(pen, (scale, 0, 0, scale, 0, 0)))
+        converted_pen = Cu2QuPen(pen, max_err=cubic_error, reverse_direction=True) if 'CFF ' in donor else pen
+        recording.replay(TransformPen(converted_pen, (scale, 0, 0, scale, 0, 0)))
         glyph = pen.glyph()
         font['glyf'][name] = glyph
         glyph.recalcBounds(font['glyf'])
@@ -102,7 +110,10 @@ def extend(original, donor_bytes, required, family, *, allowed_ranges=((0x400, 0
     return payload, {'family': family, 'weight': weight, 'donorScale': scale,
                      'sourceSha256': sha(original), 'fontSha256': sha(payload),
                      'added': added, 'existingOutlinesAndMetrics': 'exactly preserved',
-                     'copyright': copyright_text, 'donorKerning': 'not imported'}
+                     'copyright': copyright_text, 'donorKerning': 'not imported',
+                     'donorWeight': donor['OS/2'].usWeightClass,
+                     'curveConversion': {'kind': 'cubic-to-quadratic', 'maxErrorTargetUnits': cubic_error,
+                                         'reverseDirection': True} if 'CFF ' in donor else None}
 
 
 def main():
