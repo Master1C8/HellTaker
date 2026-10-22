@@ -442,3 +442,36 @@ It includes all known widget-entry constants conservatively, verifies the actual
 main-menu-only chapterNumber mutation, and distinguishes control outcomes from
 dialogue node indices. Discovery recipes and their six verified input artifacts
 are retained in Git; the source-input recheck reproduced each byte-for-byte.
+
+## Composed draft bundles
+
+`tools/compose_native_bundle.py` combines the existing Russian table draft,
+reviewed font candidate and both original repairs without installing anything.
+Native layers must use the same original asset and declare exact changed object
+IDs. Distinct objects in one scene are merged; overlapping object edits and any
+Texture2D mutation are rejected. Every other object remains byte-exact.
+The table contract is shared with the ordinary pack verifier, and table text
+must match the current authored Russian draft. An older pack differing in two
+existing rows was rejected; rebuilding the pack did not author new wording.
+
+The verified draft is `build/ru-composed-draft-01` (50 payload files). The separate
+synthetic `build/ru-composed-probe-01` exercises all 404 classified UI fields and
+the scene shared with the hint repair (79 payload files). Synthetic input requires
+`--allow-probe` and cannot produce a draft-labelled bundle. These are not releases.
+Builds stage and verify their complete output before directory publication;
+injected failure between writes removes only that build's staging directory.
+This does not establish transactional installation or crash recovery.
+
+Run the composer with `--game-root`, `--pack`, `--font-patch`, `--phase1-repair`,
+`--secret-path-repair`, and a new `--output` under `build/`. For the synthetic
+composition also pass `--initial-patch`, `--initial-target`, and `--allow-probe`.
+`--verify <bundle>` checks a delivered bundle against the original installation
+and current canonical source, review, glossary and draft inputs. Fixture-backed
+tests are in `tests/test_composed_bundle.py`; their original installation and
+candidate build inputs must be present. Evidence is retained in
+`evidence/composed-bundle-01/`.
+
+Combined-bundle gameplay, native UI translation, independent editorial acceptance
+and a release installer remain pending. Existing paired runtime checks establish
+the individual original repairs only. New translation remains on hold under the
+owner's instruction; all original textures remain protected.

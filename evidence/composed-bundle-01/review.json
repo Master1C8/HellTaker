@@ -1,0 +1,15 @@
+{
+  "status": "verified-composition-not-release",
+  "tests": {
+    "test_localization.py": 33,
+    "test_composed_bundle.py": 6
+  },
+  "newTranslationAuthored": false,
+  "texturesModified": false,
+  "combinedRuntimeTested": false,
+  "recipeSha256": "c7bc61268984ee73a6a04fb9aec53ca61efea91d4a6a6abf5fd7d686b3cd2fe4",
+  "limits": [
+    "Fixture-backed tests require existing original installation and candidate builds.",
+    "Combined runtime, editorial review, native UI translation and installer remain pending."
+  ]
+}

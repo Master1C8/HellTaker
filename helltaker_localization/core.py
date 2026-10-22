@@ -306,10 +306,8 @@ def build_pack(source, locale, output, authored=None, kind='translation'):
     return result
 
 
-def verify_pack(pack):
-    pack = Path(pack).absolute()
-    require(not pack.is_symlink(), 'Pack directory must not be a symlink')
-    info = read_json(checked_path(pack, 'pack.json'))
+def verify_pack_payload(info, payload):
+    """Validate the same table contract for directory and composed payloads."""
     require(isinstance(info, dict), 'Pack manifest must be an object')
     require(info.get('schemaVersion') == 1 and info.get('game') == 'helltaker', 'Wrong pack schema/game')
     require(info.get('locale') in LOCALES, 'Unknown pack locale')
@@ -322,11 +320,10 @@ def verify_pack(pack):
     require(info.get('sourceFingerprint') == source['fingerprint'], 'Pack source fingerprint mismatch')
     require(info['kind'] != 'identity' or info['locale'] == 'en', 'Invalid identity locale')
     require(set(info['files']) == set(expected), 'Pack file set mismatch')
-    actual = {str(p.relative_to(pack / 'files').as_posix()) for p in (pack / 'files').rglob('*') if p.is_file()}
-    require(actual == set(expected), 'Payload has missing/extra files')
+    require(set(payload) == set(expected), 'Payload has missing/extra files')
     for name, row in info['files'].items():
         relative_path(name)
-        raw = checked_path(pack, 'files/' + name).read_bytes()
+        raw = payload[name]
         require(row['sourceSha256'] == expected[name], f'Wrong supported source: {name}')
         require(sha(raw) == row['sha256'], f'Pack payload changed: {name}')
         lines = split_table(raw)
@@ -339,6 +336,17 @@ def verify_pack(pack):
             else:
                 validate_text(record, value)
     return info
+
+
+def verify_pack(pack):
+    pack = Path(pack).absolute()
+    require(not pack.is_symlink(), 'Pack directory must not be a symlink')
+    info = read_json(checked_path(pack, 'pack.json'))
+    actual = {str(p.relative_to(pack / 'files').as_posix()) for p in (pack / 'files').rglob('*') if p.is_file()}
+    expected = set(read_json(BASELINE)['files'])
+    require(actual == expected, 'Payload has missing/extra files')
+    payload = {name: checked_path(pack, 'files/' + name).read_bytes() for name in sorted(actual)}
+    return verify_pack_payload(info, payload)
 
 
 @contextlib.contextmanager

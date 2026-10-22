@@ -1,0 +1,29 @@
+{
+  "status": "composed payload verified; not release acceptance",
+  "kind": "draft",
+  "files": 50,
+  "native": {
+    "Managed/Assembly-CSharp.dll": {
+      "changedBytes": 2
+    },
+    "level21": {
+      "changedObjects": [
+        62
+      ],
+      "verifiedObjects": 958,
+      "allOtherObjectsByteExact": true
+    },
+    "sharedassets0.assets": {
+      "changedObjects": [
+        358,
+        359
+      ],
+      "verifiedObjects": 735,
+      "allOtherObjectsByteExact": true
+    }
+  },
+  "sourceWrites": false,
+  "textureChanges": false,
+  "initialFieldsIncluded": 0,
+  "fingerprint": "26adb29fab28863ab6177e02558add95712b5592411632ce793c63420c8dda93"
+}
