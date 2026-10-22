@@ -22,8 +22,21 @@ guard AXUIElementCopyAttributeValue(windows[0], kAXTitleAttribute as CFString, &
       title as? String == "Helltaker" else { fatalError("Unexpected window") }
 guard let running = NSRunningApplication(processIdentifier: pid),
       running.activate(options: []) else { fatalError("Could not activate game") }
-Thread.sleep(forTimeInterval: 0.5)
+// AppKit caches time-varying NSRunningApplication properties until the main
+// run loop advances. Sleeping here can leave isActive stale after activation.
+// Pump events with a deadline; never replace the foreground safety guard.
+let activationDeadline = Date().addingTimeInterval(1.5)
+repeat {
+    _ = RunLoop.main.run(mode: .default, before: Date().addingTimeInterval(0.05))
+} while !running.isActive && Date() < activationDeadline
 guard running.isActive else { fatalError("Task-owned game is not active") }
+var focusedApplication: CFTypeRef?
+guard AXUIElementCopyAttributeValue(AXUIElementCreateSystemWide(), kAXFocusedApplicationAttribute as CFString,
+                                   &focusedApplication) == .success,
+      let focusedApplication else { fatalError("Cannot verify foreground application") }
+var focusedPid: pid_t = 0
+guard AXUIElementGetPid(focusedApplication as! AXUIElement, &focusedPid) == .success,
+      focusedPid == pid else { fatalError("Foreground application is not the task-owned game") }
 guard let down = CGEvent(keyboardEventSource: nil, virtualKey: keyCode, keyDown: true),
       let up = CGEvent(keyboardEventSource: nil, virtualKey: keyCode, keyDown: false) else {
     fatalError("Could not create Return event")
@@ -33,5 +46,6 @@ Thread.sleep(forTimeInterval: 0.1)
 up.postToPid(pid)
 let data = try JSONSerialization.data(withJSONObject: ["pid": Int(pid), "marker": "reviewed opening-prompt image match",
     "action": "one guarded key pair posted to verified PID", "keyCode": Int(keyCode), "stateKey": stateKey,
+    "foregroundPid": Int(focusedPid), "activationCheck": "main-run-loop refresh plus AX foreground PID",
     "result": "next-state capture required"], options: [.prettyPrinted, .sortedKeys])
 FileHandle.standardOutput.write(data)

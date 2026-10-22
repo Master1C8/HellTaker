@@ -10,7 +10,7 @@ A separate candidate assembly patch normalizes the shared secret-scene table pat
 
 No missing English dialogue was invented. Phase-six out-of-range dialogue entries and inactive original leftovers retain their earlier evidence and unresolved/full-acceptance limits. New translation remains on hold.
 
-The previous native QA attempts stopped safely on foreground focus loss. Do not repeat the same focus-sensitive launch without a materially changed condition or remove its safety guard merely to continue.
+The previous native QA attempts stopped safely on the foreground guard. Inspection of the installed AppKit header found that the helper slept without advancing the main run loop, leaving isActive potentially stale. The helper now pumps the loop with a deadline and additionally verifies the focused AX application PID. Run 08 completed nine guarded actions and reached chapter VII; process shutdown and all original/preview resources were verified. This materially changed condition permits further guarded runtime work; do not remove the focus guard.
 
 ## Phase-one movement review
 
@@ -25,4 +25,4 @@ Bound inputs and all five effective player clips are bound by SHA-256 in `phase1
 
 Validation: two focused tests passed. The real source builds successfully; supplying the already repaired scene while keeping earlier assembly/input guards satisfied rejects at the scene fingerprint and creates no output. Existing, out-of-build and input-descendant output locations are rejected. The initial builder attempt failed before output because ObjectReader is unhashable; mapping overrides by loaded-object identity corrected that implementation issue. The final candidate and evidence use the corrected recipe.
 
-Next runtime work: verify the shipped Mono's file-path behavior before accepting the secret-scene separator patch, and verify phase-one gameplay/startup with the disabled hint in the isolated QA app. Do not resume translation merely because candidate serialization checks pass.
+The shipped Mono file-path boundary is now verified in `mono-path-probe-02.json`: without MONO_IOMAP, the original backslash suffix raises FileNotFoundException while the forward-slash suffix reads the original 10 rows. A positive control with MONO_IOMAP=all reads both paths. Unity startup might configure compatibility separately, so this is not full scene acceptance. Next runtime work: verify the actual secret scene and phase-one gameplay/startup with the candidate fixes in the isolated QA app. Do not resume translation merely because candidate serialization checks pass.

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "status": "guarded route passed; chapter VII visual review passed",
+  "pid": 27663,
+  "guardedActions": 9,
+  "allActionsMatchedForegroundPid": true,
+  "recipeSha256": "e55738a0a36c41db99db2d9efc485d201f8877c5c8e2226f654e124c1cb32662",
+  "runnerSha256": "d62bdbfe20bcc0004b2440d0f45fb142d46c3079a13ae11c6f69aa9e16b30068",
+  "documentation": {
+    "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRunningApplication.h",
+    "sha256": "b7fa5d5b933aef2165268305c631c2e8c617ba55234f83250b37cd9db1899f5e",
+    "lines": "49–56, 78–80, 146–148",
+    "finding": "Time-varying properties remain cached until the main run loop advances; activation success means the request was sent."
+  },
+  "visualReview": {
+    "chapter-title-06.png": {
+      "sha256": "b59096d3927b675926d4bb20539ee83c371983b3004fc320203dc0c7a352772d",
+      "dimensions": [
+        1280,
+        776
+      ],
+      "result": "pass",
+      "observedText": "Глава VII — Крутая демонесса",
+      "findings": "Clear Cyrillic, complete single-line title, active VII marker, no clipping or notification overlay."
+    }
+  },
+  "otherFrames": "Intermediate frames are retained as route evidence; their guards passed. No new full visual acceptance claimed for these frames.",
+  "preservation": {
+    "steamNativeFiles": 258,
+    "steamExternalTables": 47,
+    "previewNativeFiles": 258,
+    "previewRussianTables": 47,
+    "allExact": true,
+    "taskProcessEnded": true
+  },
+  "scope": "Existing Russian draft only; no new translation; no gameplay or candidate original-repair patches applied."
+}

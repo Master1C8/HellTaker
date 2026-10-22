@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "status": "shipped Mono boundary verified; Unity scene unverified",
+  "inputs": {
+    "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Frameworks/MonoBleedingEdge/MonoEmbedRuntime/osx/libmonobdwgc-2.0.dylib": "f7eff022dbaea73dec4f00997692cb071e46caf1914a9b10ce9e9225098b3822",
+    "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data/Managed/mscorlib.dll": "3234fc453651acd323f9f72006775717659595d34a63d2f982a0342d6d31b5e2",
+    "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/MonoBleedingEdge/etc/mono/config": "f23ecc36be723349a2226cbe50b92cd3587dbba52e046b96c700c0e0d5c22d58",
+    "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/local/9.json": "ea7fd1e681c821ffc9633a56d8d224529f2cb25e7757162c922a5fc14dc6a84b",
+    "/opt/homebrew/Cellar/dotnet@8/8.0.131/libexec/sdk/8.0.131/Roslyn/bincore/csc.dll": "5cc4b5e636b53fb967a75d827e2c37f4aa16d75bf7adf8cd017423833f30ef36",
+    "/Users/antonkrutov/Desktop/HellTaker/tools/mono_file_path_probe.c": "2debe775b7cb5ae64e4ba4f5934870aeeed9eae78369620f06b637a27aeb5a4c",
+    "/Users/antonkrutov/Desktop/HellTaker/tools/mono_file_path_probe.cs": "037b12dcf665cbc2d663efbc23290c770b12c8d8106838fd0ab0f2f1bcf79549",
+    "/Users/antonkrutov/Desktop/HellTaker/tools/run_mono_path_probe.py": "26833455a7739d12f78d5ae0ce94e3d6fa0d8561e0a19860542f8ab91e80092f"
+  },
+  "compilationCommands": [
+    [
+      "clang",
+      "-arch",
+      "x86_64",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "/Users/antonkrutov/Desktop/HellTaker/tools/mono_file_path_probe.c",
+      "-o",
+      "/Users/antonkrutov/Desktop/HellTaker/build/mono-path-probe-02/probe"
+    ],
+    [
+      "dotnet",
+      "/opt/homebrew/Cellar/dotnet@8/8.0.131/libexec/sdk/8.0.131/Roslyn/bincore/csc.dll",
+      "-nologo",
+      "-noconfig",
+      "-nostdlib",
+      "-target:exe",
+      "-reference:/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data/Managed/mscorlib.dll",
+      "-out:/Users/antonkrutov/Desktop/HellTaker/build/mono-path-probe-02/probe.exe",
+      "/Users/antonkrutov/Desktop/HellTaker/tools/mono_file_path_probe.cs"
+    ]
+  ],
+  "probeCommand": [
+    "/Users/antonkrutov/Desktop/HellTaker/build/mono-path-probe-02/probe",
+    "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Frameworks/MonoBleedingEdge/MonoEmbedRuntime/osx/libmonobdwgc-2.0.dylib",
+    "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data/Managed",
+    "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/MonoBleedingEdge/etc/mono/config",
+    "/Users/antonkrutov/Desktop/HellTaker/build/mono-path-probe-02/probe.exe",
+    "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker"
+  ],
+  "results": [
+    {
+      "environment": "default",
+      "exitCode": 0,
+      "lines": [
+        "MONO_IOMAP=<unset>",
+        "PATH=\\local\\9.json RESULT=System.IO.FileNotFoundException",
+        "PATH=/local/9.json RESULT=read ROWS=10"
+      ],
+      "stderr": ""
+    },
+    {
+      "environment": "iomap-all",
+      "exitCode": 0,
+      "lines": [
+        "MONO_IOMAP=all",
+        "PATH=\\local\\9.json RESULT=read ROWS=10",
+        "PATH=/local/9.json RESULT=read ROWS=10"
+      ],
+      "stderr": ""
+    }
+  ],
+  "executableSha256": "55f21f53168baa5ef5799421a431a97f466316293afdd25820b17af8d5ce781e",
+  "managedProbeSha256": "b578e0e342ca449c76181fc41ea5d16f22c5015d828cfc94ac5e7114da55160f",
+  "gameWrites": false,
+  "texturesChanged": false,
+  "limits": [
+    "Unity startup and scene execution are not part of this probe.",
+    "MONO_IOMAP=all makes both paths work; Unity startup environment remains a separate check.",
+    "This tests File.ReadAllLines, not the complete secret-scene method or gameplay."
+  ]
+}

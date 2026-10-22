@@ -400,3 +400,24 @@ original scene data has 16 out-of-range table references, one missing table
 invented, no reference is silently removed, and no global unreachability is
 claimed. Resolving these findings and the special-scene gate remains separate
 from successful mechanical inventory assembly.
+
+## Original repair candidates and guarded runtime continuation
+
+The owner requested investigation and repair of original defects before further
+translation. Candidate scene/assembly payloads remain outside the game under
+`build/phase1-hint-repair-02` and `build/secret-path-repair-01`; neither has runtime
+acceptance. See `evidence/scene-fields-v2/original-repair-status.md` for their exact
+bounds. The shipped Mono probe reproduces the backslash-path failure with
+MONO_IOMAP unset and uses MONO_IOMAP=all as a positive compatibility control.
+It does not substitute for Unity startup or secret-scene gameplay.
+
+Native input helpers must advance the main run loop after activation: AppKit
+caches NSRunningApplication's time-varying properties until the loop runs.
+Sleeping and then checking isActive can reject a successfully activated window.
+Keep the bounded wait, active-state check and independent AX foreground PID
+check before posting input to the verified game PID. Regression: a game starts
+inactive, activation succeeds, and the helper refreshes cached state before
+checking it; an actual different foreground PID must still prevent input.
+Run 08 completed nine guarded actions with matching foreground PIDs and verified
+the remaining Russian chapter VII title. All eleven chapter-selection titles
+now have visual evidence across runs 05–08; this is not gameplay acceptance.
