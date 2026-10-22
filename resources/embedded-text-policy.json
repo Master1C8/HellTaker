@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "sourceFindingsSha256": "0c87ed52772e8bbaafb72d0e10f0853ed3e47376dd340da14b08cf7ce52b063c",
-  "preservationManifestSha256": "aaf196faa5dec86db9538c53f3de8d9e40abb16b3d8cd4a0e26825df4cae8626",
-  "scope": "Classification of the 67 known texture findings only; not complete acceptance of the 997-texture export.",
+  "preservationManifestSha256": "7f05eb2fcb03c06ea4a3755ecdb98e7e027db5bbba2572ac96a7189a21896ee4",
+  "scope": "All game textures must remain original. Listed assets retain the 67 known text/symbol findings for inventory purposes.",
   "counts": {
-    "preserveExactly": 27,
-    "localizeVisibleWording": 40
+    "preserveExactly": 67,
+    "localizeVisibleWording": 0
   },
   "assets": [
     {
       "id": "sharedassets0.assets:29",
       "group": "success",
       "sourcePngSha256": "1a7cb17198777ac81fa3473fef9821accbf0377ab9ee288051d4aa0a8de75f4e",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "SUCCESS"
       ]
@@ -21,7 +21,7 @@
       "id": "sharedassets0.assets:75",
       "group": "success",
       "sourcePngSha256": "001f8b920c877e7354a78021922adaca74c79d14d1c957d05ded6f29fced0aa5",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "SUCCESS"
       ]
@@ -30,7 +30,7 @@
       "id": "sharedassets0.assets:134",
       "group": "success",
       "sourcePngSha256": "e5ad56c194e836d9fa4822c4baa3faea2d1132500238bafff9b8ad8a4ac3ffe5",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "SUCCESS"
       ]
@@ -39,7 +39,7 @@
       "id": "sharedassets0.assets:139",
       "group": "success",
       "sourcePngSha256": "e877756debd825e5df6753029d698664eccfc51bda8cc510f26df76d3a6b405e",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "SUCCESS"
       ]
@@ -48,7 +48,7 @@
       "id": "sharedassets0.assets:148",
       "group": "success",
       "sourcePngSha256": "9f49ce8b4636eef8d3a5ef2b4e4d2aa49de8f9f080ff52ed2bed29915d272efd",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "SUCCESS"
       ]
@@ -57,7 +57,7 @@
       "id": "sharedassets0.assets:185",
       "group": "success",
       "sourcePngSha256": "6b12f962bfbe35410665b80b4eb7ca25a13eadbc8a64c44b32506dccf2bc3b26",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "SUCCESS"
       ]
@@ -66,7 +66,7 @@
       "id": "sharedassets0.assets:250",
       "group": "success",
       "sourcePngSha256": "1b854411e7def20577c723efdc9f431f80a26981ed7b630351eed35c50e8d45d",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "SUCCESS"
       ]
@@ -75,7 +75,7 @@
       "id": "sharedassets0.assets:262",
       "group": "success",
       "sourcePngSha256": "28b4641066bab839fa99a9f7a66f547208409e60d296516c62481013406e626c",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "SUCCESS"
       ]
@@ -84,7 +84,7 @@
       "id": "sharedassets14.assets:3",
       "group": "glorious-success",
       "sourcePngSha256": "7f816fa327d77975cfa64f2ef03d5535c19ab2a878b3d20129a6dc58a672c4fc",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "GLORIOUS SUCCESS"
       ]
@@ -93,7 +93,7 @@
       "id": "sharedassets14.assets:11",
       "group": "glorious-success",
       "sourcePngSha256": "b39dd767839915dbce0dd16afc34a255f826e21081bd7eb131307b42761d7b51",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "GLORIOUS SUCCESS"
       ]
@@ -102,7 +102,7 @@
       "id": "sharedassets14.assets:16",
       "group": "glorious-success",
       "sourcePngSha256": "e8c0e19447026b85adc464f2ea4e42607ba471000e7c70c43ae851556939d65e",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "GLORIOUS SUCCESS"
       ]
@@ -111,7 +111,7 @@
       "id": "sharedassets14.assets:18",
       "group": "glorious-success",
       "sourcePngSha256": "35512306932e4dbc8e3fc5f83c9d76e759ba931ebe4d9faef1490ea424a0253e",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "GLORIOUS SUCCESS"
       ]
@@ -120,7 +120,7 @@
       "id": "sharedassets14.assets:22",
       "group": "glorious-success",
       "sourcePngSha256": "d185b72670c8fd34de5e364557a2d85e3bf4f66f42060879844f751b360897a5",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "GLORIOUS SUCCESS"
       ]
@@ -129,7 +129,7 @@
       "id": "sharedassets14.assets:23",
       "group": "glorious-success",
       "sourcePngSha256": "6b08ffc875d2ea12ec3ac411b424021a335aac0e547c621fb6b63b0cae0c68c0",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "GLORIOUS SUCCESS"
       ]
@@ -138,7 +138,7 @@
       "id": "sharedassets14.assets:32",
       "group": "glorious-success",
       "sourcePngSha256": "6ee4b44df5736a4145acb6394ab809f1638b6af7427d61978755de2e5ff2af1d",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "GLORIOUS SUCCESS"
       ]
@@ -147,7 +147,7 @@
       "id": "sharedassets14.assets:33",
       "group": "glorious-success",
       "sourcePngSha256": "d01fcd007d1b3d91e2ee6a82c06310bd46c4e07031b8c32850236917a43528cb",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "GLORIOUS SUCCESS"
       ]
@@ -163,7 +163,7 @@
       "id": "sharedassets1.assets:27",
       "group": "bad-end",
       "sourcePngSha256": "459437c64b3c4a1b192f1989a48e144f70694aae911dd5e1e16165857ea6afd7",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "BAD END"
       ]
@@ -172,7 +172,7 @@
       "id": "sharedassets1.assets:32",
       "group": "bad-end",
       "sourcePngSha256": "69e40e5052029506a5afc098609208ec9561dc7ac1aa41291abb52b0cb730aa1",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "BAD END"
       ]
@@ -181,7 +181,7 @@
       "id": "sharedassets1.assets:41",
       "group": "bad-end",
       "sourcePngSha256": "f1f3fc967aa54384f3ce41a9b0cb650bffd97c0ed36b772447ea4691b5b709b2",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "BAD END"
       ]
@@ -190,7 +190,7 @@
       "id": "sharedassets1.assets:45",
       "group": "bad-end",
       "sourcePngSha256": "2c0982d76c6389e2450cd79ae65f7cba28066668a2d4132e05f1aa5e426a205c",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "BAD END"
       ]
@@ -199,7 +199,7 @@
       "id": "sharedassets1.assets:46",
       "group": "bad-end",
       "sourcePngSha256": "8ec34cb502b2bb80db4089141eb31820da46963f6d286f764fee6da0ee4beed6",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "BAD END"
       ]
@@ -208,7 +208,7 @@
       "id": "sharedassets1.assets:47",
       "group": "bad-end",
       "sourcePngSha256": "99c3d46cacf2a917a0b3f096fc2468289f5de70132e123ec0453e84bc83cdfab",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "BAD END"
       ]
@@ -217,7 +217,7 @@
       "id": "sharedassets1.assets:58",
       "group": "bad-end",
       "sourcePngSha256": "0f761770eefae80ec43ff314487ddbaaaf0644f0d35bbe3eec4f58d8fd7d9d76",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "BAD END"
       ]
@@ -226,7 +226,7 @@
       "id": "sharedassets1.assets:61",
       "group": "bad-end",
       "sourcePngSha256": "2eb7d4939a5d7d9a70032bc95abeb65759fca1789cd97a38648350d1ffd5cffc",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "BAD END"
       ]
@@ -235,91 +235,91 @@
       "id": "sharedassets21.assets:52",
       "group": "phase-markers",
       "sourcePngSha256": "83ced1dfa7996a4860da1712f3699755709379ebb4e6b703f7f740935ce2d341",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
-        "PHASE \u00b7 1",
-        "PHASE \u00b7 2",
-        "PHASE \u00b7 3",
-        "PHASE \u00b7 4",
-        "PHASE \u00b7 5",
-        "PHASE \u00b7 6"
+        "PHASE · 1",
+        "PHASE · 2",
+        "PHASE · 3",
+        "PHASE · 4",
+        "PHASE · 5",
+        "PHASE · 6"
       ]
     },
     {
       "id": "sharedassets22.assets:6",
       "group": "phase-markers",
       "sourcePngSha256": "6680ec2038f2a9c7c4d01b77db02f8b8f82e92d70bcc5cb06bc191ba06941a04",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
-        "PHASE \u00b7 1",
-        "PHASE \u00b7 2",
-        "PHASE \u00b7 3",
-        "PHASE \u00b7 4",
-        "PHASE \u00b7 5",
-        "PHASE \u00b7 6"
+        "PHASE · 1",
+        "PHASE · 2",
+        "PHASE · 3",
+        "PHASE · 4",
+        "PHASE · 5",
+        "PHASE · 6"
       ]
     },
     {
       "id": "sharedassets23.assets:10",
       "group": "phase-markers",
       "sourcePngSha256": "e29922f1f8e597ac93ed9e4f96c7c3d1c26c7529124c308469c467d7bcb36e1e",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
-        "PHASE \u00b7 1",
-        "PHASE \u00b7 2",
-        "PHASE \u00b7 3",
-        "PHASE \u00b7 4",
-        "PHASE \u00b7 5",
-        "PHASE \u00b7 6"
+        "PHASE · 1",
+        "PHASE · 2",
+        "PHASE · 3",
+        "PHASE · 4",
+        "PHASE · 5",
+        "PHASE · 6"
       ]
     },
     {
       "id": "sharedassets24.assets:8",
       "group": "phase-markers",
       "sourcePngSha256": "d1c0379df9cc93aa57b4fd6d9bce951ea713f6d0bc884947f90bcfd73f3e361d",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
-        "PHASE \u00b7 1",
-        "PHASE \u00b7 2",
-        "PHASE \u00b7 3",
-        "PHASE \u00b7 4",
-        "PHASE \u00b7 5",
-        "PHASE \u00b7 6"
+        "PHASE · 1",
+        "PHASE · 2",
+        "PHASE · 3",
+        "PHASE · 4",
+        "PHASE · 5",
+        "PHASE · 6"
       ]
     },
     {
       "id": "sharedassets25.assets:3",
       "group": "phase-markers",
       "sourcePngSha256": "4213399d7bc110bcfa5c43791c863629c158667d6032afe5dc9652a900f20250",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
-        "PHASE \u00b7 1",
-        "PHASE \u00b7 2",
-        "PHASE \u00b7 3",
-        "PHASE \u00b7 4",
-        "PHASE \u00b7 5",
-        "PHASE \u00b7 6"
+        "PHASE · 1",
+        "PHASE · 2",
+        "PHASE · 3",
+        "PHASE · 4",
+        "PHASE · 5",
+        "PHASE · 6"
       ]
     },
     {
       "id": "sharedassets26.assets:3",
       "group": "phase-markers",
       "sourcePngSha256": "2f8cde6ab63876eea85afaad18ed2f7633c71e18dcfec8644d1cc1f22a86ef92",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
-        "PHASE \u00b7 1",
-        "PHASE \u00b7 2",
-        "PHASE \u00b7 3",
-        "PHASE \u00b7 4",
-        "PHASE \u00b7 5",
-        "PHASE \u00b7 6"
+        "PHASE · 1",
+        "PHASE · 2",
+        "PHASE · 3",
+        "PHASE · 4",
+        "PHASE · 5",
+        "PHASE · 6"
       ]
     },
     {
       "id": "sharedassets16.assets:52",
       "group": "modeus-book",
       "sourcePngSha256": "d624252a1e26d2278ea5a42e0862614775e0002935d0c84f33cde809df36db7b",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "SPIDER SEASON"
       ]
@@ -328,7 +328,7 @@
       "id": "sharedassets16.assets:29",
       "group": "apron-labels",
       "sourcePngSha256": "9dd98435d775d573ea9a2c4344b692238a38cf485addd09ba95c45589f02370f",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "SATAN"
       ]
@@ -337,7 +337,7 @@
       "id": "sharedassets16.assets:33",
       "group": "apron-labels",
       "sourcePngSha256": "aa81caf6015c00638a15117be776d6af615d0648fb3a30ebd00df7d27921c086",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "SATAN"
       ]
@@ -346,7 +346,7 @@
       "id": "sharedassets16.assets:59",
       "group": "apron-labels",
       "sourcePngSha256": "39675016372531e2793231544b3cc733b7007e2e0a891aa1205f60dbd441304a",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "SATAN"
       ]
@@ -355,7 +355,7 @@
       "id": "sharedassets16.assets:61",
       "group": "apron-labels",
       "sourcePngSha256": "3601cd5fbd58a531586620ef25cb2562f39ef0d9498602755e2cb61ada87d654",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "SATAN"
       ]
@@ -364,7 +364,7 @@
       "id": "sharedassets16.assets:81",
       "group": "apron-labels",
       "sourcePngSha256": "2cb26013d8c627cbb9ca2f3fcc0ab392a2029284c1e36cb71f0dc2b5f7aaeac8",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "SATAN"
       ]
@@ -373,7 +373,7 @@
       "id": "sharedassets16.assets:82",
       "group": "apron-labels",
       "sourcePngSha256": "2c687d2c66469830b24270b931d3d736da77e9895840ae48a2319a402affdac9",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "SATAN"
       ]
@@ -382,7 +382,7 @@
       "id": "sharedassets16.assets:76",
       "group": "police-labels",
       "sourcePngSha256": "5478db385ad9eb444f636e8781f8e8a5f9313efaee479082e8530c4fd344bd1a",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "POLICE"
       ]
@@ -391,7 +391,7 @@
       "id": "sharedassets16.assets:77",
       "group": "police-labels",
       "sourcePngSha256": "bef247a3d469ed765f0ef57cc4cb1f8ef40cce42b8ac8b42a54c390dfd184c5f",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "POLICE"
       ]
@@ -400,7 +400,7 @@
       "id": "sharedassets16.assets:86",
       "group": "police-labels",
       "sourcePngSha256": "b0f2e9853b70839f968406d21f17ba13fca13ae5e0844d31a9ce7e2d634ca545",
-      "role": "localize-visible-wording",
+      "role": "preserve-exactly",
       "sourceWording": [
         "POLICE"
       ]
@@ -588,5 +588,10 @@
       "sourceWording": []
     }
   ],
-  "status": "Source treatment recorded; locale wording, fonts, texture production and in-game verification pending."
+  "status": "Texture production excluded by owner; preserve original texture objects and external image data in every delivery.",
+  "ownerDecision": {
+    "instruction": "не трогай текстуры",
+    "scope": "All original textures, all target locales; supersedes planned texture localization.",
+    "effect": "Embedded source-language artwork wording remains unchanged by owner request."
+  }
 }

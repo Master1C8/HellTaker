@@ -1,176 +1,416 @@
 {
   "schemaVersion": 1,
   "game": "helltaker",
-  "scope": "Exact preservation subset of the 67 known embedded findings; not an exhaustive artwork inventory.",
+  "scope": "All original game textures are protected by owner instruction; listed assets cover the 67 known findings, not the full texture inventory.",
   "sourceFindingsSha256": "0c87ed52772e8bbaafb72d0e10f0853ed3e47376dd340da14b08cf7ce52b063c",
   "assets": [
+    {
+      "id": "sharedassets0.assets:29",
+      "pngSha256": "1a7cb17198777ac81fa3473fef9821accbf0377ab9ee288051d4aa0a8de75f4e",
+      "group": "success",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets0.assets:75",
+      "pngSha256": "001f8b920c877e7354a78021922adaca74c79d14d1c957d05ded6f29fced0aa5",
+      "group": "success",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets0.assets:134",
+      "pngSha256": "e5ad56c194e836d9fa4822c4baa3faea2d1132500238bafff9b8ad8a4ac3ffe5",
+      "group": "success",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets0.assets:139",
+      "pngSha256": "e877756debd825e5df6753029d698664eccfc51bda8cc510f26df76d3a6b405e",
+      "group": "success",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets0.assets:148",
+      "pngSha256": "9f49ce8b4636eef8d3a5ef2b4e4d2aa49de8f9f080ff52ed2bed29915d272efd",
+      "group": "success",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets0.assets:185",
+      "pngSha256": "6b12f962bfbe35410665b80b4eb7ca25a13eadbc8a64c44b32506dccf2bc3b26",
+      "group": "success",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets0.assets:250",
+      "pngSha256": "1b854411e7def20577c723efdc9f431f80a26981ed7b630351eed35c50e8d45d",
+      "group": "success",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets0.assets:262",
+      "pngSha256": "28b4641066bab839fa99a9f7a66f547208409e60d296516c62481013406e626c",
+      "group": "success",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets14.assets:3",
+      "pngSha256": "7f816fa327d77975cfa64f2ef03d5535c19ab2a878b3d20129a6dc58a672c4fc",
+      "group": "glorious-success",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets14.assets:11",
+      "pngSha256": "b39dd767839915dbce0dd16afc34a255f826e21081bd7eb131307b42761d7b51",
+      "group": "glorious-success",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets14.assets:16",
+      "pngSha256": "e8c0e19447026b85adc464f2ea4e42607ba471000e7c70c43ae851556939d65e",
+      "group": "glorious-success",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets14.assets:18",
+      "pngSha256": "35512306932e4dbc8e3fc5f83c9d76e759ba931ebe4d9faef1490ea424a0253e",
+      "group": "glorious-success",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets14.assets:22",
+      "pngSha256": "d185b72670c8fd34de5e364557a2d85e3bf4f66f42060879844f751b360897a5",
+      "group": "glorious-success",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets14.assets:23",
+      "pngSha256": "6b08ffc875d2ea12ec3ac411b424021a335aac0e547c621fb6b63b0cae0c68c0",
+      "group": "glorious-success",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets14.assets:32",
+      "pngSha256": "6ee4b44df5736a4145acb6394ab809f1638b6af7427d61978755de2e5ff2af1d",
+      "group": "glorious-success",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets14.assets:33",
+      "pngSha256": "d01fcd007d1b3d91e2ee6a82c06310bd46c4e07031b8c32850236917a43528cb",
+      "group": "glorious-success",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
     {
       "id": "sharedassets1.assets:10",
       "pngSha256": "e99b136d5c4cb1dd77dc4f15292e36493347a92f4090762a45ca48dc0b0c3cb4",
       "group": "bad-end",
-      "reason": "Textless opening illustration."
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets1.assets:27",
+      "pngSha256": "459437c64b3c4a1b192f1989a48e144f70694aae911dd5e1e16165857ea6afd7",
+      "group": "bad-end",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets1.assets:32",
+      "pngSha256": "69e40e5052029506a5afc098609208ec9561dc7ac1aa41291abb52b0cb730aa1",
+      "group": "bad-end",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets1.assets:41",
+      "pngSha256": "f1f3fc967aa54384f3ce41a9b0cb650bffd97c0ed36b772447ea4691b5b709b2",
+      "group": "bad-end",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets1.assets:45",
+      "pngSha256": "2c0982d76c6389e2450cd79ae65f7cba28066668a2d4132e05f1aa5e426a205c",
+      "group": "bad-end",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets1.assets:46",
+      "pngSha256": "8ec34cb502b2bb80db4089141eb31820da46963f6d286f764fee6da0ee4beed6",
+      "group": "bad-end",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets1.assets:47",
+      "pngSha256": "99c3d46cacf2a917a0b3f096fc2468289f5de70132e123ec0453e84bc83cdfab",
+      "group": "bad-end",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets1.assets:58",
+      "pngSha256": "0f761770eefae80ec43ff314487ddbaaaf0644f0d35bbe3eec4f58d8fd7d9d76",
+      "group": "bad-end",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets1.assets:61",
+      "pngSha256": "2eb7d4939a5d7d9a70032bc95abeb65759fca1789cd97a38648350d1ffd5cffc",
+      "group": "bad-end",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets21.assets:52",
+      "pngSha256": "83ced1dfa7996a4860da1712f3699755709379ebb4e6b703f7f740935ce2d341",
+      "group": "phase-markers",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets22.assets:6",
+      "pngSha256": "6680ec2038f2a9c7c4d01b77db02f8b8f82e92d70bcc5cb06bc191ba06941a04",
+      "group": "phase-markers",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets23.assets:10",
+      "pngSha256": "e29922f1f8e597ac93ed9e4f96c7c3d1c26c7529124c308469c467d7bcb36e1e",
+      "group": "phase-markers",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets24.assets:8",
+      "pngSha256": "d1c0379df9cc93aa57b4fd6d9bce951ea713f6d0bc884947f90bcfd73f3e361d",
+      "group": "phase-markers",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets25.assets:3",
+      "pngSha256": "4213399d7bc110bcfa5c43791c863629c158667d6032afe5dc9652a900f20250",
+      "group": "phase-markers",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets26.assets:3",
+      "pngSha256": "2f8cde6ab63876eea85afaad18ed2f7633c71e18dcfec8644d1cc1f22a86ef92",
+      "group": "phase-markers",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets16.assets:52",
+      "pngSha256": "d624252a1e26d2278ea5a42e0862614775e0002935d0c84f33cde809df36db7b",
+      "group": "modeus-book",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets16.assets:29",
+      "pngSha256": "9dd98435d775d573ea9a2c4344b692238a38cf485addd09ba95c45589f02370f",
+      "group": "apron-labels",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets16.assets:33",
+      "pngSha256": "aa81caf6015c00638a15117be776d6af615d0648fb3a30ebd00df7d27921c086",
+      "group": "apron-labels",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets16.assets:59",
+      "pngSha256": "39675016372531e2793231544b3cc733b7007e2e0a891aa1205f60dbd441304a",
+      "group": "apron-labels",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets16.assets:61",
+      "pngSha256": "3601cd5fbd58a531586620ef25cb2562f39ef0d9498602755e2cb61ada87d654",
+      "group": "apron-labels",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets16.assets:81",
+      "pngSha256": "2cb26013d8c627cbb9ca2f3fcc0ab392a2029284c1e36cb71f0dc2b5f7aaeac8",
+      "group": "apron-labels",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets16.assets:82",
+      "pngSha256": "2c687d2c66469830b24270b931d3d736da77e9895840ae48a2319a402affdac9",
+      "group": "apron-labels",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets16.assets:76",
+      "pngSha256": "5478db385ad9eb444f636e8781f8e8a5f9313efaee479082e8530c4fd344bd1a",
+      "group": "police-labels",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets16.assets:77",
+      "pngSha256": "bef247a3d469ed765f0ef57cc4cb1f8ef40cce42b8ac8b42a54c390dfd184c5f",
+      "group": "police-labels",
+      "reason": "Owner instructed that textures must remain unchanged."
+    },
+    {
+      "id": "sharedassets16.assets:86",
+      "pngSha256": "b0f2e9853b70839f968406d21f17ba13fca13ae5e0844d31a9ce7e2d634ca545",
+      "group": "police-labels",
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets18.assets:2",
       "pngSha256": "64e9981dab0fc1dff5bd56f949638b3cd5dc67e5b009f2b63b2ff5ffa6fe5096",
       "group": "title-letter-sprites",
-      "reason": "Preserve official HELLTAKER branding and letter identity."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets18.assets:3",
       "pngSha256": "7b3cca12442762e6079d4aea46686301897d91442fa00c9062b2e285ddafd2f9",
       "group": "title-letter-sprites",
-      "reason": "Preserve official HELLTAKER branding and letter identity."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets18.assets:4",
       "pngSha256": "ba3794b6d3e0ccc92862bb68ff4183d75201034edb255051f35d81e0a4e2f28b",
       "group": "title-letter-sprites",
-      "reason": "Preserve official HELLTAKER branding and letter identity."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets18.assets:5",
       "pngSha256": "93ca33e5005efb2167221a8bbdd62bcbdba2d6c2a1f8c7d0cea9f4392acde997",
       "group": "title-letter-sprites",
-      "reason": "Preserve official HELLTAKER branding and letter identity."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets18.assets:6",
       "pngSha256": "b5a37d93594a6f8f9709d1de6b9231d62150afe900c17b8a85ef5e673132e0b9",
       "group": "title-letter-sprites",
-      "reason": "Preserve official HELLTAKER branding and letter identity."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets18.assets:7",
       "pngSha256": "115e07082a2449dcdf4d52efd1647174b3e4c2b296cb1b6c26c3f244fef70eec",
       "group": "title-letter-sprites",
-      "reason": "Preserve official HELLTAKER branding and letter identity."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets18.assets:8",
       "pngSha256": "8523ff8fa04f6962fbbe2248fac808d368fe4a6abbe624dcf07b227e09ec7419",
       "group": "title-letter-sprites",
-      "reason": "Preserve official HELLTAKER branding and letter identity."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets0.assets:79",
       "pngSha256": "cf0b433ad2ebb98c8b81be3ac70b7ddab08cfeeb3871d97f45d71c3eb36f7745",
       "group": "ritual-symbols",
-      "reason": "Preserve encoded direction clue and placeholder."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets0.assets:107",
       "pngSha256": "fae60c5a993c68c6ec745a48f3f7c790d230d06eaa8348eb6a476432dd0cc864",
       "group": "ritual-symbols",
-      "reason": "Preserve encoded direction clue and placeholder."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets0.assets:127",
       "pngSha256": "8b73d5fa376b83302c22f7efd3b94a5d166ff7367bfcac3da8cac16bd24c810a",
       "group": "ritual-symbols",
-      "reason": "Preserve encoded direction clue and placeholder."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets0.assets:147",
       "pngSha256": "e1a8f684fbf097a65512ffe834e393010999c04589ea117273c176e5461aca49",
       "group": "ritual-symbols",
-      "reason": "Preserve encoded direction clue and placeholder."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets4.assets:13",
       "pngSha256": "83504b92ec1e31cc4de623ebba67d060e7f3be37795a6bef83e47f28d8e8765e",
       "group": "ritual-symbols",
-      "reason": "Preserve encoded direction clue and placeholder."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets5.assets:16",
       "pngSha256": "4f4f46752102208545c33ff1a3a13a199f14bcf36296818e1a5bdb3e9bcf6d2a",
       "group": "ritual-symbols",
-      "reason": "Preserve encoded direction clue and placeholder."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets6.assets:10",
       "pngSha256": "8e49d53175ca8663bd32809d58fed5c71698e5724d757731a3ef453e1a00273a",
       "group": "ritual-symbols",
-      "reason": "Preserve encoded direction clue and placeholder."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets23.assets:2",
       "pngSha256": "3dd08fd49ea3ceedb0ca8b16bc168e62fa06f12d5314e2ea0b3b54b79d899f19",
       "group": "lab-signage",
-      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets23.assets:3",
       "pngSha256": "5f34d25d88f0d19977c4f82a792bd630652ba6444947ded2a20af19eeb86d90e",
       "group": "lab-signage",
-      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets23.assets:4",
       "pngSha256": "5b713ebb86f551e6e0deacf971037972eb015813b96eb4f3e6d0f0e57d35bd60",
       "group": "lab-signage",
-      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets23.assets:5",
       "pngSha256": "83781b3a426823cdd9ecd4b8259b3a17ba536f7668f4d4e6c21305e1727b959d",
       "group": "lab-signage",
-      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets23.assets:7",
       "pngSha256": "30caeb9c05c373553b072e2d2e53715f4b0acd78728dbf65c46d206e959a2dd0",
       "group": "lab-signage",
-      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets23.assets:8",
       "pngSha256": "0afd876f1f261a650f9ef2c03320bbb73c61ec5218ac2c0e422d9f97100c0abe",
       "group": "lab-signage",
-      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets23.assets:11",
       "pngSha256": "d12f1fe669f804fbabcd8dddc48fb03247857abe830efe61c938487417f9e6d2",
       "group": "lab-signage",
-      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets24.assets:3",
       "pngSha256": "91b67b383fbf0dc2b5cb09064bdd4bb2cb7429c667fc9abe6302a4ee80f750d4",
       "group": "lab-signage",
-      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets24.assets:4",
       "pngSha256": "4f4f43342004fe9cade462a6c6a9af661d7107673d0b5dcf5b7046febf4b18d5",
       "group": "lab-signage",
-      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets24.assets:5",
       "pngSha256": "88fbb63a6ca66f106e546fe0c7b1cb84ff3df3941169bd4e590396dff29e58ce",
       "group": "lab-signage",
-      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets24.assets:6",
       "pngSha256": "fa4f4c6603f60a633fef5110c14e078480b31aed20c1ad08ea92285291bc964b",
       "group": "lab-signage",
-      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+      "reason": "Owner instructed that textures must remain unchanged."
     },
     {
       "id": "sharedassets24.assets:9",
       "pngSha256": "9dba627111ca97796fbbc2a7e76d41b1d3780d5df129f8e3698c786dea45fb6b",
       "group": "lab-signage",
-      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+      "reason": "Owner instructed that textures must remain unchanged."
     }
   ],
-  "count": 27,
+  "count": 67,
   "checks": [
-    "Verify exact decoded source image content for every protected ID after native rebuild.",
-    "Verify no translated texture patch targets this protection set."
+    "Verify every original Texture2D object and external texture resource remains byte-exact after native rebuild.",
+    "Reject any texture replacement payload, including IDs outside this known-finding list."
   ],
   "runtime": "pending"
 }

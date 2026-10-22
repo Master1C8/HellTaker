@@ -670,5 +670,22 @@
     "recipe": "tools/classify_initial_text.py",
     "status": "All 735 field roles classified: 404 display, 331 preserve exactly. Includes all 90 inactive High duplicates; no unreachable exclusion. Initial/runtime wording reconciliation remains pending.",
     "checks": "Matching full-source positive control; all 331 preserve-value mutation negatives; missing/extra IDs; dormant-label inclusion. Four tests passed."
+  },
+  "textureOwnerOverride": {
+    "instruction": "не трогай текстуры",
+    "status": "Preserve all original textures in every locale. No texture localization or image replacement.",
+    "policy": "resources/embedded-text-policy.json",
+    "embeddedEnglish": "Intentionally retained by owner request, not translated coverage."
+  },
+  "initialTextPatch": {
+    "status": "Synthetic static native round trip passed; target wording and runtime verification pending.",
+    "builder": "tools/build_initial_text_patch.py",
+    "evidence": "evidence/initial-text-patch-01/report.json",
+    "input": "evidence/initial-text-patch-01/input.json",
+    "changedFields": 404,
+    "verifiedFields": 735,
+    "sceneFiles": 30,
+    "gameWrites": false,
+    "textures": "All non-selected objects remained byte-exact."
   }
 }
