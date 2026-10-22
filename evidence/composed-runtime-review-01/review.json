@@ -1,0 +1,213 @@
+{
+  "status": "partial-runtime-acceptance",
+  "bundleFingerprint": "26adb29fab28863ab6177e02558add95712b5592411632ce793c63420c8dda93",
+  "originalNativeFilesVerified": 258,
+  "originalTablesVerified": 47,
+  "previewNativeFilesVerified": 258,
+  "previewTablesVerified": 47,
+  "allTaskOwnedProcessesEnded": true,
+  "attempts": [
+    {
+      "run": "composed-runtime-01-phase1",
+      "stateSha256": "55752a9d659c76d76c25f6dc38081a0368e0ba1996dba3aa9675f32cc5ea481c",
+      "status": "failed",
+      "error": "Command '['/usr/bin/swift', '/Users/antonkrutov/Desktop/HellTaker/tools/probe_start_configuration.swift', '39928']' died with <Signals.SIGTRAP: 5>.",
+      "restoredFiles": 50,
+      "processExitCode": -15
+    },
+    {
+      "run": "composed-runtime-02-phase1",
+      "stateSha256": "7361d975952ec3941b3767165353573dfa9d2cc1ba6a138b9bed3e0b4d9dce07",
+      "status": "failed",
+      "error": "Command '['/usr/bin/swift', '/Users/antonkrutov/Desktop/HellTaker/tools/probe_start_configuration.swift', '40028']' returned non-zero exit status 2.",
+      "restoredFiles": 50,
+      "processExitCode": -15
+    },
+    {
+      "run": "composed-runtime-03-phase1",
+      "stateSha256": "79bbdbcef6c54eb177744114b20acc9bd1a04a1b45af2dfd0107364c6d4b155c",
+      "status": "failed",
+      "error": "Command '['/usr/bin/swift', '/Users/antonkrutov/Desktop/HellTaker/tools/probe_start_configuration.swift', '40125']' died with <Signals.SIGTRAP: 5>.",
+      "restoredFiles": 50,
+      "processExitCode": -15
+    },
+    {
+      "run": "composed-runtime-04-phase1",
+      "stateSha256": "8598c06ecf390c0f3d3871f3ebbcdb0f0baafcffbcce07603b5c1b2e84b24fc3",
+      "status": "failed",
+      "error": "Command '['/Users/antonkrutov/Desktop/This is police/.venv-localization/bin/python', '/Users/antonkrutov/Desktop/HellTaker/tools/probe_opening_guard.py', '/Users/antonkrutov/Desktop/HellTaker/evidence/composed-runtime-04-phase1/native-window.png', '--pid', '40444', '--reference-locale', 'ru']' returned non-zero exit status 1.",
+      "restoredFiles": 50,
+      "processExitCode": -15
+    },
+    {
+      "run": "composed-runtime-05-phase1",
+      "stateSha256": "262817909859757ed07f329b9335d49522bc51cf1f757a02346499069b8eb146",
+      "status": "failed",
+      "error": "Command '['/Users/antonkrutov/Desktop/This is police/.venv-localization/bin/python', '/Users/antonkrutov/Desktop/HellTaker/tools/probe_opening_guard.py', '/Users/antonkrutov/Desktop/HellTaker/evidence/composed-runtime-05-phase1/after-advance.png', '--pid', '40641', '--reference-locale', 'ru', '--state', 'beelzebub-intro']' returned non-zero exit status 1.",
+      "restoredFiles": 50,
+      "processExitCode": -15
+    },
+    {
+      "run": "composed-runtime-06-phase1",
+      "stateSha256": "38d73ee1e7aea05037684d14d701f881458c52133d3492abf00c25670246f437",
+      "status": "failed",
+      "error": "Expected one task-owned game window; found 0",
+      "restoredFiles": 50,
+      "processExitCode": -15
+    },
+    {
+      "run": "composed-runtime-07-phase1",
+      "stateSha256": "29742986e26e670ecb9ee3ffec930c2d96a5c952cccb91dd73bce4ba88162642",
+      "status": "failed",
+      "error": "Expected one task-owned game window; found 2",
+      "restoredFiles": 50,
+      "processExitCode": -15
+    },
+    {
+      "run": "composed-runtime-08-phase1",
+      "stateSha256": "9fc813bf4e9b842c4bf509dfed54852a2b5af9816f43c3beb2841e38be2e0e69",
+      "status": "failed",
+      "error": "Command '['/Users/antonkrutov/Desktop/HellTaker/evidence/composed-runtime-08-phase1/advance-helper', '42377', '/Users/antonkrutov/Desktop/HellTaker/evidence/composed-runtime-08-phase1/opening-guard.json']' died with <Signals.SIGTRAP: 5>.",
+      "restoredFiles": 50,
+      "processExitCode": -15
+    },
+    {
+      "run": "composed-runtime-09-phase1",
+      "stateSha256": "2ae9fd1723d88fec7f6aeb1b17460c1e86cf4ddaf78ffeaa684f6ccfc3486826",
+      "status": "failed",
+      "error": "Command '['/Users/antonkrutov/Desktop/HellTaker/evidence/composed-runtime-09-phase1/advance-helper', '42762', '/Users/antonkrutov/Desktop/HellTaker/evidence/composed-runtime-09-phase1/opening-guard.json']' died with <Signals.SIGTRAP: 5>.",
+      "restoredFiles": 50,
+      "processExitCode": -15
+    },
+    {
+      "run": "composed-runtime-10-phase1",
+      "stateSha256": "7e22a12a4492bdcfbd2607ac668b687fe3e0cc9ac2b4d28943e94a312fcd1795",
+      "status": "capture-pending-review",
+      "error": null,
+      "restoredFiles": 50,
+      "processExitCode": -15
+    },
+    {
+      "run": "composed-runtime-11-secret",
+      "stateSha256": "40a139bf640d81279e063eafb50cbf4eee1aae92b69ae3f5e9e5335225f0a2b2",
+      "status": "failed",
+      "error": "Command '['/usr/sbin/screencapture', '-x', '-o', '-l', '1194', '/Users/antonkrutov/Desktop/HellTaker/evidence/composed-runtime-11-secret/chapter-title-10.png']' returned non-zero exit status 1.",
+      "restoredFiles": 50,
+      "processExitCode": -15
+    },
+    {
+      "run": "composed-runtime-12-secret",
+      "stateSha256": "dbed58dfb2bed2646703bf88280748f91341c3882f71c4a70ad95bb7c06a43ed",
+      "status": "failed",
+      "error": "Command '['/usr/bin/swift', '/Users/antonkrutov/Desktop/HellTaker/tools/probe_start_configuration.swift', '44074']' returned non-zero exit status 2.",
+      "restoredFiles": 50,
+      "processExitCode": -15
+    },
+    {
+      "run": "composed-runtime-rollback-01",
+      "stateSha256": "1289b60b6f71c03ee204e066f8b5eb93b7ad106675afef8188810611b765f27d",
+      "status": "failed",
+      "error": "Injected bundle failure between writes",
+      "restoredFiles": 50,
+      "processExitCode": null
+    }
+  ],
+  "acceptedRun": "composed-runtime-10-phase1",
+  "coverage": [
+    "Russian opening, introduction, main menu, chapter selection, EX entry, two introductory pages, phase-one startup, one right move"
+  ],
+  "visualReview": {
+    "status": "passed-for-listed-frames",
+    "finding": "Readable Russian text, no observed missing glyphs or clipping; no notification overlays in reviewed run 10 frames. Original PHASE I art and control tokens retained."
+  },
+  "limits": [
+    "Combined secret-scene runtime remains pending: run 11 capture failed before entry; run 12 failed before configuration window.",
+    "Fresh window-ID discovery before every frame was added after run 11; the next run did not reach capture, so this final capture revision has no live acceptance yet.",
+    "No full puzzle progression, native UI translation, all-font-role coverage, editorial release acceptance or Windows verification.",
+    "No new translation authored and no textures modified."
+  ],
+  "saveProtection": "Game process denies filesystem writes except its run log and blocks cfprefsd; prior player saves were not used.",
+  "tests": {
+    "swapBoundary": 4,
+    "entryState": 2,
+    "existingGuards": 13
+  },
+  "frames": {
+    "main-menu.png": {
+      "sha256": "af675ce1b1819e08b2720b21239eda268ae5e557ab15aee8152bada6159bdb9e"
+    },
+    "examtaker-after-1.png": {
+      "sha256": "c2d91c4734988f8c84db9f449d4e71356648188a07174ade09d82f583807f800"
+    },
+    "chapter-entered.png": {
+      "sha256": "baf6442a6ca3083c21d384f2e740c84a6ac8aa22f1a3b69608ceda52aa1e10dd"
+    },
+    "examtaker-after-2.png": {
+      "sha256": "764e040d7f334aa153f9dc710b3b41faf9a813c7de0097f2b1976ebe83361648"
+    },
+    "after-advance.png": {
+      "sha256": "a31bb27afac2441e0908dc20ffc55426987be225e47fc4d5f4a0a430d526b4db"
+    },
+    "phase1-after-move.png": {
+      "sha256": "9d1c28273850ce1e2a154eac3b82a2e23a5e0e60874f96b530ef8006ef4e0fce"
+    },
+    "chapters-highlighted.png": {
+      "sha256": "d1ebefc949f98d788a91a07981260e95200c3c2e0633713b90f197dfcd3623b8"
+    },
+    "chapter-title-10.png": {
+      "sha256": "2ceb1c8effcd1d3624e04b1beb22d282ec09e83d2cf1627e49447fc2b6c1f9a6"
+    },
+    "chapter-selection.png": {
+      "sha256": "1d1243cb1a1b600e0382e8cdc6c3c62da17c8f292b2f43a088a6854fb0a2a95b"
+    },
+    "native-window.png": {
+      "sha256": "bf0e542c50143e3267a905243a007bc1086a61f6be260669e007d40189e9fa9a"
+    }
+  },
+  "phaseOneComparison": {
+    "counter": {
+      "crop": [
+        620,
+        140,
+        730,
+        205
+      ],
+      "meanChannelDifference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference": "evidence/original-repair-runtime-07-phase1-fixed/phase1-after-move.png"
+    },
+    "restart": {
+      "crop": [
+        520,
+        726,
+        760,
+        765
+      ],
+      "meanChannelDifference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference": "evidence/original-repair-runtime-07-phase1-fixed/phase1-after-move.png"
+    },
+    "player": {
+      "crop": [
+        500,
+        640,
+        580,
+        710
+      ],
+      "meanChannelDifference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference": "evidence/original-repair-runtime-07-phase1-fixed/phase1-after-move.png"
+    }
+  },
+  "managedExceptionsInAcceptedRun": [],
+  "knownLogWarnings": "SteamAPI initialization fails in isolated preview; Unity telemetry endpoints refuse connections. No managed exceptions in accepted run."
+}

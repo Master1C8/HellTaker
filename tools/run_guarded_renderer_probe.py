@@ -8,7 +8,10 @@ ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--output',type=
 ap.add_argument('--capture-backend',choices=['oculix','native-window'],default='oculix')
 ap.add_argument('--probe-pack',type=Path,default=ROOT/'evidence/renderer-probe-01/pack')
 ap.add_argument('--font-patch',type=Path)
+ap.add_argument('--composed-bundle',type=Path,help='Verified Russian draft bundle; applies all payload files temporarily')
+ap.add_argument('--test-failure-after-bundle-writes',type=int,help='Inject failure after this many bundle writes; never launches')
 ap.add_argument('--advance-once',action='store_true')
+ap.add_argument('--initial-screen',choices=['opening-prompt','beelzebub-intro','auto'],default='opening-prompt')
 ap.add_argument('--opening-reference-locale',choices=['en','ru'],default='en')
 ap.add_argument('--advance-to-main-menu',action='store_true',help='One additional guarded Return after the reviewed Russian introduction')
 ap.add_argument('--open-chapter-selection',action='store_true')
@@ -24,8 +27,14 @@ ap.add_argument('--test-failure-after-repairs',action='store_true',help='Exercis
 ap.add_argument('--test-failure-after-first-repair',action='store_true',help='Exercise failure between two original-repair writes')
 ap.add_argument('--test-failure-after-table',action='store_true',help='Exercise cleanup between temporary writes; never starts the game')
 ap.add_argument('--start-from-configuration',action='store_true');args=ap.parse_args()
+if args.composed_bundle and (args.font_patch or args.phase1_repair or args.secret_path_repair):
+    raise ValueError('Composed bundle cannot be mixed with individual native layers')
+if args.test_failure_after_bundle_writes is not None and (not args.composed_bundle or not 1 <= args.test_failure_after_bundle_writes <= 50):
+    raise ValueError('Bundle failure injection requires a draft bundle and a write index from 1 to 50')
 if args.advance_to_main_menu and (not args.advance_once or args.opening_reference_locale!='ru' or args.capture_backend!='native-window'):
     raise ValueError('Main-menu route requires Russian guarded native-window progression')
+if args.initial_screen!='opening-prompt' and not args.advance_to_main_menu:
+    raise ValueError('Direct intro entry requires the guarded Russian main-menu route')
 if args.open_chapter_selection and not args.advance_to_main_menu:
     raise ValueError('Chapter selection requires guarded main-menu route')
 if args.review_chapter_titles and not args.open_chapter_selection:
@@ -46,11 +55,22 @@ if sha(original)!=reference['payloadHashes']['local/m1.json']:raise RuntimeError
 backup=run/'original-m1.bin';backup.write_bytes(original)
 sys.path.insert(0,str(ROOT))
 from helltaker_localization import core
-core.verify_pack(args.probe_pack)
-probe=(args.probe_pack/'files/local/m1.json').read_bytes()
+bundle_swap=bundle_verification=None
+if args.composed_bundle:
+    from tools.composed_bundle_runtime import prepare
+    bundle_swap,bundle_verification=prepare(args.composed_bundle,runtime,run/'bundle-backup')
+    probe=next(after for name,path,before,after in bundle_swap.rows if name=='local/m1.json')
+else:
+    core.verify_pack(args.probe_pack)
+    probe=(args.probe_pack/'files/local/m1.json').read_bytes()
 state={'status':'prepared','beforeSha256':sha(original),'probeSha256':sha(probe),'probePack':str(args.probe_pack.resolve()),'target':str(target),'backup':str(backup),'restoration':'pending'}
 state['arguments']=sys.argv[1:]
+if bundle_swap:
+    state['composedBundle']={'path':str(args.composed_bundle.resolve()),'verification':bundle_verification,'files':bundle_swap.receipt}
+    state['probePack']=None
 state['recipes']={name:sha((ROOT/'tools'/name).read_bytes()) for name in ['run_guarded_renderer_probe.py','probe_advance_opening.swift','probe_start_configuration.swift','probe_window_inventory.swift','probe_opening_guard.py','probe_menu_guard.py','probe_chapter_guard.py','probe_examtaker_intro_guard.py','probe_phase1_guard.py']}
+if bundle_swap:
+    state['recipes'].update({name:sha((ROOT/'tools'/name).read_bytes()) for name in ['composed_bundle_runtime.py','compose_native_bundle.py','verify_unity_roundtrip.py']})
 font_target=font_original=font_payload=None
 if args.font_patch:
     patch=json.loads((args.font_patch/'patch.json').read_text())
@@ -88,8 +108,19 @@ record()
 profile='(version 1)(allow default)(deny file-write*)(allow file-write* (literal '+json.dumps(str(run/'unity.log'))+'))(deny mach-lookup (global-name "com.apple.cfprefsd.agent") (global-name "com.apple.cfprefsd.daemon"))'
 (run/'readonly.sb').write_text(profile)
 proc=None
+def capture_frame(destination):
+    # Window IDs can change during native scene/Space transitions.
+    raw=subprocess.check_output(['/usr/bin/swift',str(ROOT/'tools/probe_window_inventory.swift'),str(proc.pid)],text=True,timeout=45)
+    (run/(destination.stem+'-windows.json')).write_text(raw)
+    matches=[w for w in json.loads(raw) if w.get('kCGWindowOwnerPID')==proc.pid and w.get('kCGWindowName')=='Helltaker' and w.get('kCGWindowLayer')==0 and w.get('kCGWindowBounds',{}).get('Width',0)>=100 and w.get('kCGWindowBounds',{}).get('Height',0)>=100]
+    if len(matches)!=1:raise RuntimeError('Expected exactly one current task-owned Helltaker window')
+    subprocess.run(['/usr/sbin/screencapture','-x','-o','-l',str(matches[0]['kCGWindowNumber']),str(destination)],check=True,timeout=10)
 try:
-    core.atomic_write(target,probe)
+    if bundle_swap:
+        bundle_swap.apply(args.test_failure_after_bundle_writes)
+        state['composedBundle']['installedPayloadVerified']=True
+        record()
+    else:core.atomic_write(target,probe)
     if args.test_failure_after_table:raise RuntimeError('Injected failure after table write before font write')
     if font_target is not None:core.atomic_write(font_target,font_payload)
     for repair_index,(repair_target,before,after,item) in enumerate(repairs):
@@ -113,20 +144,30 @@ try:
             # cursor movement. This fallback neither focuses nor sends input.
             raw=subprocess.check_output(['/usr/bin/swift',str(ROOT/'tools/probe_window_inventory.swift'),str(proc.pid)],text=True,timeout=45)
             (run/'windows.json').write_text(raw)
-            windows=[w for w in json.loads(raw) if w.get('kCGWindowLayer')==0 and w.get('kCGWindowBounds',{}).get('Width',0)>=100 and w.get('kCGWindowBounds',{}).get('Height',0)>=100]
+            windows=[w for w in json.loads(raw) if w.get('kCGWindowName')=='Helltaker' and w.get('kCGWindowLayer')==0 and w.get('kCGWindowBounds',{}).get('Width',0)>=100 and w.get('kCGWindowBounds',{}).get('Height',0)>=100]
             if len(windows)!=1:raise RuntimeError('Expected one task-owned game window; found '+str(len(windows)))
             window=windows[0]
-            subprocess.run(['/usr/sbin/screencapture','-x','-o','-l',str(window['kCGWindowNumber']),str(run/'native-window.png')],check=True,timeout=10)
+            capture_frame(run/'native-window.png')
             (run/'capture.json').write_text(json.dumps({'pid':proc.pid,'window':window,'visualReview':'pending','inputActions':'guarded AXPress Play! in configuration' if args.start_from_configuration else 'none','method':'native window-ID capture; Oculix cursor startup incompatible'},indent=2)+'\n')
             state['captureExitCode']=0
             if args.advance_once:
-                guard=subprocess.check_output(['/Users/antonkrutov/Desktop/This is police/.venv-localization/bin/python',str(ROOT/'tools/probe_opening_guard.py'),str(run/'native-window.png'),'--pid',str(proc.pid),'--reference-locale',args.opening_reference_locale],text=True,timeout=10)
-                (run/'opening-guard.json').write_text(guard)
-                action=subprocess.check_output([str(advance_helper),str(proc.pid),str(run/'opening-guard.json')],text=True,timeout=45)
-                (run/'advance-action.json').write_text(action)
-                time.sleep(3)
-                if proc.poll() is not None:raise RuntimeError('Game exited during progression probe')
-                subprocess.run(['/usr/sbin/screencapture','-x','-o','-l',str(window['kCGWindowNumber']),str(run/'after-advance.png')],check=True,timeout=10)
+                initial_screen=args.initial_screen
+                if initial_screen=='auto':
+                    from tools.probe_opening_guard import detect_russian_entry
+                    initial_screen=detect_russian_entry(run/'native-window.png')
+                state['detectedInitialScreen']=initial_screen
+                if initial_screen=='opening-prompt':
+                    guard=subprocess.check_output(['/Users/antonkrutov/Desktop/This is police/.venv-localization/bin/python',str(ROOT/'tools/probe_opening_guard.py'),str(run/'native-window.png'),'--pid',str(proc.pid),'--reference-locale',args.opening_reference_locale],text=True,timeout=10)
+                    (run/'opening-guard.json').write_text(guard)
+                    action=subprocess.check_output([str(advance_helper),str(proc.pid),str(run/'opening-guard.json')],text=True,timeout=45)
+                    (run/'advance-action.json').write_text(action)
+                    time.sleep(3)
+                    if proc.poll() is not None:raise RuntimeError('Game exited during progression probe')
+                    capture_frame(run/'after-advance.png')
+                else:
+                    # No input here: the following intro guard must prove this exact state.
+                    (run/'after-advance.png').write_bytes((run/'native-window.png').read_bytes())
+                    state['openingTransition']='already at reviewed intro; no opening key sent'
                 state['progression']='next-state capture pending visual review'
                 if args.advance_to_main_menu:
                     guard=subprocess.check_output(['/Users/antonkrutov/Desktop/This is police/.venv-localization/bin/python',str(ROOT/'tools/probe_opening_guard.py'),str(run/'after-advance.png'),'--pid',str(proc.pid),'--reference-locale','ru','--state','beelzebub-intro'],text=True,timeout=10)
@@ -135,7 +176,7 @@ try:
                     (run/'intro-advance-action.json').write_text(action)
                     time.sleep(3)
                     if proc.poll() is not None:raise RuntimeError('Game exited during menu progression')
-                    subprocess.run(['/usr/sbin/screencapture','-x','-o','-l',str(window['kCGWindowNumber']),str(run/'main-menu.png')],check=True,timeout=10)
+                    capture_frame(run/'main-menu.png')
                     state['menuProgression']='menu capture pending visual review'
                     if args.open_chapter_selection:
                         for selection, frame_name, output_name in [(0,'main-menu.png','chapters-highlighted.png'),(1,'chapters-highlighted.png','chapter-selection.png')]:
@@ -145,7 +186,7 @@ try:
                             (run/f'menu-action-{selection}.json').write_text(action)
                             time.sleep(3)
                             if proc.poll() is not None:raise RuntimeError('Game exited during chapter navigation')
-                            subprocess.run(['/usr/sbin/screencapture','-x','-o','-l',str(window['kCGWindowNumber']),str(run/output_name)],check=True,timeout=10)
+                            capture_frame(run/output_name)
                         state['chapterSelection']='capture pending visual review'
                         if args.review_chapter_titles:
                             previous=run/'chapter-selection.png'
@@ -159,7 +200,7 @@ try:
                                 time.sleep(2)
                                 if proc.poll() is not None:raise RuntimeError('Game exited during title review')
                                 previous=run/f'chapter-title-{(index+delta)%11:02}.png'
-                                subprocess.run(['/usr/sbin/screencapture','-x','-o','-l',str(window['kCGWindowNumber']),str(previous)],check=True,timeout=10)
+                                capture_frame(previous)
                             state['chapterTitles']={'captures':args.chapter_title_steps+1,'direction':args.chapter_title_direction,'status':'pending visual review; title captures do not establish chapter entry'}
                             if args.enter_selected_chapter:
                                 selected=(args.chapter_title_steps*delta)%11
@@ -169,7 +210,7 @@ try:
                                 (run/'chapter-entry-action.json').write_text(action)
                                 time.sleep(6)
                                 if proc.poll() is not None:raise RuntimeError('Game exited during chapter entry')
-                                subprocess.run(['/usr/sbin/screencapture','-x','-o','-l',str(window['kCGWindowNumber']),str(run/'chapter-entered.png')],check=True,timeout=10)
+                                capture_frame(run/'chapter-entered.png')
                                 state['chapterEntry']={'selection':selected,'status':'capture pending semantic and visual review'}
                                 previous=run/'chapter-entered.png'
                                 for page in range(args.examtaker_intro_steps):
@@ -180,7 +221,7 @@ try:
                                     time.sleep(6)
                                     if proc.poll() is not None:raise RuntimeError('Game exited during Examtaker intro')
                                     previous=run/f'examtaker-after-{page+1}.png'
-                                    subprocess.run(['/usr/sbin/screencapture','-x','-o','-l',str(window['kCGWindowNumber']),str(previous)],check=True,timeout=10)
+                                    capture_frame(previous)
                                 state['examtakerIntro']={'steps':args.examtaker_intro_steps,'status':'capture pending semantic and visual review'}
                                 if args.phase1_first_move:
                                     guard=subprocess.check_output(['/Users/antonkrutov/Desktop/This is police/.venv-localization/bin/python',str(ROOT/'tools/probe_phase1_guard.py'),str(previous),'--pid',str(proc.pid)],text=True,timeout=10)
@@ -189,7 +230,7 @@ try:
                                     (run/'phase1-move-action.json').write_text(action)
                                     time.sleep(2)
                                     if proc.poll() is not None:raise RuntimeError('Game exited during phase-one movement')
-                                    subprocess.run(['/usr/sbin/screencapture','-x','-o','-l',str(window['kCGWindowNumber']),str(run/'phase1-after-move.png')],check=True,timeout=10)
+                                    capture_frame(run/'phase1-after-move.png')
                                     state['phase1Move']='capture pending semantic and visual review'
         else:
             with (run/'oculix.log').open('wb') as log:
@@ -204,7 +245,9 @@ finally:
         try:proc.wait(timeout=10)
         except subprocess.TimeoutExpired:proc.kill();proc.wait(timeout=5)
     state['processExitCode']=None if proc is None else proc.poll()
-    if target.read_bytes()==probe:
+    if bundle_swap:
+        state['restoration']='passed' if bundle_swap.restore() else 'blocked: bundle restoration incomplete; backups retained'
+    elif target.read_bytes()==probe:
         core.atomic_write(target,original)
         state['restoration']='passed' if target.read_bytes()==original else 'failed'
     else:state['restoration']='blocked: preview changed externally; backup retained'

@@ -11,16 +11,8 @@ guard receipt?["status"] as? String == "passed", receipt?["pid"] as? Int == Int(
       let stateKey = receipt?["stateKey"] as? String,
       ["opening-prompt", "beelzebub-intro", "ru-menu-newgame", "ru-menu-chapters", "chapter-strip-right", "chapter-strip-left", "chapter-strip-enter", "examtaker-intro", "phase1-start"].contains(stateKey) else { fatalError("Missing matching scene guard") }
 let keyCode: CGKeyCode = stateKey == "ru-menu-newgame" ? 125 : (["chapter-strip-right", "phase1-start"].contains(stateKey) ? 124 : (stateKey == "chapter-strip-left" ? 123 : 36))
-let app = AXUIElementCreateApplication(pid)
-var value: CFTypeRef?
-guard AXUIElementCopyAttributeValue(app, kAXWindowsAttribute as CFString, &value) == .success,
-      let windows = value as? [AXUIElement], windows.count == 1 else {
-    fatalError("Expected one task-owned window")
-}
-var title: CFTypeRef?
-guard AXUIElementCopyAttributeValue(windows[0], kAXTitleAttribute as CFString, &title) == .success,
-      title as? String == "Helltaker" else { fatalError("Unexpected window") }
 guard let running = NSRunningApplication(processIdentifier: pid),
+      running.executableURL?.standardizedFileURL.path == "/Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/helltaker_osx.app/Contents/MacOS/Helltaker",
       running.activate(options: []) else { fatalError("Could not activate game") }
 // AppKit caches time-varying NSRunningApplication properties until the main
 // run loop advances. Sleeping here can leave isActive stale after activation.
@@ -30,6 +22,28 @@ repeat {
     _ = RunLoop.main.run(mode: .default, before: Date().addingTimeInterval(0.05))
 } while !running.isActive && Date() < activationDeadline
 guard running.isActive else { fatalError("Task-owned game is not active") }
+let app = AXUIElementCreateApplication(pid)
+let windowDeadline = Date().addingTimeInterval(3)
+var gameWindows: [AXUIElement] = []
+var observedTitles: [String] = []
+var windowResult = AXError.failure
+repeat {
+    var value: CFTypeRef?
+    windowResult = AXUIElementCopyAttributeValue(app, kAXWindowsAttribute as CFString, &value)
+    let windows = value as? [AXUIElement] ?? []
+    observedTitles = windows.map { window in
+        var title: CFTypeRef?
+        AXUIElementCopyAttributeValue(window, kAXTitleAttribute as CFString, &title)
+        return title as? String ?? "<untitled>"
+    }
+    gameWindows = zip(windows, observedTitles).filter { $0.1 == "Helltaker" }.map { $0.0 }
+    if gameWindows.count == 1 { break }
+    _ = RunLoop.main.run(mode: .default, before: Date().addingTimeInterval(0.05))
+} while Date() < windowDeadline
+ guard windowResult == .success, gameWindows.count == 1 else {
+    FileHandle.standardError.write(Data("Expected one Helltaker window; AX status \(windowResult.rawValue), titles \(observedTitles)\n".utf8))
+    exit(2)
+}
 var focusedApplication: CFTypeRef?
 guard AXUIElementCopyAttributeValue(AXUIElementCreateSystemWide(), kAXFocusedApplicationAttribute as CFString,
                                    &focusedApplication) == .success,

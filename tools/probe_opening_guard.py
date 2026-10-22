@@ -35,6 +35,25 @@ def compare(frame, reference, crop=PROMPT):
     return error
 
 
+def detect_russian_entry(frame_path):
+    """Select exactly one reviewed entry state; unknown frames never permit input."""
+    matches = []
+    with Image.open(frame_path) as frame:
+        for key, (path, digest, crop, marker) in [('opening-prompt', REFERENCES['ru']),
+                                                 ('beelzebub-intro', RUSSIAN_INTRO)]:
+            if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
+                raise ValueError('Reviewed entry reference changed')
+            with Image.open(path) as reference:
+                try:
+                    compare(frame, reference, crop)
+                except ValueError:
+                    continue
+            matches.append(key)
+    if len(matches) != 1:
+        raise ValueError('Expected exactly one reviewed Russian entry state')
+    return matches[0]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('frame', type=Path)

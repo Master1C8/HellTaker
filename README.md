@@ -475,3 +475,39 @@ Combined-bundle gameplay, native UI translation, independent editorial acceptanc
 and a release installer remain pending. Existing paired runtime checks establish
 the individual original repairs only. New translation remains on hold under the
 owner's instruction; all original textures remain protected.
+
+The guarded runner accepts `--composed-bundle build/ru-composed-draft-01` to
+temporarily apply all 50 files to the approved preview, including all 47 current
+tables. It refuses mixed individual native layers and synthetic UI bundles.
+Preparation verifies the original installation, the complete preview baseline,
+and every candidate hash; immutable in-memory payloads and on-disk backups bind
+the run. It rechecks the baseline before writes and every applied payload before
+launch. Cleanup restores unchanged/candidate files but preserves unexpected
+external edits and their backups. Partial writes are reversible, not one atomic
+multi-file transaction; abrupt termination still requires backup reconciliation.
+
+`--test-failure-after-bundle-writes 49` exercises restoration between real preview
+writes without launching. `--initial-screen auto` recognizes exactly one of the
+two pinned Russian entry frames before following the main-menu route. It sends
+no redundant opening key when already at the introduction and rejects unknown
+frames. Regression tests cover both observed entries and unrelated gameplay.
+Native window discovery retains task-owned windows on other Spaces and selects
+the exact Helltaker title. Input still requires the approved executable path,
+activation, the exact AX window title and an independently checked foreground
+PID. Configuration startup uses a bounded semantic-window wait. These changes
+do not make failed runtime attempts accepted; see the current runtime evidence.
+
+`evidence/composed-runtime-review-01/review.json` reconciles every attempt,
+including failures. Run 10 verifies the composed draft through both Examtaker
+intro pages, phase-one startup and one right move. Counter, restart label and
+player crops match the reviewed repair-only run exactly. All ten run-10 frames
+were visually inspected. The original installation and restored preview each
+retain all 258 native files and 47 expected tables.
+
+Combined secret-scene verification remains pending: run 11 lost capture before
+chapter entry, and run 12 did not expose the configuration window. Capture now
+discovers the current task-owned window ID before each frame instead of retaining
+one ID across transitions; that final revision has not yet reached live capture.
+Do not count these failed attempts as gameplay acceptance or repeat an unchanged
+launch without new evidence. Original repair-only secret-scene evidence remains
+valid for its earlier, narrower payload.
