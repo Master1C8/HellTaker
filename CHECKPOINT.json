@@ -177,7 +177,7 @@
       "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
     }
   },
-  "activeWork": "Russian font candidate adds 66 Cyrillic glyphs to each of two text fonts, preserving existing outlines and horizontal/vertical metrics. Rebuilds are byte-identical; opening sample, progression and existing Russian opening captured. Other roles and full layout remain open.",
+  "activeWork": "Shared embedded-source review: all success frames and six phase labels visually checked; remaining encoded clues, sprite consumers and source findings pending.",
   "glossaryLocaleStatus": {
     "status": "passed",
     "source": "en",
@@ -632,5 +632,10 @@
       "evidence/cyrillic-font-runtime-02-ru/review.json"
     ],
     "restoration": "47 installed original tables and 258 installed/preview native files unchanged; no live preview process"
+  },
+  "embeddedNativeReview": {
+    "report": "evidence/embedded-native-review-01.json",
+    "reviewedAssets": 23,
+    "status": "23 exact PNG hashes verified; source wording and animation constraints recorded; full embedded inventory pending"
   }
 }

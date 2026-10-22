@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "game": "helltaker",
+  "steamBuildId": "6791993",
+  "scope": "Native image review of all 16 success frames, all six phase labels and the final BAD END frame. No game execution or image mutation.",
+  "sourceFindingsSha256": "0c87ed52772e8bbaafb72d0e10f0853ed3e47376dd340da14b08cf7ce52b063c",
+  "method": "Direct visual inspection of exported PNGs through view_image; exact export hashes checked against source findings.",
+  "reviewedCount": 23,
+  "assets": [
+    {
+      "id": "sharedassets0.assets:29",
+      "name": "success0004",
+      "path": "evidence/texture-discovery-v1/images/sharedassets0.assets-29.png",
+      "sha256": "1a7cb17198777ac81fa3473fef9821accbf0377ab9ee288051d4aa0a8de75f4e",
+      "width": 1100,
+      "height": 200,
+      "observation": "Visible wording confirmed from native image."
+    },
+    {
+      "id": "sharedassets0.assets:75",
+      "name": "success0006",
+      "path": "evidence/texture-discovery-v1/images/sharedassets0.assets-75.png",
+      "sha256": "001f8b920c877e7354a78021922adaca74c79d14d1c957d05ded6f29fced0aa5",
+      "width": 1100,
+      "height": 200,
+      "observation": "Visible wording confirmed from native image."
+    },
+    {
+      "id": "sharedassets0.assets:134",
+      "name": "success0003",
+      "path": "evidence/texture-discovery-v1/images/sharedassets0.assets-134.png",
+      "sha256": "e5ad56c194e836d9fa4822c4baa3faea2d1132500238bafff9b8ad8a4ac3ffe5",
+      "width": 1100,
+      "height": 200,
+      "observation": "Visible wording confirmed from native image."
+    },
+    {
+      "id": "sharedassets0.assets:139",
+      "name": "success0001",
+      "path": "evidence/texture-discovery-v1/images/sharedassets0.assets-139.png",
+      "sha256": "e877756debd825e5df6753029d698664eccfc51bda8cc510f26df76d3a6b405e",
+      "width": 1100,
+      "height": 200,
+      "observation": "Blurred opening frame; wording is not independently legible here. Preserve blur and transition; adjacent frames establish wording."
+    },
+    {
+      "id": "sharedassets0.assets:148",
+      "name": "success0008",
+      "path": "evidence/texture-discovery-v1/images/sharedassets0.assets-148.png",
+      "sha256": "9f49ce8b4636eef8d3a5ef2b4e4d2aa49de8f9f080ff52ed2bed29915d272efd",
+      "width": 1100,
+      "height": 200,
+      "observation": "Visible wording confirmed from native image."
+    },
+    {
+      "id": "sharedassets0.assets:185",
+      "name": "success0002",
+      "path": "evidence/texture-discovery-v1/images/sharedassets0.assets-185.png",
+      "sha256": "6b12f962bfbe35410665b80b4eb7ca25a13eadbc8a64c44b32506dccf2bc3b26",
+      "width": 1100,
+      "height": 200,
+      "observation": "Visible wording confirmed from native image."
+    },
+    {
+      "id": "sharedassets0.assets:250",
+      "name": "success0005",
+      "path": "evidence/texture-discovery-v1/images/sharedassets0.assets-250.png",
+      "sha256": "1b854411e7def20577c723efdc9f431f80a26981ed7b630351eed35c50e8d45d",
+      "width": 1100,
+      "height": 200,
+      "observation": "Visible wording confirmed from native image."
+    },
+    {
+      "id": "sharedassets0.assets:262",
+      "name": "success0007",
+      "path": "evidence/texture-discovery-v1/images/sharedassets0.assets-262.png",
+      "sha256": "28b4641066bab839fa99a9f7a66f547208409e60d296516c62481013406e626c",
+      "width": 1100,
+      "height": 200,
+      "observation": "Visible wording confirmed from native image."
+    },
+    {
+      "id": "sharedassets14.assets:3",
+      "name": "success0010",
+      "path": "evidence/texture-discovery-v1/images/sharedassets14.assets-3.png",
+      "sha256": "7f816fa327d77975cfa64f2ef03d5535c19ab2a878b3d20129a6dc58a672c4fc",
+      "width": 1100,
+      "height": 200,
+      "observation": "Visible wording confirmed from native image."
+    },
+    {
+      "id": "sharedassets14.assets:11",
+      "name": "success0013",
+      "path": "evidence/texture-discovery-v1/images/sharedassets14.assets-11.png",
+      "sha256": "b39dd767839915dbce0dd16afc34a255f826e21081bd7eb131307b42761d7b51",
+      "width": 1100,
+      "height": 200,
+      "observation": "Visible wording confirmed from native image."
+    },
+    {
+      "id": "sharedassets14.assets:16",
+      "name": "success0012",
+      "path": "evidence/texture-discovery-v1/images/sharedassets14.assets-16.png",
+      "sha256": "e8c0e19447026b85adc464f2ea4e42607ba471000e7c70c43ae851556939d65e",
+      "width": 1100,
+      "height": 200,
+      "observation": "Visible wording confirmed from native image."
+    },
+    {
+      "id": "sharedassets14.assets:18",
+      "name": "success0011",
+      "path": "evidence/texture-discovery-v1/images/sharedassets14.assets-18.png",
+      "sha256": "35512306932e4dbc8e3fc5f83c9d76e759ba931ebe4d9faef1490ea424a0253e",
+      "width": 1100,
+      "height": 200,
+      "observation": "Visible wording confirmed from native image."
+    },
+    {
+      "id": "sharedassets14.assets:22",
+      "name": "success0016",
+      "path": "evidence/texture-discovery-v1/images/sharedassets14.assets-22.png",
+      "sha256": "d185b72670c8fd34de5e364557a2d85e3bf4f66f42060879844f751b360897a5",
+      "width": 1100,
+      "height": 200,
+      "observation": "Visible wording confirmed from native image."
+    },
+    {
+      "id": "sharedassets14.assets:23",
+      "name": "success0015",
+      "path": "evidence/texture-discovery-v1/images/sharedassets14.assets-23.png",
+      "sha256": "6b08ffc875d2ea12ec3ac411b424021a335aac0e547c621fb6b63b0cae0c68c0",
+      "width": 1100,
+      "height": 200,
+      "observation": "Visible wording confirmed from native image."
+    },
+    {
+      "id": "sharedassets14.assets:32",
+      "name": "success0009",
+      "path": "evidence/texture-discovery-v1/images/sharedassets14.assets-32.png",
+      "sha256": "6ee4b44df5736a4145acb6394ab809f1638b6af7427d61978755de2e5ff2af1d",
+      "width": 1100,
+      "height": 200,
+      "observation": "Blurred opening frame; wording is not independently legible here. Preserve blur and transition; adjacent frames establish wording."
+    },
+    {
+      "id": "sharedassets14.assets:33",
+      "name": "success0014",
+      "path": "evidence/texture-discovery-v1/images/sharedassets14.assets-33.png",
+      "sha256": "d01fcd007d1b3d91e2ee6a82c06310bd46c4e07031b8c32850236917a43528cb",
+      "width": 1100,
+      "height": 200,
+      "observation": "Visible wording confirmed from native image."
+    },
+    {
+      "id": "sharedassets1.assets:61",
+      "name": "dialogueDeathExport0009",
+      "path": "evidence/texture-discovery-v1/images/sharedassets1.assets-61.png",
+      "sha256": "2eb7d4939a5d7d9a70032bc95abeb65759fca1789cd97a38648350d1ffd5cffc",
+      "width": 1568,
+      "height": 480,
+      "observation": "Visible wording confirmed from native image."
+    },
+    {
+      "id": "sharedassets21.assets:52",
+      "name": "sector0001",
+      "path": "evidence/texture-discovery-v1/images/sharedassets21.assets-52.png",
+      "sha256": "83ced1dfa7996a4860da1712f3699755709379ebb4e6b703f7f740935ce2d341",
+      "width": 280,
+      "height": 20,
+      "observation": "PHASE, square separator and phase digit confirmed; preserve number and order. Middle-dot transcription is descriptive, not a literal encoded character."
+    },
+    {
+      "id": "sharedassets22.assets:6",
+      "name": "sector0002",
+      "path": "evidence/texture-discovery-v1/images/sharedassets22.assets-6.png",
+      "sha256": "6680ec2038f2a9c7c4d01b77db02f8b8f82e92d70bcc5cb06bc191ba06941a04",
+      "width": 280,
+      "height": 20,
+      "observation": "PHASE, square separator and phase digit confirmed; preserve number and order. Middle-dot transcription is descriptive, not a literal encoded character."
+    },
+    {
+      "id": "sharedassets23.assets:10",
+      "name": "sector0003",
+      "path": "evidence/texture-discovery-v1/images/sharedassets23.assets-10.png",
+      "sha256": "e29922f1f8e597ac93ed9e4f96c7c3d1c26c7529124c308469c467d7bcb36e1e",
+      "width": 280,
+      "height": 20,
+      "observation": "PHASE, square separator and phase digit confirmed; preserve number and order. Middle-dot transcription is descriptive, not a literal encoded character."
+    },
+    {
+      "id": "sharedassets24.assets:8",
+      "name": "sector0004",
+      "path": "evidence/texture-discovery-v1/images/sharedassets24.assets-8.png",
+      "sha256": "d1c0379df9cc93aa57b4fd6d9bce951ea713f6d0bc884947f90bcfd73f3e361d",
+      "width": 280,
+      "height": 20,
+      "observation": "PHASE, square separator and phase digit confirmed; preserve number and order. Middle-dot transcription is descriptive, not a literal encoded character."
+    },
+    {
+      "id": "sharedassets25.assets:3",
+      "name": "sector0005",
+      "path": "evidence/texture-discovery-v1/images/sharedassets25.assets-3.png",
+      "sha256": "4213399d7bc110bcfa5c43791c863629c158667d6032afe5dc9652a900f20250",
+      "width": 280,
+      "height": 20,
+      "observation": "PHASE, square separator and phase digit confirmed; preserve number and order. Middle-dot transcription is descriptive, not a literal encoded character."
+    },
+    {
+      "id": "sharedassets26.assets:3",
+      "name": "sector0006",
+      "path": "evidence/texture-discovery-v1/images/sharedassets26.assets-3.png",
+      "sha256": "2f8cde6ab63876eea85afaad18ed2f7633c71e18dcfec8644d1cc1f22a86ef92",
+      "width": 280,
+      "height": 20,
+      "observation": "PHASE, square separator and phase digit confirmed; preserve number and order. Middle-dot transcription is descriptive, not a literal encoded character."
+    }
+  ],
+  "decisions": [
+    "SUCCESS and GLORIOUS SUCCESS remain distinct messages.",
+    "Preserve original blurred opening, glow and line-flare changes across success frames; do not replace every frame with a static caption.",
+    "Preserve phase digits 1 through 6 and their sequence.",
+    "BAD END final frame integrates wording with the skull illustration; earlier death frames remain outside this receipt."
+  ],
+  "limits": [
+    "No exhaustive texture-source acceptance.",
+    "No localized wording, font or texture acceptance.",
+    "Runtime sprite ordering and consumers still need verification.",
+    "Other native image observations from earlier work are not counted in this receipt."
+  ]
+}
