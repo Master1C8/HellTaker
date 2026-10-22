@@ -1,0 +1,11 @@
+{
+  "status": "limited-sample-and-progression-pass",
+  "notes": "Reviewed opening marker matched, one Return event targeted the game, and the next frame shows Beelzebub greeting dialogue. This proves advancement from the shaped opening sample, not whole-game progression.",
+  "renderer": "UnityEngine.UI.Text; level0:458 bound to sharedassets0.assets:358",
+  "images": {
+    "after-advance.png": "0ac53d0564ee722f8d0a042312e5bc65f814356a71c4c239db53157e4ec5936c",
+    "native-window.png": "8654d3cb71d426ae61a92489babc19d524556fe5ffa89b5ec4f3019531e1762f"
+  },
+  "restoration": "Russian table and any font override restored; see state.json",
+  "acceptanceScope": "Synthetic early feasibility only; not an accepted locale or release screenshot"
+}

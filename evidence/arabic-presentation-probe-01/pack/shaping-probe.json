@@ -1,0 +1,24 @@
+{
+  "status": "diagnostic-only; runtime review required",
+  "logical": "العربية لا لَا عَرَبِيّ — Helltaker",
+  "logicalShaped": "ﺍﻟﻌﺮﺑﻴﺔ ﻻ ﻻﹶ ﻋﹷﺮﹶﺑﹻﻲﹼ — Helltaker",
+  "visualPayload": "Helltaker — ﹼﻲﹻﺑﹶﺮﹷﻋ ﹶﻻ ﻻ ﺔﻴﺑﺮﻌﻟﺍ",
+  "sourceRecord": "local/m1.json:L0020",
+  "icuVersion": [
+    78,
+    1,
+    0,
+    0
+  ],
+  "icuOptions": 8,
+  "bidiVersion": "0.6.11",
+  "baseDirection": "R",
+  "packFingerprint": "2b82770364f148e0804c5d290b7676be3cd46c03139d578b1420832b698dcb3c",
+  "builderSha256": "5fb417bf28a834dc7971896bc031cf242efd7246c1c6b2994070dcc47db87e41",
+  "limitations": [
+    "No line-wrap handling",
+    "No rich-text handling",
+    "Mark positioning and loaded font identity unverified"
+  ],
+  "reference": "https://unicode-org.github.io/icu-docs/apidoc/dev/icu4c/ushape_8h.html"
+}

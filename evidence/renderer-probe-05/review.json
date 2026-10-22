@@ -3,7 +3,7 @@
   "sample": "العربية لا لَا عَرَبِيّ — Helltaker",
   "sourceRecord": "local/m1.json:L0020",
   "observed": "Synthetic opening line is present. Arabic letters are disconnected and arranged in incorrect reading order; English prompt and Helltaker remain readable.",
-  "renderer": "Unity 2019.2.9f1 native TextMesh path, unmodified embedded fonts",
+  "renderer": "UnityEngine.UI.Text; level0:458 bound to sharedassets0.assets:358",
   "capture": {
     "file": "native-window.png",
     "sha256": "4518a423603588bfd773c3e3445f47cad39903dbab250a0279a7bb158f1c0f3f",
@@ -23,5 +23,6 @@
   "restoration": "Preview m1 exactly restored and task-owned PID terminated; see state.json",
   "nextAction": "Implement and verify script shaping/directional layout on an isolated sample before accepting RTL locales. Preserve this unmodified-renderer baseline.",
   "qaRecovery": "Native window-ID capture after a guarded AXPress on the observed Play! button. Oculix failed its cursor position startup check despite Java reporting both required OS permissions. No cursor input in recovered path.",
-  "installedOriginalTables": "47/47 exact source hashes unchanged after capture"
+  "installedOriginalTables": "47/47 exact source hashes unchanged after capture",
+  "rendererCorrection": "Earlier TextMesh label was inaccurate; corrected against font-bindings.json and GoalSprite dialogue setter IL."
 }

@@ -268,3 +268,47 @@ chrome, not a release screenshot. Progression has not been tested. Preserve
 this baseline when testing shaping/layout changes; font coverage alone does
 not establish correct rendering. Both runs stopped their owned process and
 restored the Russian preview table exactly.
+
+### Arabic shaping feasibility sample
+
+`tools/build_arabic_presentation_probe.py` preserves the logical sample and uses
+ICU presentation forms plus bidi ordering. Run 06 rejects that approach: the
+embedded Amiri presentation marks have positive advances (for example U+FE76
+is 600 font units), so letter joining alone does not preserve mark placement.
+The opening renderer is `UnityEngine.UI.Text` (`level0:458`, font object 358),
+not TextMesh. Its original Crimson Pro font lacks these Arabic characters.
+
+`tools/build_arabic_cluster_probe.py` instead shapes four complete Arabic words
+with HarfBuzz using the embedded Amiri font, then adds their positioned outlines
+to a renamed copy of Crimson Pro at a shared baseline. Existing Latin glyphs and
+horizontal metrics are retained. Vertical bounds expand to contain the marks;
+line layout remains a separate acceptance requirement. The builder verifies
+that only font object 358 changed after native asset reserialization and checks
+the rebuilt font's cmap and advances. Both source fonts state SIL OFL 1.1 in
+their name tables; final redistribution/license packaging is still pending.
+
+Use the existing UnityPy/fontTools/HarfBuzz/python-bidi environment for this
+builder. Both builders create new evidence directories and do not write into a
+game installation. These are bounded diagnostic recipes, not general release
+compilers: wrapping, rich text, additional font roles and corpus coverage remain
+open. Preserve the logical text and never send PUA payloads to editorial review
+as if they were the authored translation.
+
+Run 07 shows the shaped sample with joined letters and positioned marks. Run 10
+also proves a guarded transition to Beelzebub's greeting. The input guard matches
+the reviewed English prompt at its calibrated dimensions; its negative test
+removes only that prompt at matching dimensions and verifies rejection. Vision
+OCR stalled during detector initialization (run 08), so the runner uses this
+bounded image guard instead. A match authorizes one targeted Return key pair;
+the resulting screenshot is reviewed separately. No whole-game acceptance is
+inferred from this one transition.
+
+Temporary table and font updates use per-file atomic replacement, not a
+multi-file transaction. Backups are written first. Normal completion and caught
+failures restore both expected payloads; unexpected external edits stop automatic
+restoration and preserve the backups. A hard process kill can still require
+recovery from the recorded backups. Run 11 injects failure after the table write
+and before the font write; both original hashes are verified afterward and no
+game starts. Runs 07/10 verify the successful write/launch/restore path. The
+original installation and restored preview retain all 258 native-file hashes;
+all 47 installed original text-table hashes also remain unchanged.

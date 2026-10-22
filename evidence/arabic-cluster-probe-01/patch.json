@@ -1,0 +1,298 @@
+{
+  "status": "diagnostic-only; runtime review pending",
+  "logical": "العربية لا لَا عَرَبِيّ — Helltaker",
+  "visualPayload": "Helltaker —    ",
+  "spans": [
+    {
+      "start": 0,
+      "end": 7,
+      "text": "العربية",
+      "codepoint": 57344,
+      "glyph": "vnArabicProbe0",
+      "advance": 2029,
+      "positions": [
+        {
+          "glyph": "uni0629.fina",
+          "cluster": 6,
+          "advance": 777,
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "glyph": "uni064A.medi_BaaBaaInit",
+          "cluster": 5,
+          "advance": 345,
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0628.init_BaaBaaIsol",
+          "cluster": 4,
+          "advance": 507,
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0631.fina",
+          "cluster": 3,
+          "advance": 873,
+          "offset": [
+            170,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0639.medi",
+          "cluster": 2,
+          "advance": 750,
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0644.init",
+          "cluster": 1,
+          "advance": 360,
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0627",
+          "cluster": 0,
+          "advance": 446,
+          "offset": [
+            0,
+            0
+          ]
+        }
+      ],
+      "bounds": [
+        21,
+        -291,
+        1986,
+        737
+      ]
+    },
+    {
+      "start": 8,
+      "end": 10,
+      "text": "لا",
+      "codepoint": 57345,
+      "glyph": "vnArabicProbe1",
+      "advance": 658,
+      "positions": [
+        {
+          "glyph": "uni0627.fina_LamAlfIsol",
+          "cluster": 1,
+          "advance": 698,
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0644.init_LamAlfIsol",
+          "cluster": 0,
+          "advance": 619,
+          "offset": [
+            0,
+            0
+          ]
+        }
+      ],
+      "bounds": [
+        62,
+        -48,
+        617,
+        748
+      ]
+    },
+    {
+      "start": 11,
+      "end": 14,
+      "text": "لَا",
+      "codepoint": 57346,
+      "glyph": "vnArabicProbe2",
+      "advance": 658,
+      "positions": [
+        {
+          "glyph": "uni0627.fina_LamAlfIsol",
+          "cluster": 2,
+          "advance": 698,
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "glyph": "uni064E",
+          "cluster": 0,
+          "advance": 0,
+          "offset": [
+            -156,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0644.init_LamAlfIsol",
+          "cluster": 0,
+          "advance": 619,
+          "offset": [
+            0,
+            0
+          ]
+        }
+      ],
+      "bounds": [
+        62,
+        -48,
+        659,
+        1062
+      ]
+    },
+    {
+      "start": 15,
+      "end": 23,
+      "text": "عَرَبِيّ",
+      "codepoint": 57347,
+      "glyph": "vnArabicProbe3",
+      "advance": 1816,
+      "positions": [
+        {
+          "glyph": "uni0651",
+          "cluster": 6,
+          "advance": 0,
+          "offset": [
+            -27,
+            0
+          ]
+        },
+        {
+          "glyph": "uni064A.fina_KafYaaIsol",
+          "cluster": 6,
+          "advance": 975,
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0650",
+          "cluster": 4,
+          "advance": 0,
+          "offset": [
+            -191,
+            -130
+          ]
+        },
+        {
+          "glyph": "uni0628.init_BaaYaaIsol",
+          "cluster": 4,
+          "advance": 529,
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "glyph": "uni064E",
+          "cluster": 2,
+          "advance": 0,
+          "offset": [
+            144,
+            -950
+          ]
+        },
+        {
+          "glyph": "uni0631.fina_MemRaaIsol",
+          "cluster": 2,
+          "advance": 1150,
+          "offset": [
+            180,
+            0
+          ]
+        },
+        {
+          "glyph": "uni064E",
+          "cluster": 0,
+          "advance": 0,
+          "offset": [
+            -156,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0639.init",
+          "cluster": 0,
+          "advance": 978,
+          "offset": [
+            0,
+            0
+          ]
+        }
+      ],
+      "bounds": [
+        51,
+        -582,
+        1758,
+        1062
+      ]
+    }
+  ],
+  "asset": "sharedassets0.assets",
+  "sourceSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+  "patchSha256": "12a3bb3f441ecf66f6b378f9266d3267ff7b75311582aa0d5263c9bcdcd0725b",
+  "fontSha256": "f5e237b4411ef9d463406083840c14b4433e1006e771a04376364a04f5234221",
+  "donorSha256": "f3615b08cc3d78409474c28ed7c9e0fb5cc42435e12080a385e1a4163ab46708",
+  "donorEmScale": 1.0,
+  "originalVerticalMetrics": {
+    "hhea": {
+      "ascent": 918,
+      "descent": -220
+    },
+    "OS/2": {
+      "sTypoAscender": 918,
+      "sTypoDescender": -220,
+      "usWinAscent": 1006,
+      "usWinDescent": 295
+    }
+  },
+  "expandedVerticalMetrics": {
+    "hhea": {
+      "ascent": 1062,
+      "descent": -582
+    },
+    "OS/2": {
+      "sTypoAscender": 1062,
+      "sTypoDescender": -582,
+      "usWinAscent": 1062,
+      "usWinDescent": 582
+    }
+  },
+  "targetOriginalSha256": "e9dcb2b502a53610381e2c55b2b5e334ba7ebb3a11da6210ab772f8ab814d21e",
+  "changedObjects": [
+    358
+  ],
+  "fontProvenance": "Embedded Crimson Pro and Amiri; both name-table licenses state SIL OFL 1.1. Renamed local derivative; release license packaging pending.",
+  "versions": {
+    "UnityPy": "1.25.4",
+    "fonttools": "4.60.2",
+    "uharfbuzz": "0.51.7",
+    "python-bidi": "0.6.11"
+  },
+  "limitations": [
+    "Single-line synthetic sample",
+    "No automatic wrap or rich-text handling",
+    "No release acceptance"
+  ],
+  "builderSha256": "07d461eeb4d8e7409b452054e47c0a1a307e803a9769ec20d66c2f2e19607d93"
+}

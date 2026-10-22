@@ -177,7 +177,7 @@
       "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
     }
   },
-  "activeWork": "Native task-owned window capture recovered. Guarded Play! reaches actual game renderer. Arabic opening sample visibly fails joining/directional order; preview restored exactly. Other script families and progression remain unverified.",
+  "activeWork": "Shaped-word font probe passed the short Arabic sample and one guarded progression step. Plain and presentation-form baselines retained as failures. Full wrapping, font roles, script families and locale acceptance remain pending.",
   "glossaryLocaleStatus": {
     "status": "passed",
     "source": "en",
@@ -608,10 +608,12 @@
     "entrypointReview": "evidence/scene-fields-v2/entrypoint-review-v1.json"
   },
   "rendererProbe": {
-    "status": "visual-review-failed",
-    "evidence": "evidence/renderer-probe-05/review.json",
-    "isolation": "Read-only sandbox; task-owned process stopped; preview m1 restored exactly",
-    "runtime": "Actual synthetic Arabic opening captured; joining and reading order fail",
-    "nextAction": "Implement an isolated shaping/layout probe; then verify remaining script families and progression."
+    "status": "limited-sample-and-progression-pass; shared gate still open",
+    "evidence": "evidence/renderer-probe-10/review.json",
+    "fontRecipe": "tools/build_arabic_cluster_probe.py",
+    "scope": "Four Arabic words at opening, mixed with Helltaker; no general corpus/layout acceptance",
+    "restoration": "47 original tables and 258 native files unchanged; restored preview native files match all 258 baseline hashes",
+    "rollback": "Injected failure between table/font writes restored both; evidence/renderer-probe-11-rollback/state.json",
+    "nextAction": "Verify wrapping and remaining font roles/script families using bounded samples before mass translation."
   }
 }

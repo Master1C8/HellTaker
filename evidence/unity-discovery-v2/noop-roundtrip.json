@@ -1,0 +1,581 @@
+{
+  "schemaVersion": 1,
+  "UnityPy": "1.25.4",
+  "status": "passed",
+  "serializedFiles": 63,
+  "objects": 45798,
+  "exactFileCount": 10,
+  "failures": [],
+  "files": [
+    {
+      "asset": "globalgamemanagers",
+      "objects": 19,
+      "status": "passed",
+      "sourceSha256": "60874ace9eb7271602938cd00b53dc9d5d0f5064d9c4242bf82d9cee6f9a1e2c",
+      "rebuiltSha256": "4849ba1aea3f18a2c566ac03e7c9d944a43f1359accbabe4035d04ffe5f632e2",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "globalgamemanagers.assets",
+      "objects": 461,
+      "status": "passed",
+      "sourceSha256": "57f1e1c5d87cc0ce4ba6fa12804774a6c38fd29c5cc09c3a79a277090dbefb71",
+      "rebuiltSha256": "879f1dd0669c5eb727dda029747e182d7c79daba9b5a098bb367827041b71dda",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level0",
+      "objects": 489,
+      "status": "passed",
+      "sourceSha256": "bab7d65cd7fcec18f622738dc378488d640b14629c1f5cc881fb82f7938ed4d8",
+      "rebuiltSha256": "7a0cec0c4f216ed5ca08f85d39a56bf50f4c478e726ecbf6b54d261b73da5e59",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level1",
+      "objects": 723,
+      "status": "passed",
+      "sourceSha256": "c88648e8402d124b4602f4ca68c8feab35fdb15c62173cb1b7ef2e45cc4f5173",
+      "rebuiltSha256": "df2906332db6291c63baee7ba20d57613dd291af4110ef88afba4a6108b5c52b",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level10",
+      "objects": 454,
+      "status": "passed",
+      "sourceSha256": "6b7016b13d05cbcc346a216877b36a1bf3dc2dfc29cd3d44613f95efb0ecfb65",
+      "rebuiltSha256": "0cea8284f7a2c95a01cc29751899fe2dcc57422104863c58a19790100702b6dd",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level11",
+      "objects": 4436,
+      "status": "passed",
+      "sourceSha256": "ae7845f0d5861a03641fb7cce2121fadbe4d1b73e25e88469529ffc0b996d7d2",
+      "rebuiltSha256": "ae7845f0d5861a03641fb7cce2121fadbe4d1b73e25e88469529ffc0b996d7d2",
+      "fileBytesExact": true,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level12",
+      "objects": 4436,
+      "status": "passed",
+      "sourceSha256": "ee164af6e9b8135902155931d95010aced73dd47136aa1a9dfbbbbe9e77d1d1b",
+      "rebuiltSha256": "ee164af6e9b8135902155931d95010aced73dd47136aa1a9dfbbbbe9e77d1d1b",
+      "fileBytesExact": true,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level13",
+      "objects": 4436,
+      "status": "passed",
+      "sourceSha256": "0b4cf51271d00366ad76b97b233c269e21adaddfc69cb0e8510b5e7e7537c365",
+      "rebuiltSha256": "0b4cf51271d00366ad76b97b233c269e21adaddfc69cb0e8510b5e7e7537c365",
+      "fileBytesExact": true,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level14",
+      "objects": 4465,
+      "status": "passed",
+      "sourceSha256": "486e450c30ed0e0c6bf2a408a7da016801da4bb39c59b6f7098bd04f8942ff92",
+      "rebuiltSha256": "486e450c30ed0e0c6bf2a408a7da016801da4bb39c59b6f7098bd04f8942ff92",
+      "fileBytesExact": true,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level15",
+      "objects": 454,
+      "status": "passed",
+      "sourceSha256": "8e99c8bac2dbf74c897c359240fb966f676c90aca8ae7406f8fa4086a72221d1",
+      "rebuiltSha256": "5e7c8f11f31cad2cc6cc20820714bdd03f3c7e1d5beaabecc54dd0f3e78301c9",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level16",
+      "objects": 1793,
+      "status": "passed",
+      "sourceSha256": "d674d94c72d48dfbce81100468881e76127f5a4ffb8145057f2d525c652ca010",
+      "rebuiltSha256": "2c4027297947119f418d055b182786910694b05f8e770c4b6740aaf08306d25f",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level17",
+      "objects": 487,
+      "status": "passed",
+      "sourceSha256": "d092febbd6a13556d04ac652bb7dbcbbbefb43367545b08a29cc4518b1fc2e66",
+      "rebuiltSha256": "1851ae2c8ce255a661b5136db7ddb2f9aa157fefa75b9de0befe5013e42bf903",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level18",
+      "objects": 534,
+      "status": "passed",
+      "sourceSha256": "a7e0eb9e0bc98ee07b83a46fb8ea911b8d02bd912a473f0d0bde4329e64b901d",
+      "rebuiltSha256": "6cd3b310c159211e5c519b8a154925e3b74e8c1a07874c47f0b88bd9d01f0b15",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level19",
+      "objects": 495,
+      "status": "passed",
+      "sourceSha256": "e2fb0477585ae86faaf45f1ce54cbe7ebd51a3b767e41e3105d3c2b3c3c732d6",
+      "rebuiltSha256": "89ad4528065d649728379f671547c1f801b705d88640127a2e2cad39cb2231d3",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level2",
+      "objects": 751,
+      "status": "passed",
+      "sourceSha256": "9d9eba0e5ff0040f9db15ab6b831ef930189d00c6dc5cc4c90e8d06db79508bb",
+      "rebuiltSha256": "55b0d652937d7342f712c0b27054401c0ede78c8a1797387432b8e9ad6b52097",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level20",
+      "objects": 471,
+      "status": "passed",
+      "sourceSha256": "b6a9cb36110e8ca2eab474e53d81414dce286560c96d6f7efc843fff77c39176",
+      "rebuiltSha256": "df3a0c068785fc47df6642edf701a8b350840c2387e0d569d8e57532254c60a2",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level21",
+      "objects": 958,
+      "status": "passed",
+      "sourceSha256": "977d477dce57a84cc6e79e4340115a7bc6c4afcbb07d919c5ac570c531e0de40",
+      "rebuiltSha256": "1c4dd79a32b7ea9b004661efd108f2f40427a77173f2dec1e8f35ba421e78501",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level22",
+      "objects": 1218,
+      "status": "passed",
+      "sourceSha256": "678ec25b63c42b0c7b3d77dc6e4e3e92e369334173d264ad8f7d588b90b94d79",
+      "rebuiltSha256": "630a1cc45501c307594be2cb4af696e383d069a4c6b930196bd959b06f41579a",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level23",
+      "objects": 1119,
+      "status": "passed",
+      "sourceSha256": "6dcd34b5f55f8e58020d1cc563bc7a8e2955d1ca54de1ecc28c0a93b2f06ac3d",
+      "rebuiltSha256": "c7e72a244c5b42730141028e72b8421d5499025407f93b9dd4dbac8679805486",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level24",
+      "objects": 1341,
+      "status": "passed",
+      "sourceSha256": "8ebb0c57e0d38d00a214d2c2316d476e3e0203473132410d6d993db55ee0ba31",
+      "rebuiltSha256": "39f21010301add5a16bc8a1e782d8a7964c52b8545630bcf76eaf615e66f784c",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level25",
+      "objects": 1137,
+      "status": "passed",
+      "sourceSha256": "dd83c877b4c56cf2800fc501ed263cc40c46ecf1372a00c4e245b05fe0181e40",
+      "rebuiltSha256": "0f3dca38f1f56442d984de8ccb13dc0eb93baff5858d9a28f6ba2cde6b6c38d1",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level26",
+      "objects": 1769,
+      "status": "passed",
+      "sourceSha256": "6e03d4d54627616f49330a589984e78875dbf09b51401cfef4486978ec0c4144",
+      "rebuiltSha256": "a980c54a22a1cde0d05086312e1c448550664271a8bca9445154b939fd0d4e5c",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level27",
+      "objects": 3105,
+      "status": "passed",
+      "sourceSha256": "0bfa5f743051aa0464c91deec3fca6c980c2db3a946ddba808acbcc60e48da3c",
+      "rebuiltSha256": "4f18a63ce693b5c7b12513ba7ef9cd3d959e4fe59aa02d15c7801eb731d042c3",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level28",
+      "objects": 471,
+      "status": "passed",
+      "sourceSha256": "eb4975a767e4069d39756054ab74d42c2eefafb4d582fdc65a20a02c22fe8e8d",
+      "rebuiltSha256": "42b377d2c5dd74cdb765cc7f423bfa6986b389d38f414952a6537d209b73b930",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level29",
+      "objects": 534,
+      "status": "passed",
+      "sourceSha256": "8ca4792627bcf1b8bd42d1ffb1f289a69ddbce5a819eefa006fb195225a7d4dc",
+      "rebuiltSha256": "3bf1a795417f6fe8efb0400d34a40064d0dce873a4750b3be0f37f4459f29234",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level3",
+      "objects": 892,
+      "status": "passed",
+      "sourceSha256": "06f2bb9c004edcbdc27511f6ca2c80ec9376a2a297fe7d38ca65f4d4998a53cb",
+      "rebuiltSha256": "6ded66032deb7f91c6964ba71fe6a89bebf66c3a525f79700f235c2fefe61d03",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level4",
+      "objects": 735,
+      "status": "passed",
+      "sourceSha256": "4c2d3ee3fdc70de934c9775363f43fc3fad5597342881913cd253f1d765522c3",
+      "rebuiltSha256": "986b7b0a061088a77580e0500286a533ddaacef4e24344b8ff5c21c8b90a386b",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level5",
+      "objects": 761,
+      "status": "passed",
+      "sourceSha256": "2cc46dce6e4bded7754e5f6447c7bb4de875feb78c22140764740f731bffcf38",
+      "rebuiltSha256": "c52ada6140690cf6eb87519a56d8782cc09733313a984025b83990d9793ad9fc",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level6",
+      "objects": 852,
+      "status": "passed",
+      "sourceSha256": "66b0f7701f9e92c7180a240e7b4924a6d467ffe9ae7e728754da85cccf788f1b",
+      "rebuiltSha256": "8754badcbe0e4f8b7f7ce3b99b86461de3aef70bca6c96a5402bb5164a0499ec",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level7",
+      "objects": 796,
+      "status": "passed",
+      "sourceSha256": "f3bb9a563dfed4614f67d84f1fd74ce634728918ee8ce40503689459b9ebac67",
+      "rebuiltSha256": "8af10e5c1e00b091c54c0651985edb377ef324c4f9edc52a0959f81081232987",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level8",
+      "objects": 1064,
+      "status": "passed",
+      "sourceSha256": "20e9208332c40094d5d462099f55cc614377f56bbffdb2debe9940a59d08b4f4",
+      "rebuiltSha256": "06ed1c84af859f9af7239ace2e59ed76c489f8bd506c71e1e83127ae701fab92",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "level9",
+      "objects": 863,
+      "status": "passed",
+      "sourceSha256": "b39f5c5543852d586e368395c15627e395be79ddfde862b418b109df877c3bc2",
+      "rebuiltSha256": "60202c7d6b75d83658a96ee0cc2da521523fd9da18daf61ebc13f2968109ca39",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets0.assets",
+      "objects": 735,
+      "status": "passed",
+      "sourceSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+      "rebuiltSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+      "fileBytesExact": true,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets1.assets",
+      "objects": 275,
+      "status": "passed",
+      "sourceSha256": "8389b0bf40851f9d6e1954d15c1a0feeda62cc81f847344d8ceebd29e61989cc",
+      "rebuiltSha256": "8389b0bf40851f9d6e1954d15c1a0feeda62cc81f847344d8ceebd29e61989cc",
+      "fileBytesExact": true,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets10.assets",
+      "objects": 159,
+      "status": "passed",
+      "sourceSha256": "88600e39e17eb47462a6a4f7d4ba16714ff841221817ca907ea2be4526e6efd1",
+      "rebuiltSha256": "3d5112ac3ae9c7cea10a575e38b577a9ea8599987d1cda8b421e2c780a924140",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets11.assets",
+      "objects": 304,
+      "status": "passed",
+      "sourceSha256": "e1d6faf3334fbcabe305190c3dae77b617ffbc9043bbb3e39046ba5da651a0ef",
+      "rebuiltSha256": "e1d6faf3334fbcabe305190c3dae77b617ffbc9043bbb3e39046ba5da651a0ef",
+      "fileBytesExact": true,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets12.assets",
+      "objects": 5,
+      "status": "passed",
+      "sourceSha256": "3da59f7d924ecc464eb5322c5e25aec681facdd74b1ff8efb97b5a6a98534cf7",
+      "rebuiltSha256": "bce4ae79a0ef2032210c214f6269f21ad5d1a23509ff27781d6e431cd6a6fa62",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets13.assets",
+      "objects": 149,
+      "status": "passed",
+      "sourceSha256": "1687f4af978917ac7b2d3fe5babbda2629a51261ed9235b9166d7007cce46b54",
+      "rebuiltSha256": "b03662ccd287c2a1583598a4018de07a3c2780ca31cfe7c291a66e4076b17090",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets14.assets",
+      "objects": 73,
+      "status": "passed",
+      "sourceSha256": "bc82e9dc180f104cb34c3ce405601ec23d1c9efd0e47a8800c86427a69d66c4c",
+      "rebuiltSha256": "c9f410a21c1d5a8457bbb3110620012e71a2d4075807ac69a36972c9be459917",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets15.assets",
+      "objects": 7,
+      "status": "passed",
+      "sourceSha256": "a235012f822564c8c8149983d264accc6e21e26fb4fa11f6d7cf577c68821fc8",
+      "rebuiltSha256": "9245e9627ac310096d6ef267a022f0900cb3a7c1d8eded92b390081acd7ce5ef",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets16.assets",
+      "objects": 199,
+      "status": "passed",
+      "sourceSha256": "02469c7b184bd1353ba05de63b5a31dcdc1c6f84deedee12fae1b46b7c1f89a5",
+      "rebuiltSha256": "02469c7b184bd1353ba05de63b5a31dcdc1c6f84deedee12fae1b46b7c1f89a5",
+      "fileBytesExact": true,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets17.assets",
+      "objects": 38,
+      "status": "passed",
+      "sourceSha256": "652a99a8e43b9515bf3efc8a2728c97d46b3fdc162492e518d541015c7b1c285",
+      "rebuiltSha256": "96cfd0553d2ceec4b9c9d82270744588a9664b23a2b2ecdf1d5e60071f911c99",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets18.assets",
+      "objects": 15,
+      "status": "passed",
+      "sourceSha256": "6218dd44a00275da8683451a2d25cafb06df4a13a9109532817a3c63bcfa7241",
+      "rebuiltSha256": "6e297f22c0e6b0fd5bdc3d736ba4e759d44246fb80dad811342a76bbcf3d028e",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets19.assets",
+      "objects": 1,
+      "status": "passed",
+      "sourceSha256": "22a920474f036f68b622ee6c59d419a567f67edccc0556159c2f0079972a503c",
+      "rebuiltSha256": "1e7cbcc2b0875076a0a8c7853d2784170288f20f836599932e52d24542a68543",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets2.assets",
+      "objects": 60,
+      "status": "passed",
+      "sourceSha256": "53a1edd5d4e8d72bd4a56c8232d6530baae4b891f0be63f6d34072e6bc47981e",
+      "rebuiltSha256": "439a8bbc904c30e6bb8c5effe160f178070fcfc2be20656fd2bc67f1dcaa9ae9",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets20.assets",
+      "objects": 3,
+      "status": "passed",
+      "sourceSha256": "093cf3c2653750ca3dbfd58dd46bf3d6858d605e334845665c37a07062bbd732",
+      "rebuiltSha256": "86673fc1e20034001388732806c52811b7006ddc1a48bc15efb35b354dbf2027",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets21.assets",
+      "objects": 314,
+      "status": "passed",
+      "sourceSha256": "51256001f4c2f803ceaee4db76a730c6b5606315c6769e41e4f6017e4442db30",
+      "rebuiltSha256": "51256001f4c2f803ceaee4db76a730c6b5606315c6769e41e4f6017e4442db30",
+      "fileBytesExact": true,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets22.assets",
+      "objects": 15,
+      "status": "passed",
+      "sourceSha256": "7faf01333ddf453ad937c2e64b23089f7eacfa535f271f29a2078865a494b5a7",
+      "rebuiltSha256": "0438d72f2551eccb3738fd6de1786db38647e8189406896128a5ba07b106091c",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets23.assets",
+      "objects": 31,
+      "status": "passed",
+      "sourceSha256": "2ce36a5a4193965d28fa5cec14170588610aa99bfffaae1f1e52adc287681ccb",
+      "rebuiltSha256": "7e38099c2f907bf9b86ad06875b99e2fda97326d1202413b7fd37a9013c7afae",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets24.assets",
+      "objects": 22,
+      "status": "passed",
+      "sourceSha256": "c576cfba97c28d98e65ffecdb2680793619da4f0ee5dd51563b6ba042f5deb34",
+      "rebuiltSha256": "b773fbc91f3e01a04bff04614743cafc62bc6f33ded0ceec729f078f87062f53",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets25.assets",
+      "objects": 9,
+      "status": "passed",
+      "sourceSha256": "678e7ecff5be4e6ffa77eef84d1307d763b856ea9fa1e1d9b32c9adbeb415b3a",
+      "rebuiltSha256": "8599bccd7e21cc5220ed56e27bb07c6a349e579f7d76be0ed282ae40f89aaf5b",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets26.assets",
+      "objects": 23,
+      "status": "passed",
+      "sourceSha256": "60423871e6b5178db53ef3f5238167cccaba4c29a50cdd337e2fe17aca76756a",
+      "rebuiltSha256": "d4f6c00d956b816a42a6325318a17d6fa0e825d5bd65b5b0f6c330b350d5cde7",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets27.assets",
+      "objects": 374,
+      "status": "passed",
+      "sourceSha256": "e23bb36cb9d2ed62862aca25490fdbdce523a73fb877b0ac37f7ff9da7c09485",
+      "rebuiltSha256": "e23bb36cb9d2ed62862aca25490fdbdce523a73fb877b0ac37f7ff9da7c09485",
+      "fileBytesExact": true,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets28.assets",
+      "objects": 9,
+      "status": "passed",
+      "sourceSha256": "d3eda51da28092a88f04cc0e25f30f48cc824b1d5225df5957997a5db2b75596",
+      "rebuiltSha256": "cab09312464738a29961401a700f9361d029872ee5e3e5ea3b05b823ca04a320",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets29.assets",
+      "objects": 1,
+      "status": "passed",
+      "sourceSha256": "42dd42f8b73d0e2bb0ffc1bd896c268fc247765d19ea5ee8a776a08212c6ead1",
+      "rebuiltSha256": "36a3d8689d884021ad253e280a7028ea2f9f96e3a443c253ab2b43d9f03b2c2b",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets3.assets",
+      "objects": 65,
+      "status": "passed",
+      "sourceSha256": "2568a70161644676886bcf3c968ae3d1f3973d8459ed147fd65d97b7e32b4c3a",
+      "rebuiltSha256": "98509a3f388a5516fc76f70c2d1f3679210b0815b6df49c12e775c59f7c4386d",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets4.assets",
+      "objects": 46,
+      "status": "passed",
+      "sourceSha256": "923e160e1967ce4129bc10a2b835e7c6ada98d210bbf700eee3f2ccaff8e114b",
+      "rebuiltSha256": "25ee9cae58df0715feb53cdd2d6610bbc74f0d40db83985cef6cd701265d6f8c",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets5.assets",
+      "objects": 38,
+      "status": "passed",
+      "sourceSha256": "e374bda1493c654b0aeee98f82ce503a1b60728baf707f84d7ea34af14f792f3",
+      "rebuiltSha256": "07bd68ed0378fe28c45ef2679bcf8d60c66e895cd7914e3bb0eaecccff0075b7",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets6.assets",
+      "objects": 40,
+      "status": "passed",
+      "sourceSha256": "e498e6eb69ba676be2397d8d4f3792842660a4bcfc1c9b34d911e99b237b3db5",
+      "rebuiltSha256": "d31ce18d720b5e7d82c9d9a2d93e8788b0848815b2389848fe1e28afabedc4ec",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets7.assets",
+      "objects": 33,
+      "status": "passed",
+      "sourceSha256": "51feca19a482918a0cd306edb0141bf121128e1c38f7e7d90b83ea5d3e2ee547",
+      "rebuiltSha256": "856e4f3cd69b19e51696850c3a3e3f68c869bab185ba82fe211b276d9e4ec7e9",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets8.assets",
+      "objects": 71,
+      "status": "passed",
+      "sourceSha256": "a7afe82f2f4c79a36d7a3b36040fb6e6a65ac11fbfd5d1370860fc1feb3cff0e",
+      "rebuiltSha256": "c74a56819b0ef6baed0c1c308778128cf38fa89153f34ae53bc748532c7b4c8f",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "sharedassets9.assets",
+      "objects": 131,
+      "status": "passed",
+      "sourceSha256": "434f204080468275d7f52e3a9fbb151a2f5160f96895316309feae59573165f2",
+      "rebuiltSha256": "3fedcb7c50ea2c0e8b65e840ff24076e14e3ecba6df420d0764bb6654f624c8a",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    },
+    {
+      "asset": "unity_builtin_extra",
+      "objects": 34,
+      "status": "passed",
+      "sourceSha256": "e27dd99e5d52f6484ec2621247ac3a4c5d8ca282c0cb71bbaa1fa65d67536a60",
+      "rebuiltSha256": "50a0e383bcf7bc05eeb3a999825f642a2a03a55ed50f4dad922bbad64a3d3c96",
+      "fileBytesExact": false,
+      "objectsAndMetadataExact": true
+    }
+  ],
+  "gameWrites": false,
+  "boundary": "In-memory no-op serialization only; no translated asset or real renderer is tested.",
+  "scriptSha256": "d29916808fb5f472b48953fa599ff042f1895338f4d356949459ee917c7c777b"
+}

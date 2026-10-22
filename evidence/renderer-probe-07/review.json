@@ -1,0 +1,10 @@
+{
+  "status": "limited-sample-pass",
+  "notes": "The four HarfBuzz-shaped Arabic word glyphs render joined with positioned marks and readable Latin alongside. No missing boxes or clipping observed on this short sample. General wrapping, all roles and complete corpus remain unverified.",
+  "renderer": "UnityEngine.UI.Text; level0:458 bound to sharedassets0.assets:358",
+  "images": {
+    "native-window.png": "c089ea4a465b0ac09200f800f2623c99c0e53bb29a4314b639b3f0f3c8ca2307"
+  },
+  "restoration": "Russian table and any font override restored; see state.json",
+  "acceptanceScope": "Synthetic early feasibility only; not an accepted locale or release screenshot"
+}

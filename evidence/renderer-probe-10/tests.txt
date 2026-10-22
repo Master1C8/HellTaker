@@ -1,0 +1,44 @@
+test_actual_47_tables_identity_is_byte_exact (test_localization.AdapterTests) ... ok
+test_bom_endings_blank_rows_and_supplementary_unicode (test_localization.AdapterTests) ... ok
+test_changed_source_records_cannot_be_resealed (test_localization.AdapterTests) ... ok
+test_cli_build_select_status_restore_in_an_isolated_game (test_localization.AdapterTests) ... ok
+test_complete_draft_is_reviewable_but_cannot_be_selected (test_localization.AdapterTests) ... ok
+test_concurrent_adapter_operation_is_rejected (test_localization.AdapterTests) ... ok
+test_controls_numeric_values_and_header_frames_preserved (test_localization.AdapterTests) ... ok
+test_corrupted_original_backup_prevents_restore (test_localization.AdapterTests) ... ok
+test_credit_names_urls_and_markup_are_not_unchecked (test_localization.AdapterTests) ... ok
+test_display_ordinal_preserves_number_with_localized_suffix (test_localization.AdapterTests) ... ok
+test_draft_cannot_claim_reviewed_translation_status (test_localization.AdapterTests) ... ok
+test_duplicate_json_ids_rejected (test_localization.AdapterTests) ... ok
+test_external_modification_is_not_overwritten (test_localization.AdapterTests) ... ok
+test_extract_checks_complete_source_bytes_and_file_set (test_localization.AdapterTests) ... ok
+test_failed_write_rolls_back_to_previous_active_locale (test_localization.AdapterTests) ... ok
+test_full_english_template_cannot_be_reported_translated (test_localization.AdapterTests) ... ok
+test_interrupted_initial_backup_can_resume (test_localization.AdapterTests) ... ok
+test_locale_binding_is_explicit (test_localization.AdapterTests) ... ok
+test_newlines_nul_empty_and_bidi_override_fail (test_localization.AdapterTests) ... ok
+test_partial_translation_cannot_be_a_release (test_localization.AdapterTests) ... ok
+test_path_traversal_and_unknown_resources_fail (test_localization.AdapterTests) ... ok
+test_probe_requires_explicit_lab_install (test_localization.AdapterTests) ... ok
+test_process_interruption_is_resumable_without_blind_overwrite (test_localization.AdapterTests) ... ok
+test_resealed_protected_control_tamper_fails (test_localization.AdapterTests) ... ok
+test_select_switch_restore_and_noop_replay (test_localization.AdapterTests) ... ok
+test_shared_catalog_snapshot_matches_canonical_source (test_localization.AdapterTests) ... ok
+test_stale_source_and_row_fail (test_localization.AdapterTests) ... ok
+test_symlink_payload_and_live_file_are_rejected (test_localization.AdapterTests) ... ok
+test_tampered_pack_fails_even_after_attacker_updates_hashes (test_localization.AdapterTests) ... ok
+test_unknown_locale_has_no_fallback_or_output (test_localization.AdapterTests) ... ok
+test_unknown_or_preserved_ids_fail (test_localization.AdapterTests) ... ok
+test_wrong_build_or_source_identity_is_rejected (test_localization.AdapterTests) ... ok
+test_wrong_encoding_rejected (test_localization.AdapterTests) ... ok
+test_missing_prompt_rejected_at_matching_dimensions (test_probe_guard.OpeningGuardTests) ... ok
+test_reviewed_prompt_is_accepted (test_probe_guard.OpeningGuardTests) ... ok
+test_choice_control_is_not_ordinary_control (test_scene_routes.SceneRouteTests) ... ok
+test_invalid_target_is_not_silently_treated_as_terminal (test_scene_routes.SceneRouteTests) ... ok
+test_terminal_preserves_unvisited_tail (test_scene_routes.SceneRouteTests) ... ok
+test_trigger_variants (test_scene_routes.SceneRouteTests) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 3.883s
+
+OK
