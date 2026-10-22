@@ -830,7 +830,7 @@ Header/body readability and sample continuation remain valid bounded evidence;
 native added-glyph coverage of font 359 remains unverified. The current matrix and
 probe recipe descriptions reflect this correction; historical receipts are retained.
 
-`evidence/display-consumer-bindings-04.json` joins 562 of 565 external visible
+`evidence/display-consumer-bindings-05.json` joins 562 of 565 external visible
 records to concrete renderer dispatch, alongside all 404 initial display fields,
 331 protected initial fields and 439 dialogue nodes. Source text, native pointers
 and upstream evidence hashes are checked. Credits dispatch is bound to the reviewed
@@ -840,6 +840,11 @@ display consumers without becoming translation units.
 
 The four volume labels bind to 60 font-359 fields at size 30; the 90 other initial
 High occurrences retain terminology-only references and separate initial mappings.
-`evidence/display-consumer-review-01.json` records six passing tests and the remaining
-runtime/style/serialization constraints. Serialized font style does not establish
-effective style after speaker-control or rich-text changes.
+`evidence/display-consumer-review-02.json` records eight passing tests and corrects
+the earlier unconditional style description. Speaker control 666 writes bold only
+inside the runtime `newChara != null` branch. Nine serialized nodes have a nonzero
+pointer, but this alone does not prove the object's runtime lifetime. Each block
+retains an unresolved effective style: prior state and rich text still matter.
+The exact reviewed coroutine bytes are pinned before reusing this rule. The older
+report remains historical evidence; its unconditional `bodyStyleOverride` must not
+be used as compiler input.

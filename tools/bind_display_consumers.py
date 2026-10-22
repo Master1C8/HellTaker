@@ -19,6 +19,11 @@ INPUTS = {
 
 def bind(data):
     source = data['source']['records']
+    objects = {row['id']: row for row in data['objects']}
+    core.require(len(objects) == len(data['objects']), 'Duplicate decoded object ID')
+    style_method = data['il'].split('METHOD GoalSprite+<Dialogue>d__58::MoveNext\n', 1)[1].split('\nMETHOD ', 1)[0]
+    core.require(core.sha(style_method.encode()) == '8f90be9bb469f8a89ebbbeeff4149e4285c7c0b9d7266b50f863e4081c90e492',
+                 'Dialogue style method changed; dispatch review required')
     layouts = {r['id']: r for r in data['layouts']['rows']}
     consumer_graph = {r['id']: r for r in data['consumers']['renderers']}
     fields = {}
@@ -49,12 +54,21 @@ def bind(data):
         edge = {'renderer': field, 'font': row['font'], 'serializedFontStyle': row['fontData']['fontStyle'],
                 'serializedFontSize': row['fontData']['fontSize'], 'origin': origin, 'role': role}
         if role == 'dialogue-body':
-            edge['runtimeStyleBoundary'] = 'Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style.'
+            edge['runtimeStyleBoundary'] = 'Speaker control 666 writes bold only when Unity considers newChara non-null; prior state and rich text must be evaluated before treating serialized style as effective style.'
         all_records[key]['runtimeBindings'].append(edge)
         return key
 
     for node in data['scene']['dialogueElements']:
         component = node['id'].split(':dialogueArray[')[0]
+        index = int(node['id'].split(':dialogueArray[')[1][:-1])
+        native_node = objects[component]['fields']['dialogueArray'][index]
+        core.require(native_node['name'] == node['speakerControlValue'], 'Dialogue speaker control changed')
+        pointer = native_node['newChara']
+        style_write = None
+        if node['speakerControlValue'] == 666 and pointer['pathId'] != 0:
+            style_write = {'fontStyle': 1, 'guard': 'Unity Object.op_Inequality(newChara, null)',
+                           'serializedNewChara': pointer,
+                           'status': 'Conditional write; serialized pointer does not establish runtime object lifetime'}
         def renderer(field):
             core.require((component, field) in fields, 'Missing native consumer field: ' + component + field)
             return fields[(component, field)]
@@ -69,7 +83,8 @@ def bind(data):
         blocks.append({'id': node['id'], 'component': component,
                        'renderer': renderer('.dialogueText'), 'sourceIdsInOrder': speech_ids,
                        'assembly': node['assembly'], 'speakerControlValue': node['speakerControlValue'],
-                       'bodyStyleOverride': 'bold for speaker control 666' if node['speakerControlValue'] == 666 else None,
+                       'bodyStyleWrite': style_write,
+                       'effectiveBodyStyle': 'Unresolved: requires entry state, runtime guard and rich-text evaluation',
                        'boundary': 'Serialized source topology; does not certify reachability or native fit'})
 
     for record in data['reconciliation']['records']:

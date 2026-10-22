@@ -1,0 +1,42 @@
+{
+  "status": "conditional style dispatch corrected; effective runtime style unresolved",
+  "bindings": "evidence/display-consumer-bindings-05.json",
+  "sha256": "dbf90ccc116a25dc0a522d6b3ca08cde2e168518fde5c8cbedb663bcb4bb4b0b",
+  "supersedes": "The unconditional bodyStyleOverride and style wording in display-consumer-bindings-04.json and display-consumer-review-01.json. Source/renderer coverage counts are unchanged.",
+  "conditionalBoldNodes": [
+    "level1:684:dialogueArray[3]",
+    "level2:706:dialogueArray[3]",
+    "level3:840:dialogueArray[3]",
+    "level4:691:dialogueArray[3]",
+    "level5:714:dialogueArray[3]",
+    "level6:808:dialogueArray[11]",
+    "level8:1021:dialogueArray[4]",
+    "level8:1021:dialogueArray[8]",
+    "level9:822:dialogueArray[2]"
+  ],
+  "rule": "Speaker name/control 666 AND Unity Object.op_Inequality(newChara, null); then Text.fontStyle = 1.",
+  "limits": [
+    "Nonzero serialized newChara is not proof of runtime object lifetime.",
+    "No reset is inferred; entry style, prior dialogue state and rich text remain unresolved.",
+    "No game launch, texture, font, engine or translation changes."
+  ],
+  "validation": {
+    "passed": 8,
+    "suites": [
+      "tests.test_display_consumers",
+      "tests.test_native_layout_contracts"
+    ],
+    "boundaries": [
+      "Original node has a guarded bold write; only changing newChara to null removes it.",
+      "Changing only the decoded control rejects a mismatched scene contract.",
+      "Changing both corresponding control values to non-666 removes the write.",
+      "Mutating the style call invalidates the reviewed coroutine hash.",
+      "Existing source, renderer, credit and native-layout checks remain passing."
+    ]
+  },
+  "attemptAccounting": [
+    "First test run rejected all joins because the reviewed hash included one extra method-delimiter newline; aligned hash extraction with the existing Credits convention.",
+    "Second run passed five consumer tests but could not import UnityPy in system Python.",
+    "Final run used the established localization interpreter; all eight tests passed."
+  ]
+}

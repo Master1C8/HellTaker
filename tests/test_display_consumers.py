@@ -48,6 +48,34 @@ class DisplayConsumerTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Credits method changed'):
             bind(changed)
 
+    def test_style_write_requires_speaker_control_and_nonnull_character(self):
+        def block(data):
+            return next(row for row in bind(data)['dialogueBlocks']
+                        if row['id'] == 'level1:684:dialogueArray[3]')
+        positive = block(self.data)
+        self.assertEqual(positive['bodyStyleWrite']['fontStyle'], 1)
+        self.assertEqual(positive['bodyStyleWrite']['serializedNewChara'], {'fileId': 2, 'pathId': 170})
+        self.assertIn('Unresolved', positive['effectiveBodyStyle'])
+        changed = copy.deepcopy(self.data)
+        component = next(row for row in changed['objects'] if row['id'] == 'level1:684')
+        component['fields']['dialogueArray'][3]['newChara'] = {'fileId': 0, 'pathId': 0}
+        self.assertIsNone(block(changed)['bodyStyleWrite'])
+        changed = copy.deepcopy(self.data)
+        node = next(row for row in changed['scene']['dialogueElements']
+                    if row['id'] == 'level1:684:dialogueArray[3]')
+        node['speakerControlValue'] = 0
+        with self.assertRaisesRegex(ValueError, 'speaker control changed'):
+            bind(changed)
+        component = next(row for row in changed['objects'] if row['id'] == 'level1:684')
+        component['fields']['dialogueArray'][3]['name'] = 0
+        self.assertIsNone(block(changed)['bodyStyleWrite'])
+
+    def test_style_method_change_requires_review(self):
+        changed = dict(self.data)
+        changed['il'] = changed['il'].replace('01f1 callvirt Text::set_fontStyle', '01f1 nop', 1)
+        with self.assertRaisesRegex(ValueError, 'Dialogue style method changed'):
+            bind(changed)
+
 
 if __name__ == '__main__':
     unittest.main()
