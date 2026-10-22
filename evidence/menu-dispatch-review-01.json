@@ -1,0 +1,635 @@
+{
+  "status": "bounded static dispatch review; three renderer bindings remain unresolved",
+  "inputs": {
+    "resources/source.json": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
+    "evidence/scene-fields-v2/objects.json": "820dde366944785b34a7ba5eaca0349e882afa40c33a3b883e08106224380f9c",
+    "evidence/scene-fields-v2/all-game-qualified-v2.il.txt": "69a1cedd8c67db38ffd22be3934b4f6be63433a64aad274b693615319aba5e2e",
+    "evidence/display-consumer-bindings-04.json": "3d9b1dc125fbf66c642d2b9eebd5c39d2d94ebfbf6d2c9402093b3275ab35ba6"
+  },
+  "methods": [
+    {
+      "method": "bossHp::Start",
+      "bodySha256": "2fa01d74c4f4c68af31c91d1b96ecd4203b551929aa1c68657e0106610fec663",
+      "accesses": [
+        "000b ldfld menuTxt"
+      ]
+    },
+    {
+      "method": "Credits::Start",
+      "bodySha256": "ea407bfd8e4986743bc41ed4d0d07dc2551e7a38bd364df6f4db34cdf4bd7393",
+      "accesses": [
+        "0013 ldfld menuTxt",
+        "0030 ldfld dlcTxt"
+      ]
+    },
+    {
+      "method": "Manager::Awake",
+      "bodySha256": "615af640b6a82067346240f6f275192478f196718afe90c48c9f92a83d15a21c",
+      "accesses": [
+        "005f stfld menuTxt",
+        "007a stfld dlcTxt"
+      ]
+    },
+    {
+      "method": "pauseMenu::Start",
+      "bodySha256": "6e357fdd08876cb1f9027e6cfa27ed6dc3a595df980ddf2b92c0d44ed2f7823d",
+      "accesses": [
+        "0070 ldfld menuTxt",
+        "0094 ldfld menuTxt",
+        "00ab ldfld menuTxt",
+        "00d1 ldfld menuTxt",
+        "00fb ldfld menuTxt",
+        "012c ldfld dlcTxt",
+        "0155 ldfld dlcTxt",
+        "0194 ldfld menuTxt",
+        "01b7 ldfld menuTxt"
+      ]
+    },
+    {
+      "method": "pauseMenu::Update",
+      "bodySha256": "d4e95db15d6c53682434031e5ecd94d34ebfafed4bf4e98f2098a7124b81174f",
+      "accesses": [
+        "05af ldfld menuTxt",
+        "0670 ldfld menuTxt"
+      ]
+    },
+    {
+      "method": "widgetScript::ChapterChange",
+      "bodySha256": "3085018151ee8259c10bf91f169383daff60fc31c273ab6b802640216f046416",
+      "accesses": [
+        "0089 ldfld dlcTxt"
+      ]
+    }
+  ],
+  "serializedConsumers": [
+    {
+      "id": "level0:411",
+      "class": "pauseMenu",
+      "buttonCount": 7,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "level1:646",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level10:380",
+      "class": "pauseMenu",
+      "buttonCount": 7,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "level11:4105",
+      "class": "bossHp",
+      "table": "local/m.json",
+      "zeroBasedIndex": 18
+    },
+    {
+      "id": "level11:4113",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level12:4108",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level12:4152",
+      "class": "bossHp",
+      "table": "local/m.json",
+      "zeroBasedIndex": 19
+    },
+    {
+      "id": "level13:4108",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level13:4151",
+      "class": "bossHp",
+      "table": "local/m.json",
+      "zeroBasedIndex": 20
+    },
+    {
+      "id": "level14:4130",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level14:4177",
+      "class": "bossHp",
+      "table": "local/m.json",
+      "zeroBasedIndex": 21
+    },
+    {
+      "id": "level15:380",
+      "class": "pauseMenu",
+      "buttonCount": 7,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "level16:1613",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level17:410",
+      "class": "pauseMenu",
+      "buttonCount": 7,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "level18:445",
+      "class": "pauseMenu",
+      "buttonCount": 7,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "level18:452",
+      "class": "Credits",
+      "table": "local/m.json",
+      "zeroBasedIndex": 23
+    },
+    {
+      "id": "level18:464",
+      "class": "Credits",
+      "table": "local/m.json",
+      "zeroBasedIndex": 29
+    },
+    {
+      "id": "level18:485",
+      "class": "Credits",
+      "table": "local/m.json",
+      "zeroBasedIndex": 26
+    },
+    {
+      "id": "level18:486",
+      "class": "Credits",
+      "table": "local/m.json",
+      "zeroBasedIndex": 28
+    },
+    {
+      "id": "level18:511",
+      "class": "Credits",
+      "table": "local/m.json",
+      "zeroBasedIndex": 24
+    },
+    {
+      "id": "level18:513",
+      "class": "Credits",
+      "table": "local/m.json",
+      "zeroBasedIndex": 25
+    },
+    {
+      "id": "level18:514",
+      "class": "Credits",
+      "table": "local/m.json",
+      "zeroBasedIndex": 27
+    },
+    {
+      "id": "level19:407",
+      "class": "pauseMenu",
+      "buttonCount": 7,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "level19:413",
+      "class": "Credits",
+      "table": "local/m.json",
+      "zeroBasedIndex": 23
+    },
+    {
+      "id": "level19:425",
+      "class": "Credits",
+      "table": "local/m.json",
+      "zeroBasedIndex": 29
+    },
+    {
+      "id": "level19:446",
+      "class": "Credits",
+      "table": "local/m.json",
+      "zeroBasedIndex": 26
+    },
+    {
+      "id": "level19:447",
+      "class": "Credits",
+      "table": "local/m.json",
+      "zeroBasedIndex": 28
+    },
+    {
+      "id": "level19:472",
+      "class": "Credits",
+      "table": "local/m.json",
+      "zeroBasedIndex": 24
+    },
+    {
+      "id": "level19:474",
+      "class": "Credits",
+      "table": "local/m.json",
+      "zeroBasedIndex": 25
+    },
+    {
+      "id": "level19:475",
+      "class": "Credits",
+      "table": "local/m.json",
+      "zeroBasedIndex": 27
+    },
+    {
+      "id": "level2:670",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level20:393",
+      "class": "pauseMenu",
+      "buttonCount": 7,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "level21:885",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level22:1134",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level23:1036",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level24:1245",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level25:1054",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level26:1655",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level27:2851",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level27:2896",
+      "class": "bossHp",
+      "table": "local/m.json",
+      "zeroBasedIndex": 22
+    },
+    {
+      "id": "level28:393",
+      "class": "pauseMenu",
+      "buttonCount": 7,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "level29:437",
+      "class": "pauseMenu",
+      "buttonCount": 7,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "level29:452",
+      "class": "Credits",
+      "table": "localHM/hm_m.json",
+      "zeroBasedIndex": 3
+    },
+    {
+      "id": "level29:464",
+      "class": "Credits",
+      "table": "localHM/hm_m.json",
+      "zeroBasedIndex": 9
+    },
+    {
+      "id": "level29:485",
+      "class": "Credits",
+      "table": "localHM/hm_m.json",
+      "zeroBasedIndex": 6
+    },
+    {
+      "id": "level29:486",
+      "class": "Credits",
+      "table": "localHM/hm_m.json",
+      "zeroBasedIndex": 8
+    },
+    {
+      "id": "level29:511",
+      "class": "Credits",
+      "table": "localHM/hm_m.json",
+      "zeroBasedIndex": 4
+    },
+    {
+      "id": "level29:513",
+      "class": "Credits",
+      "table": "localHM/hm_m.json",
+      "zeroBasedIndex": 5
+    },
+    {
+      "id": "level29:514",
+      "class": "Credits",
+      "table": "localHM/hm_m.json",
+      "zeroBasedIndex": 7
+    },
+    {
+      "id": "level3:798",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level4:652",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level5:677",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level6:761",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level7:709",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level8:959",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "level9:770",
+      "class": "pauseMenu",
+      "buttonCount": 5,
+      "loopMenuIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "remaining": [
+    {
+      "sourceId": "local/m.json:L0001",
+      "text": "English version of Helltaker",
+      "zeroBasedIndex": 0,
+      "policy": "Retain source and translation scope; do not invent a renderer or infer non-use."
+    },
+    {
+      "sourceId": "local/m.json:L0014",
+      "text": "THERE IS NO ESCAPE!",
+      "zeroBasedIndex": 13,
+      "policy": "Retain source and translation scope; do not invent a renderer or infer non-use."
+    },
+    {
+      "sourceId": "localHM/hm_m.json:L0013",
+      "text": "Thanks for playing!",
+      "zeroBasedIndex": 12,
+      "policy": "Retain source and translation scope; do not invent a renderer or infer non-use."
+    }
+  ],
+  "findings": [
+    "All menuTxt/dlcTxt field accesses in the pinned decoded game IL belong to the six listed methods. Manager.Awake loads the two tables.",
+    "Credits selects indices 23..29 in the main table and 3..9 in the DLC table across 21 serialized components.",
+    "Five serialized bossHp components select main-table indices 18..22.",
+    "Thirty pauseMenu components have 5 or 7 buttons: the Start loop selects indices 5..9 or 5..11; other fixed main indices are 2, 3, 4 and 9.",
+    "Pause volume labels select 14 + saved volume, with normal control transitions wrapping 0..3. Externally corrupted preferences are not a supported source binding.",
+    "The DLC menu consumers select indices 0, 1 and 2.",
+    "No stfld writes to currentLevel, txtNumber or dlc occur in this decoded IL. This does not exclude animation, reflection or other unreviewed mutation."
+  ],
+  "limits": [
+    "This review covers pinned decoded IL and serialized custom components, not exhaustive native runtime reachability.",
+    "The three absent bindings remain unresolved; no text is deleted or excluded.",
+    "No game launch, input, translation, texture, engine or original installation changes."
+  ],
+  "next": "Use confirmed bindings for compiler constraints; preserve unresolved records explicitly. Native complex-script dialogue continuation and actual font 359 settings QA remain required."
+}
