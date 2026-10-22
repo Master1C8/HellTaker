@@ -1,0 +1,31 @@
+{
+  "status": "static-source-handoff-verified",
+  "receiptSha256": "2ed80273b0a8954bcbda28882cb12677ae4d7058818e9a5189b69ce767646dde",
+  "coverage": {
+    "externalTables": 47,
+    "externalVisibleIds": 565,
+    "externalProtectedIds": 21,
+    "initialDisplayOccurrences": 404,
+    "initialProtectedOccurrences": 331,
+    "managedLiteralOccurrences": 177,
+    "customProtectedStrings": 799,
+    "dialogueComponents": 60,
+    "dialogueNodes": 439,
+    "choiceOptionsReviewed": 37,
+    "specialSceneGroups": 15,
+    "audioClips": 119,
+    "audioSources": 270,
+    "customAudioReferences": 3544,
+    "textureObjectsPreserved": 1000
+  },
+  "translationEntry": {
+    "status": "not-passed",
+    "remaining": [
+      "Shared all-target renderer feasibility gate.",
+      "Per-locale glossary acceptance and reviewed actual special-scene target decisions.",
+      "Required independent game-text editorial review after authored text."
+    ]
+  },
+  "runtimeAcceptance": false,
+  "gameWrites": false
+}

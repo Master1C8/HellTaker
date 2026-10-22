@@ -162,7 +162,7 @@
     "stages": {
       "scope": "passed",
       "probe": "Russian opening observed; all 735 font bindings analyzed; other-script rendering/shaping feasibility remains unverified",
-      "source": "external tables retained; native object/scene discovery and no-op verified; embedded wording, source findings and special-scene acceptance pending",
+      "source": "passed-static-source-scope; resources/source-handoff.json pins the supported inventory, exceptions and consumer evidence",
       "glossary": "source passed; locale queue retained",
       "translate-edit": "not-run for game text",
       "editorial": "not-run for game text",
@@ -198,7 +198,7 @@
     "stages": {
       "scope": "passed for table-only draft",
       "probe": "Arabic baseline rendered but fails shaping/directional order; Russian opening previously observed; shared feasibility gate remains open.",
-      "source": "47-table draft retained; native scene graph and embedded findings extracted; full source acceptance needs review",
+      "source": "passed-static-source-scope for the shared 969 visible occurrences; Russian target coverage remains the existing 565-row external draft",
       "glossary": "passed: retained reviewed Russian glossary",
       "translate-edit": "complete author draft for 565 external visible IDs; universal entry gates were not established",
       "editorial": "complete author table semantic review and correction delta; independent review pending",
@@ -213,7 +213,7 @@
       "authoredVisibleIds": 565,
       "totalExternalVisibleIds": 565,
       "unchangedVisibleWithReasons": 21,
-      "fullEmbeddedCoverage": "unknown"
+      "fullEmbeddedCoverage": "404 initial display occurrences inventoried; no real Russian initial-field target authored"
     },
     "evidence": "evidence/ru/delivery-report.json",
     "artifact": "deliverables/Helltaker_Russian_Text_DRAFT.zip",
@@ -827,5 +827,23 @@
       "No listening/lyric/voice-content acceptance claimed.",
       "No runtime audibility, synchronized subtitles or dubbing acceptance."
     ]
+  },
+  "staticSourceHandoff": {
+    "receipt": "resources/source-handoff.json",
+    "sha256": "2ed80273b0a8954bcbda28882cb12677ae4d7058818e9a5189b69ce767646dde",
+    "verification": "evidence/source-handoff-verification-01.json",
+    "consumerReview": "evidence/scene-consumer-review-01.json",
+    "status": "passed-static-source-scope",
+    "sourceCounts": {
+      "visibleOccurrences": 969,
+      "dialogueComponents": 60,
+      "dialogueNodes": 439,
+      "choiceOptions": 37,
+      "specialSceneGroups": 15
+    },
+    "translationEntry": "not-passed: shared renderer feasibility and per-locale glossary/special-scene decisions remain required",
+    "tests": "Three consumer-route tests and two receipt-binding tests passed; actual original installation verified.",
+    "scope": "Pinned macOS Steam build 6791993 with original-findings dispositions and two reviewed repair exceptions; original textures/audio preserved.",
+    "runtime": "Separate, partial evidence retained; no full-game or all-locale acceptance."
   }
 }

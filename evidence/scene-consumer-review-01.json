@@ -1,0 +1,6443 @@
+{
+  "schemaVersion": 1,
+  "status": "source-consumer-contracts-reviewed",
+  "inputSha256": {
+    "resources/source.json": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
+    "resources/initial-text-classification.json": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+    "evidence/scene-fields-v2/objects.json": "820dde366944785b34a7ba5eaca0349e882afa40c33a3b883e08106224380f9c",
+    "evidence/scene-fields-v2/scene-contract-v4.json": "853536ce367acd4361cbd8023f9245f7645274f5e2459c241577e9cae60a696d",
+    "evidence/initial-runtime-reconciliation.json": "6d756c2c7d55340d8006140f0516cba54aac6325ff2b50d07650c669b1076a04",
+    "resources/original-findings-review.json": "2e05465bad589dc6157d8754cf36b2dde4e36049fbe1be20adac37b8fa420209",
+    "evidence/encoded-clue-review-01/contract-all-menus.json": "60304f41b2f0c3acf68bd60ab5763ee02b5dbf505a6878390272f713042384b4",
+    "evidence/ritual-contract-02.json": "63c8e3df22319f03867c627ef2f33b3d5ccd857c53e2d37cbd0040f71bbd7675",
+    "evidence/audio-source-contract-01.json": "bd098738f3cf97acfeabc15b9ca19edebf221f7af96cf30f640aa6d01afb882e",
+    "evidence/scene-fields-v2/all-game-qualified-v2.il.txt": "69a1cedd8c67db38ffd22be3934b4f6be63433a64aad274b693615319aba5e2e"
+  },
+  "recipeSha256": "984d8ef38e040e9a2b442a05b328497949ad91f6780c282b311cf563fbeb9632",
+  "methodSha256": {
+    "GoalSprite::Start": "bf65478ef33b215cbb2085fd4087d35a689ef398dec85dacecc4be3c80e6ee6a",
+    "GoalSprite::Update": "2c8d83c681e1b06a25db5a9851b819d5fbebc3178d39c7d308a4f76d0d767593",
+    "GoalSprite::ChoiceChange": "a2246decb29891bb5abbf16118a63124a75039c9d99ea17ca3f07fe74d7d0cc5",
+    "GoalSprite::OnTriggerEnter2D": "3c18baa26cde00216489fdabc3aa8bd83259de85b0031811ebdcb97185a6c937",
+    "GoalSprite::BackFromWidget": "30346c263b0dcbfee3a0d911e6b836849019a72cc1741c13d66fd68e3da65210",
+    "GoalSprite+<Dialogue>d__58::MoveNext": "8f90be9bb469f8a89ebbbeeff4149e4285c7c0b9d7266b50f863e4081c90e492",
+    "Player::DialogueRestart": "f0446877762b4834e5081a60a8a2f771ac21bf6197a0835946c31dde732f0321",
+    "Player::Advance": "6e629d21c99c815e68adfba1eb9f370ae1861ee85978d04ddbc67c42e918cffc",
+    "Player+<GameOver>d__43::MoveNext": "9c492b8200903a83beca7791cb02af6fe0dc0d0323566c5ab0cc91285f1e113f",
+    "widgetScript::OnEnable": "d7750749b5629e37de6794679084bfc3c37a3bfbf7296d8c0c391d82b3ab231e",
+    "widgetScript::Update": "f1d75fe101c79dfed9a41edd013b915b2bd30dfb90acc9749af0f40b2f7586ab",
+    "widgetScript::ChapterChange": "cb1ad2117cf321ec55baa72f6e8404d2afe6c86b2a2c94ed052bf31c3e3c590c"
+  },
+  "components": {
+    "level0:414": {
+      "rawSha256": "bd9fb0e6daa5584cfe052daed93651ec62f3ba7a22db510128cee3270fa0183b",
+      "nodes": [
+        {
+          "id": "level0:414:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "57ff3a09319f6ce2add4e2f689dd3aedd812f85af8751898925af4018846c284"
+        },
+        {
+          "id": "level0:414:dialogueArray[1]",
+          "mode": "choice",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            },
+            {
+              "kind": "widget",
+              "control": 101
+            },
+            {
+              "kind": "dialogue",
+              "index": 9
+            }
+          ],
+          "sourceNodeSha256": "1ab176cc42d4f25e8c78b093a6c910cccd3b6f3342b6a6f377ef9ac5135cf7ba"
+        },
+        {
+          "id": "level0:414:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "78845181f148f0e2b1347f8cd364c3cebadd3481e5955cc6b030e51552b154c0"
+        },
+        {
+          "id": "level0:414:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "06f98d505e6fe26bc20ed6dfd933a167c2aac7468348c6bef53d71bb6482dc94"
+        },
+        {
+          "id": "level0:414:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "616261122c42ef37a7b49e0fc6a951722ced1218b75d4793d6a73810a2a6a64b"
+        },
+        {
+          "id": "level0:414:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "cef66b659766b13d55f3bd54bc3575fe1e19445417d7dbfe2e6f9da9ca3cf47f"
+        },
+        {
+          "id": "level0:414:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 7
+            }
+          ],
+          "sourceNodeSha256": "b3ac1ff371451482af3bcf3ca3ef56d639d2ef104b94e35a450c297c645e4cc4"
+        },
+        {
+          "id": "level0:414:dialogueArray[7]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "restart",
+              "control": 101
+            }
+          ],
+          "sourceNodeSha256": "26f7e3d521377ad02c61b06b9908d58041691450dd543f1f990276d554fadb3e"
+        },
+        {
+          "id": "level0:414:dialogueArray[8]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 0
+            }
+          ],
+          "sourceNodeSha256": "210d4c3a290030045ff28393bb8bc316b77a20f13a95852bd5642fddd0824898"
+        },
+        {
+          "id": "level0:414:dialogueArray[9]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "quit",
+              "control": 103
+            }
+          ],
+          "sourceNodeSha256": "bb7420423e585ea063756ea4a1451163225749ed7931e298b970548327158a29"
+        },
+        {
+          "id": "level0:414:dialogueArray[10]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "766212ad3f74070d0c861fbe3a3c8a948145281be0345e19b0f8f66b8b576906"
+        }
+      ]
+    },
+    "level10:383": {
+      "rawSha256": "6d751e65030405b3367069178f2858ef9eaf87692ae17c8fb861125f4014eacf",
+      "nodes": [
+        {
+          "id": "level10:383:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "703c35e3a9cc3228a531792ad91ea2bd6092a4cfc59d090ccdcb2081297ed309"
+        },
+        {
+          "id": "level10:383:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "4efbb25f9b4648231def55fa8f86de990955a8c8f932a5a13b3487ebb6c0c2c3"
+        },
+        {
+          "id": "level10:383:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3,
+              "startsSong": true
+            }
+          ],
+          "sourceNodeSha256": "3ddabf7cf218e911fc7dbee2242d44e5730cc9499dc42c78cccb4196785e0719"
+        },
+        {
+          "id": "level10:383:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance-special",
+              "control": 104
+            }
+          ],
+          "sourceNodeSha256": "6b84d3c0047bb436351b9d67814d6d99a41032030025234b585a3aed36b79d20"
+        }
+      ]
+    },
+    "level11:4144": {
+      "rawSha256": "388f46833061ea18dc1031693b450fe5ad6374c8841eae4ac34742e74e36cf76",
+      "nodes": [
+        {
+          "id": "level11:4144:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "84c3c5149761fa7755b9646d1e5a482e5cff68676159ee76a38ebfb883de6e12"
+        },
+        {
+          "id": "level11:4144:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "b09dbf0672c1110ca39d630435d3b8ff97bbefb087e953e68f37c439faa00481"
+        },
+        {
+          "id": "level11:4144:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "c8a14b19085c7c1d9f0a2dbfd2054ab91e8cd4c8a05e16ad1a06385ed3fe9958"
+        },
+        {
+          "id": "level11:4144:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "10c934124fda6229847d95f37dea356d58596d3dc4ed894fa13cf1f4f0c5ed04"
+        },
+        {
+          "id": "level11:4144:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "e2da821b234ae20a6a94564bf3dbefb9e8b058db7d12b56450392e7ad7f67f2f"
+        },
+        {
+          "id": "level11:4144:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "4bff61dcae9237a91bdb75b8feef7e2e402bd5b219e4d162e3eae508c4cdfa1b"
+        },
+        {
+          "id": "level11:4144:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance-special",
+              "control": 104
+            }
+          ],
+          "sourceNodeSha256": "043408fa7d56e2d44af4deba9c7d2abe7ab380ab31d348ae925895270e71e1f9"
+        }
+      ]
+    },
+    "level12:4139": {
+      "rawSha256": "863f20f9a82d11e03ad46d9e72a47b4befb5d686583a941d5245c856f73bcd21",
+      "nodes": [
+        {
+          "id": "level12:4139:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "a82f5de4c9e55f513922d87a2a27c4d2b56ec228c268275d94dc25e1d5906ce6"
+        },
+        {
+          "id": "level12:4139:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "e3b13534c871d39d83f492f0b95b4fd1332c0fdc7a98bc6f58ed8bc8d0c2f985"
+        },
+        {
+          "id": "level12:4139:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "7e0308e4123111e57485117110571cdb6531854768e7ca838ea3cb42dbd971d8"
+        },
+        {
+          "id": "level12:4139:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "7b6b23b67347e45be17ff5ddd42a6c25410b4f25c54bc0e38e9dec50fe580292"
+        },
+        {
+          "id": "level12:4139:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "7da5adaf22aee6bf84e9e020c85b1f42740fb8998135eb839a6143687d01071b"
+        },
+        {
+          "id": "level12:4139:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "2f7483cc38a31750e4172a1ad617d4892a45d9f1bd9166acc7430eccbe6539f0"
+        },
+        {
+          "id": "level12:4139:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance-special",
+              "control": 104
+            }
+          ],
+          "sourceNodeSha256": "0171bbd6dbcb19a28f02cdae1b8d6d8f2a8d75d2325a1008e8c6a6ac0627f38c"
+        }
+      ]
+    },
+    "level13:4139": {
+      "rawSha256": "864447dbe8ba95b97bae558ff89d4bb49292fbb8c1ab8e3fe2dbcadca2fbe56c",
+      "nodes": [
+        {
+          "id": "level13:4139:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "558216a38c1cedd8d0af927be82b7eda9ad15616570dff34c4a6a62fc1175dc8"
+        },
+        {
+          "id": "level13:4139:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "59c04ec6e4724090105ea17b198be6ac8419717a2679cd879dc675aaa3dcac05"
+        },
+        {
+          "id": "level13:4139:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "9e40b6604da656b0ce0c1b11cf22854f356a53e55e6164746eaef22a0f31b6d0"
+        },
+        {
+          "id": "level13:4139:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "6609e0931212fb03c2e785f52a38294eda73e28468d97ed59402dec358caaec2"
+        },
+        {
+          "id": "level13:4139:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "92c8139a0a076a7cfd7d8387979f9feb82d9da8b1ea342f71d84681c3b096852"
+        },
+        {
+          "id": "level13:4139:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "7ed1141ca089ce1d25f8fe8b9e0965137093d07b6067873b2ed30a1334074cfe"
+        },
+        {
+          "id": "level13:4139:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 7
+            }
+          ],
+          "sourceNodeSha256": "a6432b95148cddf44bd3b7d03ce261ed027a055a7b866ae79a340d97fcf3b3da"
+        },
+        {
+          "id": "level13:4139:dialogueArray[7]",
+          "mode": "choice",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 8
+            },
+            {
+              "kind": "dialogue",
+              "index": 8
+            }
+          ],
+          "sourceNodeSha256": "45fee9b11186606d25390d1ef3563dfc4292b5b6c908411e8d05c914da9f574b"
+        },
+        {
+          "id": "level13:4139:dialogueArray[8]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 9
+            }
+          ],
+          "sourceNodeSha256": "a0b7bd9369dc92ce538991cef3e5228ea3cd700b77b025b379e968254428557f"
+        },
+        {
+          "id": "level13:4139:dialogueArray[9]",
+          "mode": "choice",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 10
+            },
+            {
+              "kind": "dialogue",
+              "index": 10
+            }
+          ],
+          "sourceNodeSha256": "3f24952db7f225a94addbf1a4c44b6fdf9993df99928bf92511e3791b2d59331"
+        },
+        {
+          "id": "level13:4139:dialogueArray[10]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 11
+            }
+          ],
+          "sourceNodeSha256": "92f97f64cd15dd2782901a1e9ba3834ba468a73440e05c124aa29665edd41aeb"
+        },
+        {
+          "id": "level13:4139:dialogueArray[11]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance-special",
+              "control": 104
+            }
+          ],
+          "sourceNodeSha256": "02be595ef6da929e12151ae79c4531b833ac71ed8b4b51ca95e5fa02bf938f17"
+        }
+      ]
+    },
+    "level14:4161": {
+      "rawSha256": "5b6bfc605f701122edc9985b09dd2aa9472f952d0fd39b1a86d9cf58b784a723",
+      "nodes": [
+        {
+          "id": "level14:4161:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "d8ea3b82451391e4013ed8c7349ff877d9c24a79e85ff6145b591c34c658e22c"
+        },
+        {
+          "id": "level14:4161:dialogueArray[1]",
+          "mode": "choice",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            },
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "b5d1b5ab13f9b19ce82298e24f55abe807365abc29e7d69889952dec4ca72b65"
+        },
+        {
+          "id": "level14:4161:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "ba12afd7153b1b2534359716f1c9f1129500f374eb3904da8e8d66f52ac9a499"
+        },
+        {
+          "id": "level14:4161:dialogueArray[3]",
+          "mode": "choice",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            },
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "9fa6be605a982b0b286e609e85746651bc1f82b0baa172f36a428300fb9f181d"
+        },
+        {
+          "id": "level14:4161:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "f6a1396803fd883193695951a08c9bac321606f6fd1ffd181a9fbbc284f6b55b"
+        },
+        {
+          "id": "level14:4161:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "b262bc19b565896ae66c43055f2280ba9e6a60bf070fd8d952db4b5f76aed807"
+        },
+        {
+          "id": "level14:4161:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 7
+            }
+          ],
+          "sourceNodeSha256": "6184d8e92e78b8871efe94596840dc298617042696bbf1389e9351e557c79273"
+        },
+        {
+          "id": "level14:4161:dialogueArray[7]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 8
+            }
+          ],
+          "sourceNodeSha256": "f8ace5e2783cd4a301aa3b06bfe237b0ac94d7ca3d886ab6adea97285e36d05f"
+        },
+        {
+          "id": "level14:4161:dialogueArray[8]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 9
+            }
+          ],
+          "sourceNodeSha256": "bfb2e095aef748cc033e8006553878a853d50e140155edcc716e4facdd92fa60"
+        },
+        {
+          "id": "level14:4161:dialogueArray[9]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 10
+            }
+          ],
+          "sourceNodeSha256": "41eab7ac40156495a36a60eda8a01c8e96a07b07029b22e5332602622d6f2d64"
+        },
+        {
+          "id": "level14:4161:dialogueArray[10]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 15
+            }
+          ],
+          "sourceNodeSha256": "aba1527f4c80286014051c7e4df647c94b4a1d221472d3dbf046dab013b44296"
+        },
+        {
+          "id": "level14:4161:dialogueArray[11]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 12
+            }
+          ],
+          "sourceNodeSha256": "2e7c2a5644feec22cf636d40991287284766fd9811b9ee72ca25697fc84e8fc5"
+        },
+        {
+          "id": "level14:4161:dialogueArray[12]",
+          "mode": "choice",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 13
+            },
+            {
+              "kind": "dialogue",
+              "index": 13
+            }
+          ],
+          "sourceNodeSha256": "3d0f434a6bef64b008fb60a048fcfebd930a9f35b5aa235d7a0b555d0a214674"
+        },
+        {
+          "id": "level14:4161:dialogueArray[13]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 14
+            }
+          ],
+          "sourceNodeSha256": "0c84d1bad10e655f905593c2b1d6c77341d5eec33a579a6821aca50b663b8e2f"
+        },
+        {
+          "id": "level14:4161:dialogueArray[14]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 777
+            }
+          ],
+          "sourceNodeSha256": "5ccec4a96a046b38ebb8bcc2714d3adc8282b6b47613cbeb84abeae357e027c5"
+        },
+        {
+          "id": "level14:4161:dialogueArray[15]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 16
+            }
+          ],
+          "sourceNodeSha256": "1e448cc0eeeb2661dfa6cc29ca8abebe7f7b7322b9bfb1db16c5432942c46b7c"
+        },
+        {
+          "id": "level14:4161:dialogueArray[16]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 11
+            }
+          ],
+          "sourceNodeSha256": "6a474931f3724d3e46056415f43d7fce88dc04043c6922bc9720ddcb22014f73"
+        }
+      ]
+    },
+    "level15:383": {
+      "rawSha256": "fa10cc657723c52457b05b5d67c4cb016e1329199a3031916521945339126614",
+      "nodes": [
+        {
+          "id": "level15:383:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "c9b47956fac43aa1d94a9577f063158991d4867148b3a4b15f7dcc645d4ec718"
+        },
+        {
+          "id": "level15:383:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "9eea3929ae06c2d17a507e17b7f51e0e609082b2c2b0ab8694f0cb34e5552e47"
+        },
+        {
+          "id": "level15:383:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "51fa5f60880aff538605b2c27d924e008f07253cd79904a0b5e9c8827471556a"
+        },
+        {
+          "id": "level15:383:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance-special",
+              "control": 104
+            }
+          ],
+          "sourceNodeSha256": "1787d3bb91a8824e04b5a901da4eff89d16dc6c9b8d2f4fac353e4081f00e5d2"
+        }
+      ]
+    },
+    "level16:1693": {
+      "rawSha256": "107611930c44f579f0f7ed94591fce1eefd773b3a718e4079704d61081720690",
+      "nodes": [
+        {
+          "id": "level16:1693:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "53007ba84e6df4cdf8a0a564bd08fb8cdc7c8c34954ea3a83fe025af06aba91c"
+        },
+        {
+          "id": "level16:1693:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "12bd8d2c94c21b372aa526c8704d985d1c75e44f3393aa80458b717862c79714"
+        },
+        {
+          "id": "level16:1693:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "b869f79911c32b7fbc091ab12cb3f101ef522d23a1797ae39ab4bf1c32a2d567"
+        },
+        {
+          "id": "level16:1693:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "e6cf2489e0f3762d335e1856416a520f58491528701b42f67f5b89d3fc5f4c33"
+        }
+      ]
+    },
+    "level16:1694": {
+      "rawSha256": "4470e290a64d014b7a88d434eda7386e28d7d422a5fb018b6918e2990ae3c9e9",
+      "nodes": [
+        {
+          "id": "level16:1694:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "153fbea98d5547da3fa452bd2c619ff8dd5ebb3efe1c3af1444d5f6c7af8c5f7"
+        },
+        {
+          "id": "level16:1694:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "5ddc09728a2b2faf6405f6993506b90912cb42224fb6c69c0c884e7a16d0df40"
+        },
+        {
+          "id": "level16:1694:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "46a463f5e03b3a4d7dbb41f5d8e4fc83d162b63b910cc8e03f4f7f3a53863991"
+        },
+        {
+          "id": "level16:1694:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "ca65bf7415c8b31378e026e8c4300b25ff98f9411f5ccbf5ed5c76229cd4cca7"
+        },
+        {
+          "id": "level16:1694:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "fcfebac6e943b1e624c1df3ca67ddd66229a5fc7c689d5fd23d1ad194817fd18"
+        },
+        {
+          "id": "level16:1694:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "039959bb7c07493828b511bdc2040dfca3d5b8ac03ddea3ac63c1545b164dadd"
+        },
+        {
+          "id": "level16:1694:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 7
+            }
+          ],
+          "sourceNodeSha256": "bb0c22e2bcee99fb6c2dbf318a49f295c50d4ce94173bd5e9397d1d0480a8cc7"
+        },
+        {
+          "id": "level16:1694:dialogueArray[7]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "c0878ac991f9f5642a8bd0120c27a780621e95740c67d6fd63205f7287e6f7cb"
+        }
+      ]
+    },
+    "level16:1697": {
+      "rawSha256": "969fce107228fb5c7bbb3f36f79cee186cac8b2eff708df8336052ad2d283327",
+      "nodes": [
+        {
+          "id": "level16:1697:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "297d5683a67bf2b047d3563757b0079ef650d00ce9cebcf72f1db9dc68168954"
+        },
+        {
+          "id": "level16:1697:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "8b089d62f45402d22dac774be0de6e898068b2c1792ecbea0572d0192878c097"
+        },
+        {
+          "id": "level16:1697:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "2944d7786e3c97205fa1c9c593c03057f0d6943f81478b11c0b5a9cd311c0d55"
+        },
+        {
+          "id": "level16:1697:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "0062c4e481b64f885743f02c3b21ca9846aea10f74f197319899b60ffab88740"
+        },
+        {
+          "id": "level16:1697:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "9d30038102bd10803d5e950e6020167636967dd42a39fce166c85aa0a777fcca"
+        },
+        {
+          "id": "level16:1697:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "2988dbf08b8fe4327a0118123943120af8e3c5fbf98be4852272202c15d4dc42"
+        },
+        {
+          "id": "level16:1697:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 7
+            }
+          ],
+          "sourceNodeSha256": "0a5ff2abbc5e48ef151c73901a0d6cad6d2668f35caef334114712e7413b3bc0"
+        },
+        {
+          "id": "level16:1697:dialogueArray[7]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 8
+            }
+          ],
+          "sourceNodeSha256": "ed07e26551fe384972af4761dd8220118e16fdba021f1c10fa2968f82b9260cc"
+        },
+        {
+          "id": "level16:1697:dialogueArray[8]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 9
+            }
+          ],
+          "sourceNodeSha256": "80c77051b4c38d41c1c7852f7f9c8bed202c7f0eb8456d909bd7fde6843dc028"
+        },
+        {
+          "id": "level16:1697:dialogueArray[9]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 10
+            }
+          ],
+          "sourceNodeSha256": "ea874dbd7236d511ed1e0ea32db3cddf0d1fe4282b309106bbab687e947c6d18"
+        },
+        {
+          "id": "level16:1697:dialogueArray[10]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 11
+            }
+          ],
+          "sourceNodeSha256": "d7079c93ac3c667941d3f478f97e5aa78f297280ae7ce8a2da387d686f76a8ed"
+        },
+        {
+          "id": "level16:1697:dialogueArray[11]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 12
+            }
+          ],
+          "sourceNodeSha256": "f7b5f3517ff9dadb97faa19d9ad7bca2f6da9112ee4980ada46f62c9fa352776"
+        },
+        {
+          "id": "level16:1697:dialogueArray[12]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 13
+            }
+          ],
+          "sourceNodeSha256": "4630dc41cf307a13fd39c4df81bb12fcf7b0ff419f7282ccacbc767a4a7c76c3"
+        },
+        {
+          "id": "level16:1697:dialogueArray[13]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 14
+            }
+          ],
+          "sourceNodeSha256": "a214cd3c12c5142716ea889891e5514dd7ef311b753fc72967c3c6a25bdb2033"
+        },
+        {
+          "id": "level16:1697:dialogueArray[14]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 15
+            }
+          ],
+          "sourceNodeSha256": "f13a0dadc9e1c34ab509208a524d0cb2f31198c63d0cf48f65d9d5e4e2dfc7c7"
+        },
+        {
+          "id": "level16:1697:dialogueArray[15]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 16
+            }
+          ],
+          "sourceNodeSha256": "b2e78af453d430a7edd67ff8c7fdec8e9cb3b128629a7b14054d0fc5f22678fd"
+        },
+        {
+          "id": "level16:1697:dialogueArray[16]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 17
+            }
+          ],
+          "sourceNodeSha256": "2a06d497b01f5ecb6dd9649ef032f347db8cd3e6511c172eaa7398509c05db0a"
+        },
+        {
+          "id": "level16:1697:dialogueArray[17]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 18
+            }
+          ],
+          "sourceNodeSha256": "1a2a21c968363d73d44eabeecaaec1b22fc0118401e7ee990f96e409ea743e15"
+        },
+        {
+          "id": "level16:1697:dialogueArray[18]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 19
+            }
+          ],
+          "sourceNodeSha256": "4ec0d87539adf6c6394d943e97a9ca05b948aa25985218cbad99303d01c0ccd3"
+        },
+        {
+          "id": "level16:1697:dialogueArray[19]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "19c8af7c0635aac39bb068ceca971b6822861e8fefb00d48a089689e1af192dc"
+        }
+      ]
+    },
+    "level16:1698": {
+      "rawSha256": "51fe88c1876d98f44ec3517730e726669b32162d1bb436d382d66680182af875",
+      "nodes": [
+        {
+          "id": "level16:1698:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "6cf773e8629d988df81179295fc871f6ae2812b7fec092a3b538857ce88fa8a0"
+        },
+        {
+          "id": "level16:1698:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "e2217eb7cf3eed815ff88f92728edd0eff2bf5cbf99dd2a5980a058b7a0e9a59"
+        },
+        {
+          "id": "level16:1698:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "3f84ed10aa61aee6c5a021ae65bb58aef0320cd3e4e0e9ed9d058d3579409624"
+        },
+        {
+          "id": "level16:1698:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "8f5683d34554e89e1e908c1d3e709dc623b8fe06d82fe42ec2df27d6ebd6ab42"
+        },
+        {
+          "id": "level16:1698:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "64f7128d909dd68199301e432e693bcaef2bd8b538061337b85fa78240194352"
+        },
+        {
+          "id": "level16:1698:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "4e2e8dcc1da748b55c96e1fc66cbd8fbfb71eeeac3568818abe22412c575a069"
+        }
+      ]
+    },
+    "level16:1699": {
+      "rawSha256": "467beb2c598b3a72e7102a7c469bcfb36c5220ad69d2ec19ffe5c4da1b1a7a6d",
+      "nodes": [
+        {
+          "id": "level16:1699:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "148f83b267438a04f5ffac1b690b33749b5d6864d68443afa7c3971fbf9adf1f"
+        },
+        {
+          "id": "level16:1699:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "a6cbd3d8da649a458d1b4b725380fea7dea214dd7e36f4225165efa2205b8943"
+        },
+        {
+          "id": "level16:1699:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "8e7dc8d09201134d5c7b73df01ffbe4099e0656712ac1bca637e5d966d5c4729"
+        },
+        {
+          "id": "level16:1699:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "1120518823ee0a041a270e8320df93f62d1573e867bdd5d0a400c41923c9a6a1"
+        },
+        {
+          "id": "level16:1699:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "c2e194f25d740fc4e6ce99f37e03528908803fd81e4da4a4adf074eebcc25391"
+        },
+        {
+          "id": "level16:1699:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "59f26e2188cb82aa7c76cda4fa7bda3b7737b42732a6b3b398366f21103360a1"
+        }
+      ]
+    },
+    "level16:1700": {
+      "rawSha256": "36f0a3f3d01975a83f9ffba865f0db293b7dbebb6475a1870815f95dd4dc5628",
+      "nodes": [
+        {
+          "id": "level16:1700:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "80ca870aace12a8c6f8211888dd7f07c62bfb178644a365669783ecd30e9997f"
+        },
+        {
+          "id": "level16:1700:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "4265b83f1a4944f6eb768acd5c7f209c9297adfa27b8459388be14b965b99fd3"
+        },
+        {
+          "id": "level16:1700:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "b9c3b0cc1ec20d046a67be453825162f95413789e29efd8dbf4eb3d904d605af"
+        },
+        {
+          "id": "level16:1700:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "6ece14c2fb4de826332a477478a4fde2313359babe74caa0f4362ae53a7f8267"
+        },
+        {
+          "id": "level16:1700:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "7f88eba945c005aaf6a0bf4cd729fe4a0af5ba1ad8d0c831f7cb1b976511acb4"
+        },
+        {
+          "id": "level16:1700:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "58bef5a82545be9ab0c7386c98f8594e392c7550e4f8f2641ff699762b93e9ca"
+        },
+        {
+          "id": "level16:1700:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "74729c59e14cd38285062f4088e032bf822c5b4a6991627c0304b68bbb3c29db"
+        }
+      ]
+    },
+    "level16:1701": {
+      "rawSha256": "0353de85829eff6bfa39d362269cfb024b9002f695fab4dc4e7198c4271ff2ab",
+      "nodes": [
+        {
+          "id": "level16:1701:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "21c3879158378735605d5fd35249ed6beefac1334cf8d118281258104f5f1c0d"
+        },
+        {
+          "id": "level16:1701:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "b896f7ab8031c9b7155b80e079bb60ceea34acccda2c6e2dbb545a8570ad0ee2"
+        },
+        {
+          "id": "level16:1701:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "57575d6f50095bf965495ca68a3556ce2c24fd6178f77066cf631c87e1bc4025"
+        },
+        {
+          "id": "level16:1701:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "fc0a595b498c294b94f86c7d3326891a82e0c63b633bad08aafbca85819fab0b"
+        }
+      ]
+    },
+    "level16:1702": {
+      "rawSha256": "ebbbe13f6e54d3eea50b64bcbef0c2bd6173fc565d3bb9994dcf0456eeff5d68",
+      "nodes": [
+        {
+          "id": "level16:1702:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "d2eb5856b91b9befe5c785846ba4f7b80dba377cda6c757b9b8304b489afeeb2"
+        },
+        {
+          "id": "level16:1702:dialogueArray[1]",
+          "mode": "choice",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            },
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "c26773b27ac51f81d855eb51a8869dfdc7ad5903d94c652abe3b537cc5147a69"
+        },
+        {
+          "id": "level16:1702:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "61c837207cd8d75af0abc67fd7d3df91d2b86e22e4dca7ebf51dee6bf0994cb9"
+        },
+        {
+          "id": "level16:1702:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "33e43c95d80c8166ac606e12da4ab4582e04ced5a24f0b4d74696d4d6fc3ec2f"
+        },
+        {
+          "id": "level16:1702:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "cf049782358b09b4ae403cbe8ab2f10264561f38524df5d7d372b82bb9674dae"
+        },
+        {
+          "id": "level16:1702:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "e30569c456f4deb113ac5235289be97b090c95c1b7246c21e006a5b124f12156"
+        },
+        {
+          "id": "level16:1702:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 7
+            }
+          ],
+          "sourceNodeSha256": "0f6a6b77a4ae186a54b1304a813f4928832f246d65499d9886d32fd05ee81370"
+        },
+        {
+          "id": "level16:1702:dialogueArray[7]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 8
+            }
+          ],
+          "sourceNodeSha256": "a514cd9217ce42ba6a950bc505ff4ae1f79b427dcf6d507badd335c827721982"
+        },
+        {
+          "id": "level16:1702:dialogueArray[8]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 9
+            }
+          ],
+          "sourceNodeSha256": "ea5f962c888804b83fa36cadb4edbce85e8327d6edbc49e604fae79d06894a78"
+        },
+        {
+          "id": "level16:1702:dialogueArray[9]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 10
+            }
+          ],
+          "sourceNodeSha256": "1de752153eb653e8266fb2c06843d91789e3083771bef8faac7818ad60c4f02d"
+        },
+        {
+          "id": "level16:1702:dialogueArray[10]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 11
+            }
+          ],
+          "sourceNodeSha256": "fa242e39673d334abaacc3a1bfd8c1b1b0b28acfdc196c72df302f95bc3095c4"
+        },
+        {
+          "id": "level16:1702:dialogueArray[11]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 12
+            }
+          ],
+          "sourceNodeSha256": "eb94f5c6428662498d489f18dc6ec859ca7a43df399da52823711689251b7b67"
+        },
+        {
+          "id": "level16:1702:dialogueArray[12]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 13
+            }
+          ],
+          "sourceNodeSha256": "f28b4bed34ce9d381e6c02b4ddb91d4df5017c0b8b977505edd0696a9a135787"
+        },
+        {
+          "id": "level16:1702:dialogueArray[13]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 14
+            }
+          ],
+          "sourceNodeSha256": "d8a0706f7ded197663cf47fcae9092f296acd6d8f537f0643719afa4ddbba723"
+        },
+        {
+          "id": "level16:1702:dialogueArray[14]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 15
+            }
+          ],
+          "sourceNodeSha256": "0e0beb961c1209c30f8d6ff1f939baba3d89ce220bb9cbe55a7e9148a2cb2794"
+        },
+        {
+          "id": "level16:1702:dialogueArray[15]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "load-19",
+              "control": 105
+            }
+          ],
+          "sourceNodeSha256": "c0f2e1d6987f9def2ff9345b08564d61b23823da32848b566d8166b6916761ad"
+        }
+      ]
+    },
+    "level16:1703": {
+      "rawSha256": "1b7e2290d67f7777fa8b3813af7b42a401da0e3513e1c7af0535d6c138dd231d",
+      "nodes": [
+        {
+          "id": "level16:1703:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "361e1d2d861f3bc7c34f775b7c41e11fde172f2013eafd5ff052cd73ac58949f"
+        },
+        {
+          "id": "level16:1703:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "7a107088644d5b7f5f98ab892296a4a8caf65fdc41dfb9c19f22096c56d4ec46"
+        },
+        {
+          "id": "level16:1703:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "bb39d82098a4cd0d4894d3e8e4ff15e410402ff2a8334de7e99810b169a7c399"
+        },
+        {
+          "id": "level16:1703:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "5c8eab4cf17867ce53e77c491089e015f73fbe4afb7a7068eac459970dade887"
+        },
+        {
+          "id": "level16:1703:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "2b4418d6c90a63b90eb6baf808e9e99dc1bb08cb13b59989ce8b44aaf79e3f4a"
+        },
+        {
+          "id": "level16:1703:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "ff7b6bff5efeb82e0a6d36b27c1ce99b2f7fa9fdd201a14983a7efc29a99a742"
+        }
+      ]
+    },
+    "level16:1704": {
+      "rawSha256": "f796f8ce9247649fa4fae94792863f51c4cddc4fc068a1b87a38e827f7257331",
+      "nodes": [
+        {
+          "id": "level16:1704:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "30e01b9107a6942807c5b8d22315b5b2ad5bd97c109aacb31d9167bba1a103df"
+        },
+        {
+          "id": "level16:1704:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "e7a87df71518de735c408a4a29ee3d7da36931e1c52ee48781c6b67ad27ff709"
+        },
+        {
+          "id": "level16:1704:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "0137db4fa8846dd9889920dec82cfb44fa32fe5bc3372b11a01a8ce8ad7e7e97"
+        },
+        {
+          "id": "level16:1704:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "54a40c19dacd0abb5c8eadde785ace9fee4868b75bb23bdb6bd0e88abe0811e0"
+        },
+        {
+          "id": "level16:1704:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "20eeab8996ddcab353101c3288e302bd97320f4c72ed74fa73505902d3a74227"
+        },
+        {
+          "id": "level16:1704:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "d7247551a18eb097d78e85212b093f7d529a6453d737d24134cb13fa7c6741eb"
+        },
+        {
+          "id": "level16:1704:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 7
+            }
+          ],
+          "sourceNodeSha256": "c27ad4b92b85340770abf9c0a26cc67d46cb152790b15e93f3c3a2be71e63aef"
+        },
+        {
+          "id": "level16:1704:dialogueArray[7]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 8
+            }
+          ],
+          "sourceNodeSha256": "1dc070c2199631a3c26ff8dc52665374e59f9e5f17ebc2f1c4a377d88d5f62a5"
+        },
+        {
+          "id": "level16:1704:dialogueArray[8]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 9
+            }
+          ],
+          "sourceNodeSha256": "02dde13b495f77e28ea6d58e8288ebbe23b3fe15922cf0a733ee77c4f7b5ae1c"
+        },
+        {
+          "id": "level16:1704:dialogueArray[9]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 10
+            }
+          ],
+          "sourceNodeSha256": "78a78d3cbeb85f78fc0f14457721d81242a10742a2af1b5e006185a2bbc1493a"
+        },
+        {
+          "id": "level16:1704:dialogueArray[10]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "7b588dc144a552f02643cbb93f6bf0684c3bf5e0ac037283a5b513b5c9616964"
+        }
+      ]
+    },
+    "level16:1705": {
+      "rawSha256": "7156d11af3cd9eda1eedcc6de334e35291bb72b5dca2f6a7c45a06e25fa1096f",
+      "nodes": [
+        {
+          "id": "level16:1705:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "72f64d18eeb33346d2d85f498a39e9a6c37423443a11145609cf117ac8643aba"
+        },
+        {
+          "id": "level16:1705:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "7e04a085b3c820a1f01d5c79785e37ddf9a36b3d95449067b97171476b23435a"
+        },
+        {
+          "id": "level16:1705:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "8cf9f521489a58b0be224c221fafbd45028bad012efe644f1403d10c980cf440"
+        },
+        {
+          "id": "level16:1705:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "56ee1ec638596de3e414466c1ff28df8c25b03c7529aaf06eb77b181f5b61bb1"
+        },
+        {
+          "id": "level16:1705:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "746153d9571a5a5accddd1ca4c24f81f9e9e7169f5bea55aecbd6c452184a58c"
+        },
+        {
+          "id": "level16:1705:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "8fabfd8733308fffdc1e9846d54c2f34fa342188ef1e6958c00ca76044691426"
+        },
+        {
+          "id": "level16:1705:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 7
+            }
+          ],
+          "sourceNodeSha256": "14444b5cc4a4350da9893b1ec76cde8c60908eb1c81fcaa275498c64426eb134"
+        },
+        {
+          "id": "level16:1705:dialogueArray[7]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 8
+            }
+          ],
+          "sourceNodeSha256": "67be1afc9a9a2c70740a8704d323d84840eff40b90db66a28d0a06ebd9f2f58b"
+        },
+        {
+          "id": "level16:1705:dialogueArray[8]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 9
+            }
+          ],
+          "sourceNodeSha256": "ef41835a31e96e1ac2781de90b561413ddd2936602364f327c638244033f9366"
+        },
+        {
+          "id": "level16:1705:dialogueArray[9]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "cd5c2ccd8af3243031809f0c6463ad452644315bf956f7829d46335219a5f388"
+        }
+      ]
+    },
+    "level16:1706": {
+      "rawSha256": "7f59d3ecf8a921d2415f6e34a3a013624e01ba5182d9f55097d6617aeca2fe6f",
+      "nodes": [
+        {
+          "id": "level16:1706:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "9c851297dddb0f65a0f17538eb3b25f49fdf5431798c197e4c45f01cbda076f9"
+        },
+        {
+          "id": "level16:1706:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "5eb48b5fdd67f218f1328b96184fd9b5391bff2532a999e9b79b105c96a3cddf"
+        },
+        {
+          "id": "level16:1706:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "5a5e316d35b8b61b1005cf8f3c12b9c3c7f4de0f0bf8ab2709a1b132126d6016"
+        },
+        {
+          "id": "level16:1706:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "0ba3848d4b717515a170a574100d2eae3fefa9153403e6206fc5e1d66ae4b7af"
+        },
+        {
+          "id": "level16:1706:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "27750e6576ba779b14839e191ffbb0853e3f40f36523e93c6651e5f473f46d8e"
+        },
+        {
+          "id": "level16:1706:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "72514701e3f0a0a1c1335ff99a30171ed1b26776875a9deff80f72043b81c237"
+        },
+        {
+          "id": "level16:1706:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 7
+            }
+          ],
+          "sourceNodeSha256": "03b4d866e76fb67e6d7de5277abaa8a19e15b92b3e047251058a7ab7390f0332"
+        },
+        {
+          "id": "level16:1706:dialogueArray[7]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 8
+            }
+          ],
+          "sourceNodeSha256": "f340478834727ec7680e01737d458f07decf0f6f5378d26202182ec5b63d53b4"
+        },
+        {
+          "id": "level16:1706:dialogueArray[8]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 9
+            }
+          ],
+          "sourceNodeSha256": "1cff86a93af80c874bc66889d16b06c40de6597aee21d19372706c1eb2200ff8"
+        },
+        {
+          "id": "level16:1706:dialogueArray[9]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "6d1e59958b6d5e442a0f39c392d2730d33d029443d19162b364e4fb624faa093"
+        }
+      ]
+    },
+    "level17:413": {
+      "rawSha256": "6b164f6618e2a760ce25ebb115b9d7786a9bc72a60dce4b238ac20d647b56376",
+      "nodes": [
+        {
+          "id": "level17:413:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "e19d7bcd137ef8ae9ff33766145dbf68dfd936dc835e5f7f56439db9b886f371"
+        },
+        {
+          "id": "level17:413:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "62169ca65bfa7f76127d7a1f211a0941f21022feb962babfb1acba8978e7a713"
+        },
+        {
+          "id": "level17:413:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "c210a43dcaf6914e08f902a31e67c370d42913490a601a5219a7f78c2c07d7a3"
+        },
+        {
+          "id": "level17:413:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "f67524b3fb7ce3b32ef41d8198c23300ac84a5e409dc0eb6493180a3cd6e6400"
+        },
+        {
+          "id": "level17:413:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "a9eafd89d0cb990bfb5467abf63d821f79daa59ba9500a646ff968041f2030e9"
+        },
+        {
+          "id": "level17:413:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "12f9ce4a127dea67fb0fe92e3f7e2aa447f19f47a9476fdfba7ac47b182bb180"
+        },
+        {
+          "id": "level17:413:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 7
+            }
+          ],
+          "sourceNodeSha256": "3ed702a27a5afa9d3d4361f186a70e5a563989e767dfa189c00e12f2da49159b"
+        },
+        {
+          "id": "level17:413:dialogueArray[7]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 8,
+              "startsSong": true
+            }
+          ],
+          "sourceNodeSha256": "7348296cb2946d00b03f2fe44ea5a4dc6bad44492124da95f50d72cb83f71dc8"
+        },
+        {
+          "id": "level17:413:dialogueArray[8]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 9
+            }
+          ],
+          "sourceNodeSha256": "4fe11587361605c9a7d81e2435a1b6bb5fbe97743b4e5b72de6a740f13d00779"
+        },
+        {
+          "id": "level17:413:dialogueArray[9]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 10
+            }
+          ],
+          "sourceNodeSha256": "073bfbf68d02341356d937b2ed456f0f393721e1024a1a024ec56e25158e0129"
+        },
+        {
+          "id": "level17:413:dialogueArray[10]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 11
+            }
+          ],
+          "sourceNodeSha256": "7e1ea2dd83648849ea782e70eaaf91e5ff144cc4b8a54e989504d182a7d36815"
+        },
+        {
+          "id": "level17:413:dialogueArray[11]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 12
+            }
+          ],
+          "sourceNodeSha256": "fb7ecc9ff6df6a47be7ea26e42cdd39267931c8a9e9b662e44c65ebed3faaee8"
+        },
+        {
+          "id": "level17:413:dialogueArray[12]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 13
+            }
+          ],
+          "sourceNodeSha256": "581ff4259f3e634b27eb13e36ae82d02f6b6e487c8d39637a2c597434a37d9a9"
+        },
+        {
+          "id": "level17:413:dialogueArray[13]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 14
+            }
+          ],
+          "sourceNodeSha256": "57cc64efb1b5aae2c84ca14ade1d9ee1f2fe2e94186fe094b12814eb14baa429"
+        },
+        {
+          "id": "level17:413:dialogueArray[14]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 15
+            }
+          ],
+          "sourceNodeSha256": "09d52b2efe29e8a0ba65edf50984f1dcad249aecd00ad539d033b5eef5823a00"
+        },
+        {
+          "id": "level17:413:dialogueArray[15]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 16
+            }
+          ],
+          "sourceNodeSha256": "15a5e3568bd5b11f9c1a35d07052cc4c8d277aac5f0e4adb5bdc2cdde98b4c13"
+        },
+        {
+          "id": "level17:413:dialogueArray[16]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 17
+            }
+          ],
+          "sourceNodeSha256": "8a39faa34d604d6bdc5e659222b0bb3a3bc7cb9f7ce1dd37d83b4827407ec792"
+        },
+        {
+          "id": "level17:413:dialogueArray[17]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 18
+            }
+          ],
+          "sourceNodeSha256": "791341e797d4eb822c93faabc1f0a27e738d5ef8740d7752864aa116dc3c4cbc"
+        },
+        {
+          "id": "level17:413:dialogueArray[18]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 19
+            }
+          ],
+          "sourceNodeSha256": "f229779e8f6d21e33c6c0728c6278e07ae469b57073c85eafd078a6463d7ec86"
+        },
+        {
+          "id": "level17:413:dialogueArray[19]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 20
+            }
+          ],
+          "sourceNodeSha256": "362fa9dce896e71aaeeb9327633775ec36faa264d2698006c67e0e337d00fdcc"
+        },
+        {
+          "id": "level17:413:dialogueArray[20]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 21
+            }
+          ],
+          "sourceNodeSha256": "513c584ec00a5f2b3582cec30044b870fe143efb9632094677372f693490b25b"
+        },
+        {
+          "id": "level17:413:dialogueArray[21]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 22
+            }
+          ],
+          "sourceNodeSha256": "b9274aee188f6e4c8eb792233e61bea929596bcd202a23024c6940d0d2c1a41c"
+        },
+        {
+          "id": "level17:413:dialogueArray[22]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 23
+            }
+          ],
+          "sourceNodeSha256": "5eba1678e148de72239ff4f8ae5750c0e9305a5aa3d9c197b63a0a113edadd08"
+        },
+        {
+          "id": "level17:413:dialogueArray[23]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 24
+            }
+          ],
+          "sourceNodeSha256": "97ee961f194a738979ae3609443f9a41b9d43eaaad70f38848853beca6097c95"
+        },
+        {
+          "id": "level17:413:dialogueArray[24]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 41
+            }
+          ],
+          "sourceNodeSha256": "3cfcd59471b2703c707d79f566a580938e8bbb4e2e1aae6b7b116942452cf7e6"
+        },
+        {
+          "id": "level17:413:dialogueArray[25]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 26
+            }
+          ],
+          "sourceNodeSha256": "084f7ca9d15e15dbdf647a47c7e105790c435ec86577341a734f9a18969d6bd5"
+        },
+        {
+          "id": "level17:413:dialogueArray[26]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 27
+            }
+          ],
+          "sourceNodeSha256": "e4759b4ca601901622ae3d8e5c69167bb0b625e461526ae00d84d2de67579b57"
+        },
+        {
+          "id": "level17:413:dialogueArray[27]",
+          "mode": "choice",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 28
+            },
+            {
+              "kind": "dialogue",
+              "index": 28
+            }
+          ],
+          "sourceNodeSha256": "fcedeb6852357f549fc1e6cb2a15ff578e6be5829db8792f21726c3b56e361ac"
+        },
+        {
+          "id": "level17:413:dialogueArray[28]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 29
+            }
+          ],
+          "sourceNodeSha256": "cfd58cd36e53c50ee6240b875f4fbde121dc17fb1405b219a0e62f53a91d7e16"
+        },
+        {
+          "id": "level17:413:dialogueArray[29]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 30
+            }
+          ],
+          "sourceNodeSha256": "73480b2a5594bcb05e2601fe87b82474e4b93ecfdec296a282ff541502ebe995"
+        },
+        {
+          "id": "level17:413:dialogueArray[30]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 31
+            }
+          ],
+          "sourceNodeSha256": "e374ea83041c95b2e916b3b59a87fed30d86cd9b813e6860921a498be21dddd1"
+        },
+        {
+          "id": "level17:413:dialogueArray[31]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 32
+            }
+          ],
+          "sourceNodeSha256": "417171e9dda05448dbc070486452e4620ff8fd092e84bb650bfb2d5851a10b4c"
+        },
+        {
+          "id": "level17:413:dialogueArray[32]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 33
+            }
+          ],
+          "sourceNodeSha256": "47f1ea4d10e728873a1b0aa51d31077b98a249a7ea07bdcb9cb49e728058451f"
+        },
+        {
+          "id": "level17:413:dialogueArray[33]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 34
+            }
+          ],
+          "sourceNodeSha256": "5168f9d914cacf34cf032d1f050fee9c8401f26ac596f523623452ad1dbb1f4e"
+        },
+        {
+          "id": "level17:413:dialogueArray[34]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 35
+            }
+          ],
+          "sourceNodeSha256": "c1b4976864004e13c5a1815f4729c23e8c509150f98e170ce705e2ebe5d09774"
+        },
+        {
+          "id": "level17:413:dialogueArray[35]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 36
+            }
+          ],
+          "sourceNodeSha256": "ea6a6e9ab4dc915f774438ecdccf62f0d15e2afd95177ff0d5821e762fbce5bd"
+        },
+        {
+          "id": "level17:413:dialogueArray[36]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 37
+            }
+          ],
+          "sourceNodeSha256": "049bfa37733629b6502cd9b58163a69fcdc9cf908e57b4a336e24ed163a8661e"
+        },
+        {
+          "id": "level17:413:dialogueArray[37]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 38
+            }
+          ],
+          "sourceNodeSha256": "de0c0ef788544cf00c54d4b5cc6438623999a10cf56ea8a48b6d347ed8c8d4a1"
+        },
+        {
+          "id": "level17:413:dialogueArray[38]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 39
+            }
+          ],
+          "sourceNodeSha256": "c093271316e0cf597425222fd1137e7a297ae4e2e940f9faae0250c9d7f88975"
+        },
+        {
+          "id": "level17:413:dialogueArray[39]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 40
+            }
+          ],
+          "sourceNodeSha256": "214d68b57969863b06fbaa91a04ffe2e57c0814e4eac546f034f7b1c026b7444"
+        },
+        {
+          "id": "level17:413:dialogueArray[40]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance-special",
+              "control": 104
+            }
+          ],
+          "sourceNodeSha256": "93fb7674f59d498adc5e87e083da240c653969f0cf04f1ed98cb4fad1620a537"
+        },
+        {
+          "id": "level17:413:dialogueArray[41]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 25
+            }
+          ],
+          "sourceNodeSha256": "842a16cdd15f2752002bd28e3124c02fb9342d27c3eafa3650955378aa267bcf"
+        }
+      ]
+    },
+    "level18:449": {
+      "rawSha256": "b437f0274a032870bae5a387f39d7c8fb12af591ea03fb566b9f84eead032e50",
+      "nodes": [
+        {
+          "id": "level18:449:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance",
+              "control": 102
+            }
+          ],
+          "sourceNodeSha256": "c2362f1ba59451968214f7cd1457cd393401f0540af3b55f1bc939ecbecad75b"
+        }
+      ]
+    },
+    "level19:410": {
+      "rawSha256": "9ec15650fdb1760ca750489b9d2f6bb8b867a7d2c0dbc7294863cbcf970bf048",
+      "nodes": [
+        {
+          "id": "level19:410:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance",
+              "control": 102
+            }
+          ],
+          "sourceNodeSha256": "418b6aebeeb47991ff008702f93b53bd5c2cf021468a26c2b801c8f10c8bf131"
+        }
+      ]
+    },
+    "level1:683": {
+      "rawSha256": "5996f42027e568c485a3c2adee091eaea2d05d0a756d8002fe157a0a17e3e2ba",
+      "nodes": [
+        {
+          "id": "level1:683:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "556d333acc0d7c5aea5057ed7a528e8d659821fb2dc7aa6cd6ffafce5a513cef"
+        },
+        {
+          "id": "level1:683:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "d3a05a6a206baee42da8a11d5acf50a2713fdc502ca72452580d02cedf53dd16"
+        },
+        {
+          "id": "level1:683:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "7d9ed7b8fa833bf145895404977bb7a382093d0931f78c1e3a28d8fb68766adb"
+        },
+        {
+          "id": "level1:683:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "e545faa353b6e9dc767285a3a5617da35b6577ed1e29e67ec7709988247b817b"
+        }
+      ]
+    },
+    "level1:684": {
+      "rawSha256": "241010252b81b3444cdb558783644513f87ca83b51a5fb275a7b9207ad1bfe5c",
+      "nodes": [
+        {
+          "id": "level1:684:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "c7c7a59bb8e6181d88125dc331e6f5c27afa24f3679a0925af8c19f8857bf3fa"
+        },
+        {
+          "id": "level1:684:dialogueArray[1]",
+          "mode": "choice",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            },
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "7ce39b0480b602b85b31562d3a78ba6b8a394e1dd7bad3bfe7a9e8a13c5ce25e"
+        },
+        {
+          "id": "level1:684:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "1b4acecd436dc77c369b055319740625cede6ef69be383b76bc00e4913ef6d2f"
+        },
+        {
+          "id": "level1:684:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "restart-current",
+              "control": 666
+            }
+          ],
+          "sourceNodeSha256": "25aa95973db60c99e21c51ed4b7d16baea1a9cf3c3b9add92f46c315e3f2650b"
+        },
+        {
+          "id": "level1:684:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 777
+            }
+          ],
+          "sourceNodeSha256": "27874ade54cc5fae44c835de0f21ea399ee68ce99e126fd1c7872d29672f168c"
+        }
+      ]
+    },
+    "level20:396": {
+      "rawSha256": "df439a0bbb3fc658cf4c99d495efa429a520b0c155dae247490a2d0919958ee4",
+      "nodes": [
+        {
+          "id": "level20:396:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "257c04bf8a491e9a07c4e559d6f5ebb4362f8852c21f29a255e0552d2832b59c"
+        },
+        {
+          "id": "level20:396:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance-special",
+              "control": 104
+            }
+          ],
+          "sourceNodeSha256": "870d689453780164550c829f2b0c73a2689c99f72fcdf929662ed0215be873c0"
+        },
+        {
+          "id": "level20:396:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "widget",
+              "control": 555
+            }
+          ],
+          "sourceNodeSha256": "3c42de20971760a30b7d1c810a8ac3755cf955a71d8e048f90aa794d4ab2264b"
+        },
+        {
+          "id": "level20:396:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "f70b9439e2c6b8e4314973de65ead35e57d757b4f2bb48bdebdccab5cae9e6bf"
+        }
+      ]
+    },
+    "level21:909": {
+      "rawSha256": "82b96dc33b2d2df3094d8f5fa7d0f14d8158b4f078e6b0dd0387973b6c3c1432",
+      "nodes": [
+        {
+          "id": "level21:909:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "4d73b31e835b3e17b0df711052042d71a0bac514bb05b23a5725cdbd1847d13c"
+        }
+      ]
+    },
+    "level21:910": {
+      "rawSha256": "3c07c96147a1bfbea27ea11160be406bc31d0c23eb265a3e10c582eeae1c41e2",
+      "nodes": [
+        {
+          "id": "level21:910:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "28a20083e9a41abcab98cf4c6859800628896b144d3d8946f21659343cd613b6"
+        },
+        {
+          "id": "level21:910:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "51a8ef15ec740ee1cf2eb7fcf1c844f6d684dfe5460172cbdc75857e3b365d39"
+        },
+        {
+          "id": "level21:910:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "f7e88a7e0dfc86db9c552dbd4ee1f886928db362159a62d8d20241f82a72c551"
+        },
+        {
+          "id": "level21:910:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "bdd0159c9b50b70e870f1988fbcd4280bdb038a7badf478e5deb8f373691c6e3"
+        },
+        {
+          "id": "level21:910:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "861f00b9a63d62a4d08cc5d4f1739781fa59f5f11aef215bee0d939009ff153c"
+        },
+        {
+          "id": "level21:910:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance-special",
+              "control": 104
+            }
+          ],
+          "sourceNodeSha256": "edf65160d7eb8d26f2f6aa9c6bb63b5ae20d359434185616339e091c3d985174"
+        }
+      ]
+    },
+    "level22:1164": {
+      "rawSha256": "555ca8a74b0f4c4f9accb930d3544c4f785bfd51489b4d34abf3591fe11f94da",
+      "nodes": [
+        {
+          "id": "level22:1164:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "b9a8487dc02cd420a612ed53da34e7751671a5fa967e67a71edaa32036d9615f"
+        },
+        {
+          "id": "level22:1164:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "ff2127ba45e0323e4bbd626144d0c4f879d0c0def61c0027de0275b1c9524517"
+        },
+        {
+          "id": "level22:1164:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "0174283ea75e3d3912213f351a2389c3f7bc03b1f65962e072d0c6f799565ade"
+        },
+        {
+          "id": "level22:1164:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "0839fd7155fa0338b963e92772d31b55370d4f0d012c58576e2ef5d94943539b"
+        }
+      ]
+    },
+    "level22:1165": {
+      "rawSha256": "aae6f5a7da6c61862335f4379df3c31a8e3fd0c2a1bbcb6348d3eb112458f1c8",
+      "nodes": [
+        {
+          "id": "level22:1165:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "b682e51ff7e9131c8c35769b9e8a3bb832bae33572b4c6c59a823728a0d072ba"
+        },
+        {
+          "id": "level22:1165:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "dbafe1d41ad446ab2fde7cc91a7bf6d4ea9ee53e60bb40f4cee2dcf15ea58e99"
+        },
+        {
+          "id": "level22:1165:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "390c8332d03c16bb7c17acd67d096f8740de79872ae96abf15daf6fec9da4d1a"
+        },
+        {
+          "id": "level22:1165:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "86bb0c992ac0f91bd9eea03d98c1dccd8a0cab531039cfa2ed472ef4d72113eb"
+        },
+        {
+          "id": "level22:1165:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "3ec569ff74270acbf344f089006b00df76a2afac163d44bea20faf6aa4218687"
+        },
+        {
+          "id": "level22:1165:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "0e890ff07e39c3f648fce1c2ba0c0a2aa23de2f644bc63a0ca6b21233b677de0"
+        },
+        {
+          "id": "level22:1165:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 7
+            }
+          ],
+          "sourceNodeSha256": "542ad9823e5cb646c92006e33ffe8df20425d73505f717e696bd56d13c3fa456"
+        },
+        {
+          "id": "level22:1165:dialogueArray[7]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance-special",
+              "control": 104
+            }
+          ],
+          "sourceNodeSha256": "29e39d761c1bd713c8465b2ad38cc0cab248d1afcb5b050a1757d8021a22a857"
+        }
+      ]
+    },
+    "level23:1062": {
+      "rawSha256": "8ed8b462d8d6702696c4c7bec440767647e2793dd5ccb46611bebd1a02a338ca",
+      "nodes": [
+        {
+          "id": "level23:1062:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "dfa92680230e6c76c7f77fc2aa283f1b2c8018b1906c512ad2abbdc763d0d88e"
+        },
+        {
+          "id": "level23:1062:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "cc37ff8d58cb5a8b25eb173c4dd6620c102d8066c185fadd1aa7cbd94b2103a9"
+        },
+        {
+          "id": "level23:1062:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "b244ff1dfeb59ae57d224d15c5b4fe8456f18f7366be094d0878eec188ad03d8"
+        },
+        {
+          "id": "level23:1062:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "276f0cf51f9672f80c7c4881c9dadf6b64184fa5d5ea8002c28f0067fca820de"
+        }
+      ]
+    },
+    "level23:1063": {
+      "rawSha256": "fc5b987cbca24f667454031718ece9a0bf71cc4929cb314c748a665ff1350dde",
+      "nodes": [
+        {
+          "id": "level23:1063:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "bbadb1e1ebd893d39c3cec9d5e8031e6be985c0e609317ff89ffb7bb5ece338b"
+        },
+        {
+          "id": "level23:1063:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "5519b455a351d4a342bb36a5cbacd6ee7b751624501cd3b4dc3ff977efae2ec4"
+        },
+        {
+          "id": "level23:1063:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "1edd2de29b1c41576bd88cc237c04d311e1899e6533a02c3fa14d09542d5dbca"
+        },
+        {
+          "id": "level23:1063:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "ce84d314610de0bc16442c317623af2f4f1481ec8ebf4faf560bfeb1e88f34d7"
+        },
+        {
+          "id": "level23:1063:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "9b80a738ca4952abbc38802e4e7eedc29be49b86ce42b0970f2282f515a53431"
+        },
+        {
+          "id": "level23:1063:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "ab535804d34c50e5fe14892b727a80bd22188bfed6fd0dca52bc3edfaa45179b"
+        },
+        {
+          "id": "level23:1063:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 7
+            }
+          ],
+          "sourceNodeSha256": "6bd804738c0f108651ec1b279afe54a8318c9951990d9dfc46ddbdb32d10e203"
+        },
+        {
+          "id": "level23:1063:dialogueArray[7]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance-special",
+              "control": 104
+            }
+          ],
+          "sourceNodeSha256": "3510594754e039c4e9194f13b0f3cffda00fda149904289add511fcbc9f59049"
+        }
+      ]
+    },
+    "level24:1274": {
+      "rawSha256": "869ce54f1a752894b89f6ea16873a0e64781437cd15bbdbcf155cbe67764d07d",
+      "nodes": [
+        {
+          "id": "level24:1274:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "0f0fce1ca54d7ed60fa9adaa53590f8ad50d7f7ca37c82a048ed5bb9255b8398"
+        },
+        {
+          "id": "level24:1274:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "9b36275deb23f53ddf0ec1cff33efe1d39ac6b9bf90631932f44b7d04882f73d"
+        },
+        {
+          "id": "level24:1274:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "4bac8fa2629417e5152378b4b2a4f2ca82d9c77b58abec13b58db62a29886698"
+        },
+        {
+          "id": "level24:1274:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "5a8c4c6676dee4f3dae2073d162005d501a25b20fded792babebf6e4cfbfc3b4"
+        }
+      ]
+    },
+    "level24:1275": {
+      "rawSha256": "724a0d1aaff16f072777527ff1fc824c8b98df8cca2fa1f7aaa436fbe76af2e4",
+      "nodes": [
+        {
+          "id": "level24:1275:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "60d9da94e155f03ea1375639dbfc10faf5837a572ec06a3cd662222b876ce30b"
+        },
+        {
+          "id": "level24:1275:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "eefcea96bfba8595056058291c87e1d4ecafa77628aff9b8d3fa5eca22e22ef5"
+        },
+        {
+          "id": "level24:1275:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "6d15217a439b214ade3b646cd49207794918c8b0a976ea7703743bffa84d0551"
+        },
+        {
+          "id": "level24:1275:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "086d08d544c2c8259ac24382322249814c4f8211a10bf9fd3533b7634bc34eda"
+        },
+        {
+          "id": "level24:1275:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "de88480fe7c70b082cd3aa544f27ca15e15aa09856253aa26bafe45ae23361b9"
+        },
+        {
+          "id": "level24:1275:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "6990e216651d7d3e6b3999645dda32823854cd5828a1a48cd6b8e1e9b4c8dd6a"
+        },
+        {
+          "id": "level24:1275:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 7
+            }
+          ],
+          "sourceNodeSha256": "1e7ae728225393c28d7cf9aa9a5d146285381521bdc45d12594ed742932e500a"
+        },
+        {
+          "id": "level24:1275:dialogueArray[7]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 8
+            }
+          ],
+          "sourceNodeSha256": "0ce13984d42658d86154f3168ddf344e2ad9496fbd709bccd441a04018fb5fd2"
+        },
+        {
+          "id": "level24:1275:dialogueArray[8]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance-special",
+              "control": 104
+            }
+          ],
+          "sourceNodeSha256": "51a459e5083e4b46595f7738725c6559241c01067d30e575b437530c3ec78850"
+        }
+      ]
+    },
+    "level25:1079": {
+      "rawSha256": "a00d6b522f3b50b144be40f9fa2189be5022d8d8c6cad874c645044eb22fdfa1",
+      "nodes": [
+        {
+          "id": "level25:1079:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "0fc349b280e30cef3c49fda014fb2def24d618b9a2e1c7ae1403bb2279312047"
+        },
+        {
+          "id": "level25:1079:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "ddda210202ec070cf21b23a26f9c63e898c152a22ca1e5156d6762e663112bab"
+        },
+        {
+          "id": "level25:1079:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "2f24daad4cce95db7401c5a4cf08246fe9902c19c766ed849a1ba3b3240ca88e"
+        },
+        {
+          "id": "level25:1079:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "1881973cd90ba0b0e289135971352f161c27a40d6482ec7111cf57eeacd976f6"
+        }
+      ]
+    },
+    "level25:1080": {
+      "rawSha256": "c157e8244b97acac69476d148dcd8ff8808f7022bd399bdb3fc4cbdfe08a9aea",
+      "nodes": [
+        {
+          "id": "level25:1080:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "baaaf9116c94f6fe28980efb3cb96d180e0556a6d19fa35ed399266a48d750a7"
+        },
+        {
+          "id": "level25:1080:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "28ddbb868d1b5de817dd80b0f1ad925ba5c4472bc91fdc580f5b27853ffc7f0c"
+        },
+        {
+          "id": "level25:1080:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "14c86bfa8e7c5e804293c54d2c1317ad2029e39fc313dc3f86182fe940f2b58a"
+        },
+        {
+          "id": "level25:1080:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "4d695fac2954d5a6b7c8340c0a32ba944cfca15ab7a8ab5b1317317aa598823c"
+        },
+        {
+          "id": "level25:1080:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "33de434832b230c6ce6f2fa99044f395a7d6efa62bf27a013d3660e8d85fba53"
+        },
+        {
+          "id": "level25:1080:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance-special",
+              "control": 104
+            }
+          ],
+          "sourceNodeSha256": "96691d86f79b44a78d1cb340e71658b7a9cae44b71081ff28514f6c0af1c0f31"
+        }
+      ]
+    },
+    "level26:1698": {
+      "rawSha256": "8a4b19204fc324c1920f0361af33e1ab8b27e0f2ff0ad618fbac55edd240ac18",
+      "nodes": [
+        {
+          "id": "level26:1698:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "2c7634e5eb03f35daa34d30c25b140e3200913ba89adcdef2ff4187e41997fc7"
+        },
+        {
+          "id": "level26:1698:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "3a9e0f0489aaea42ead373b1dfdd3dabff4cf9fe3e21c0232d58adb3411010ff"
+        },
+        {
+          "id": "level26:1698:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "87a098fe7ddacd4996d1a0320353b65e997437a625a5283841865a29f7d2b27a"
+        },
+        {
+          "id": "level26:1698:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "02509d48c0d2cf3e08432a8974e22759b8f55332bea816e12afb666c3bfc3fe4"
+        }
+      ]
+    },
+    "level26:1699": {
+      "rawSha256": "89e62429329a50980d7fe0c49250281d7dc5dfe0d6d54ec8446acf7a7fd561e1",
+      "nodes": [
+        {
+          "id": "level26:1699:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "af03c6d352e2ac19366fdf88c01e72e9b9fdff8d249b8b3bfe2528da28455994"
+        },
+        {
+          "id": "level26:1699:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "828fdec5b6104f977af322be0a2e4ab394be667542e24c8fc04961920e62e11d"
+        },
+        {
+          "id": "level26:1699:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "2f2e107883947ec57b1f01a401a5ff1876ccbbf09c4cb2ab9febb7a987e5adb3"
+        },
+        {
+          "id": "level26:1699:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "5d9a9981f4553a6b750b802a40573794c7a480fe3de4a53757f6c2b1e1749c79"
+        },
+        {
+          "id": "level26:1699:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "2dcc35f97463094cb6fa06f3d9fc571709a63cc7d029493b7a22c43406f17194"
+        },
+        {
+          "id": "level26:1699:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "ed88abcb1d30da5c4f0ee7fbd4040d8ddf5c4155bd127b3faf24fc4e1d486a93"
+        },
+        {
+          "id": "level26:1699:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 7
+            }
+          ],
+          "sourceNodeSha256": "3ea72513ddc1af0461e8e97909997bce3aee382ec2f1718f3563f88fcf88ed38"
+        },
+        {
+          "id": "level26:1699:dialogueArray[7]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 8
+            }
+          ],
+          "sourceNodeSha256": "0e943833ca6f539f2f08c9c1f1ba3b7ac42bccfea22de92d1100d7f41ef07a63"
+        },
+        {
+          "id": "level26:1699:dialogueArray[8]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance-special",
+              "control": 104
+            }
+          ],
+          "sourceNodeSha256": "4d4f60b89c12b1aa271fc9ab4d822c9d905a971a70438ad19ab0ae1999564697"
+        },
+        {
+          "id": "level26:1699:dialogueArray[9]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 10
+            }
+          ],
+          "sourceNodeSha256": "b58f83fc4e087a5aa8b82422d9f931a0fa7f148b033d5e2392b50245d6453d83"
+        },
+        {
+          "id": "level26:1699:dialogueArray[10]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 11
+            }
+          ],
+          "sourceNodeSha256": "96bb1f2d27ac5c07a77c7d4392ce8e05875189c4aee3ef464c0426c05c257265"
+        },
+        {
+          "id": "level26:1699:dialogueArray[11]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance-special",
+              "control": 104
+            }
+          ],
+          "sourceNodeSha256": "680608b9fce1935d8d7738dd3d77fe317e879e2e4f56abd3d567f40e6ff05cac"
+        },
+        {
+          "id": "level26:1699:dialogueArray[12]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 13
+            }
+          ],
+          "sourceNodeSha256": "975e3da05e409040736699abdcb977c318cb883a81d4ca781d78b8043d930658"
+        },
+        {
+          "id": "level26:1699:dialogueArray[13]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 14
+            }
+          ],
+          "sourceNodeSha256": "e99a35fd46f146e34ac2c5a520051839b765d1f944b4f155052c6786aed3a68e"
+        },
+        {
+          "id": "level26:1699:dialogueArray[14]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 19
+            }
+          ],
+          "sourceNodeSha256": "c66b8f70e34ce4434292a82b77f065bc63769e8fd912e8615e107741a704358e"
+        },
+        {
+          "id": "level26:1699:dialogueArray[15]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 16
+            }
+          ],
+          "sourceNodeSha256": "6ab5e7acce45ba5d2968fe9b7949c553f82469d02ec8c25bb82456bddc2bdf6c"
+        },
+        {
+          "id": "level26:1699:dialogueArray[16]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 17
+            }
+          ],
+          "sourceNodeSha256": "c2944a096afa51b6c35b15e549cc2880fbb728a8203efe7774a70d4723b947b9"
+        },
+        {
+          "id": "level26:1699:dialogueArray[17]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 18
+            }
+          ],
+          "sourceNodeSha256": "625ec928f9efa025807c558162f80613c89fde7d7112a0756a8e1ef0a50a7868"
+        },
+        {
+          "id": "level26:1699:dialogueArray[18]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance-special",
+              "control": 104
+            }
+          ],
+          "sourceNodeSha256": "5dcd6dc3aaedd66be2241ff0975aa2f09240daf7fd68a7a16825421c563ea109"
+        },
+        {
+          "id": "level26:1699:dialogueArray[19]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 15
+            }
+          ],
+          "sourceNodeSha256": "050ea46c902efc7803d7faf9b236590eea6cd86fac760c03534e23aaa70c53f1"
+        }
+      ]
+    },
+    "level27:2886": {
+      "rawSha256": "dafc069751cbf3460f1abe8efd8ff38c6e5a5b8a0b5b0a530fb0cd1cbc00e820",
+      "nodes": [
+        {
+          "id": "level27:2886:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "276c8a5e71f9149af102f9dfff726b8a33fb75a3c7f412dab56e43fb662dfd6a"
+        },
+        {
+          "id": "level27:2886:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "b6d3cd84cc3e30f4b72cad4a5d55481dfcfe447ac0f3bfb54cf73381226132ba"
+        },
+        {
+          "id": "level27:2886:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "9828a6abdbd4ca2f014889801380baa9681979e13bac587d57c079af5ba5deb5"
+        }
+      ]
+    },
+    "level27:2887": {
+      "rawSha256": "b8aa500643355e8b9294a72823442dcf5988dfff191c7c31f2319934480a76f4",
+      "nodes": [
+        {
+          "id": "level27:2887:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "e91146f8f0fe92e075f3c260b6a58446a0b86208868ebed782d0ec55a92a5387"
+        },
+        {
+          "id": "level27:2887:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "95bd5969e0d45500aa155b26187a285bfda508dedaddce47471366930a2cb93b"
+        },
+        {
+          "id": "level27:2887:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "9a3c05aa0b20acd2a16a2454003029f1b77bb63de293a8480e503f67b9fb6595"
+        },
+        {
+          "id": "level27:2887:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "934aacc6611604887888ef753dd2dcb5c2d5a9b8c35fb4fe5d262cfd525ccb39"
+        },
+        {
+          "id": "level27:2887:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "3ce73ef8c18f06ff96e363864ffa582da73885af45ffad69cbdcd9ba1f24dc93"
+        },
+        {
+          "id": "level27:2887:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "02f11ce3dbd94a0e960a39f2a441fd22634c09c1545512b4febc95ccff8fcf27"
+        },
+        {
+          "id": "level27:2887:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 7
+            }
+          ],
+          "sourceNodeSha256": "3cbe99e9f96166c8969b055090890051451c0c346e0170f49033a27f0c00a9d3"
+        },
+        {
+          "id": "level27:2887:dialogueArray[7]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 8
+            }
+          ],
+          "sourceNodeSha256": "6b3e7a17e24dfd63541082b9b7646ac59b74f0bbd3baaedc13782d6e7aa6e4e9"
+        },
+        {
+          "id": "level27:2887:dialogueArray[8]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 9
+            }
+          ],
+          "sourceNodeSha256": "cab8f35dd58c024c6064473082c586b926fa2c9300226c131ca3940c15400c83"
+        },
+        {
+          "id": "level27:2887:dialogueArray[9]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 10
+            }
+          ],
+          "sourceNodeSha256": "7d5ecfaba9fe7b2ee1e13f6bc8dc44b34c4f984c90058233d02bad17f0de2af3"
+        },
+        {
+          "id": "level27:2887:dialogueArray[10]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 11
+            }
+          ],
+          "sourceNodeSha256": "9ddff0665ca3870998234f29d1ddc75c762ef97276104a4572217d471f0859dd"
+        },
+        {
+          "id": "level27:2887:dialogueArray[11]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 12
+            }
+          ],
+          "sourceNodeSha256": "97dbd3f79147f2e7614d7c98689449020782b9a6a786019d82cb7bb280bef23b"
+        },
+        {
+          "id": "level27:2887:dialogueArray[12]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 13
+            }
+          ],
+          "sourceNodeSha256": "5ce0d2442c9fd5d95638156e61c45992b1772fe2b7b9ffe3163b199090ac5e2b"
+        },
+        {
+          "id": "level27:2887:dialogueArray[13]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 14
+            }
+          ],
+          "sourceNodeSha256": "d9216efc7e35b02499cf7a33e72b30355771a0d93fd6049f18af4d6695489e54"
+        },
+        {
+          "id": "level27:2887:dialogueArray[14]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 15
+            }
+          ],
+          "sourceNodeSha256": "42e0cf20bf4cc0fed09d18a5aa86f2417a5bc987c28bac85814419e883694e95"
+        },
+        {
+          "id": "level27:2887:dialogueArray[15]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 16
+            }
+          ],
+          "sourceNodeSha256": "c5bd1a4d8768879503a8ba5b4f79972bf0a35d1b7884ac69ff0109b0daaa7238"
+        },
+        {
+          "id": "level27:2887:dialogueArray[16]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 17
+            }
+          ],
+          "sourceNodeSha256": "653bad227dd314c100d67883bb30b6eb70078e803dae92b1395eb9f88d0df147"
+        },
+        {
+          "id": "level27:2887:dialogueArray[17]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance-special",
+              "control": 104
+            }
+          ],
+          "sourceNodeSha256": "0f737929a9e0fea290c1ed7abbb2dacc231389d88f4708951d7bbf1e74ec731e"
+        }
+      ]
+    },
+    "level28:396": {
+      "rawSha256": "fe7b90c08ef024da40e3cbb53900aaa83f21b75abb0a526eb6454b594ff6c0e0",
+      "nodes": [
+        {
+          "id": "level28:396:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "094e09aacf197c37a9ac89e501f401f4d42ffcb7671633a619f7d722dea70373"
+        },
+        {
+          "id": "level28:396:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "5cc8c5b52bd83c9cc16d549664e69ff8fb018d7565189998f72408882eef38a9"
+        },
+        {
+          "id": "level28:396:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "af03a96012aa51c3cc90df4902056c6614f0ad5c1b9e51ec51603f13e7d5ac0a"
+        },
+        {
+          "id": "level28:396:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "1922865f350f33f67a5b26dc59d425fa82a41741ff9ca7fbf404f561bf633acc"
+        },
+        {
+          "id": "level28:396:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "6e5972e9ff63673b2239a02284350002e0694d670428ec9b65d0bfdd5e67d71a"
+        },
+        {
+          "id": "level28:396:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "121651b39aa4252d3e390f319baa69c7f3531e9e085607743b4325bad15af4b3"
+        },
+        {
+          "id": "level28:396:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 7
+            }
+          ],
+          "sourceNodeSha256": "cf9f4ca7b477a9b466b852c91560f4fdb7268d84e69e847faa528825f6e36d24"
+        },
+        {
+          "id": "level28:396:dialogueArray[7]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 8
+            }
+          ],
+          "sourceNodeSha256": "e56d8704f9420caeb68c633fe55c1db28d604f64f5532d24f4fd704789052bda"
+        },
+        {
+          "id": "level28:396:dialogueArray[8]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 10
+            }
+          ],
+          "sourceNodeSha256": "64d53eca8e9269346088088ba90f121bcea4ebca72e521592a9d8b9e421bcc26"
+        },
+        {
+          "id": "level28:396:dialogueArray[9]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 10
+            }
+          ],
+          "sourceNodeSha256": "abd89804917e3f036801b7c94d6d2e54811ed0e0efb1dae85ce5100c61453cb4"
+        },
+        {
+          "id": "level28:396:dialogueArray[10]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 11
+            }
+          ],
+          "sourceNodeSha256": "0f694bc2d8d999b918fd9a5b3effa89494ce4eb4bf2a13cc0bf0acdcc20b9057"
+        },
+        {
+          "id": "level28:396:dialogueArray[11]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 13
+            }
+          ],
+          "sourceNodeSha256": "ef9e2b37250fb60ebfcb4cf23e6ab516c241f19f72cc8c5e47344375a677a7ea"
+        },
+        {
+          "id": "level28:396:dialogueArray[12]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 13
+            }
+          ],
+          "sourceNodeSha256": "34d25037b592881928f8d0297e2dad121163a785911847214f3fb9c0afeae3c8"
+        },
+        {
+          "id": "level28:396:dialogueArray[13]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 14
+            }
+          ],
+          "sourceNodeSha256": "b189e525d67af15b32e05f89903428a31cd90d4c8f669f5c09fc56e4114a376e"
+        },
+        {
+          "id": "level28:396:dialogueArray[14]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 15
+            }
+          ],
+          "sourceNodeSha256": "f3c9ee5f0b89d1ca67707c4673b42b114106e6731bc3052ea6fd4151295490c7"
+        },
+        {
+          "id": "level28:396:dialogueArray[15]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 16
+            }
+          ],
+          "sourceNodeSha256": "9af78b89911a0253bdf25bfc3ce95eedeb9a4168c1797d096b8ea3fe69ea6f73"
+        },
+        {
+          "id": "level28:396:dialogueArray[16]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance-special",
+              "control": 104
+            }
+          ],
+          "sourceNodeSha256": "cd212b7397ccb8767b340909b0ee99183877d33f3cf02177fcd9c85f332a0343"
+        }
+      ]
+    },
+    "level29:440": {
+      "rawSha256": "0820f567e56979573c431b7c5e4265817221c7b0f8e98018224fa5d06c8146c4",
+      "nodes": [
+        {
+          "id": "level29:440:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance",
+              "control": 102
+            }
+          ],
+          "sourceNodeSha256": "759d7992ba9969feb7de3ac497144d6775a0645de1e58217582eeb65b6103780"
+        }
+      ]
+    },
+    "level2:705": {
+      "rawSha256": "8ae411357e682bdcdc1353ee8e8ba9462c73d9cd781e30f9365a97738a60fedf",
+      "nodes": [
+        {
+          "id": "level2:705:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "d65e5f8b6af4d13b376c8fbe2baa035e983052cf28d179ad6903fdfd5cf83496"
+        },
+        {
+          "id": "level2:705:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "71a8094f7c4f707b96e981921ee66ff83616046aa7a9ea1f0cf95a5b6e514be8"
+        },
+        {
+          "id": "level2:705:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "80a984c6d4e7b4edc12db656616aa1ede707d70495e2a39600c8c91c04a6c0bb"
+        },
+        {
+          "id": "level2:705:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "7642b21c78475cfd14da5d854b11beb9e7dd515ec8ae45327142dd73ec8864b5"
+        },
+        {
+          "id": "level2:705:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "widget",
+              "control": 555
+            }
+          ],
+          "sourceNodeSha256": "6aecfd546dd1a55e59f78925851028493d6179b2212f909b5cf65971c0792bc1"
+        },
+        {
+          "id": "level2:705:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "0f1da2f0c2fbf1292760cc8329afbf2a87c8b7f0beb869b5577eec135a2cfe39"
+        },
+        {
+          "id": "level2:705:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "a9ea9eb7822acdc171130b8e0a28cf97789c2a37134318ba4b303fab3b12f83d"
+        }
+      ]
+    },
+    "level2:706": {
+      "rawSha256": "a8f3811ac55a33f5a9c3299f8b5a9387ef9c82a3027b4839892ce820bb0630f7",
+      "nodes": [
+        {
+          "id": "level2:706:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "267029ce1ad46dc0ca6c8a41a49244bd82a58befbf622b52a0cbe5aca40ce456"
+        },
+        {
+          "id": "level2:706:dialogueArray[1]",
+          "mode": "choice",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            },
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "aa75d2022c6edd050c29f8c221e9442ba7b8df4b7417c305a213162d08faada9"
+        },
+        {
+          "id": "level2:706:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "006e180e720854311fb428cf96c92021eb7ad08ad543d20402e81c69eaa1e624"
+        },
+        {
+          "id": "level2:706:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "restart-current",
+              "control": 666
+            }
+          ],
+          "sourceNodeSha256": "0b4f14f06231c64a643e7b2766173a65b089b3f3254b4ab07a70af3c3957564d"
+        },
+        {
+          "id": "level2:706:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 777
+            }
+          ],
+          "sourceNodeSha256": "57c74c42c7c70a3aca561fba99ee7d3f1fb13898f6f53ff388a08438ac81ce2f"
+        }
+      ]
+    },
+    "level3:839": {
+      "rawSha256": "172bbbe86fbb23a1ca16a1650a19a8b67d08ce6466272efee49eff8be685dc11",
+      "nodes": [
+        {
+          "id": "level3:839:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "fa5821a8bc470e057a15cc242af29cefc152c8959854d148c208d31d0d72a37c"
+        },
+        {
+          "id": "level3:839:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "80fd4ccd104e234a623796ffefee7c9276eaf1e837b8b46a6276406135600e10"
+        },
+        {
+          "id": "level3:839:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "874504b84798f7a1e467aee24b655ac735290dc021415be2bd5c18bc8686b203"
+        }
+      ]
+    },
+    "level3:840": {
+      "rawSha256": "6940b04d6117959dfce4b81083fd983c01504898bc3a5cf5c322cad44210e5cd",
+      "nodes": [
+        {
+          "id": "level3:840:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "b290587aa85a6e1955ef745f0dd7ada6783842486918c330509105fd11bf8193"
+        },
+        {
+          "id": "level3:840:dialogueArray[1]",
+          "mode": "choice",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            },
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "c9f46db5f1394551a3f739be0892d1a3b9aed1bfc8f49a731c8ba34c421280a7"
+        },
+        {
+          "id": "level3:840:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "95e9523dd870d84e821d3fbca72d5829c39294f571aa7dccef5f8b459b1ffe9f"
+        },
+        {
+          "id": "level3:840:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "restart-current",
+              "control": 666
+            }
+          ],
+          "sourceNodeSha256": "bb9e872eefdeca7f4068ef2b566b6a3249d01594f8d136b026ab00eb2cbc8dd0"
+        },
+        {
+          "id": "level3:840:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 777
+            }
+          ],
+          "sourceNodeSha256": "8ae455c1be9e945b54ee1be4a07af1af814a812350ea26904be6b9b3075fc563"
+        }
+      ]
+    },
+    "level4:690": {
+      "rawSha256": "9a9e09282d22e3ee7035389848bfec90ab92bcc15825adc9be109fcb23917479",
+      "nodes": [
+        {
+          "id": "level4:690:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "29a6f32b2a4ea809283f5fb556591c1de85cfc758fa92752903b838ebbd5def6"
+        },
+        {
+          "id": "level4:690:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "31a1397eb7b8a49626193b2fac8a435ebba6d97106ecc445bd4dace2732118a6"
+        },
+        {
+          "id": "level4:690:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "7cae47f39bf818f2fb8062b7752937e8b0d88ebf570e4fc0b34c00eed6e3af99"
+        },
+        {
+          "id": "level4:690:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "bb61bdd1fd7ed8b241559565f0c91ac0cec2389f6f70c8ca308891ee51e7c659"
+        }
+      ]
+    },
+    "level4:691": {
+      "rawSha256": "ba6e0923b4b719c8b98af13ce0c4b09ee662e383aa3e07307b3e31ecad7aee5a",
+      "nodes": [
+        {
+          "id": "level4:691:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "47f0b6b58946f716ae08b8558fff1c25014ea94e1cfa8096a56b869d3d56c976"
+        },
+        {
+          "id": "level4:691:dialogueArray[1]",
+          "mode": "choice",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            },
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "03ccc8dafdbecc0ea9e72360e9c2552087636cfd8f7ac63ecc9cb2256630bfbc"
+        },
+        {
+          "id": "level4:691:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "631bff193bcb7e3a55f97cab9c768b1027f85888ef573dc1f599e9b22ad45525"
+        },
+        {
+          "id": "level4:691:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "restart-current",
+              "control": 666
+            }
+          ],
+          "sourceNodeSha256": "da4e251776591b5b0d99faacb0a2f4cf77df1a762372e5978fec62602310b323"
+        },
+        {
+          "id": "level4:691:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 777
+            }
+          ],
+          "sourceNodeSha256": "1d38c39484255558638b9407738700e077d3f63e08e757f97ad29f0be27e787f"
+        }
+      ]
+    },
+    "level4:692": {
+      "rawSha256": "7b879c54bf4cb7a3cf689ccfe9f1988030b6f67aa4f85fe4e7f58dd5247d2ce5",
+      "nodes": [
+        {
+          "id": "level4:692:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "f0c93fc7dd5e5e1b6d0067d734a8d29c7d8102a9686f2b9a25069a559f70c6f6"
+        }
+      ]
+    },
+    "level5:713": {
+      "rawSha256": "0630b16d79140c23a7f61c2186005af80913b5ad4a01fe4d7c29b2d756564db7",
+      "nodes": [
+        {
+          "id": "level5:713:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "229fcee93f8e0f5c15a8dd1347c5d45d472356f777f28f8d5c252fab1824e9da"
+        },
+        {
+          "id": "level5:713:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "228d22ffdaaddc2984f59ba397c00a5e63084adb29db76a0373f60301eab017f"
+        },
+        {
+          "id": "level5:713:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "69bff73477657cfc5c57eae7cf93665c6cb17250030fefb87f11e2caf0451f61"
+        },
+        {
+          "id": "level5:713:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "c315f9fd018c708c82a98abad28c0fcbd151fe676c9292afc39c81ff4e291129"
+        }
+      ]
+    },
+    "level5:714": {
+      "rawSha256": "98aeb0c6c44b8e1e73e4c9a6ad7e8a8090a142c048a9dec4edb6531032928122",
+      "nodes": [
+        {
+          "id": "level5:714:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "ba38362b0da248d306185dad1d617af73b7a153d7469e8c7725daf0976ec063a"
+        },
+        {
+          "id": "level5:714:dialogueArray[1]",
+          "mode": "choice",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            },
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "c360d4e85538cd9fc5ea2446eb6f314dfb664198135f5e3e664e6c5e9a02640a"
+        },
+        {
+          "id": "level5:714:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "68b2255c737d7af05c112ff585c3d161eb51cebd886a13e1b03899a7ba70e423"
+        },
+        {
+          "id": "level5:714:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "restart-current",
+              "control": 666
+            }
+          ],
+          "sourceNodeSha256": "61bfc0899bdea764ecd424896c7e61a4e42dadb3f07d50e4911b5fa5631398ca"
+        },
+        {
+          "id": "level5:714:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 777
+            }
+          ],
+          "sourceNodeSha256": "7aecc4687eefe33a6c984a1755417af5e1fe5d5443f1e63fc3ffd10c9ba3508f"
+        }
+      ]
+    },
+    "level5:715": {
+      "rawSha256": "45926dbd0330ca66753a4af2d5f398b75bbef253e8393f788516bde52c3afeab",
+      "nodes": [
+        {
+          "id": "level5:715:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "bbef7a2e1418e7b4ec0337079807bfa2e5bcb84c9354421b5f4001f82dd0c476"
+        }
+      ]
+    },
+    "level6:808": {
+      "rawSha256": "524833422de4bd36a057c04f704554e2daef06a3e0f837534414cbf867e2e427",
+      "nodes": [
+        {
+          "id": "level6:808:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "b19be8e6173be4c9b626fc05ebfb2edbf208380318390d58774bd0ebc3ad7843"
+        },
+        {
+          "id": "level6:808:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "8035b61be71c177cccb5112fc976e8ce8f2f990590d4e3994cf5d1d1a9a014fa"
+        },
+        {
+          "id": "level6:808:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "e9d2f74df3e4eaa6e9e32b2bd66ece6f92deba876c14161d10e11479d20a75eb"
+        },
+        {
+          "id": "level6:808:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "acd4f31f5b6af42dbd60a93b1e9d22037dd2226bbec0f0503b51a25bee4374da"
+        },
+        {
+          "id": "level6:808:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "aa3d929699d88cee7e9ce533ccda866253cbf160b46dc5f4686c67636a08bcdb"
+        },
+        {
+          "id": "level6:808:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "01909dbba14fa86772b64f1c711420e91d67cd60c6a37d71a3c8082d553ab0dc"
+        },
+        {
+          "id": "level6:808:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 7
+            }
+          ],
+          "sourceNodeSha256": "235cc622860ebcb7a98bc782998c0259c0a76460a7d14a5c6d576139fe9aba24"
+        },
+        {
+          "id": "level6:808:dialogueArray[7]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 8
+            }
+          ],
+          "sourceNodeSha256": "c56815fc5df20b1d21bc65f8eb2faa46b7d77a4cce6c5655479d554317fb71e2"
+        },
+        {
+          "id": "level6:808:dialogueArray[8]",
+          "mode": "choice",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 9
+            },
+            {
+              "kind": "dialogue",
+              "index": 10
+            }
+          ],
+          "sourceNodeSha256": "e7407d6d1c8862ec4cf55ca7702b085361424674c5ae238689f901875db726a4"
+        },
+        {
+          "id": "level6:808:dialogueArray[9]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "da0c1a03af1525fbc0736e46b249b3b234f38eb680abe87e2d2dff49ad9896cb"
+        },
+        {
+          "id": "level6:808:dialogueArray[10]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 11
+            }
+          ],
+          "sourceNodeSha256": "4b7d38e68856fdb682ef91aa4e75935bbc4387b124b8374deb806128aaa25a67"
+        },
+        {
+          "id": "level6:808:dialogueArray[11]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "restart-current",
+              "control": 666
+            }
+          ],
+          "sourceNodeSha256": "3158bb47bad2b6717d40e4d6b8c5b25b7321980fa9e3077268521482c0c4c108"
+        }
+      ]
+    },
+    "level6:809": {
+      "rawSha256": "bf1c6c72ae7eb7321eba9d46a164b0ba15fe54cb9f84319af7e7ff4f8dc81757",
+      "nodes": [
+        {
+          "id": "level6:809:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "515795a14ac3bfbe47c1348e579d3223e1a76262290c9f7b20793ff2653c7063"
+        }
+      ]
+    },
+    "level6:810": {
+      "rawSha256": "e038ffbfa8fdf6a4480c63ac69ecc89db4889f9d27d6ec8227f6b79ead202abf",
+      "nodes": [
+        {
+          "id": "level6:810:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "b5a5cac2f8617f4b57fb07f25dd020a1928e38815b21b8917dd9fa1e637048f0"
+        },
+        {
+          "id": "level6:810:dialogueArray[1]",
+          "mode": "choice",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            },
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "8c48a1dc49858d8be704ae907503364279d97b3890a16e98368fa276b3c91b48"
+        },
+        {
+          "id": "level6:810:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "0889459890d6742b3e529528b44e0da4aeb8e2977a48892e0aa4d8a5a47baaa7"
+        },
+        {
+          "id": "level6:810:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "0ef7b6ff445344d0c0fcf66c062812863288c4f74e80090a093ef29cd054ff30"
+        },
+        {
+          "id": "level6:810:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 777
+            }
+          ],
+          "sourceNodeSha256": "374789c01a1cd7140b7b5bffde36055a917b82f0cf5e514f7afa74f3347fe0cb"
+        },
+        {
+          "id": "level6:810:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "restart-current",
+              "control": 666
+            }
+          ],
+          "sourceNodeSha256": "5625932c368d84a0ed954985cb5686ec5cafe4b2b090fd19d012545291824016"
+        }
+      ]
+    },
+    "level7:749": {
+      "rawSha256": "0c983b93f881795c61ccb29695b9dd325493463bf51c94656b60f880ab3f2d3a",
+      "nodes": [
+        {
+          "id": "level7:749:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "457d48eff7fc16e42e9bd84cc24bc21d15e5fa815b19e724296bb17321a67f74"
+        },
+        {
+          "id": "level7:749:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "e8601911df65218827deaa6cab2c346700129ca6e0c42d95fea6d7ab2fd0a17c"
+        },
+        {
+          "id": "level7:749:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "5a002260be4d91f9af0e737da1d7f54ace20e0f868a2a53d0394ea414ab261e4"
+        },
+        {
+          "id": "level7:749:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "debdbcd631e6ce7c9693b2bf5b9ca628d55b369d02ccaee156811561478961ee"
+        }
+      ]
+    },
+    "level7:750": {
+      "rawSha256": "b49a3d214023b9d259e18d32574d040c312b32abac47f0a40ca9d19bbe01775f",
+      "nodes": [
+        {
+          "id": "level7:750:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "44c1d92eec27dfb7dd7c6f037c60c828ff90446bc1587237235664e2ac6f26e4"
+        },
+        {
+          "id": "level7:750:dialogueArray[1]",
+          "mode": "choice",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            },
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "bfd9154f3629a64eddaea2d5d53ac15754d9bba4e7649e441602f924146fe707"
+        },
+        {
+          "id": "level7:750:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 777
+            }
+          ],
+          "sourceNodeSha256": "5c5ba388f9eb950fcd5041e305af57804caaa21c66a625619905ae77763cf3c9"
+        },
+        {
+          "id": "level7:750:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 777
+            }
+          ],
+          "sourceNodeSha256": "b797163f3616689bec133aeb362988e7de6ba145ed074380899cd45968c96c22"
+        }
+      ]
+    },
+    "level8:1020": {
+      "rawSha256": "382984a51074f64c9db36e8f5389d101975156c86269e5015d7078701f3d9312",
+      "nodes": [
+        {
+          "id": "level8:1020:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "7e378157598a76e2e83bbed15af14e5d6c69f7ff5760d1746b2fa20c88fec11e"
+        },
+        {
+          "id": "level8:1020:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "0a860d6e71a8dbdc0cd892fef087a4bf5a24703ccd6fb34c24343da7f4905f9a"
+        },
+        {
+          "id": "level8:1020:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "bbaea5374bc1c0f13c1a14f5f631f65f2fd30b3fac2cf5bfc58d77a51f6cec47"
+        },
+        {
+          "id": "level8:1020:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "406dfeeace5da0c5d3fe17aed5884796fe1cc0d4b38e52adf75aad2e9428adde"
+        },
+        {
+          "id": "level8:1020:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "fd8c182cfa8f6085a109341dbb5d0d22631d9c4fbcb28ad7627135d95bde05b3"
+        }
+      ]
+    },
+    "level8:1021": {
+      "rawSha256": "df0c26e532826f4ea32c5f97c8969aca6d5516e6b5b00daa11b2fe2d13ca01d1",
+      "nodes": [
+        {
+          "id": "level8:1021:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "6ff23f892ad736b521b3271d9b3add4e69c02b6ff152cc866c5646d229c3b3eb"
+        },
+        {
+          "id": "level8:1021:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "c0a2b5c90a5c68307afd3280535110133b969ce4ff1a8b825b0460702bd7cd95"
+        },
+        {
+          "id": "level8:1021:dialogueArray[2]",
+          "mode": "choice",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            },
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "4dfd18feeaabb1193ac8d6129294ea0b5cef0911fa87ccdf5fc7cac01343b02c"
+        },
+        {
+          "id": "level8:1021:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "b1f360bf2c93a05f5413e9be6c741d57e464553f22f71d95316e5211a8e7c0cc"
+        },
+        {
+          "id": "level8:1021:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "restart-current",
+              "control": 666
+            }
+          ],
+          "sourceNodeSha256": "121ceea6945a09f9585df41a3df8071a735f5f2f461f47992c71e0bfcf35e765"
+        },
+        {
+          "id": "level8:1021:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "67e8213aac55e97c860f2960c0669417d18fe3b189f78bbebef815d17a9f2ba9"
+        },
+        {
+          "id": "level8:1021:dialogueArray[6]",
+          "mode": "choice",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 7
+            },
+            {
+              "kind": "dialogue",
+              "index": 9
+            }
+          ],
+          "sourceNodeSha256": "fb61e08eb6b2cc8466a1455c5b63c356cce9734055ca7f3112fdaeb0a82733ca"
+        },
+        {
+          "id": "level8:1021:dialogueArray[7]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 8
+            }
+          ],
+          "sourceNodeSha256": "911dbee71db8457b52a92fd748a6ff12840013bcb7dbf601ff0fb10d5271f037"
+        },
+        {
+          "id": "level8:1021:dialogueArray[8]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "restart-current",
+              "control": 666
+            }
+          ],
+          "sourceNodeSha256": "e68608d1fdf094c6bbc961054ae09cf2d1719fff10830594d50c86a7f9d9b24d"
+        },
+        {
+          "id": "level8:1021:dialogueArray[9]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 10
+            }
+          ],
+          "sourceNodeSha256": "a8838cb2bb836d252a4b26445dad244dd806863d06a161d25e84fdc27d67d794"
+        },
+        {
+          "id": "level8:1021:dialogueArray[10]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 11
+            }
+          ],
+          "sourceNodeSha256": "bdef727557c53d40b08b25961605b946f6a1d304a761c56978048d07afa2d2b7"
+        },
+        {
+          "id": "level8:1021:dialogueArray[11]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 777
+            }
+          ],
+          "sourceNodeSha256": "17b2c86fab7334cf78b60b3d6ddba90e54ee955f69a5110ef7c841aa87b3d2de"
+        }
+      ]
+    },
+    "level9:821": {
+      "rawSha256": "461c23e198567a6e222ed17b83148cde95b7b7237619c52e5da09c86e08d86d1",
+      "nodes": [
+        {
+          "id": "level9:821:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 7
+            }
+          ],
+          "sourceNodeSha256": "a59351021c258f802fd75e7de82983939cc5696a18e116752af8cbef13532039"
+        },
+        {
+          "id": "level9:821:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "222e6ddefbbb75ce28a3c1a38308e1600c6b46cf994f2f4440559b95c2324419"
+        },
+        {
+          "id": "level9:821:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 3
+            }
+          ],
+          "sourceNodeSha256": "55baec009223ce7c92fee928d15809d0ff87fe611a013133cb8da9fffcefeb83"
+        },
+        {
+          "id": "level9:821:dialogueArray[3]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 4
+            }
+          ],
+          "sourceNodeSha256": "7b63999821258a735a0bea5ba6f6a7fe28bee084fb0e924c8ca8e0ef4004b57b"
+        },
+        {
+          "id": "level9:821:dialogueArray[4]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 5
+            }
+          ],
+          "sourceNodeSha256": "cf49a2d32fd6de8b0b7c988d03d4f2b5260d1327251aec3567759b2b0c2f7f87"
+        },
+        {
+          "id": "level9:821:dialogueArray[5]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 6
+            }
+          ],
+          "sourceNodeSha256": "ba439df3dee86b52705ec41eec1331d6025942f084915b4e4b37464e1a68d66b"
+        },
+        {
+          "id": "level9:821:dialogueArray[6]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "close-dialogue",
+              "control": 888
+            }
+          ],
+          "sourceNodeSha256": "fede8f354a2f0beaf25ed7acae6c108b38aaeffc89b0697aeae94bcaae52c4c8"
+        },
+        {
+          "id": "level9:821:dialogueArray[7]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "52d0e7c007275e18c6db328f662f0f007e375aacff17fb959586cbc2f2686dcc"
+        }
+      ]
+    },
+    "level9:822": {
+      "rawSha256": "3bc57f1f79d836cb878254df97bb75d153f8d640ffae54142bd551bffa96decd",
+      "nodes": [
+        {
+          "id": "level9:822:dialogueArray[0]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 1
+            }
+          ],
+          "sourceNodeSha256": "5483fb1a0a47c0f0a8a57c1bae24df5b1adc9a54edcd6b1ff5373f4491f79234"
+        },
+        {
+          "id": "level9:822:dialogueArray[1]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "dialogue",
+              "index": 2
+            }
+          ],
+          "sourceNodeSha256": "d8615be63a824020658c4484a1c2552af08e2613bce52b44dd63a6c345ee24fe"
+        },
+        {
+          "id": "level9:822:dialogueArray[2]",
+          "mode": "speech",
+          "effectiveRoutes": [
+            {
+              "kind": "advance-special",
+              "control": 104
+            }
+          ],
+          "sourceNodeSha256": "4799ebc5820b841abdca8a3863cb42341531f1d535807d8792f30409063ef7db"
+        }
+      ]
+    }
+  },
+  "choiceOptions": [
+    {
+      "component": "level0:414",
+      "node": 1,
+      "option": 0,
+      "sourceId": "local/m1.json:L0005",
+      "route": {
+        "kind": "dialogue",
+        "index": 2
+      },
+      "closure": {
+        "nodeIndices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "restart",
+            "control": 101
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level0:414",
+      "node": 1,
+      "option": 1,
+      "sourceId": "local/m1.json:L0006",
+      "route": {
+        "kind": "widget",
+        "control": 101
+      },
+      "closure": {
+        "nodeIndices": [],
+        "terminalRoutes": [
+          {
+            "kind": "widget",
+            "control": 101
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level0:414",
+      "node": 1,
+      "option": 2,
+      "sourceId": "local/m1.json:L0007",
+      "route": {
+        "kind": "dialogue",
+        "index": 9
+      },
+      "closure": {
+        "nodeIndices": [
+          9
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "quit",
+            "control": 103
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level13:4139",
+      "node": 7,
+      "option": 0,
+      "sourceId": "local/9_3.json:L0012",
+      "route": {
+        "kind": "dialogue",
+        "index": 8
+      },
+      "closure": {
+        "nodeIndices": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "advance-special",
+            "control": 104
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level13:4139",
+      "node": 7,
+      "option": 1,
+      "sourceId": "local/9_3.json:L0013",
+      "route": {
+        "kind": "dialogue",
+        "index": 8
+      },
+      "closure": {
+        "nodeIndices": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "advance-special",
+            "control": 104
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level13:4139",
+      "node": 9,
+      "option": 0,
+      "sourceId": "local/9_3.json:L0015",
+      "route": {
+        "kind": "dialogue",
+        "index": 10
+      },
+      "closure": {
+        "nodeIndices": [
+          10,
+          11
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "advance-special",
+            "control": 104
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level13:4139",
+      "node": 9,
+      "option": 1,
+      "sourceId": "local/9_3.json:L0016",
+      "route": {
+        "kind": "dialogue",
+        "index": 10
+      },
+      "closure": {
+        "nodeIndices": [
+          10,
+          11
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "advance-special",
+            "control": 104
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level14:4161",
+      "node": 1,
+      "option": 0,
+      "sourceId": "local/9_4.json:L0003",
+      "route": {
+        "kind": "dialogue",
+        "index": 2
+      },
+      "closure": {
+        "nodeIndices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "close-dialogue",
+            "control": 777
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level14:4161",
+      "node": 1,
+      "option": 1,
+      "sourceId": "local/9_4.json:L0004",
+      "route": {
+        "kind": "dialogue",
+        "index": 2
+      },
+      "closure": {
+        "nodeIndices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "close-dialogue",
+            "control": 777
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level14:4161",
+      "node": 3,
+      "option": 0,
+      "sourceId": "local/9_4.json:L0006",
+      "route": {
+        "kind": "dialogue",
+        "index": 4
+      },
+      "closure": {
+        "nodeIndices": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "close-dialogue",
+            "control": 777
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level14:4161",
+      "node": 3,
+      "option": 1,
+      "sourceId": "local/9_4.json:L0007",
+      "route": {
+        "kind": "dialogue",
+        "index": 4
+      },
+      "closure": {
+        "nodeIndices": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "close-dialogue",
+            "control": 777
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level14:4161",
+      "node": 12,
+      "option": 0,
+      "sourceId": "local/9_4.json:L0018",
+      "route": {
+        "kind": "dialogue",
+        "index": 13
+      },
+      "closure": {
+        "nodeIndices": [
+          13,
+          14
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "close-dialogue",
+            "control": 777
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level14:4161",
+      "node": 12,
+      "option": 1,
+      "sourceId": "local/9_4.json:L0019",
+      "route": {
+        "kind": "dialogue",
+        "index": 13
+      },
+      "closure": {
+        "nodeIndices": [
+          13,
+          14
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "close-dialogue",
+            "control": 777
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level16:1702",
+      "node": 1,
+      "option": 0,
+      "sourceId": "local/10_ed.json:L0004",
+      "route": {
+        "kind": "dialogue",
+        "index": 3
+      },
+      "closure": {
+        "nodeIndices": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "load-19",
+            "control": 105
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level16:1702",
+      "node": 1,
+      "option": 1,
+      "sourceId": "local/10_ed.json:L0005",
+      "route": {
+        "kind": "dialogue",
+        "index": 2
+      },
+      "closure": {
+        "nodeIndices": [
+          2
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "close-dialogue",
+            "control": 888
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level17:413",
+      "node": 27,
+      "option": 0,
+      "sourceId": "local/11_1.json:L0030",
+      "route": {
+        "kind": "dialogue",
+        "index": 28
+      },
+      "closure": {
+        "nodeIndices": [
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "advance-special",
+            "control": 104
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level17:413",
+      "node": 27,
+      "option": 1,
+      "sourceId": "local/11_1.json:L0031",
+      "route": {
+        "kind": "dialogue",
+        "index": 28
+      },
+      "closure": {
+        "nodeIndices": [
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "advance-special",
+            "control": 104
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level1:684",
+      "node": 1,
+      "option": 0,
+      "sourceId": "local/1.json:L0004",
+      "route": {
+        "kind": "dialogue",
+        "index": 2
+      },
+      "closure": {
+        "nodeIndices": [
+          2,
+          3
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "restart-current",
+            "control": 666
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level1:684",
+      "node": 1,
+      "option": 1,
+      "sourceId": "local/1.json:L0005",
+      "route": {
+        "kind": "dialogue",
+        "index": 4
+      },
+      "closure": {
+        "nodeIndices": [
+          4
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "close-dialogue",
+            "control": 777
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level2:706",
+      "node": 1,
+      "option": 0,
+      "sourceId": "local/2.json:L0003",
+      "route": {
+        "kind": "dialogue",
+        "index": 2
+      },
+      "closure": {
+        "nodeIndices": [
+          2,
+          3
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "restart-current",
+            "control": 666
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level2:706",
+      "node": 1,
+      "option": 1,
+      "sourceId": "local/2.json:L0004",
+      "route": {
+        "kind": "dialogue",
+        "index": 4
+      },
+      "closure": {
+        "nodeIndices": [
+          4
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "close-dialogue",
+            "control": 777
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level3:840",
+      "node": 1,
+      "option": 0,
+      "sourceId": "local/3.json:L0003",
+      "route": {
+        "kind": "dialogue",
+        "index": 4
+      },
+      "closure": {
+        "nodeIndices": [
+          4
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "close-dialogue",
+            "control": 777
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level3:840",
+      "node": 1,
+      "option": 1,
+      "sourceId": "local/3.json:L0004",
+      "route": {
+        "kind": "dialogue",
+        "index": 2
+      },
+      "closure": {
+        "nodeIndices": [
+          2,
+          3
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "restart-current",
+            "control": 666
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level4:691",
+      "node": 1,
+      "option": 0,
+      "sourceId": "local/4.json:L0004",
+      "route": {
+        "kind": "dialogue",
+        "index": 4
+      },
+      "closure": {
+        "nodeIndices": [
+          4
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "close-dialogue",
+            "control": 777
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level4:691",
+      "node": 1,
+      "option": 1,
+      "sourceId": "local/4.json:L0005",
+      "route": {
+        "kind": "dialogue",
+        "index": 2
+      },
+      "closure": {
+        "nodeIndices": [
+          2,
+          3
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "restart-current",
+            "control": 666
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level5:714",
+      "node": 1,
+      "option": 0,
+      "sourceId": "local/5.json:L0003",
+      "route": {
+        "kind": "dialogue",
+        "index": 4
+      },
+      "closure": {
+        "nodeIndices": [
+          4
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "close-dialogue",
+            "control": 777
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level5:714",
+      "node": 1,
+      "option": 1,
+      "sourceId": "local/5.json:L0004",
+      "route": {
+        "kind": "dialogue",
+        "index": 2
+      },
+      "closure": {
+        "nodeIndices": [
+          2,
+          3
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "restart-current",
+            "control": 666
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level6:808",
+      "node": 8,
+      "option": 0,
+      "sourceId": "local/6h.json:L0014",
+      "route": {
+        "kind": "dialogue",
+        "index": 9
+      },
+      "closure": {
+        "nodeIndices": [
+          9
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "close-dialogue",
+            "control": 888
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level6:808",
+      "node": 8,
+      "option": 1,
+      "sourceId": "local/6h.json:L0015",
+      "route": {
+        "kind": "dialogue",
+        "index": 10
+      },
+      "closure": {
+        "nodeIndices": [
+          10,
+          11
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "restart-current",
+            "control": 666
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level6:810",
+      "node": 1,
+      "option": 0,
+      "sourceId": "local/6.json:L0003",
+      "route": {
+        "kind": "dialogue",
+        "index": 4
+      },
+      "closure": {
+        "nodeIndices": [
+          4
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "close-dialogue",
+            "control": 777
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level6:810",
+      "node": 1,
+      "option": 1,
+      "sourceId": "local/6.json:L0004",
+      "route": {
+        "kind": "dialogue",
+        "index": 2
+      },
+      "closure": {
+        "nodeIndices": [
+          2,
+          3,
+          5
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "restart-current",
+            "control": 666
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level7:750",
+      "node": 1,
+      "option": 0,
+      "sourceId": "local/7.json:L0003",
+      "route": {
+        "kind": "dialogue",
+        "index": 2
+      },
+      "closure": {
+        "nodeIndices": [
+          2
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "close-dialogue",
+            "control": 777
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level7:750",
+      "node": 1,
+      "option": 1,
+      "sourceId": "local/7.json:L0004",
+      "route": {
+        "kind": "dialogue",
+        "index": 3
+      },
+      "closure": {
+        "nodeIndices": [
+          3
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "close-dialogue",
+            "control": 777
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level8:1021",
+      "node": 2,
+      "option": 0,
+      "sourceId": "local/8.json:L0004",
+      "route": {
+        "kind": "dialogue",
+        "index": 3
+      },
+      "closure": {
+        "nodeIndices": [
+          3,
+          4
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "restart-current",
+            "control": 666
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level8:1021",
+      "node": 2,
+      "option": 1,
+      "sourceId": "local/8.json:L0005",
+      "route": {
+        "kind": "dialogue",
+        "index": 5
+      },
+      "closure": {
+        "nodeIndices": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "restart-current",
+            "control": 666
+          },
+          {
+            "kind": "close-dialogue",
+            "control": 777
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level8:1021",
+      "node": 6,
+      "option": 0,
+      "sourceId": "local/8.json:L0009",
+      "route": {
+        "kind": "dialogue",
+        "index": 7
+      },
+      "closure": {
+        "nodeIndices": [
+          7,
+          8
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "restart-current",
+            "control": 666
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    },
+    {
+      "component": "level8:1021",
+      "node": 6,
+      "option": 1,
+      "sourceId": "local/8.json:L0010",
+      "route": {
+        "kind": "dialogue",
+        "index": 9
+      },
+      "closure": {
+        "nodeIndices": [
+          9,
+          10,
+          11
+        ],
+        "terminalRoutes": [
+          {
+            "kind": "close-dialogue",
+            "control": 777
+          }
+        ],
+        "boundary": "Finite local graph closure; cycles are visited once, external callbacks and collision reachability are separate."
+      }
+    }
+  ],
+  "cases": {
+    "subject-666": {
+      "bindingFingerprint": "9e89fa6822449da07e2ef3dc535f1683ad424fbdd0807c534a7d36000b1771ec",
+      "components": [
+        "level20:396",
+        "level21:910",
+        "level22:1165",
+        "level23:1063",
+        "level25:1080"
+      ],
+      "sourceContract": "Display-only row/object substitution with exact numeric routes and protected payloads.",
+      "adapter": "Translate bound display fields; preserve native prefixes, row order, control sentinels and all outcomes.",
+      "sourceStatus": "consumer contract reviewed",
+      "localeDecision": "pending",
+      "runtime": "separate acceptance required"
+    },
+    "sin-chain-labels": {
+      "bindingFingerprint": "e76645e2b78366d739362f25655d29ad65c014f65e551c12684892c7f604c91f",
+      "components": [
+        "level12:4139",
+        "level13:4139",
+        "level14:4161"
+      ],
+      "sourceContract": "Display-only row/object substitution with exact numeric routes and protected payloads.",
+      "adapter": "Translate bound display fields; preserve native prefixes, row order, control sentinels and all outcomes.",
+      "sourceStatus": "consumer contract reviewed",
+      "localeDecision": "pending",
+      "runtime": "separate acceptance required"
+    },
+    "romance-inversion": {
+      "bindingFingerprint": "32c6971ca0a88e768560802eb387258807b5ce80643e9cb4e9ce61c0b5010231",
+      "components": [
+        "level16:1700",
+        "level2:706",
+        "level7:749"
+      ],
+      "sourceContract": "Display-only row/object substitution with exact numeric routes and protected payloads.",
+      "adapter": "Translate bound display fields; preserve native prefixes, row order, control sentinels and all outcomes.",
+      "sourceStatus": "consumer contract reviewed",
+      "localeDecision": "pending",
+      "runtime": "separate acceptance required"
+    },
+    "skip-meta": {
+      "bindingFingerprint": "ca29480a99c9c435cbeb66f5cd5f922a4e36aa23bbca97d5779561c018a59b10",
+      "components": [
+        "level25:1080",
+        "level6:808",
+        "level7:750"
+      ],
+      "sourceContract": "Display-only row/object substitution with exact numeric routes and protected payloads.",
+      "adapter": "Translate bound display fields; preserve native prefixes, row order, control sentinels and all outcomes.",
+      "sourceStatus": "consumer contract reviewed",
+      "localeDecision": "pending",
+      "runtime": "separate acceptance required"
+    },
+    "abyss-ritual": {
+      "bindingFingerprint": "a20e9df1061d460a289c0f9214e08fa5d70a1e3a990b9403afe7b10436b47f7c",
+      "components": [
+        "level0:414",
+        "level16:1693",
+        "level16:1697",
+        "level17:413",
+        "level1:683",
+        "level22:1164",
+        "level23:1062",
+        "level24:1274",
+        "level25:1079",
+        "level26:1698",
+        "level4:692",
+        "level5:715",
+        "level6:809",
+        "level8:1020"
+      ],
+      "sourceContract": "Display-only row/object substitution with exact numeric routes and protected payloads.",
+      "adapter": "Preserve encoded art and ritual geometry; translate bound display fields only.",
+      "sourceStatus": "consumer contract reviewed",
+      "localeDecision": "pending",
+      "runtime": "separate acceptance required"
+    },
+    "maid-callback": {
+      "bindingFingerprint": "619c6dac3b79ef71d81841bf7b6eba61758ebf1fe76adb8ffa8ceefa82c321e0",
+      "components": [
+        "level28:396",
+        "level9:821"
+      ],
+      "sourceContract": "Display-only row/object substitution with exact numeric routes and protected payloads.",
+      "adapter": "Translate bound display fields; preserve native prefixes, row order, control sentinels and all outcomes.",
+      "sourceStatus": "consumer contract reviewed",
+      "localeDecision": "pending",
+      "runtime": "separate acceptance required"
+    },
+    "justice-name": {
+      "bindingFingerprint": "9b596dd02d6a242a45e83f857c58bf5ed24926070ac7cde69498a814ca8b5157",
+      "components": [
+        "level27:2887"
+      ],
+      "sourceContract": "Display-only row/object substitution with exact numeric routes and protected payloads.",
+      "adapter": "Translate bound display fields; preserve native prefixes, row order, control sentinels and all outcomes.",
+      "sourceStatus": "consumer contract reviewed",
+      "localeDecision": "pending",
+      "runtime": "separate acceptance required"
+    },
+    "service-and-coffee": {
+      "bindingFingerprint": "768273950d377d7ce989e01fc08a40d58d442aa1f7e50c0cb45a123ec04a93f7",
+      "components": [
+        "level16:1704",
+        "level1:684",
+        "level2:705"
+      ],
+      "sourceContract": "Display-only row/object substitution with exact numeric routes and protected payloads.",
+      "adapter": "Translate bound display fields; preserve native prefixes, row order, control sentinels and all outcomes.",
+      "sourceStatus": "consumer contract reviewed",
+      "localeDecision": "pending",
+      "runtime": "separate acceptance required"
+    },
+    "gaming-double-meaning": {
+      "bindingFingerprint": "119245ac1120910736dfa1546def4453a9b2315006f235cc2495a4c8468d6efb",
+      "components": [
+        "level13:4139",
+        "level16:1703",
+        "level4:690",
+        "level4:691",
+        "level5:713",
+        "level5:714"
+      ],
+      "sourceContract": "Display-only row/object substitution with exact numeric routes and protected payloads.",
+      "adapter": "Translate bound display fields; preserve native prefixes, row order, control sentinels and all outcomes.",
+      "sourceStatus": "consumer contract reviewed",
+      "localeDecision": "pending",
+      "runtime": "separate acceptance required"
+    },
+    "angel-self-deception": {
+      "bindingFingerprint": "24999fbac8e87dea5d93f1df978bc77332c135847182a05037e5eb31c6ca8c02",
+      "components": [
+        "level12:4139",
+        "level16:1706",
+        "level23:1063",
+        "level24:1275",
+        "level25:1080",
+        "level6:810"
+      ],
+      "sourceContract": "Display-only row/object substitution with exact numeric routes and protected payloads.",
+      "adapter": "Translate bound display fields; preserve native prefixes, row order, control sentinels and all outcomes.",
+      "sourceStatus": "consumer contract reviewed",
+      "localeDecision": "pending",
+      "runtime": "separate acceptance required"
+    },
+    "pancake-and-pie-bargain": {
+      "bindingFingerprint": "04be57e8034f045569e414ceadc1b40676b8c770b9a2417b4542fac79d082c15",
+      "components": [
+        "level16:1694",
+        "level26:1699",
+        "level27:2887",
+        "level8:1021"
+      ],
+      "sourceContract": "Display-only row/object substitution with exact numeric routes and protected payloads.",
+      "adapter": "Translate bound display fields; preserve native prefixes, row order, control sentinels and all outcomes.",
+      "sourceStatus": "consumer contract reviewed",
+      "localeDecision": "pending",
+      "runtime": "separate acceptance required"
+    },
+    "blindness-and-shades": {
+      "bindingFingerprint": "d43e80da22a02aaa229311e025f3412a8daeac8373cca2d139a134c01feca868",
+      "components": [
+        "level16:1705"
+      ],
+      "sourceContract": "Display-only row/object substitution with exact numeric routes and protected payloads.",
+      "adapter": "Translate bound display fields; preserve native prefixes, row order, control sentinels and all outcomes.",
+      "sourceStatus": "consumer contract reviewed",
+      "localeDecision": "pending",
+      "runtime": "separate acceptance required"
+    },
+    "domestic-epilogue": {
+      "bindingFingerprint": "9eb37a93807fa2e9a5256eff66578589964aec38dfab54867382af2ed24e9f06",
+      "components": [
+        "level15:383",
+        "level16:1698",
+        "level16:1699",
+        "level16:1701",
+        "level16:1702"
+      ],
+      "sourceContract": "Display-only row/object substitution with exact numeric routes and protected payloads.",
+      "adapter": "Translate bound display fields; preserve native prefixes, row order, control sentinels and all outcomes.",
+      "sourceStatus": "consumer contract reviewed",
+      "localeDecision": "pending",
+      "runtime": "separate acceptance required"
+    },
+    "native-initial-variants": {
+      "bindingFingerprint": "00fc242d9c7d333b29d42dc692f4819bbb1d304179653ed4b420a1af22622d5d",
+      "components": [],
+      "sourceContract": "Display-only row/object substitution with exact numeric routes and protected payloads.",
+      "adapter": "Translate bound display fields; preserve native prefixes, row order, control sentinels and all outcomes.",
+      "sourceStatus": "consumer contract reviewed",
+      "localeDecision": "pending",
+      "runtime": "separate acceptance required"
+    },
+    "recruitment-choice-consequences": {
+      "bindingFingerprint": "4aa21c85e7056d0ebc977284ffde729cda4049b179f492fc85a9e6fd5c3f8665",
+      "components": [
+        "level10:383",
+        "level11:4144",
+        "level1:684",
+        "level2:706",
+        "level3:839",
+        "level3:840",
+        "level4:691",
+        "level5:714",
+        "level6:810",
+        "level7:750",
+        "level8:1021",
+        "level9:822"
+      ],
+      "sourceContract": "Display-only row/object substitution with exact numeric routes and protected payloads.",
+      "adapter": "Translate bound display fields; preserve native prefixes, row order, control sentinels and all outcomes.",
+      "sourceStatus": "consumer contract reviewed",
+      "localeDecision": "pending",
+      "runtime": "separate acceptance required"
+    }
+  },
+  "ordinaryContinuationControls": {
+    "101": {
+      "restartArgument": 1,
+      "result": "load scene 1"
+    },
+    "102": {
+      "restartArgument": 0,
+      "result": "load scene 0"
+    },
+    "104": {
+      "restartArgument": -1,
+      "result": "load current scene + 1"
+    },
+    "105": {
+      "restartArgument": 19,
+      "result": "load scene 19"
+    },
+    "666": {
+      "restartArgument": -2,
+      "result": "reload current scene"
+    },
+    "103": {
+      "result": "Application.Quit"
+    },
+    "555": {
+      "result": "activate serialized widget"
+    }
+  },
+  "initialDisplayFields": 404,
+  "sourceRules": [
+    "Names and speech use source row indices; two speech rows join with one newline.",
+    "Choice labels use oneliner indices; buttonEffectArray receives outcomes in the same order.",
+    "The talkText[0] == -1 sentinel selects choice dispatch, not the presence of an unused oneliner array.",
+    "Speaker control 666 changes presentation; anonymous display labels remain source text, not routing keys.",
+    "Choice control 101 opens the widget; other values >=100 have no dialogue dispatch in that branch.",
+    "Ordinary values >1000 subtract 1000 and request the background song; values <100 select a node.",
+    "Initial display values and runtime replacements remain distinct inventory occurrences."
+  ],
+  "limits": [
+    "Static consumer/adapter acceptance, not target editorial review or real gameplay execution.",
+    "All component nodes remain included; no new claim of collision/global reachability.",
+    "Original invalid line references retain their separately reviewed dispositions."
+  ],
+  "gameWrites": false,
+  "newTranslation": false
+}

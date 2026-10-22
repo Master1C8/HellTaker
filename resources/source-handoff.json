@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "game": "helltaker",
+  "steamBuildId": "6791993",
+  "platform": "macOS Unity 2019.2.9f1 source assets",
+  "status": "passed-static-source-scope",
+  "scope": "Helltaker and Examtaker gameplay text, initial display fields and shared protected resources for all 30 canonical non-English locales; original textures and audio preserved.",
+  "evidenceSha256": {
+    "resources/source.json": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
+    "resources/localization-inventory.json": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
+    "resources/initial-text-classification.json": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+    "resources/managed-literals.json": "b1f2e8f960f31befe0d5111a62d85426328876d30943c78a356be5aaa32f345c",
+    "resources/embedded-text-policy.json": "9223a09461d4eaceba2dcc84c4dc9f5818754fa0bbfec729e658e7010c1d0f5a",
+    "resources/original-findings-review.json": "2e05465bad589dc6157d8754cf36b2dde4e36049fbe1be20adac37b8fa420209",
+    "resources/special-scenes.json": "4fbc7a1477592f442c3d602ee89dab65110c795cd8a734b21b197eff8ac74b60",
+    "evidence/scene-consumer-review-01.json": "0b4ea9626a6a054bdebf6687f7ce75028a297645bb5722cce5182975b9aab87f",
+    "evidence/initial-runtime-reconciliation.json": "6d756c2c7d55340d8006140f0516cba54aac6325ff2b50d07650c669b1076a04",
+    "evidence/audio-source-contract-01.json": "bd098738f3cf97acfeabc15b9ca19edebf221f7af96cf30f640aa6d01afb882e",
+    "evidence/encoded-clue-review-01/contract-all-menus.json": "60304f41b2f0c3acf68bd60ab5763ee02b5dbf505a6878390272f713042384b4",
+    "evidence/encoded-clue-review-01/visual-review.json": "349db464d1d5381846d1b1ad6682837c8abf25c982093cadb271d3ae7bcc4341",
+    "evidence/ritual-contract-02.json": "63c8e3df22319f03867c627ef2f33b3d5ccd857c53e2d37cbd0040f71bbd7675",
+    "evidence/unity-discovery-v2/source-files.json": "5e6fbe473234e9185e41a6cb497c6536be799525121742d984bc8e37ae0c9863"
+  },
+  "coverage": {
+    "externalTables": 47,
+    "externalVisibleIds": 565,
+    "externalProtectedIds": 21,
+    "initialDisplayOccurrences": 404,
+    "initialProtectedOccurrences": 331,
+    "managedLiteralOccurrences": 177,
+    "customProtectedStrings": 799,
+    "dialogueComponents": 60,
+    "dialogueNodes": 439,
+    "choiceOptionsReviewed": 37,
+    "specialSceneGroups": 15,
+    "audioClips": 119,
+    "audioSources": 270,
+    "customAudioReferences": 3544,
+    "textureObjectsPreserved": 1000
+  },
+  "acceptance": {
+    "inventory": "All supported native source-file hashes and external table hashes verified; rebuilt inventory byte-exact with canonical manifest.",
+    "classification": "Visible fields and exact-preserve sets retained. All seven native TextMesh fields are already included as protected numeric initial values, not omitted text.",
+    "specialScenes": "Full source table read and initial unique-value review retained; all 15 groups have exact bindings and reviewed consumer/adapter contracts. All 37 choice labels and their local outcomes reviewed together.",
+    "controls": "Choice versus ordinary dispatch distinguished. Numerical operands, source paths, row order, speaker control values, input keys and scene identities remain exact except the two reviewed original repair exceptions.",
+    "initialDisplay": "All 404 display occurrences retained, including inactive High duplicates and initial wording distinct from runtime replacement.",
+    "audio": "Original audio resources and references preserved; dialogue uses UI/animation waits then input. No dubbing, listening or absence-of-speech claim.",
+    "originalFindings": "All 18 enumerated original findings retain bounded dispositions. Two repair exceptions verified separately in Unity; missing dormant source wording is not invented.",
+    "textures": "All original textures preserved under owner override; no texture production is authorized."
+  },
+  "reviewedChoiceRegressions": [
+    "KILL THEM BOTH reaches advice and closes dialogue; KILL YOURSELF reaches the death text and reloads the current scene.",
+    "CHAPTER SELECT uses choice control 101 to open the widget; ordinary control 101 starts scene 1. Ordinary 102 returns to scene 0.",
+    "Both Chocolate pancakes options keep separate stable IDs and the same original destination.",
+    "The first Lucifer refusal leads to a further choice; it is not classified as one unconditional success outcome."
+  ],
+  "boundaries": [
+    "Static source acceptance does not certify global collision reachability, full puzzles, ritual execution, target wording, renderer feasibility or runtime localization.",
+    "Serialized dormant nodes and original missing references remain visible in the inventory and findings ledger.",
+    "Only this pinned macOS source version is accepted; another build or platform requires source compatibility verification.",
+    "Earlier inventory/registry needs-review envelopes are intermediate discovery states; this receipt supersedes only their static source-consumer acceptance for the exact hashes above."
+  ],
+  "translationEntry": {
+    "status": "not-passed",
+    "remaining": [
+      "Shared all-target renderer feasibility gate.",
+      "Per-locale glossary acceptance and reviewed actual special-scene target decisions.",
+      "Required independent game-text editorial review after authored text."
+    ]
+  },
+  "newTranslationAuthored": false,
+  "gameWrites": false
+}

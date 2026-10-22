@@ -536,8 +536,8 @@ verify the canonical artifact with `--verify resources/special-scenes.json`.
 swapped choice outcome even with a recomputed fingerprint, or an omitted initial
 display field. These checks establish binding integrity, not semantic acceptance.
 
-Source handoff remains `needs-review`: exact closure bindings alone do not finish
-the per-case consumer and adaptation review. The registry retains
+Exact closure bindings alone do not finish the per-case consumer and adaptation
+review; the subsequent static acceptance is recorded below. The registry retains
 all dormant component nodes and original source findings; it does not infer global
 reachability or invent missing source words. Locale decisions must bind actual
 reviewed target groups before new ordinary translation. No target wording, game
@@ -560,3 +560,39 @@ contract, not audible playback or full scene runtime acceptance. Four focused te
 accept the current contract and reject introduced duration, completion-state and
 missing-input-transition dependencies. The shared special-scene registry now
 includes the audio report and verifies its source dependencies.
+
+## Static source handoff
+
+`resources/source-handoff.json` accepts the exact supported macOS source scope,
+with all source/evidence hashes pinned. It supersedes intermediate discovery
+`needs-review` envelopes only for static source/consumer acceptance. Shared renderer
+feasibility, actual locale special-scene decisions, independent editorial review,
+resources, packaging and runtime still have their own unmet gates. This is not a
+translation-entry or release acceptance receipt.
+
+Revalidate it against the original installation with
+`python3 tools/verify_source_handoff.py --game-root <original-game-root>`.
+This checks the receipt's pinned evidence, rebuilds and compares the inventory,
+verifies the special-scene registry and regenerates the exact consumer report.
+It reports source acceptance separately from translation-entry and runtime status.
+
+`tools/review_scene_consumers.py` reproduces the static consumer report for all
+60 GoalSprite components, 439 nodes, 37 choice options and 404 initial display
+fields. It checks the choice sentinel and label/button/outcome cardinality,
+retains the complete local graph closure and binds reviewed methods. All 37
+source choices were read alongside their reachable local responses and terminal
+controls. The registry's 15 groups reuse this common contract. Three focused tests
+cover the real misleading-option examples, shared-label identities, a cyclic
+graph with a reachable terminal, and rejection of an invalid target.
+
+Control labels in the older scene export are symbolic: the consumer report gives
+the actual scene argument. Ordinary 101 loads scene 1, 102 loads scene 0, 104
+advances one scene, 105 loads scene 19, and 666 reloads the current scene. Choice
+101 instead opens the serialized widget. `KILL THEM BOTH` reaches Pandemonica's
+advice and closes the dialogue; the separate self-kill option reaches death and
+reloads. The two chocolate-pancake labels remain distinct IDs with one destination.
+
+The original source installation was rechecked and its consolidated inventory
+rebuilt byte-for-byte. All seven native TextMesh initial values were checked and
+are already retained as protected numeric fields. No source rows, translation
+wording, textures, audio or original game files were changed for this handoff.
