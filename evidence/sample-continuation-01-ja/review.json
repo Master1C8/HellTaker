@@ -1,0 +1,41 @@
+{
+  "status": "passed-bounded-japanese-sample-continuation",
+  "run": "evidence/sample-continuation-01-ja",
+  "stateSha256": "04de0616925ffba600c40bcdac5fa1be572f5253ee7ac46f188e0483d66f3db2",
+  "evidence": {
+    "native-window-windows.json": "0721939c848a2e17c6c31f9678c755b0a2b53cf26e296c99e86dc4eda268f2e1",
+    "state.json": "04de0616925ffba600c40bcdac5fa1be572f5253ee7ac46f188e0483d66f3db2",
+    "configuration-action.txt": "299d3f2b0ed6530800faa6cfde2ccc0f03f4d9262f337c7d47e4c357970b9998",
+    "readonly.sb": "6af096675f6ffe21538732280eb19aa71ddd0972c691b282d282904f13f316b7",
+    "sample-menu.png": "2a47aa7ee5c95b3b6af5c1a07a19cffa008f3f081292d45ae189f0dc52efa02e",
+    "advance-action.json": "0a9dcde0efa36178cd2c638d0f86b35e8b03c91e7227e37d0e0c7e25faf214b8",
+    "sample-menu-windows.json": "0721939c848a2e17c6c31f9678c755b0a2b53cf26e296c99e86dc4eda268f2e1",
+    "capture.json": "8f3d2dc8556143fe4e3ae5a97e6542cf3fef6c95dc6767688467a1bb950c3425",
+    "opening-guard.json": "be49bf78bcd53e34a5d1d8c8c595d0a45020e2c4bd88b59a649623be333370c7",
+    "windows.json": "0721939c848a2e17c6c31f9678c755b0a2b53cf26e296c99e86dc4eda268f2e1",
+    "after-advance.png": "8c154f3a6d40dccfe630a14d5c4d57db0914e8904c6106b160899278c81d9e82",
+    "configuration-stderr.txt": "20a3a71c6b7007f30dcb19816447be734b0256c4490516c5bd4bca6fa8b4b019",
+    "sample-advance-action.json": "06182be03ffafe5345bebe93ba1e4edb9623d6b7bba7bd7f070ffb345f275fd5",
+    "unity.log": "8cd18d9ec20cd1fb570578914e1bdaad00b422e76b4bd4498c5980bfd4f2b1ec",
+    "sample-guard.json": "350e28bb98788b54e27dc7ab5c6b8443f33a3bb0a066d1dd32061cf4294fcf4a",
+    "launcher.log": "db095ac61d620241a1f923cafad19b99094a57c164848432c4b7651cf8fac172",
+    "after-advance-windows.json": "0721939c848a2e17c6c31f9678c755b0a2b53cf26e296c99e86dc4eda268f2e1",
+    "native-window.png": "d71e9e1e5e34e510e0e511ef45655bae5e84832327f7ee0c0814adbe75b8590d"
+  },
+  "observations": [
+    "Guarded English opening advanced into the exact reviewed Japanese sample; both sample regions have zero comparison error.",
+    "A second guarded Return reached the original English three-choice menu with NEW GAME selected, visually reviewed.",
+    "Task process exited and both modified preview payloads match their recorded pre-run hashes."
+  ],
+  "tests": {
+    "command": "python -m unittest tests.test_sample_guard tests.test_probe_guard -v",
+    "passed": 9,
+    "boundary": "Pack/font bindings and image guards. Synthetic installed payload fixtures do not test Unity loading; actual runtime evidence is recorded separately."
+  },
+  "limitations": [
+    "Only Japanese continuation tested in this run; registry entries for other locales are not continuation acceptance.",
+    "No full-corpus, dense wrapping, small UI, shaping, release or Windows acceptance.",
+    "No new translation or texture modification."
+  ],
+  "restoration": "independently rehashed: passed"
+}

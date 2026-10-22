@@ -167,6 +167,11 @@
         "sha256": "2201737832d28a42a89410b4748d8514964c471479fd1cf495c3da3ba1b99071",
         "fontPatchSha256": "7f36a94ae1bc85d353d2d8c639295f6160226f1133291690938b69066f99f650",
         "regionalFace": "JP"
+      },
+      "sampleContinuation": {
+        "status": "passed-bounded",
+        "evidence": "evidence/sample-continuation-01-ja/review.json",
+        "scope": "Reviewed synthetic dialogue to original English menu only"
       }
     },
     {

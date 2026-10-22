@@ -683,3 +683,20 @@ regional recipe. This is bounded technical feasibility only: continuation from t
 sample, dense line breaking, small UI, final corpus coverage and final serif/weight
 matching are still pending. A Japanese pass is not substituted for Chinese or
 Korean evidence. The original installation and restored preview remain unchanged.
+
+## Guarded sample continuation
+
+`--advance-reviewed-sample <locale>` binds a registered sample to its exact probe
+pack, native font asset, installed text and reviewed header/body image regions
+before sending one Return. Existing process, executable and foreground guards
+still apply. Registry inclusion alone does not establish continuation acceptance.
+
+`evidence/sample-continuation-01-ja/review.json` verifies the Japanese sample
+transition to the original English menu, with NEW GAME selected. Both preview
+payloads were restored and independently rehashed. Nine guard tests pass,
+including wrong locale/font, changed installed text/font, erased header/body,
+and rejection of the unchanged dialogue as a menu. Installed-payload unit fixtures
+are synthetic; the separate run supplies actual Unity transition evidence.
+Other registered locales still require their own continuation checks. The earlier
+CJK report's pending continuation limitation is superseded for this Japanese
+sample only; full corpus and release acceptance remain open.

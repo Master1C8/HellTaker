@@ -9,7 +9,7 @@ guard CommandLine.arguments.count == 3, let pid = Int32(CommandLine.arguments[1]
 let receipt = try JSONSerialization.jsonObject(with: Data(contentsOf: URL(fileURLWithPath: CommandLine.arguments[2]))) as? [String: Any]
 guard receipt?["status"] as? String == "passed", receipt?["pid"] as? Int == Int(pid),
       let stateKey = receipt?["stateKey"] as? String,
-      ["opening-prompt", "beelzebub-intro", "ru-menu-newgame", "ru-menu-chapters", "chapter-strip-right", "chapter-strip-left", "chapter-strip-enter", "examtaker-intro", "phase1-start"].contains(stateKey) else { fatalError("Missing matching scene guard") }
+      ["opening-prompt", "beelzebub-intro", "sample-dialogue", "ru-menu-newgame", "ru-menu-chapters", "chapter-strip-right", "chapter-strip-left", "chapter-strip-enter", "examtaker-intro", "phase1-start"].contains(stateKey) else { fatalError("Missing matching scene guard") }
 let keyCode: CGKeyCode = stateKey == "ru-menu-newgame" ? 125 : (["chapter-strip-right", "phase1-start"].contains(stateKey) ? 124 : (stateKey == "chapter-strip-left" ? 123 : 36))
 guard let running = NSRunningApplication(processIdentifier: pid),
       running.executableURL?.standardizedFileURL.path == "/Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/helltaker_osx.app/Contents/MacOS/Helltaker",
