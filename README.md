@@ -745,3 +745,20 @@ differs only at `local/m1.json:L0002`: the short case shows the unchanged traili
 captures and restored-installation hashes are bound in
 `evidence/latin-layout-review-01/review.json`. Validate the assembled dialogue
 block against both width and height before accepting production display output.
+
+`helltaker_localization/display_layout.py` now provides the static Arabic/Persian
+layout layer. ICU supplies legal breaks and paragraph-derived line runs;
+HarfBuzz shapes each candidate line. The selected path minimizes line count over
+those boundaries with explicit width and ink-height limits. Ordered records use
+one total line-cell height budget, so a fitting first record cannot silently
+hide the next one. Text, spaces and UTF-16 source ranges remain preserved;
+unbreakable overflow is rejected.
+
+Ten shaping/layout tests pass, including numeric order after wrapping, joining
+controls, NBSP, composed-block overflow with a matching positive control, and a
+nonmonotonic-width case that defeats greedy wrapping. Only the last case mocks
+shaping/measurement; the other cases use actual ICU/HarfBuzz and the pinned Amiri
+font. `evidence/display-layout-foundation-01/report.json` retains real Arabic and
+Persian outputs and an accepted/rejected height pair. Native metric binding,
+remaining scripts, font baking and renderer integration are still pending; the
+earlier in-game Turkish truncation is not claimed fixed by these static tests.

@@ -546,6 +546,13 @@
         "status": "static-directional-shaping-only",
         "evidence": "evidence/display-shaping-foundation-01/report.json",
         "runtime": "not-run"
+      },
+      "layoutFoundation": {
+        "status": "static-explicit-budget-passed",
+        "evidence": "evidence/display-layout-foundation-01/report.json",
+        "sha256": "8e2913b7bdfb96220ae0d35153f2bf0120334a826f66f025bf11645d9467e82f",
+        "nativeMetrics": "unverified",
+        "runtime": "not-run"
       }
     },
     {
@@ -647,6 +654,13 @@
       "shapingFoundation": {
         "status": "static-directional-shaping-only",
         "evidence": "evidence/display-shaping-foundation-01/report.json",
+        "runtime": "not-run"
+      },
+      "layoutFoundation": {
+        "status": "static-explicit-budget-passed",
+        "evidence": "evidence/display-layout-foundation-01/report.json",
+        "sha256": "8e2913b7bdfb96220ae0d35153f2bf0120334a826f66f025bf11645d9467e82f",
+        "nativeMetrics": "unverified",
         "runtime": "not-run"
       }
     },

@@ -935,7 +935,9 @@
     "textureChanges": false,
     "ownerReply": "Да, разработать обработчик по плану",
     "implementationEvidence": "evidence/display-shaping-foundation-01/report.json",
-    "remaining": "Line breaking and composed-block height budget, script itemization/fonts, PUA/native integration, actual renderer QA."
+    "remaining": "Bind native width/baseline/line-cell height, implement remaining script itemization/fonts and PUA/native resource integration, then actual renderer QA.",
+    "layoutEvidence": "evidence/display-layout-foundation-01/report.json",
+    "layoutStatus": "Static Arabic/Persian paragraph-aware layout and whole-block budget checks passed; native renderer unverified."
   },
   "latinLayoutReview": {
     "status": "short-pass; dense-truncation-reproduced",

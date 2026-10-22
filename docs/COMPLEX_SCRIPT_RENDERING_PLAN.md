@@ -48,8 +48,18 @@ visual runs through macOS ICU and shapes each logical run with its resolved
 direction. Arabic/Persian digit order, retained Latin text, ZWNJ joining effects,
 UTF-16 index boundaries and explicit rejection paths have static tests. The
 artifact-bound report is `evidence/display-shaping-foundation-01/report.json`.
-It is not yet connected to font baking or native resources. Multiline layout,
-script itemization and the remaining scripts are still implementation work.
+It is not yet connected to font baking or native resources. Script itemization
+and the remaining scripts are still implementation work.
+
+`helltaker_localization/display_layout.py` adds ICU legal line boundaries and
+paragraph-derived line runs, followed by line-specific shaping and measurement.
+It selects a minimum-line path through the legal boundaries instead of assuming
+widths are monotonic. Ordered source records share one height budget; empty lines
+consume a cell, and overflow rejects the whole result rather than dropping text.
+`evidence/display-layout-foundation-01/report.json` binds the implementation,
+font and static positive/negative cases. Its explicit numeric line-cell budgets
+are not yet verified against native Unity baseline and line metrics. That binding
+and actual packaged rendering remain required before treating truncation as fixed.
 
 `evidence/latin-layout-review-01/review.json` establishes a layout regression:
 extending the first body record to wrap onto two lines hides the unchanged next

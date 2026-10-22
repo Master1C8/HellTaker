@@ -8,6 +8,8 @@ import ctypes as C
 import hashlib
 import uharfbuzz as hb
 
+PARAGRAPH_SEPARATORS = '\n\r\v\f\x85\u2028\u2029\x1c\x1d\x1e'
+
 
 class IcuBidi:
     def __init__(self):
@@ -19,6 +21,8 @@ class IcuBidi:
             'ubidi_setPara': ([C.c_void_p, C.POINTER(C.c_uint16), C.c_int32,
                                C.c_uint8, C.POINTER(C.c_uint8), C.POINTER(C.c_int32)], None),
             'ubidi_countRuns': ([C.c_void_p, C.POINTER(C.c_int32)], C.c_int32),
+            'ubidi_setLine': ([C.c_void_p, C.c_int32, C.c_int32, C.c_void_p,
+                               C.POINTER(C.c_int32)], None),
             'ubidi_getVisualRun': ([C.c_void_p, C.c_int32, C.POINTER(C.c_int32),
                                     C.POINTER(C.c_int32)], C.c_int32),
             'u_getVersion': ([C.POINTER(C.c_uint8)], None),
@@ -38,48 +42,66 @@ class IcuBidi:
         if error.value > 0:
             raise ValueError('ICU bidi error: ' + str(error.value))
 
-    def runs(self, text, base_direction):
+    def runs(self, text, base_direction, line_range=None):
         if base_direction not in ('ltr', 'rtl'):
             raise ValueError('Explicit base direction required')
-        if any(c in text for c in '\n\r\u2028\u2029'):
+        if any(c in text for c in PARAGRAPH_SEPARATORS):
             raise ValueError('Single paragraph required; line layout is not implemented here')
         raw = text.encode('utf-16-le')
         if not raw:
             return []
         units = (C.c_uint16 * (len(raw) // 2)).from_buffer_copy(raw)
+        first, limit = line_range if line_range is not None else (0, len(units))
+        if not 0 <= first < limit <= len(units):
+            raise ValueError('Invalid UTF-16 line range')
+        # Reject boundaries inside a surrogate pair before calling native code.
+        raw[:2 * first].decode('utf-16-le')
+        raw[2 * first:2 * limit].decode('utf-16-le')
         handle = self.lib.ubidi_open()
         if not handle:
             raise MemoryError('Cannot allocate ICU bidi state')
+        line = None
         try:
             error = C.c_int32()
             self.lib.ubidi_setPara(handle, units, len(units), int(base_direction == 'rtl'), None, C.byref(error))
             self.check(error)
-            count = self.lib.ubidi_countRuns(handle, C.byref(error))
+            selected = handle
+            if line_range is not None:
+                line = self.lib.ubidi_open()
+                if not line:
+                    raise MemoryError('Cannot allocate ICU line state')
+                self.lib.ubidi_setLine(handle, first, limit, line, C.byref(error))
+                self.check(error)
+                selected = line
+            count = self.lib.ubidi_countRuns(selected, C.byref(error))
             self.check(error)
             runs = []
             coverage = []
             for index in range(count):
                 start, length = C.c_int32(), C.c_int32()
-                direction = self.lib.ubidi_getVisualRun(handle, index, C.byref(start), C.byref(length))
+                direction = self.lib.ubidi_getVisualRun(selected, index, C.byref(start), C.byref(length))
                 if direction not in (0, 1) or length.value <= 0:
                     raise ValueError('Unexpected ICU visual run')
+                start.value += first
                 end = start.value + length.value
                 logical = raw[2 * start.value:2 * end].decode('utf-16-le')
                 runs.append({'startUtf16': start.value, 'endUtf16': end,
                              'direction': 'rtl' if direction else 'ltr', 'logical': logical})
                 coverage.extend(range(start.value, end))
-            if sorted(coverage) != list(range(len(units))):
+            if sorted(coverage) != list(range(first, limit)):
                 raise ValueError('Directional runs do not cover the original paragraph exactly')
             return runs
         finally:
+            if line:
+                self.lib.ubidi_close(line)
             self.lib.ubidi_close(handle)
 
 
-def shape_arabic_runs(text, font_bytes, locale):
+def shape_arabic_runs(text, font_bytes, locale, line_range=None):
     if locale not in ('ar', 'fa'):
         raise ValueError('Only Arabic/Persian shaping is implemented in this stage')
     icu = IcuBidi()
-    runs = icu.runs(text, 'rtl')
+    runs = icu.runs(text, 'rtl', line_range)
     face = hb.Face(font_bytes)
     font = hb.Font(face)
     font.scale = (face.upem, face.upem)
