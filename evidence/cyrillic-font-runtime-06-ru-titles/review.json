@@ -1,0 +1,30 @@
+{
+  "status": "partial-pass-run-stopped",
+  "locale": "ru",
+  "observation": "Chapter II through VI titles individually visually reviewed: readable, correct selected chapter, no visible clipping or missing glyphs. Run stopped before input toward VII because task window lost active status; no retry was made.",
+  "reviewedImages": {
+    "chapter-title-01.png": "a49809b8584c5253024986535361e259328c03544cb66bdca1ed8b1c7b5eaa66",
+    "chapter-title-02.png": "0a6169019f2a0b3b936ccc6b663a4eeaf7a869caf07146039e6160ad3aa701b6",
+    "chapter-title-03.png": "638dff3c61f805813246fcc32151d09e4ff9e9d8b3e9c5f02915deef815c1abf",
+    "chapter-title-04.png": "08ab07f04499975606d23623b50433f15158097498e32832ac0fa5a91c2ab79a",
+    "chapter-title-05.png": "12098a1fc8d40a6d6b281832137bb28ed06db6b092b3d9a1dc41363c8a92e3f4"
+  },
+  "fontAssetSha256": "b38e5d1313fb5b1f2b5bf63148aae665f94b4304d51e91c49af6e7c107a3c658",
+  "translationSha256": "4031615a02251231d61e0e0cf0e2d63c17ce88979bc444bcfb04648cda173cb3",
+  "tests": "56 current automated tests passed; image guards are routing checks, manual image review covers the listed title rendering.",
+  "restoration": "Installed 47 tables and 258 native files unchanged; preview 47 draft tables and 258 baseline native files restored; no task game process remains.",
+  "limits": [
+    "Chapters VII-X and selected EX title not verified.",
+    "No chapter gameplay or Examtaker entry tested.",
+    "No initial-text native patch applied.",
+    "Full source/editorial and packaged-delivery acceptance pending."
+  ],
+  "sourceTextureWrites": false,
+  "executionRecipeHashes": {
+    "tools/run_guarded_renderer_probe.py": "4bd8c28610abfc15b0882ca302a4811aab76391a766505685d7f294c91a2f623",
+    "tools/probe_menu_guard.py": "c6c033130929c1d9ac434625df2845fd39a540e6595179c5f57ac95ff7c542d7",
+    "tools/probe_chapter_guard.py": "7bb762dde18868b08a225350c3e7c5a9aaeb0ff4a010bf67c760ce32ca0d3dba",
+    "tools/probe_opening_guard.py": "b7b1d2f3846df376bbe38af16c07b9fd220e0036a97dfee9951e9d491200ae0f",
+    "tools/probe_advance_opening.swift": "710ea00641da96af6bf3f7db853c5f082a1811dfadc29464260e773b00db2baf"
+  }
+}

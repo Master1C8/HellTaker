@@ -11,10 +11,16 @@ ap.add_argument('--font-patch',type=Path)
 ap.add_argument('--advance-once',action='store_true')
 ap.add_argument('--opening-reference-locale',choices=['en','ru'],default='en')
 ap.add_argument('--advance-to-main-menu',action='store_true',help='One additional guarded Return after the reviewed Russian introduction')
+ap.add_argument('--open-chapter-selection',action='store_true')
+ap.add_argument('--review-chapter-titles',action='store_true')
 ap.add_argument('--test-failure-after-table',action='store_true',help='Exercise cleanup between temporary writes; never starts the game')
 ap.add_argument('--start-from-configuration',action='store_true');args=ap.parse_args()
 if args.advance_to_main_menu and (not args.advance_once or args.opening_reference_locale!='ru' or args.capture_backend!='native-window'):
     raise ValueError('Main-menu route requires Russian guarded native-window progression')
+if args.open_chapter_selection and not args.advance_to_main_menu:
+    raise ValueError('Chapter selection requires guarded main-menu route')
+if args.review_chapter_titles and not args.open_chapter_selection:
+    raise ValueError('Chapter titles require chapter-selection route')
 run=args.output.resolve();run.mkdir(exist_ok=False)
 runtime=ROOT/'build/ru-runtime';exe=runtime/'helltaker_osx.app/Contents/MacOS/Helltaker'
 processes=subprocess.check_output(['ps','-axo','command='],text=True).splitlines()
@@ -87,6 +93,28 @@ try:
                     if proc.poll() is not None:raise RuntimeError('Game exited during menu progression')
                     subprocess.run(['/usr/sbin/screencapture','-x','-o','-l',str(window['kCGWindowNumber']),str(run/'main-menu.png')],check=True,timeout=10)
                     state['menuProgression']='menu capture pending visual review'
+                    if args.open_chapter_selection:
+                        for selection, frame_name, output_name in [(0,'main-menu.png','chapters-highlighted.png'),(1,'chapters-highlighted.png','chapter-selection.png')]:
+                            guard=subprocess.check_output(['/Users/antonkrutov/Desktop/This is police/.venv-localization/bin/python',str(ROOT/'tools/probe_menu_guard.py'),str(run/frame_name),'--pid',str(proc.pid),'--selection',str(selection)],text=True,timeout=10)
+                            receipt=run/f'menu-guard-{selection}.json';receipt.write_text(guard)
+                            action=subprocess.check_output(['/usr/bin/swift',str(ROOT/'tools/probe_advance_opening.swift'),str(proc.pid),str(receipt)],text=True,timeout=45)
+                            (run/f'menu-action-{selection}.json').write_text(action)
+                            time.sleep(3)
+                            if proc.poll() is not None:raise RuntimeError('Game exited during chapter navigation')
+                            subprocess.run(['/usr/sbin/screencapture','-x','-o','-l',str(window['kCGWindowNumber']),str(run/output_name)],check=True,timeout=10)
+                        state['chapterSelection']='capture pending visual review'
+                        if args.review_chapter_titles:
+                            previous=run/'chapter-selection.png'
+                            for index in range(10):
+                                guard=subprocess.check_output(['/Users/antonkrutov/Desktop/This is police/.venv-localization/bin/python',str(ROOT/'tools/probe_chapter_guard.py'),str(previous),'--pid',str(proc.pid),'--selection',str(index)],text=True,timeout=10)
+                                receipt=run/f'chapter-guard-{index}.json';receipt.write_text(guard)
+                                action=subprocess.check_output(['/usr/bin/swift',str(ROOT/'tools/probe_advance_opening.swift'),str(proc.pid),str(receipt)],text=True,timeout=45)
+                                (run/f'chapter-action-{index}.json').write_text(action)
+                                time.sleep(2)
+                                if proc.poll() is not None:raise RuntimeError('Game exited during title review')
+                                previous=run/f'chapter-title-{index+1:02}.png'
+                                subprocess.run(['/usr/sbin/screencapture','-x','-o','-l',str(window['kCGWindowNumber']),str(previous)],check=True,timeout=10)
+                            state['chapterTitles']='11 title captures pending visual review; Examtaker not entered'
         else:
             with (run/'oculix.log').open('wb') as log:
                 result=subprocess.run(['/opt/homebrew/opt/openjdk@17/bin/java','-jar','/Users/antonkrutov/Applications/Oculix/oculixide-4.0.0-macos.jar','-c','-r',str(ROOT/'tools/renderer_probe.sikuli'),'--',str(proc.pid),str(run)],stdout=log,stderr=subprocess.STDOUT,timeout=45)

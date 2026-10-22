@@ -1,0 +1,21 @@
+{
+  "status": "limited-pass",
+  "locale": "ru",
+  "observation": "Correct Russian chapter-selection item highlighted and opened. Chapter I title fully readable. EX tile visible but not selected.",
+  "reviewedImages": {
+    "chapters-highlighted.png": "bb35d4dfd8a20012606dc886b929740f7c07e7d27c19b576bafbb754bfc91350",
+    "chapter-selection.png": "0f283ecd5de5114da6144be024f28d35717f0b3c015bdca323f0bcab8712ca3d"
+  },
+  "fontAssetSha256": "b38e5d1313fb5b1f2b5bf63148aae665f94b4304d51e91c49af6e7c107a3c658",
+  "translationSha256": "4031615a02251231d61e0e0cf0e2d63c17ce88979bc444bcfb04648cda173cb3",
+  "tests": "56 current automated tests passed; image guards are routing checks, manual image review covers the listed title rendering.",
+  "restoration": "Installed 47 tables and 258 native files unchanged; preview 47 draft tables and 258 baseline native files restored; no task game process remains.",
+  "limits": [
+    "Chapters VII-X and selected EX title not verified.",
+    "No chapter gameplay or Examtaker entry tested.",
+    "No initial-text native patch applied.",
+    "Full source/editorial and packaged-delivery acceptance pending."
+  ],
+  "sourceTextureWrites": false,
+  "executionRecipeHashes": "not captured; run preceded chapter-strip navigation extension"
+}

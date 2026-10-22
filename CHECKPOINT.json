@@ -705,5 +705,15 @@
     "tests": 53,
     "textures": "Unchanged",
     "remaining": "Initial-field translation, chapter selection, gameplay/Examtaker, full editorial and packaged-delivery acceptance."
+  },
+  "russianChapterRuntime": {
+    "status": "Chapter-selection navigation passed. Titles I-VI visually readable; remaining titles and Examtaker gameplay pending.",
+    "evidence": [
+      "evidence/cyrillic-font-runtime-05-ru-chapters/review.json",
+      "evidence/cyrillic-font-runtime-06-ru-titles/review.json"
+    ],
+    "lastRunStop": "Game lost active status before the next key; guard stopped input; restoration passed.",
+    "tests": 56,
+    "gameplay": "not tested in these runs"
   }
 }
