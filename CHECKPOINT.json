@@ -687,5 +687,16 @@
     "sceneFiles": 30,
     "gameWrites": false,
     "textures": "All non-selected objects remained byte-exact."
+  },
+  "managedLiteralInventory": {
+    "manifest": "resources/managed-literals.json",
+    "recipe": "tools/classify_managed_literals.py",
+    "status": "All 177 ldstr occurrences across the inspected 439 game methods classified as preserve-exactly; no additional translatable prose. Other assemblies and native fields remain separate scope.",
+    "tests": "3 passed, including immediate comparison before later animation call."
+  },
+  "initialRuntimeReconciliation": {
+    "report": "evidence/initial-runtime-reconciliation.json",
+    "status": "404 initial display fields mapped to runtime table alternatives; distinct initial wording retained, no target text authored.",
+    "remaining": "Initial target wording, shared source acceptance, and runtime verification."
   }
 }

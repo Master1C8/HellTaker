@@ -1,0 +1,3128 @@
+{
+  "schemaVersion": 1,
+  "assemblySha256": "19da36048bcae55786e097ad2901ed4cab1937a9268628095218bfb9733819f7",
+  "ilSha256": "69a1cedd8c67db38ffd22be3934b4f6be63433a64aad274b693615319aba5e2e",
+  "recipeSha256": "b034c4973b5df1ce93a0086d29f0b1422e740858e119d3ed9b22995a2eeeab39",
+  "counts": {
+    "engine-object-name": 1,
+    "diagnostic-exception-or-log": 5,
+    "collision-tag-or-direction-key": 36,
+    "animation-parameter": 62,
+    "saved-preference-key": 15,
+    "empty-display-reset-or-comparison": 5,
+    "input-binding": 26,
+    "chapter-routing-key": 8,
+    "source-table-path": 5,
+    "will-counter-symbol-or-padding": 4,
+    "roman-phase-display": 7,
+    "achievement-id": 1,
+    "dialogue-line-separator": 1,
+    "physics-layer-name": 1
+  },
+  "records": [
+    {
+      "id": "SteamManager::get_Instance@000d",
+      "source": "SteamManager",
+      "role": "engine-object-name",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0006 call Object::op_Equality",
+        "000b brfalse.s 16",
+        "000d ldstr \"SteamManager\"",
+        "0012 newobj GameObject::.ctor",
+        "0017 call GameObject::AddComponent<SteamManager>",
+        "001c ret",
+        "001d ldsfld s_instance",
+        "0022 ret"
+      ]
+    },
+    {
+      "id": "SteamManager::Awake@0026",
+      "source": "Tried to Initialize the SteamAPI twice in one session!",
+      "role": "diagnostic-exception-or-log",
+      "treatment": "preserve-exactly",
+      "context": [
+        "001f ldsfld s_EverInitialized",
+        "0024 brfalse.s 11",
+        "0026 ldstr \"Tried to Initialize the SteamAPI twice in one session!\"",
+        "002b newobj Exception::.ctor",
+        "0030 throw",
+        "0031 ldarg.0",
+        "0032 call Component::get_gameObject",
+        "0037 call Object::DontDestroyOnLoad",
+        "003c call Packsize::Test",
+        "0041 brtrue.s 11"
+      ]
+    },
+    {
+      "id": "SteamManager::Awake@0043",
+      "source": "[Steamworks.NET] Packsize Test returned false, the wrong version of Steamworks.NET is being run in this platform.",
+      "role": "diagnostic-exception-or-log",
+      "treatment": "preserve-exactly",
+      "context": [
+        "003c call Packsize::Test",
+        "0041 brtrue.s 11",
+        "0043 ldstr \"[Steamworks.NET] Packsize Test returned false, the wrong version of Steamworks.NET is being run in this platform.\"",
+        "0048 ldarg.0",
+        "0049 call Debug::LogError",
+        "004e call DllCheck::Test",
+        "0053 brtrue.s 11",
+        "0055 ldstr \"[Steamworks.NET] DllCheck Test returned false, One or more of the Steamworks binaries seems to be the wrong version.\"",
+        "005a ldarg.0",
+        "005b call Debug::LogError"
+      ]
+    },
+    {
+      "id": "SteamManager::Awake@0055",
+      "source": "[Steamworks.NET] DllCheck Test returned false, One or more of the Steamworks binaries seems to be the wrong version.",
+      "role": "diagnostic-exception-or-log",
+      "treatment": "preserve-exactly",
+      "context": [
+        "004e call DllCheck::Test",
+        "0053 brtrue.s 11",
+        "0055 ldstr \"[Steamworks.NET] DllCheck Test returned false, One or more of the Steamworks binaries seems to be the wrong version.\"",
+        "005a ldarg.0",
+        "005b call Debug::LogError",
+        "0060 nop",
+        "0061 ldc.i4 1289310",
+        "0066 call AppId_t::op_Explicit",
+        "006b call SteamAPI::RestartAppIfNecessary",
+        "0070 brfalse.s 7"
+      ]
+    },
+    {
+      "id": "SteamManager::Awake@007c",
+      "source": "[Steamworks.NET] Could not load [lib]steam_api.dll/so/dylib. It's likely not in the correct location. Refer to the README for more details.\n",
+      "role": "diagnostic-exception-or-log",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0079 leave.s 25",
+        "007b stloc.0",
+        "007c ldstr \"[Steamworks.NET] Could not load [lib]steam_api.dll/so/dylib. It\\u0027s likely not in the correct location. Refer to the README for more details.\\n\"",
+        "0081 ldloc.0",
+        "0082 call String::Concat",
+        "0087 ldarg.0",
+        "0088 call Debug::LogError",
+        "008d call Application::Quit",
+        "0092 leave.s 37",
+        "0094 ldarg.0"
+      ]
+    },
+    {
+      "id": "SteamManager::Awake@00a7",
+      "source": "[Steamworks.NET] SteamAPI_Init() failed. Refer to Valve's documentation or the comment above this line for more information.",
+      "role": "diagnostic-exception-or-log",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00a0 ldfld m_bInitialized",
+        "00a5 brtrue.s 12",
+        "00a7 ldstr \"[Steamworks.NET] SteamAPI_Init() failed. Refer to Valve\\u0027s documentation or the comment above this line for more information.\"",
+        "00ac ldarg.0",
+        "00ad call Debug::LogError",
+        "00b2 ret",
+        "00b3 ldc.i4.1",
+        "00b4 stsfld s_EverInitialized",
+        "00b9 ret"
+      ]
+    },
+    {
+      "id": "Achiever::OnTriggerEnter2D@0006",
+      "source": "player",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.1",
+        "0001 callvirt Component::get_tag",
+        "0006 ldstr \"player\"",
+        "000b call String::op_Equality",
+        "0010 brfalse.s 37",
+        "0012 ldsfld instance",
+        "0017 ldfld steam",
+        "001c brfalse.s 25",
+        "001e call SteamManager::get_Initialized",
+        "0023 brfalse.s 18"
+      ]
+    },
+    {
+      "id": "Asset::OnKicked@0033",
+      "source": "wall",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "002d ldarg.0",
+        "002e call Component::get_tag",
+        "0033 ldstr \"wall\"",
+        "0038 call String::op_Equality",
+        "003d brfalse.s 8",
+        "003f ldarg.0",
+        "0040 ldc.i4.0",
+        "0041 call Asset::PreShaker",
+        "0046 ret",
+        "0047 ldarg.0"
+      ]
+    },
+    {
+      "id": "Asset::OnKicked@004d",
+      "source": "gigachain",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0047 ldarg.0",
+        "0048 call Component::get_tag",
+        "004d ldstr \"gigachain\"",
+        "0052 call String::op_Equality",
+        "0057 brfalse 134",
+        "005c ldarg.0",
+        "005d ldfld animator",
+        "0062 ldstr \"chain_hit\"",
+        "0067 callvirt Animator::SetTrigger",
+        "006c ldarg.0"
+      ]
+    },
+    {
+      "id": "Asset::OnKicked@0062",
+      "source": "chain_hit",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "005c ldarg.0",
+        "005d ldfld animator",
+        "0062 ldstr \"chain_hit\"",
+        "0067 callvirt Animator::SetTrigger",
+        "006c ldarg.0",
+        "006d ldarg.0",
+        "006e ldfld breakPoints",
+        "0073 ldc.i4.1",
+        "0074 sub",
+        "0075 stfld breakPoints"
+      ]
+    },
+    {
+      "id": "Asset::OnKicked@00b5",
+      "source": "chain_break",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00af ldarg.0",
+        "00b0 ldfld animator",
+        "00b5 ldstr \"chain_break\"",
+        "00ba callvirt Animator::SetTrigger",
+        "00bf ldsfld instance",
+        "00c4 ldc.i4.0",
+        "00c5 ldc.i4.1",
+        "00c6 newarr AudioClip",
+        "00cb dup",
+        "00cc ldc.i4.0"
+      ]
+    },
+    {
+      "id": "Asset::AttemptMove@0035",
+      "source": "breakable",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "002f ldarg.0",
+        "0030 call Component::get_tag",
+        "0035 ldstr \"breakable\"",
+        "003a call String::op_Equality",
+        "003f brfalse.s 117",
+        "0041 ldarg.1",
+        "0042 ldc.i4.0",
+        "0043 ble.s 47",
+        "0045 ldarg.0",
+        "0046 ldfld facing"
+      ]
+    },
+    {
+      "id": "Asset::AttemptMove@00ac",
+      "source": "assetKick",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00a6 ldarg.0",
+        "00a7 ldfld animator",
+        "00ac ldstr \"assetKick\"",
+        "00b1 callvirt Animator::SetTrigger",
+        "00b6 ret"
+      ]
+    },
+    {
+      "id": "Asset::OnCantMove@0006",
+      "source": "breakable",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.0",
+        "0001 call Component::get_tag",
+        "0006 ldstr \"breakable\"",
+        "000b call String::op_Equality",
+        "0010 brtrue.s 18",
+        "0012 ldarg.0",
+        "0013 call Component::get_tag",
+        "0018 ldstr \"pillar\"",
+        "001d call String::op_Equality",
+        "0022 brfalse.s 7"
+      ]
+    },
+    {
+      "id": "Asset::OnCantMove@0018",
+      "source": "pillar",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0012 ldarg.0",
+        "0013 call Component::get_tag",
+        "0018 ldstr \"pillar\"",
+        "001d call String::op_Equality",
+        "0022 brfalse.s 7",
+        "0024 ldarg.0",
+        "0025 call Asset::Broken",
+        "002a ret",
+        "002b ldarg.0",
+        "002c ldc.i4.0"
+      ]
+    },
+    {
+      "id": "Asset::Broken@007d",
+      "source": "pillar",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0077 ldarg.0",
+        "0078 call Component::get_tag",
+        "007d ldstr \"pillar\"",
+        "0082 call String::op_Equality",
+        "0087 brfalse.s 69",
+        "0089 ldarg.0",
+        "008a ldfld cam",
+        "008f ldc.r4 0,14",
+        "0094 ldc.r4 0,1",
+        "0099 callvirt CameraShake::Shakedown"
+      ]
+    },
+    {
+      "id": "Asset::Broken@00c4",
+      "source": "break",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00be ldarg.0",
+        "00bf ldfld pillarAnimator",
+        "00c4 ldstr \"break\"",
+        "00c9 callvirt Animator::SetTrigger",
+        "00ce ldarg.0",
+        "00cf call Component::get_gameObject",
+        "00d4 ldc.i4.0",
+        "00d5 callvirt GameObject::SetActive",
+        "00da ret"
+      ]
+    },
+    {
+      "id": "CameraShake::Start@0026",
+      "source": "musicVol",
+      "role": "saved-preference-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0020 ldsfld instance",
+        "0025 ldc.i4.0",
+        "0026 ldstr \"musicVol\"",
+        "002b ldc.i4.2",
+        "002c call PlayerPrefs::GetInt",
+        "0031 callvirt Manager::VolumeChange",
+        "0036 ldsfld instance",
+        "003b ldfld musicSource",
+        "0040 callvirt AudioSource::get_clip",
+        "0045 ldarg.0"
+      ]
+    },
+    {
+      "id": "chainLoopSummon::OnTriggerEnter2D@0006",
+      "source": "SIN",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.1",
+        "0001 callvirt Component::get_tag",
+        "0006 ldstr \"SIN\"",
+        "000b call String::op_Equality",
+        "0010 brfalse.s 13",
+        "0012 ldarg.0",
+        "0013 ldarg.0",
+        "0014 call chainLoopSummon::Loop",
+        "0019 call MonoBehaviour::StartCoroutine",
+        "001e pop"
+      ]
+    },
+    {
+      "id": "fireIgniter::OnTriggerEnter2D@0006",
+      "source": "lit",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.0",
+        "0001 ldfld torch0",
+        "0006 ldstr \"lit\"",
+        "000b ldc.i4.1",
+        "000c callvirt Animator::SetBool",
+        "0011 ldarg.0",
+        "0012 ldfld torch1",
+        "0017 ldstr \"lit\"",
+        "001c ldc.i4.1",
+        "001d callvirt Animator::SetBool"
+      ]
+    },
+    {
+      "id": "fireIgniter::OnTriggerEnter2D@0017",
+      "source": "lit",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0011 ldarg.0",
+        "0012 ldfld torch1",
+        "0017 ldstr \"lit\"",
+        "001c ldc.i4.1",
+        "001d callvirt Animator::SetBool",
+        "0022 ret"
+      ]
+    },
+    {
+      "id": "GearsAI::SpinCounter@001e",
+      "source": "finish",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0018 ldarg.0",
+        "0019 ldfld spinner",
+        "001e ldstr \"finish\"",
+        "0023 callvirt Animator::SetTrigger",
+        "0028 ret"
+      ]
+    },
+    {
+      "id": "GoalSprite::Start@0044",
+      "source": "",
+      "role": "empty-display-reset-or-comparison",
+      "treatment": "preserve-exactly",
+      "context": [
+        "003e ldarg.0",
+        "003f ldfld chapterNumber",
+        "0044 ldstr \"\"",
+        "0049 call String::op_Inequality",
+        "004e brfalse.s 17",
+        "0050 ldarg.0",
+        "0051 ldfld chapterText",
+        "0056 ldarg.0",
+        "0057 ldfld chapterNumber",
+        "005c callvirt Text::set_text"
+      ]
+    },
+    {
+      "id": "GoalSprite::Update@001b",
+      "source": "Submit",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0011 ldfld waitingForInput",
+        "0016 brfalse 437",
+        "001b ldstr \"Submit\"",
+        "0020 call Input::GetButton",
+        "0025 brfalse 414",
+        "002a ldarg.0",
+        "002b ldfld submitBlock",
+        "0030 brtrue 773",
+        "0035 ldarg.0",
+        "0036 ldc.i4.1"
+      ]
+    },
+    {
+      "id": "GoalSprite::Update@01db",
+      "source": "Submit",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "01d1 ldfld waitingForChoice",
+        "01d6 brfalse 351",
+        "01db ldstr \"Submit\"",
+        "01e0 call Input::GetButton",
+        "01e5 brfalse 179",
+        "01ea ldarg.0",
+        "01eb ldfld submitBlock",
+        "01f0 brtrue 325",
+        "01f5 ldarg.0",
+        "01f6 ldc.i4.1"
+      ]
+    },
+    {
+      "id": "GoalSprite::Update@0216",
+      "source": "hidButton",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0214 ldloc.0",
+        "0215 ldelem.ref",
+        "0216 ldstr \"hidButton\"",
+        "021b callvirt Animator::SetTrigger",
+        "0220 ldloc.0",
+        "0221 ldc.i4.1",
+        "0222 add",
+        "0223 stloc.0",
+        "0224 ldloc.0",
+        "0225 ldarg.0"
+      ]
+    },
+    {
+      "id": "GoalSprite::Update@029d",
+      "source": "Vertical",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0297 stfld confirmSoundneeded",
+        "029c ret",
+        "029d ldstr \"Vertical\"",
+        "02a2 call Input::GetAxis",
+        "02a7 ldc.r4 0",
+        "02ac beq.s 116",
+        "02ae ldarg.0",
+        "02af ldfld keyDown",
+        "02b4 brtrue 129",
+        "02b9 ldstr \"Vertical\""
+      ]
+    },
+    {
+      "id": "GoalSprite::Update@02b9",
+      "source": "Vertical",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "02af ldfld keyDown",
+        "02b4 brtrue 129",
+        "02b9 ldstr \"Vertical\"",
+        "02be call Input::GetAxis",
+        "02c3 ldc.r4 0",
+        "02c8 bge.un.s 44",
+        "02ca ldarg.0",
+        "02cb ldfld tempIndex",
+        "02d0 ldarg.0",
+        "02d1 ldfld maxIndex"
+      ]
+    },
+    {
+      "id": "GoalSprite::ChoiceChange@0027",
+      "source": "activeAnim",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0021 ldfld tempIndex",
+        "0026 ldelem.ref",
+        "0027 ldstr \"activeAnim\"",
+        "002c ldc.i4.0",
+        "002d callvirt Animator::SetBool",
+        "0032 ldarg.0",
+        "0033 ldfld buttonAnimatorArray",
+        "0038 ldarg.0",
+        "0039 ldfld dialogueIndex",
+        "003e ldelem.ref"
+      ]
+    },
+    {
+      "id": "GoalSprite::ChoiceChange@003f",
+      "source": "activeAnim",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0039 ldfld dialogueIndex",
+        "003e ldelem.ref",
+        "003f ldstr \"activeAnim\"",
+        "0044 ldc.i4.1",
+        "0045 callvirt Animator::SetBool",
+        "004a ldarg.0",
+        "004b ldarg.0",
+        "004c ldfld dialogueIndex",
+        "0051 stfld tempIndex",
+        "0056 ldarg.0"
+      ]
+    },
+    {
+      "id": "GoalSprite::OnTriggerEnter2D@0006",
+      "source": "player",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.1",
+        "0001 callvirt Component::get_tag",
+        "0006 ldstr \"player\"",
+        "000b call String::op_Equality",
+        "0010 brfalse 282",
+        "0015 ldarg.0",
+        "0016 ldfld triggered",
+        "001b brtrue 271",
+        "0020 ldarg.0",
+        "0021 ldc.i4.1"
+      ]
+    },
+    {
+      "id": "GoalSprite::OnTriggerEnter2D@0050",
+      "source": "musicVol",
+      "role": "saved-preference-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "004a ldsfld instance",
+        "004f ldc.i4.0",
+        "0050 ldstr \"musicVol\"",
+        "0055 ldc.i4.2",
+        "0056 call PlayerPrefs::GetInt",
+        "005b callvirt Manager::VolumeChange",
+        "0060 ldarg.0",
+        "0061 ldfld playerScript",
+        "0066 ldc.i4.1",
+        "0067 stfld frozen"
+      ]
+    },
+    {
+      "id": "GoalSprite::OnTriggerEnter2D@00b6",
+      "source": "x",
+      "role": "chapter-routing-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00b0 ldarg.0",
+        "00b1 ldfld chapterNumber",
+        "00b6 ldstr \"x\"",
+        "00bb call String::op_Equality",
+        "00c0 brfalse.s 15",
+        "00c2 ldarg.0",
+        "00c3 ldarg.0",
+        "00c4 ldc.i4.8",
+        "00c5 call GoalSprite::Dialogue",
+        "00ca call MonoBehaviour::StartCoroutine"
+      ]
+    },
+    {
+      "id": "GoalSprite::OnTriggerEnter2D@00d7",
+      "source": "xxx",
+      "role": "chapter-routing-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00d1 ldarg.0",
+        "00d2 ldfld chapterNumber",
+        "00d7 ldstr \"xxx\"",
+        "00dc call String::op_Equality",
+        "00e1 brfalse.s 16",
+        "00e3 ldarg.0",
+        "00e4 ldarg.0",
+        "00e5 ldc.i4.s 10",
+        "00e7 call GoalSprite::Dialogue",
+        "00ec call MonoBehaviour::StartCoroutine"
+      ]
+    },
+    {
+      "id": "GoalSprite::OnTriggerEnter2D@00f9",
+      "source": "dlcIntro",
+      "role": "chapter-routing-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00f3 ldarg.0",
+        "00f4 ldfld chapterNumber",
+        "00f9 ldstr \"dlcIntro\"",
+        "00fe call String::op_Equality",
+        "0103 brfalse.s 28",
+        "0105 ldstr \"dlcProgress\"",
+        "010a ldc.i4.0",
+        "010b call PlayerPrefs::GetInt",
+        "0110 brfalse.s 15",
+        "0112 ldarg.0"
+      ]
+    },
+    {
+      "id": "GoalSprite::OnTriggerEnter2D@0105",
+      "source": "dlcProgress",
+      "role": "saved-preference-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00fe call String::op_Equality",
+        "0103 brfalse.s 28",
+        "0105 ldstr \"dlcProgress\"",
+        "010a ldc.i4.0",
+        "010b call PlayerPrefs::GetInt",
+        "0110 brfalse.s 15",
+        "0112 ldarg.0",
+        "0113 ldarg.0",
+        "0114 ldc.i4.2",
+        "0115 call GoalSprite::Dialogue"
+      ]
+    },
+    {
+      "id": "MainMenuStart::Awake@0042",
+      "source": "xxx",
+      "role": "chapter-routing-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "003c ldarg.0",
+        "003d ldfld menuDialogue",
+        "0042 ldstr \"xxx\"",
+        "0047 stfld chapterNumber",
+        "004c ret"
+      ]
+    },
+    {
+      "id": "Manager::Awake@0050",
+      "source": "/local/m.json",
+      "role": "source-table-path",
+      "treatment": "preserve-exactly",
+      "context": [
+        "004a ldarg.0",
+        "004b ldfld directory",
+        "0050 ldstr \"/local/m.json\"",
+        "0055 call String::Concat",
+        "005a call File::ReadAllLines",
+        "005f stfld menuTxt",
+        "0064 ldarg.0",
+        "0065 ldarg.0",
+        "0066 ldfld directory",
+        "006b ldstr \"/localHM/hm_m.json\""
+      ]
+    },
+    {
+      "id": "Manager::Awake@006b",
+      "source": "/localHM/hm_m.json",
+      "role": "source-table-path",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0065 ldarg.0",
+        "0066 ldfld directory",
+        "006b ldstr \"/localHM/hm_m.json\"",
+        "0070 call String::Concat",
+        "0075 call File::ReadAllLines",
+        "007a stfld dlcTxt",
+        "007f ldarg.0",
+        "0080 ldc.i4.0",
+        "0081 ldstr \"musicVol\"",
+        "0086 ldc.i4.2"
+      ]
+    },
+    {
+      "id": "Manager::Awake@0081",
+      "source": "musicVol",
+      "role": "saved-preference-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "007f ldarg.0",
+        "0080 ldc.i4.0",
+        "0081 ldstr \"musicVol\"",
+        "0086 ldc.i4.2",
+        "0087 call PlayerPrefs::GetInt",
+        "008c call Manager::VolumeChange",
+        "0091 ldarg.0",
+        "0092 ldc.i4.1",
+        "0093 ldstr \"efxVol\"",
+        "0098 ldc.i4.3"
+      ]
+    },
+    {
+      "id": "Manager::Awake@0093",
+      "source": "efxVol",
+      "role": "saved-preference-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0091 ldarg.0",
+        "0092 ldc.i4.1",
+        "0093 ldstr \"efxVol\"",
+        "0098 ldc.i4.3",
+        "0099 call PlayerPrefs::GetInt",
+        "009e call Manager::VolumeChange",
+        "00a3 ret"
+      ]
+    },
+    {
+      "id": "Manager::VolumeChange@006b",
+      "source": "efxVol",
+      "role": "saved-preference-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0068 conv.i4",
+        "0069 blt.s -29",
+        "006b ldstr \"efxVol\"",
+        "0070 ldarg.2",
+        "0071 call PlayerPrefs::SetInt",
+        "0076 ret",
+        "0077 ldarg.0",
+        "0078 ldfld musicSource",
+        "007d ldloc.0",
+        "007e callvirt AudioSource::set_volume"
+      ]
+    },
+    {
+      "id": "Manager::VolumeChange@0083",
+      "source": "musicVol",
+      "role": "saved-preference-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "007d ldloc.0",
+        "007e callvirt AudioSource::set_volume",
+        "0083 ldstr \"musicVol\"",
+        "0088 ldarg.2",
+        "0089 call PlayerPrefs::SetInt",
+        "008e ret"
+      ]
+    },
+    {
+      "id": "Moving::OnTriggerEnter2D@0006",
+      "source": "spikes",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.1",
+        "0001 callvirt Component::get_tag",
+        "0006 ldstr \"spikes\"",
+        "000b call String::op_Equality",
+        "0010 brfalse.s 22",
+        "0012 ldarg.1",
+        "0013 callvirt Component::get_gameObject",
+        "0018 callvirt GameObject::GetComponent<Spikes>",
+        "001d ldarg.0",
+        "001e call Component::get_gameObject"
+      ]
+    },
+    {
+      "id": "pauseMenu::Start@0006",
+      "source": "dlcProgress",
+      "role": "saved-preference-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.0",
+        "0001 ldfld DLCChapter",
+        "0006 ldstr \"dlcProgress\"",
+        "000b ldc.i4.0",
+        "000c call PlayerPrefs::GetInt",
+        "0011 ble.s 16",
+        "0013 ldstr \"dlcProgress\"",
+        "0018 ldarg.0",
+        "0019 ldfld DLCChapter",
+        "001e call PlayerPrefs::SetInt"
+      ]
+    },
+    {
+      "id": "pauseMenu::Start@0013",
+      "source": "dlcProgress",
+      "role": "saved-preference-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "000c call PlayerPrefs::GetInt",
+        "0011 ble.s 16",
+        "0013 ldstr \"dlcProgress\"",
+        "0018 ldarg.0",
+        "0019 ldfld DLCChapter",
+        "001e call PlayerPrefs::SetInt",
+        "0023 ldarg.0",
+        "0024 ldarg.0",
+        "0025 ldfld goal",
+        "002a callvirt GameObject::GetComponent<GoalSprite>"
+      ]
+    },
+    {
+      "id": "pauseMenu::Start@0113",
+      "source": "XX",
+      "role": "chapter-routing-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0109 ldfld goalScript",
+        "010e ldfld chapterNumber",
+        "0113 ldstr \"XX\"",
+        "0118 call String::op_Equality",
+        "011d brfalse.s 27",
+        "011f ldarg.0",
+        "0120 ldfld buttonText",
+        "0125 ldc.i4.4",
+        "0126 ldelem.ref",
+        "0127 ldsfld instance"
+      ]
+    },
+    {
+      "id": "pauseMenu::Start@0168",
+      "source": "musicVol",
+      "role": "saved-preference-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0162 ldfld vol",
+        "0167 ldc.i4.0",
+        "0168 ldstr \"musicVol\"",
+        "016d ldc.i4.3",
+        "016e call PlayerPrefs::GetInt",
+        "0173 stelem.i4",
+        "0174 ldarg.0",
+        "0175 ldfld vol",
+        "017a ldc.i4.1",
+        "017b ldstr \"efxVol\""
+      ]
+    },
+    {
+      "id": "pauseMenu::Start@017b",
+      "source": "efxVol",
+      "role": "saved-preference-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0175 ldfld vol",
+        "017a ldc.i4.1",
+        "017b ldstr \"efxVol\"",
+        "0180 ldc.i4.3",
+        "0181 call PlayerPrefs::GetInt",
+        "0186 stelem.i4",
+        "0187 ldarg.0",
+        "0188 ldfld volumeText",
+        "018d ldc.i4.0",
+        "018e ldelem.ref"
+      ]
+    },
+    {
+      "id": "pauseMenu::Update@00cf",
+      "source": "Restart",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00c5 ldfld unMenuable",
+        "00ca brtrue 538",
+        "00cf ldstr \"Restart\"",
+        "00d4 call Input::GetButton",
+        "00d9 brfalse.s 51",
+        "00db ldarg.0",
+        "00dc ldfld player",
+        "00e1 ldfld inMenu",
+        "00e6 brtrue.s 38",
+        "00e8 ldarg.0"
+      ]
+    },
+    {
+      "id": "pauseMenu::Update@010e",
+      "source": "Advice",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0107 ldc.i4.s -2",
+        "0109 callvirt Player::DialogueRestart",
+        "010e ldstr \"Advice\"",
+        "0113 call Input::GetButton",
+        "0118 brfalse.s 74",
+        "011a ldarg.0",
+        "011b ldfld player",
+        "0120 ldfld inMenu",
+        "0125 brtrue.s 61",
+        "0127 ldarg.0"
+      ]
+    },
+    {
+      "id": "pauseMenu::Update@0164",
+      "source": "Cancel",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "015a callvirt Transform::get_position",
+        "015f callvirt Transform::set_position",
+        "0164 ldstr \"Cancel\"",
+        "0169 call Input::GetButton",
+        "016e brfalse 367",
+        "0173 ldarg.0",
+        "0174 ldfld keyDown",
+        "0179 brtrue 363",
+        "017e ldarg.0",
+        "017f ldc.i4.1"
+      ]
+    },
+    {
+      "id": "pauseMenu::Update@01ad",
+      "source": "VIII",
+      "role": "chapter-routing-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "01a3 ldfld goalScript",
+        "01a8 ldfld chapterNumber",
+        "01ad ldstr \"VIII\"",
+        "01b2 call String::op_Equality",
+        "01b7 brtrue.s 36",
+        "01b9 ldarg.0",
+        "01ba ldfld goalScript",
+        "01bf ldfld chapterNumber",
+        "01c4 ldstr \"XXI\"",
+        "01c9 call String::op_Equality"
+      ]
+    },
+    {
+      "id": "pauseMenu::Update@01c4",
+      "source": "XXI",
+      "role": "chapter-routing-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "01ba ldfld goalScript",
+        "01bf ldfld chapterNumber",
+        "01c4 ldstr \"XXI\"",
+        "01c9 call String::op_Equality",
+        "01ce brtrue.s 13",
+        "01d0 ldarg.0",
+        "01d1 ldfld player",
+        "01d6 ldfld cheater",
+        "01db brfalse.s 9",
+        "01dd ldarg.0"
+      ]
+    },
+    {
+      "id": "pauseMenu::Update@0213",
+      "source": "Alfa",
+      "role": "saved-preference-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0209 ldfld currentIndex",
+        "020e call pauseMenu::ButtonFeedback",
+        "0213 ldstr \"Alfa\"",
+        "0218 ldc.i4.0",
+        "0219 call PlayerPrefs::GetInt",
+        "021e ldc.i4.6",
+        "021f bne.un.s 17",
+        "0221 ldarg.0",
+        "0222 ldfld code01",
+        "0227 ldarg.0"
+      ]
+    },
+    {
+      "id": "pauseMenu::Update@0232",
+      "source": "Beta",
+      "role": "saved-preference-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0228 ldfld doneCode01",
+        "022d callvirt Image::set_sprite",
+        "0232 ldstr \"Beta\"",
+        "0237 ldc.i4.0",
+        "0238 call PlayerPrefs::GetInt",
+        "023d ldc.i4.6",
+        "023e bne.un.s 17",
+        "0240 ldarg.0",
+        "0241 ldfld code02",
+        "0246 ldarg.0"
+      ]
+    },
+    {
+      "id": "pauseMenu::Update@0251",
+      "source": "Gamma",
+      "role": "saved-preference-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0247 ldfld doneCode02",
+        "024c callvirt Image::set_sprite",
+        "0251 ldstr \"Gamma\"",
+        "0256 ldc.i4.0",
+        "0257 call PlayerPrefs::GetInt",
+        "025c ldc.i4.6",
+        "025d bne.un.s 17",
+        "025f ldarg.0",
+        "0260 ldfld code03",
+        "0265 ldarg.0"
+      ]
+    },
+    {
+      "id": "pauseMenu::Update@02f9",
+      "source": "Submit",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "02ef callvirt GameObject::get_activeSelf",
+        "02f4 brfalse 922",
+        "02f9 ldstr \"Submit\"",
+        "02fe call Input::GetButton",
+        "0303 brfalse 223",
+        "0308 ldarg.0",
+        "0309 ldfld currentIndex",
+        "030e ldc.i4.1",
+        "030f ble 211",
+        "0314 ldarg.0"
+      ]
+    },
+    {
+      "id": "pauseMenu::Update@035c",
+      "source": "XX",
+      "role": "chapter-routing-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0352 ldfld goalScript",
+        "0357 ldfld chapterNumber",
+        "035c ldstr \"XX\"",
+        "0361 call String::op_Equality",
+        "0366 brfalse.s 13",
+        "0368 ldarg.0",
+        "0369 ldfld player",
+        "036e callvirt Player::PowerOfLove",
+        "0373 br.s 114",
+        "0375 ldarg.0"
+      ]
+    },
+    {
+      "id": "pauseMenu::Update@03e7",
+      "source": "Vertical",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "03dd callvirt Transform::get_position",
+        "03e2 callvirt Transform::set_position",
+        "03e7 ldstr \"Vertical\"",
+        "03ec call Input::GetAxisRaw",
+        "03f1 ldc.r4 0",
+        "03f6 bge.un.s 122",
+        "03f8 ldarg.0",
+        "03f9 ldfld keyDown2",
+        "03fe brtrue 251",
+        "0403 ldsfld instance"
+      ]
+    },
+    {
+      "id": "pauseMenu::Update@0472",
+      "source": "Vertical",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0468 stfld tempIndex",
+        "046d br 140",
+        "0472 ldstr \"Vertical\"",
+        "0477 call Input::GetAxisRaw",
+        "047c ldc.r4 0",
+        "0481 ble.un.s 116",
+        "0483 ldarg.0",
+        "0484 ldfld keyDown2",
+        "0489 brtrue.s 115",
+        "048b ldsfld instance"
+      ]
+    },
+    {
+      "id": "pauseMenu::Update@050a",
+      "source": "Horizontal",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0504 ldc.i4.1",
+        "0505 bgt 393",
+        "050a ldstr \"Horizontal\"",
+        "050f call Input::GetAxisRaw",
+        "0514 ldc.r4 0",
+        "0519 bge.un 173",
+        "051e ldarg.0",
+        "051f ldfld keyDown3",
+        "0524 brtrue 362",
+        "0529 ldsfld instance"
+      ]
+    },
+    {
+      "id": "pauseMenu::Update@05cb",
+      "source": "Horizontal",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "05c5 callvirt Text::set_text",
+        "05ca ret",
+        "05cb ldstr \"Horizontal\"",
+        "05d0 call Input::GetAxisRaw",
+        "05d5 ldc.r4 0",
+        "05da ble.un 173",
+        "05df ldarg.0",
+        "05e0 ldfld keyDown3",
+        "05e5 brtrue 169",
+        "05ea ldsfld instance"
+      ]
+    },
+    {
+      "id": "Player::Start@0038",
+      "source": "XX",
+      "role": "will-counter-symbol-or-padding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0032 ldarg.0",
+        "0033 ldfld willText",
+        "0038 ldstr \"XX\"",
+        "003d callvirt Text::set_text",
+        "0042 br.s 22",
+        "0044 ldarg.0",
+        "0045 ldfld willText",
+        "004a ldarg.0",
+        "004b ldflda will",
+        "0050 call Int32::ToString"
+      ]
+    },
+    {
+      "id": "Player::Update@00da",
+      "source": "Horizontal",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00d8 ldc.i4.0",
+        "00d9 stloc.1",
+        "00da ldstr \"Horizontal\"",
+        "00df call Input::GetAxisRaw",
+        "00e4 conv.i4",
+        "00e5 stloc.0",
+        "00e6 ldstr \"Vertical\"",
+        "00eb call Input::GetAxisRaw",
+        "00f0 conv.i4",
+        "00f1 stloc.1"
+      ]
+    },
+    {
+      "id": "Player::Update@00e6",
+      "source": "Vertical",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00e4 conv.i4",
+        "00e5 stloc.0",
+        "00e6 ldstr \"Vertical\"",
+        "00eb call Input::GetAxisRaw",
+        "00f0 conv.i4",
+        "00f1 stloc.1",
+        "00f2 ldloc.0",
+        "00f3 brfalse.s 2",
+        "00f5 ldc.i4.0",
+        "00f6 stloc.1"
+      ]
+    },
+    {
+      "id": "Player::AttemptMove@007b",
+      "source": "playerMove",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0075 ldarg.0",
+        "0076 ldfld animator",
+        "007b ldstr \"playerMove\"",
+        "0080 callvirt Animator::SetTrigger",
+        "0085 ldarg.0",
+        "0086 ldarg.0",
+        "0087 call Player::Waiter",
+        "008c call MonoBehaviour::StartCoroutine",
+        "0091 pop",
+        "0092 ret"
+      ]
+    },
+    {
+      "id": "Player::OnCantMove@0010",
+      "source": "playerKick",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "000a ldarg.0",
+        "000b ldfld animator",
+        "0010 ldstr \"playerKick\"",
+        "0015 callvirt Animator::SetTrigger",
+        "001a ldloc.0",
+        "001b ldarg.2",
+        "001c ldarg.3",
+        "001d callvirt Asset::OnKicked",
+        "0022 ldarg.0",
+        "0023 ldarg.0"
+      ]
+    },
+    {
+      "id": "Player::MinusWill@003b",
+      "source": "0",
+      "role": "will-counter-symbol-or-padding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0035 ldarg.0",
+        "0036 ldfld willText",
+        "003b ldstr \"0\"",
+        "0040 ldarg.0",
+        "0041 ldflda will",
+        "0046 call Int32::ToString",
+        "004b call String::Concat",
+        "0050 callvirt Text::set_text",
+        "0055 ret",
+        "0056 ldarg.0"
+      ]
+    },
+    {
+      "id": "Player::MinusWill@007b",
+      "source": "XX",
+      "role": "will-counter-symbol-or-padding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0075 ldarg.0",
+        "0076 ldfld willText",
+        "007b ldstr \"XX\"",
+        "0080 callvirt Text::set_text",
+        "0085 ret",
+        "0086 ldarg.0",
+        "0087 ldfld will",
+        "008c brfalse.s 23",
+        "008e ldarg.0",
+        "008f ldfld willText"
+      ]
+    },
+    {
+      "id": "Player::MinusWill@00ab",
+      "source": "X",
+      "role": "will-counter-symbol-or-padding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00a5 ldarg.0",
+        "00a6 ldfld willText",
+        "00ab ldstr \"X\"",
+        "00b0 callvirt Text::set_text",
+        "00b5 ret"
+      ]
+    },
+    {
+      "id": "Player::OnTriggerEnter2D@000d",
+      "source": "lockbox",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0007 ldarg.1",
+        "0008 callvirt Component::get_tag",
+        "000d ldstr \"lockbox\"",
+        "0012 call String::op_Equality",
+        "0017 brfalse.s 59",
+        "0019 ldarg.0",
+        "001a ldfld keyMaster",
+        "001f brfalse.s 51",
+        "0021 ldarg.1",
+        "0022 callvirt Component::get_gameObject"
+      ]
+    },
+    {
+      "id": "Player::OnTriggerEnter2D@005a",
+      "source": "wall",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0054 ldarg.1",
+        "0055 callvirt Component::get_tag",
+        "005a ldstr \"wall\"",
+        "005f call String::op_Equality",
+        "0064 brtrue.s 21",
+        "0066 ldarg.1",
+        "0067 callvirt Component::get_tag",
+        "006c ldstr \"key\"",
+        "0071 call String::op_Equality",
+        "0076 brfalse 154"
+      ]
+    },
+    {
+      "id": "Player::OnTriggerEnter2D@006c",
+      "source": "key",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0066 ldarg.1",
+        "0067 callvirt Component::get_tag",
+        "006c ldstr \"key\"",
+        "0071 call String::op_Equality",
+        "0076 brfalse 154",
+        "007b ldarg.1",
+        "007c callvirt Component::get_tag",
+        "0081 ldstr \"wall\"",
+        "0086 call String::op_Equality",
+        "008b brfalse.s 28"
+      ]
+    },
+    {
+      "id": "Player::OnTriggerEnter2D@0081",
+      "source": "wall",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "007b ldarg.1",
+        "007c callvirt Component::get_tag",
+        "0081 ldstr \"wall\"",
+        "0086 call String::op_Equality",
+        "008b brfalse.s 28",
+        "008d ldsfld instance",
+        "0092 ldc.i4.0",
+        "0093 ldc.i4.1",
+        "0094 newarr AudioClip",
+        "0099 dup"
+      ]
+    },
+    {
+      "id": "Player::OnTriggerEnter2D@00af",
+      "source": "key",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00a9 ldarg.1",
+        "00aa callvirt Component::get_tag",
+        "00af ldstr \"key\"",
+        "00b4 call String::op_Equality",
+        "00b9 brfalse.s 26",
+        "00bb ldsfld instance",
+        "00c0 ldc.i4.0",
+        "00c1 ldc.i4.1",
+        "00c2 newarr AudioClip",
+        "00c7 dup"
+      ]
+    },
+    {
+      "id": "Player::OnTriggerEnter2D@011b",
+      "source": "armor",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0115 ldarg.1",
+        "0116 callvirt Component::get_tag",
+        "011b ldstr \"armor\"",
+        "0120 call String::op_Equality",
+        "0125 brfalse 148",
+        "012a ldarg.0",
+        "012b ldfld armored",
+        "0130 brtrue 339",
+        "0135 ldsfld instance",
+        "013a ldc.i4.0"
+      ]
+    },
+    {
+      "id": "Player::OnTriggerEnter2D@01c4",
+      "source": "sinSpike",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "01be ldarg.1",
+        "01bf callvirt Component::get_tag",
+        "01c4 ldstr \"sinSpike\"",
+        "01c9 call String::op_Equality",
+        "01ce brfalse.s 35",
+        "01d0 ldarg.0",
+        "01d1 ldc.i4.1",
+        "01d2 stfld protection",
+        "01d7 ldarg.0",
+        "01d8 ldfld sinAnimator"
+      ]
+    },
+    {
+      "id": "Player::OnTriggerEnter2D@01f9",
+      "source": "sinHurt",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "01f3 ldarg.1",
+        "01f4 callvirt Component::get_tag",
+        "01f9 ldstr \"sinHurt\"",
+        "01fe call String::op_Equality",
+        "0203 brfalse.s 99",
+        "0205 ldarg.0",
+        "0206 ldfld protection",
+        "020b brtrue.s 123",
+        "020d ldarg.0",
+        "020e ldfld cheater"
+      ]
+    },
+    {
+      "id": "Player::OnTriggerEnter2D@026e",
+      "source": "skull",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0268 ldarg.1",
+        "0269 callvirt Component::get_tag",
+        "026e ldstr \"skull\"",
+        "0273 call String::op_Equality",
+        "0278 brfalse.s 14",
+        "027a ldarg.0",
+        "027b ldfld protection",
+        "0280 brtrue.s 6",
+        "0282 ldarg.0",
+        "0283 call Player::LaserDeath"
+      ]
+    },
+    {
+      "id": "Player::OnTriggerExit2D@0006",
+      "source": "lockbox",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.1",
+        "0001 callvirt Component::get_tag",
+        "0006 ldstr \"lockbox\"",
+        "000b call String::op_Equality",
+        "0010 brfalse.s 19",
+        "0012 ldarg.0",
+        "0013 ldarg.0",
+        "0014 ldarg.0",
+        "0015 ldarg.1",
+        "0016 call Player::Locker"
+      ]
+    },
+    {
+      "id": "portalEnter::OnTriggerEnter2D@0006",
+      "source": "player",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.1",
+        "0001 callvirt Component::get_tag",
+        "0006 ldstr \"player\"",
+        "000b call String::op_Equality",
+        "0010 brfalse.s 124",
+        "0012 ldarg.0",
+        "0013 ldfld playerScript",
+        "0018 ldarg.0",
+        "0019 ldfld playerScript",
+        "001e ldc.i4.1"
+      ]
+    },
+    {
+      "id": "ritualScript::OnTriggerEnter2D@0006",
+      "source": "player",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.1",
+        "0001 callvirt Component::get_tag",
+        "0006 ldstr \"player\"",
+        "000b call String::op_Equality",
+        "0010 brfalse.s 24",
+        "0012 ldarg.0",
+        "0013 ldfld next",
+        "0018 ldc.i4.1",
+        "0019 callvirt GameObject::SetActive",
+        "001e ldarg.0"
+      ]
+    },
+    {
+      "id": "secret_IV::Update@0016",
+      "source": "Vertical",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "000f ldfld active",
+        "0014 brfalse.s 83",
+        "0016 ldstr \"Vertical\"",
+        "001b call Input::GetAxisRaw",
+        "0020 ldc.r4 0",
+        "0025 ble.un.s 66",
+        "0027 ldsfld instance",
+        "002c ldfld playerTurn",
+        "0031 brfalse.s 54",
+        "0033 ldarg.0"
+      ]
+    },
+    {
+      "id": "secret_IV::OnTriggerEnter2D@0006",
+      "source": "unBreakable",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.1",
+        "0001 callvirt Component::get_tag",
+        "0006 ldstr \"unBreakable\"",
+        "000b call String::op_Equality",
+        "0010 brfalse.s 33",
+        "0012 ldarg.0",
+        "0013 ldfld player",
+        "0018 ldfld will",
+        "001d ldc.i4.1",
+        "001e ble.s 19"
+      ]
+    },
+    {
+      "id": "secret_IV::OnTriggerEnter2D@0039",
+      "source": "player",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0033 ldarg.1",
+        "0034 callvirt Component::get_tag",
+        "0039 ldstr \"player\"",
+        "003e call String::op_Equality",
+        "0043 brfalse.s 33",
+        "0045 ldarg.0",
+        "0046 ldfld player",
+        "004b ldfld will",
+        "0050 ldc.i4.2",
+        "0051 ble.s 19"
+      ]
+    },
+    {
+      "id": "secret_V::Start@000b",
+      "source": "\\local\\9.json",
+      "role": "source-table-path",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0001 ldsfld instance",
+        "0006 ldfld directory",
+        "000b ldstr \"\\\\local\\\\9.json\"",
+        "0010 call String::Concat",
+        "0015 call File::ReadAllLines",
+        "001a stfld txt",
+        "001f ldarg.0",
+        "0020 ldfld threat1",
+        "0025 ldarg.0",
+        "0026 ldfld txt"
+      ]
+    },
+    {
+      "id": "secret_V::Update@0022",
+      "source": "Vertical",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "001b ldfld playerTurn",
+        "0020 brfalse.s 52",
+        "0022 ldstr \"Vertical\"",
+        "0027 call Input::GetAxisRaw",
+        "002c ldc.r4 0",
+        "0031 ble.un.s 35",
+        "0033 ldarg.0",
+        "0034 ldfld player",
+        "0039 dup",
+        "003a ldfld will"
+      ]
+    },
+    {
+      "id": "secret_V::OnTriggerEnter2D@0006",
+      "source": "player",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.1",
+        "0001 callvirt Component::get_tag",
+        "0006 ldstr \"player\"",
+        "000b call String::op_Equality",
+        "0010 brfalse.s 62",
+        "0012 ldarg.0",
+        "0013 ldfld active",
+        "0018 brtrue.s 54",
+        "001a ldarg.0",
+        "001b ldfld player"
+      ]
+    },
+    {
+      "id": "secret_VI::Start@000b",
+      "source": "\\local\\9.json",
+      "role": "source-table-path",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0001 ldsfld instance",
+        "0006 ldfld directory",
+        "000b ldstr \"\\\\local\\\\9.json\"",
+        "0010 call String::Concat",
+        "0015 call File::ReadAllLines",
+        "001a stfld txt",
+        "001f ret"
+      ]
+    },
+    {
+      "id": "sinChainSummon::OnTriggerEnter2D@0006",
+      "source": "SIN",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.1",
+        "0001 callvirt Component::get_tag",
+        "0006 ldstr \"SIN\"",
+        "000b call String::op_Equality",
+        "0010 brfalse 312",
+        "0015 ldarg.0",
+        "0016 ldfld looping",
+        "001b brfalse.s 18",
+        "001d ldarg.0",
+        "001e ldarg.0"
+      ]
+    },
+    {
+      "id": "sinChainSummon::OnTriggerEnter2D@0134",
+      "source": "chain_hit",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0132 ldloc.2",
+        "0133 ldelem.ref",
+        "0134 ldstr \"chain_hit\"",
+        "0139 callvirt Animator::SetTrigger",
+        "013e ldloc.2",
+        "013f ldc.i4.1",
+        "0140 add",
+        "0141 stloc.2",
+        "0142 ldloc.2",
+        "0143 ldarg.0"
+      ]
+    },
+    {
+      "id": "sinSpikeScript::Start@0008",
+      "source": "ascending",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0006 ldc.i4.1",
+        "0007 ldelem.ref",
+        "0008 ldstr \"ascending\"",
+        "000d ldc.i4.1",
+        "000e callvirt Animator::SetBool",
+        "0013 ldarg.0",
+        "0014 ldfld spikeAnimator",
+        "0019 ldc.i4.2",
+        "001a ldelem.ref",
+        "001b ldstr \"ascending\""
+      ]
+    },
+    {
+      "id": "sinSpikeScript::Start@001b",
+      "source": "ascending",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0019 ldc.i4.2",
+        "001a ldelem.ref",
+        "001b ldstr \"ascending\"",
+        "0020 ldc.i4.1",
+        "0021 callvirt Animator::SetBool",
+        "0026 ret"
+      ]
+    },
+    {
+      "id": "sinSpikeScript::OnTriggerEnter2D@0006",
+      "source": "SIN",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.1",
+        "0001 callvirt Component::get_tag",
+        "0006 ldstr \"SIN\"",
+        "000b call String::op_Equality",
+        "0010 brfalse.s 13",
+        "0012 ldarg.0",
+        "0013 ldarg.0",
+        "0014 call sinSpikeScript::SpikeChange",
+        "0019 call MonoBehaviour::StartCoroutine",
+        "001e pop"
+      ]
+    },
+    {
+      "id": "Spikes::Start@0026",
+      "source": "spikeStartDown",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0020 ldarg.0",
+        "0021 ldfld animator",
+        "0026 ldstr \"spikeStartDown\"",
+        "002b callvirt Animator::SetTrigger",
+        "0030 ret"
+      ]
+    },
+    {
+      "id": "Spikes::Spike@001d",
+      "source": "spikeDescend",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0017 ldarg.0",
+        "0018 ldfld animator",
+        "001d ldstr \"spikeDescend\"",
+        "0022 callvirt Animator::SetTrigger",
+        "0027 ret",
+        "0028 ldarg.0",
+        "0029 ldarg.0",
+        "002a call Spikes::Hurt",
+        "002f call MonoBehaviour::StartCoroutine",
+        "0034 pop"
+      ]
+    },
+    {
+      "id": "Spikes::Spike@0043",
+      "source": "spikeAscend",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "003d ldarg.0",
+        "003e ldfld animator",
+        "0043 ldstr \"spikeAscend\"",
+        "0048 callvirt Animator::SetTrigger",
+        "004d ldarg.0",
+        "004e ldarg.0",
+        "004f call Spikes::Hurt",
+        "0054 call MonoBehaviour::StartCoroutine",
+        "0059 pop",
+        "005a ret"
+      ]
+    },
+    {
+      "id": "TESTERdir::Update@0000",
+      "source": "Fire3",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldstr \"Fire3\"",
+        "0005 call Input::GetButton",
+        "000a brfalse 198",
+        "000f ldarg.0",
+        "0010 ldfld keyDown",
+        "0015 brtrue 194",
+        "001a ldarg.0",
+        "001b ldc.i4.1"
+      ]
+    },
+    {
+      "id": "widgetScript::OnEnable@0018",
+      "source": "/local/m2.json",
+      "role": "source-table-path",
+      "treatment": "preserve-exactly",
+      "context": [
+        "000e ldsfld instance",
+        "0013 ldfld directory",
+        "0018 ldstr \"/local/m2.json\"",
+        "001d call String::Concat",
+        "0022 call File::ReadAllLines",
+        "0027 stfld chapterTxt",
+        "002c ldarg.0",
+        "002d ldfld goalScript",
+        "0032 ldfld nameText",
+        "0037 ldstr \"\""
+      ]
+    },
+    {
+      "id": "widgetScript::OnEnable@0037",
+      "source": "",
+      "role": "empty-display-reset-or-comparison",
+      "treatment": "preserve-exactly",
+      "context": [
+        "002d ldfld goalScript",
+        "0032 ldfld nameText",
+        "0037 ldstr \"\"",
+        "003c callvirt Text::set_text",
+        "0041 ldarg.0",
+        "0042 ldc.i4.1",
+        "0043 stfld submitBlock",
+        "0048 ldarg.0",
+        "0049 ldc.i4.1",
+        "004a stfld keyDown"
+      ]
+    },
+    {
+      "id": "widgetScript::Update@0000",
+      "source": "Cancel",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldstr \"Cancel\"",
+        "0005 call Input::GetButton",
+        "000a brfalse.s 24",
+        "000c ldarg.0",
+        "000d ldfld goalScript",
+        "0012 ldc.i4.1",
+        "0013 callvirt GoalSprite::BackFromWidget",
+        "0018 ldarg.0"
+      ]
+    },
+    {
+      "id": "widgetScript::Update@0024",
+      "source": "Submit",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "001e ldc.i4.0",
+        "001f callvirt GameObject::SetActive",
+        "0024 ldstr \"Submit\"",
+        "0029 call Input::GetButton",
+        "002e brfalse 177",
+        "0033 ldarg.0",
+        "0034 ldfld submitBlock",
+        "0039 brtrue 173",
+        "003e ldarg.0",
+        "003f ldc.i4.1"
+      ]
+    },
+    {
+      "id": "widgetScript::Update@00eb",
+      "source": "Horizontal",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00e5 ldc.i4.0",
+        "00e6 stfld submitBlock",
+        "00eb ldstr \"Horizontal\"",
+        "00f0 call Input::GetAxis",
+        "00f5 ldc.r4 0",
+        "00fa bne.un.s 8",
+        "00fc ldarg.0",
+        "00fd ldc.i4.0",
+        "00fe stfld keyDown",
+        "0103 ret"
+      ]
+    },
+    {
+      "id": "widgetScript::Update@0104",
+      "source": "Horizontal",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00fe stfld keyDown",
+        "0103 ret",
+        "0104 ldstr \"Horizontal\"",
+        "0109 call Input::GetAxis",
+        "010e ldc.r4 0",
+        "0113 bge.un.s 84",
+        "0115 ldarg.0",
+        "0116 ldfld keyDown",
+        "011b brtrue 170",
+        "0120 ldarg.0"
+      ]
+    },
+    {
+      "id": "widgetScript::Update@0169",
+      "source": "Horizontal",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0163 call widgetScript::ChapterChange",
+        "0168 ret",
+        "0169 ldstr \"Horizontal\"",
+        "016e call Input::GetAxis",
+        "0173 ldc.r4 0",
+        "0178 ble.un.s 80",
+        "017a ldarg.0",
+        "017b ldfld keyDown",
+        "0180 brtrue.s 72",
+        "0182 ldarg.0"
+      ]
+    },
+    {
+      "id": "widgetScript::ChapterChange@000d",
+      "source": "activeAnim",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0007 ldfld tempIndex",
+        "000c ldelem.ref",
+        "000d ldstr \"activeAnim\"",
+        "0012 ldc.i4.0",
+        "0013 callvirt Animator::SetBool",
+        "0018 ldarg.0",
+        "0019 ldfld chapterAnimator",
+        "001e ldarg.0",
+        "001f ldfld currentIndex",
+        "0024 ldelem.ref"
+      ]
+    },
+    {
+      "id": "widgetScript::ChapterChange@0025",
+      "source": "activeAnim",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "001f ldfld currentIndex",
+        "0024 ldelem.ref",
+        "0025 ldstr \"activeAnim\"",
+        "002a ldc.i4.1",
+        "002b callvirt Animator::SetBool",
+        "0030 ldarg.0",
+        "0031 ldarg.0",
+        "0032 ldfld currentIndex",
+        "0037 stfld tempIndex",
+        "003c ldarg.0"
+      ]
+    },
+    {
+      "id": "widgetScript_ch2::OnEnable@000f",
+      "source": "dlcProgress",
+      "role": "saved-preference-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0009 stfld keyDown",
+        "000e ldarg.0",
+        "000f ldstr \"dlcProgress\"",
+        "0014 ldc.i4.0",
+        "0015 call PlayerPrefs::GetInt",
+        "001a stfld dlcProgress",
+        "001f ret"
+      ]
+    },
+    {
+      "id": "widgetScript_ch2::Update@0015",
+      "source": "Submit",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "000b ldfld inMenu",
+        "0010 brtrue 581",
+        "0015 ldstr \"Submit\"",
+        "001a call Input::GetButton",
+        "001f brfalse 144",
+        "0024 ldarg.0",
+        "0025 ldfld submitBlock",
+        "002a brtrue 140",
+        "002f ldsfld instance",
+        "0034 ldc.i4.0"
+      ]
+    },
+    {
+      "id": "widgetScript_ch2::Update@00bb",
+      "source": "Horizontal",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00b5 ldc.i4.0",
+        "00b6 stfld submitBlock",
+        "00bb ldstr \"Horizontal\"",
+        "00c0 call Input::GetAxis",
+        "00c5 ldc.r4 0",
+        "00ca bne.un.s 8",
+        "00cc ldarg.0",
+        "00cd ldc.i4.0",
+        "00ce stfld keyDown",
+        "00d3 ret"
+      ]
+    },
+    {
+      "id": "widgetScript_ch2::Update@00d4",
+      "source": "Horizontal",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00ce stfld keyDown",
+        "00d3 ret",
+        "00d4 ldstr \"Horizontal\"",
+        "00d9 call Input::GetAxis",
+        "00de ldc.r4 0",
+        "00e3 bge.un 175",
+        "00e8 ldarg.0",
+        "00e9 ldfld keyDown",
+        "00ee brtrue 366",
+        "00f3 ldsfld instance"
+      ]
+    },
+    {
+      "id": "widgetScript_ch2::Update@0197",
+      "source": "Horizontal",
+      "role": "input-binding",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0191 callvirt Text::set_text",
+        "0196 ret",
+        "0197 ldstr \"Horizontal\"",
+        "019c call Input::GetAxis",
+        "01a1 ldc.r4 0",
+        "01a6 ble.un 182",
+        "01ab ldarg.0",
+        "01ac ldfld keyDown",
+        "01b1 brtrue 171",
+        "01b6 ldsfld instance"
+      ]
+    },
+    {
+      "id": "widgetScript_ch2::.ctor@0009",
+      "source": "I",
+      "role": "roman-phase-display",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0007 dup",
+        "0008 ldc.i4.0",
+        "0009 ldstr \"I\"",
+        "000e stelem.ref",
+        "000f dup",
+        "0010 ldc.i4.1",
+        "0011 ldstr \"II\"",
+        "0016 stelem.ref",
+        "0017 dup",
+        "0018 ldc.i4.2"
+      ]
+    },
+    {
+      "id": "widgetScript_ch2::.ctor@0011",
+      "source": "II",
+      "role": "roman-phase-display",
+      "treatment": "preserve-exactly",
+      "context": [
+        "000f dup",
+        "0010 ldc.i4.1",
+        "0011 ldstr \"II\"",
+        "0016 stelem.ref",
+        "0017 dup",
+        "0018 ldc.i4.2",
+        "0019 ldstr \"III\"",
+        "001e stelem.ref",
+        "001f dup",
+        "0020 ldc.i4.3"
+      ]
+    },
+    {
+      "id": "widgetScript_ch2::.ctor@0019",
+      "source": "III",
+      "role": "roman-phase-display",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0017 dup",
+        "0018 ldc.i4.2",
+        "0019 ldstr \"III\"",
+        "001e stelem.ref",
+        "001f dup",
+        "0020 ldc.i4.3",
+        "0021 ldstr \"IV\"",
+        "0026 stelem.ref",
+        "0027 dup",
+        "0028 ldc.i4.4"
+      ]
+    },
+    {
+      "id": "widgetScript_ch2::.ctor@0021",
+      "source": "IV",
+      "role": "roman-phase-display",
+      "treatment": "preserve-exactly",
+      "context": [
+        "001f dup",
+        "0020 ldc.i4.3",
+        "0021 ldstr \"IV\"",
+        "0026 stelem.ref",
+        "0027 dup",
+        "0028 ldc.i4.4",
+        "0029 ldstr \"V\"",
+        "002e stelem.ref",
+        "002f dup",
+        "0030 ldc.i4.5"
+      ]
+    },
+    {
+      "id": "widgetScript_ch2::.ctor@0029",
+      "source": "V",
+      "role": "roman-phase-display",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0027 dup",
+        "0028 ldc.i4.4",
+        "0029 ldstr \"V\"",
+        "002e stelem.ref",
+        "002f dup",
+        "0030 ldc.i4.5",
+        "0031 ldstr \"VI\"",
+        "0036 stelem.ref",
+        "0037 dup",
+        "0038 ldc.i4.6"
+      ]
+    },
+    {
+      "id": "widgetScript_ch2::.ctor@0031",
+      "source": "VI",
+      "role": "roman-phase-display",
+      "treatment": "preserve-exactly",
+      "context": [
+        "002f dup",
+        "0030 ldc.i4.5",
+        "0031 ldstr \"VI\"",
+        "0036 stelem.ref",
+        "0037 dup",
+        "0038 ldc.i4.6",
+        "0039 ldstr \"VII\"",
+        "003e stelem.ref",
+        "003f stfld roman",
+        "0044 ldarg.0"
+      ]
+    },
+    {
+      "id": "widgetScript_ch2::.ctor@0039",
+      "source": "VII",
+      "role": "roman-phase-display",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0037 dup",
+        "0038 ldc.i4.6",
+        "0039 ldstr \"VII\"",
+        "003e stelem.ref",
+        "003f stfld roman",
+        "0044 ldarg.0",
+        "0045 call MonoBehaviour::.ctor",
+        "004a ret"
+      ]
+    },
+    {
+      "id": "AMDBody::ShakeSpawn@004c",
+      "source": "activate",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0046 ldfld igniterNumber",
+        "004b ldelem.ref",
+        "004c ldstr \"activate\"",
+        "0051 callvirt Animator::SetTrigger",
+        "0056 ldarg.0",
+        "0057 ldfld cam",
+        "005c ldc.r4 0,14",
+        "0061 ldc.r4 0,1",
+        "0066 callvirt CameraShake::Shakedown",
+        "006b ret"
+      ]
+    },
+    {
+      "id": "AMDBody::End@0006",
+      "source": "end",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.0",
+        "0001 ldfld loopAnimator",
+        "0006 ldstr \"end\"",
+        "000b callvirt Animator::SetTrigger",
+        "0010 ret"
+      ]
+    },
+    {
+      "id": "AMDBody::Overdrive@0006",
+      "source": "hyperActive",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.0",
+        "0001 ldfld pomp1",
+        "0006 ldstr \"hyperActive\"",
+        "000b callvirt Animator::SetTrigger",
+        "0010 ldarg.0",
+        "0011 ldfld pomp2",
+        "0016 ldstr \"hyperActive\"",
+        "001b callvirt Animator::SetTrigger",
+        "0020 ldarg.0",
+        "0021 ldfld sparks"
+      ]
+    },
+    {
+      "id": "AMDBody::Overdrive@0016",
+      "source": "hyperActive",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0010 ldarg.0",
+        "0011 ldfld pomp2",
+        "0016 ldstr \"hyperActive\"",
+        "001b callvirt Animator::SetTrigger",
+        "0020 ldarg.0",
+        "0021 ldfld sparks",
+        "0026 ldc.r4 -4",
+        "002b ldc.r4 1",
+        "0030 ldc.r4 0",
+        "0035 newobj Vector3::.ctor"
+      ]
+    },
+    {
+      "id": "AMDLoop::OnTriggerEnter2D@0006",
+      "source": "skull",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.1",
+        "0001 callvirt Component::get_tag",
+        "0006 ldstr \"skull\"",
+        "000b call String::op_Equality",
+        "0010 brfalse 871",
+        "0015 ldarg.0",
+        "0016 ldfld type",
+        "001b brtrue 237",
+        "0020 ldsfld instance",
+        "0025 callvirt Manager::LoopAMD"
+      ]
+    },
+    {
+      "id": "AMDLoop::OnTriggerEnter2D@0066",
+      "source": "active",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0060 ldarg.0",
+        "0061 ldfld rightPomp",
+        "0066 ldstr \"active\"",
+        "006b callvirt Animator::SetTrigger",
+        "0070 ldarg.0",
+        "0071 ldfld leftPomp",
+        "0076 ldstr \"active\"",
+        "007b callvirt Animator::SetTrigger",
+        "0080 ldarg.0",
+        "0081 ldfld goalSprite"
+      ]
+    },
+    {
+      "id": "AMDLoop::OnTriggerEnter2D@0076",
+      "source": "active",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0070 ldarg.0",
+        "0071 ldfld leftPomp",
+        "0076 ldstr \"active\"",
+        "007b callvirt Animator::SetTrigger",
+        "0080 ldarg.0",
+        "0081 ldfld goalSprite",
+        "0086 ldfld started",
+        "008b brfalse.s 17",
+        "008d ldarg.0",
+        "008e ldfld amdAnimator"
+      ]
+    },
+    {
+      "id": "AMDLoop::OnTriggerEnter2D@0093",
+      "source": "dmg",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "008d ldarg.0",
+        "008e ldfld amdAnimator",
+        "0093 ldstr \"dmg\"",
+        "0098 callvirt Animator::SetTrigger",
+        "009d ret",
+        "009e ldarg.0",
+        "009f ldfld amdAnimator",
+        "00a4 ldstr \"start\"",
+        "00a9 callvirt Animator::SetTrigger",
+        "00ae ldarg.0"
+      ]
+    },
+    {
+      "id": "AMDLoop::OnTriggerEnter2D@00a4",
+      "source": "start",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "009e ldarg.0",
+        "009f ldfld amdAnimator",
+        "00a4 ldstr \"start\"",
+        "00a9 callvirt Animator::SetTrigger",
+        "00ae ldarg.0",
+        "00af ldfld goalSprite",
+        "00b4 ldc.i4.1",
+        "00b5 stfld started",
+        "00ba ldc.i4.0",
+        "00bb stloc.0"
+      ]
+    },
+    {
+      "id": "AMDLoop::OnTriggerEnter2D@00f2",
+      "source": "fastActive",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00ec ldarg.0",
+        "00ed ldfld rightTurret",
+        "00f2 ldstr \"fastActive\"",
+        "00f7 callvirt Animator::SetTrigger",
+        "00fc ldarg.0",
+        "00fd ldfld leftTurret",
+        "0102 ldstr \"fastActive\"",
+        "0107 callvirt Animator::SetTrigger",
+        "010c ret",
+        "010d ldarg.0"
+      ]
+    },
+    {
+      "id": "AMDLoop::OnTriggerEnter2D@0102",
+      "source": "fastActive",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00fc ldarg.0",
+        "00fd ldfld leftTurret",
+        "0102 ldstr \"fastActive\"",
+        "0107 callvirt Animator::SetTrigger",
+        "010c ret",
+        "010d ldarg.0",
+        "010e ldfld type",
+        "0113 ldc.i4.1",
+        "0114 bne.un.s 70",
+        "0116 ldc.i4.0"
+      ]
+    },
+    {
+      "id": "AMDLoop::OnTriggerEnter2D@017c",
+      "source": "right",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0176 ldarg.0",
+        "0177 ldfld attack",
+        "017c ldstr \"right\"",
+        "0181 call String::op_Equality",
+        "0186 brfalse.s 13",
+        "0188 ldarg.0",
+        "0189 ldfld AMDBodyScript",
+        "018e ldc.i4.0",
+        "018f stfld igniterNumber",
+        "0194 ret"
+      ]
+    },
+    {
+      "id": "AMDLoop::OnTriggerEnter2D@019b",
+      "source": "left",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0195 ldarg.0",
+        "0196 ldfld attack",
+        "019b ldstr \"left\"",
+        "01a0 call String::op_Equality",
+        "01a5 brfalse.s 13",
+        "01a7 ldarg.0",
+        "01a8 ldfld AMDBodyScript",
+        "01ad ldc.i4.1",
+        "01ae stfld igniterNumber",
+        "01b3 ret"
+      ]
+    },
+    {
+      "id": "AMDLoop::OnTriggerEnter2D@02c5",
+      "source": "active",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "02bf ldarg.0",
+        "02c0 ldfld rightTurret",
+        "02c5 ldstr \"active\"",
+        "02ca callvirt Animator::SetTrigger",
+        "02cf ldarg.0",
+        "02d0 ldfld leftTurret",
+        "02d5 ldstr \"active\"",
+        "02da callvirt Animator::SetTrigger",
+        "02df ldarg.0",
+        "02e0 call Component::get_gameObject"
+      ]
+    },
+    {
+      "id": "AMDLoop::OnTriggerEnter2D@02d5",
+      "source": "active",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "02cf ldarg.0",
+        "02d0 ldfld leftTurret",
+        "02d5 ldstr \"active\"",
+        "02da callvirt Animator::SetTrigger",
+        "02df ldarg.0",
+        "02e0 call Component::get_gameObject",
+        "02e5 call Object::Destroy",
+        "02ea ret",
+        "02eb ldarg.0",
+        "02ec ldfld rightTurret"
+      ]
+    },
+    {
+      "id": "AMDLoop::OnTriggerEnter2D@02f1",
+      "source": "bombard",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "02eb ldarg.0",
+        "02ec ldfld rightTurret",
+        "02f1 ldstr \"bombard\"",
+        "02f6 callvirt Animator::SetTrigger",
+        "02fb ldarg.0",
+        "02fc ldfld leftTurret",
+        "0301 ldstr \"bombard\"",
+        "0306 callvirt Animator::SetTrigger",
+        "030b ret",
+        "030c ldarg.0"
+      ]
+    },
+    {
+      "id": "AMDLoop::OnTriggerEnter2D@0301",
+      "source": "bombard",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "02fb ldarg.0",
+        "02fc ldfld leftTurret",
+        "0301 ldstr \"bombard\"",
+        "0306 callvirt Animator::SetTrigger",
+        "030b ret",
+        "030c ldarg.0",
+        "030d ldfld type",
+        "0312 ldc.i4.5",
+        "0313 bne.un.s 103",
+        "0315 ldarg.0"
+      ]
+    },
+    {
+      "id": "AMDLoop::OnTriggerEnter2D@0327",
+      "source": "skip",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0321 ldarg.0",
+        "0322 ldfld amdAnimator",
+        "0327 ldstr \"skip\"",
+        "032c callvirt Animator::SetTrigger",
+        "0331 ldc.i4.0",
+        "0332 stloc.3",
+        "0333 br.s 17",
+        "0335 ldarg.0",
+        "0336 ldfld laserScripts",
+        "033b ldloc.3"
+      ]
+    },
+    {
+      "id": "AMDLoop::OnTriggerEnter2D@0357",
+      "source": "destroy",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0351 ldarg.0",
+        "0352 ldfld rightPomp",
+        "0357 ldstr \"destroy\"",
+        "035c callvirt Animator::SetTrigger",
+        "0361 ldarg.0",
+        "0362 ldfld leftPomp",
+        "0367 ldstr \"destroy\"",
+        "036c callvirt Animator::SetTrigger",
+        "0371 ldarg.0",
+        "0372 ldfld goalSprite"
+      ]
+    },
+    {
+      "id": "AMDLoop::OnTriggerEnter2D@0367",
+      "source": "destroy",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0361 ldarg.0",
+        "0362 ldfld leftPomp",
+        "0367 ldstr \"destroy\"",
+        "036c callvirt Animator::SetTrigger",
+        "0371 ldarg.0",
+        "0372 ldfld goalSprite",
+        "0377 callvirt GoalSprite::AfterAMD",
+        "037c ret"
+      ]
+    },
+    {
+      "id": "LabScript::Awake@0023",
+      "source": "start",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "001d ldarg.0",
+        "001e ldfld AMDloopAnimator",
+        "0023 ldstr \"start\"",
+        "0028 ldsfld instance",
+        "002d ldfld AMDphase",
+        "0032 box Int32",
+        "0037 call String::Concat",
+        "003c callvirt Animator::SetTrigger",
+        "0041 ret"
+      ]
+    },
+    {
+      "id": "LabScript::PillarBrk@0054",
+      "source": "off",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0052 ldloc.1",
+        "0053 ldelem.ref",
+        "0054 ldstr \"off\"",
+        "0059 callvirt Animator::SetTrigger",
+        "005e ldloc.1",
+        "005f ldc.i4.1",
+        "0060 add",
+        "0061 stloc.1",
+        "0062 ldloc.1",
+        "0063 ldloc.2"
+      ]
+    },
+    {
+      "id": "LabScript::PillarBrk@008c",
+      "source": "start",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0086 ldarg.0",
+        "0087 ldfld holoPro",
+        "008c ldstr \"start\"",
+        "0091 callvirt Animator::SetTrigger",
+        "0096 ldarg.0",
+        "0097 ldfld dialogue",
+        "009c ldc.r4 2",
+        "00a1 callvirt GoalSprite::AfterPillars",
+        "00a6 ldarg.0",
+        "00a7 ldarg.0"
+      ]
+    },
+    {
+      "id": "LabScript::Skip@0006",
+      "source": "end",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.0",
+        "0001 ldfld AMDloopAnimator",
+        "0006 ldstr \"end\"",
+        "000b callvirt Animator::SetTrigger",
+        "0010 ldarg.0",
+        "0011 ldfld AMDcoreScript",
+        "0016 callvirt Component::get_gameObject",
+        "001b ldc.i4.0",
+        "001c callvirt GameObject::SetActive",
+        "0021 ret"
+      ]
+    },
+    {
+      "id": "LabScript::AMDhit@004d",
+      "source": "start",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0047 ldarg.0",
+        "0048 ldfld AMDloopAnimator",
+        "004d ldstr \"start\"",
+        "0052 ldsfld instance",
+        "0057 ldfld AMDphase",
+        "005c box Int32",
+        "0061 call String::Concat",
+        "0066 callvirt Animator::SetTrigger",
+        "006b ret",
+        "006c ldarg.0"
+      ]
+    },
+    {
+      "id": "LabScript::AMDhit@0072",
+      "source": "kill",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "006c ldarg.0",
+        "006d ldfld AMDloopAnimator",
+        "0072 ldstr \"kill\"",
+        "0077 callvirt Animator::SetTrigger",
+        "007c ret"
+      ]
+    },
+    {
+      "id": "LaserBeam::hitRay@008b",
+      "source": "player",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0081 call RaycastHit2D::get_transform",
+        "0086 callvirt Component::get_tag",
+        "008b ldstr \"player\"",
+        "0090 call String::op_Equality",
+        "0095 brfalse.s 24",
+        "0097 ldarg.0",
+        "0098 ldfld playerScript",
+        "009d ldfld protection",
+        "00a2 brtrue.s 11",
+        "00a4 ldarg.0"
+      ]
+    },
+    {
+      "id": "LaserBeam::Deactivate@000d",
+      "source": "deactivate",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0007 ldarg.0",
+        "0008 ldfld animator",
+        "000d ldstr \"deactivate\"",
+        "0012 callvirt Animator::SetTrigger",
+        "0017 ret"
+      ]
+    },
+    {
+      "id": "LaserBeam::ShotCommand@0006",
+      "source": "shot",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.0",
+        "0001 ldfld animator",
+        "0006 ldstr \"shot\"",
+        "000b callvirt Animator::SetTrigger",
+        "0010 ret"
+      ]
+    },
+    {
+      "id": "MoveDetector::OnTriggerEnter2D@000d",
+      "source": "utility",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0007 ldarg.1",
+        "0008 callvirt Component::get_tag",
+        "000d ldstr \"utility\"",
+        "0012 call String::op_Equality",
+        "0017 brfalse.s 33",
+        "0019 ldarg.0",
+        "001a ldfld healthBar",
+        "001f ldc.i4.1",
+        "0020 callvirt GameObject::SetActive",
+        "0025 ldarg.0"
+      ]
+    },
+    {
+      "id": "SkullScript::OnTriggerEnter2D@0006",
+      "source": "player",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.1",
+        "0001 callvirt Component::get_tag",
+        "0006 ldstr \"player\"",
+        "000b call String::op_Equality",
+        "0010 brfalse.s 26",
+        "0012 ldsfld instance",
+        "0017 ldc.i4.0",
+        "0018 ldc.i4.1",
+        "0019 newarr AudioClip",
+        "001e dup"
+      ]
+    },
+    {
+      "id": "WaveSpike::OnTriggerEnter2D@0006",
+      "source": "spikeIgniter",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0000 ldarg.1",
+        "0001 callvirt Component::get_tag",
+        "0006 ldstr \"spikeIgniter\"",
+        "000b call String::op_Equality",
+        "0010 brfalse.s 16",
+        "0012 ldarg.0",
+        "0013 ldfld animator",
+        "0018 ldstr \"spike\"",
+        "001d callvirt Animator::SetTrigger",
+        "0022 ret"
+      ]
+    },
+    {
+      "id": "WaveSpike::OnTriggerEnter2D@0018",
+      "source": "spike",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0012 ldarg.0",
+        "0013 ldfld animator",
+        "0018 ldstr \"spike\"",
+        "001d callvirt Animator::SetTrigger",
+        "0022 ret"
+      ]
+    },
+    {
+      "id": "Demon+<GetVfx>d__8::MoveNext@0113",
+      "source": "demonDestroy",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "010d ldloc.1",
+        "010e ldfld animator",
+        "0113 ldstr \"demonDestroy\"",
+        "0118 callvirt Animator::SetTrigger",
+        "011d ldarg.0",
+        "011e ldloc.1",
+        "011f ldfld animator",
+        "0124 ldc.i4.0",
+        "0125 callvirt Animator::GetCurrentAnimatorStateInfo",
+        "012a stloc.2"
+      ]
+    },
+    {
+      "id": "GoalSprite+<OpenMask>d__57::MoveNext@015a",
+      "source": "bring",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0154 ldloc.1",
+        "0155 ldfld UIanimator",
+        "015a ldstr \"bring\"",
+        "015f callvirt Animator::SetTrigger",
+        "0164 br 189",
+        "0169 ldloc.1",
+        "016a ldfld UIanimator",
+        "016f ldstr \"clear\"",
+        "0174 callvirt Animator::SetTrigger",
+        "0179 br 168"
+      ]
+    },
+    {
+      "id": "GoalSprite+<OpenMask>d__57::MoveNext@016f",
+      "source": "clear",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0169 ldloc.1",
+        "016a ldfld UIanimator",
+        "016f ldstr \"clear\"",
+        "0174 callvirt Animator::SetTrigger",
+        "0179 br 168",
+        "017e ldc.r4 0,15",
+        "0183 call Time::get_deltaTime",
+        "0188 mul",
+        "0189 ldc.r4 60",
+        "018e mul"
+      ]
+    },
+    {
+      "id": "GoalSprite+<OpenMask>d__57::MoveNext@02a9",
+      "source": "achiev_00",
+      "role": "achievement-id",
+      "treatment": "preserve-exactly",
+      "context": [
+        "02a2 call SteamManager::get_Initialized",
+        "02a7 brfalse.s 17",
+        "02a9 ldstr \"achiev_00\"",
+        "02ae call SteamUserStats::SetAchievement",
+        "02b3 pop",
+        "02b4 call SteamUserStats::StoreStats",
+        "02b9 pop",
+        "02ba ldloc.1",
+        "02bb ldfld playerScript",
+        "02c0 callvirt Player::Victory"
+      ]
+    },
+    {
+      "id": "GoalSprite+<Dialogue>d__58::MoveNext@0144",
+      "source": "",
+      "role": "empty-display-reset-or-comparison",
+      "treatment": "preserve-exactly",
+      "context": [
+        "013e ldelem.ref",
+        "013f ldfld achiev",
+        "0144 ldstr \"\"",
+        "0149 call String::op_Inequality",
+        "014e brfalse.s 62",
+        "0150 ldloc.1",
+        "0151 ldfld playerScript",
+        "0156 ldfld cheater",
+        "015b brtrue.s 49",
+        "015d ldsfld instance"
+      ]
+    },
+    {
+      "id": "GoalSprite+<Dialogue>d__58::MoveNext@041b",
+      "source": "clickBooper",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0411 ldfld booper",
+        "0416 callvirt GameObject::GetComponent<UnityEngine.Animator>",
+        "041b ldstr \"clickBooper\"",
+        "0420 callvirt Animator::SetTrigger",
+        "0425 ldloc.1",
+        "0426 ldfld dialogueArray",
+        "042b ldarg.0",
+        "042c ldfld a",
+        "0431 ldelem.ref",
+        "0432 ldfld name"
+      ]
+    },
+    {
+      "id": "GoalSprite+<Dialogue>d__58::MoveNext@04ed",
+      "source": "\n",
+      "role": "dialogue-line-separator",
+      "treatment": "preserve-exactly",
+      "context": [
+        "04eb ldelem.i4",
+        "04ec ldelem.ref",
+        "04ed ldstr \"\\n\"",
+        "04f2 ldloc.1",
+        "04f3 ldfld txt",
+        "04f8 ldloc.1",
+        "04f9 ldfld dialogueArray",
+        "04fe ldarg.0",
+        "04ff ldfld a",
+        "0504 ldelem.ref"
+      ]
+    },
+    {
+      "id": "GoalSprite+<Dialogue>d__58::MoveNext@0545",
+      "source": "textChange",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "053f ldloc.1",
+        "0540 ldfld textAnimator",
+        "0545 ldstr \"textChange\"",
+        "054a callvirt Animator::SetTrigger",
+        "054f ldloc.1",
+        "0550 ldloc.1",
+        "0551 ldfld dialogueArray",
+        "0556 ldarg.0",
+        "0557 ldfld a",
+        "055c ldelem.ref"
+      ]
+    },
+    {
+      "id": "GoalSprite+<Dialogue>d__58::MoveNext@05b2",
+      "source": "",
+      "role": "empty-display-reset-or-comparison",
+      "treatment": "preserve-exactly",
+      "context": [
+        "05ac ldloc.1",
+        "05ad ldfld dialogueText",
+        "05b2 ldstr \"\"",
+        "05b7 callvirt Text::set_text",
+        "05bc ldloc.1",
+        "05bd ldfld nameText",
+        "05c2 ldloc.1",
+        "05c3 ldfld txt",
+        "05c8 ldloc.1",
+        "05c9 ldfld dialogueArray"
+      ]
+    },
+    {
+      "id": "GoalSprite+<Dialogue>d__58::MoveNext@05fa",
+      "source": "startAnim",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "05f8 ldloc.2",
+        "05f9 ldelem.ref",
+        "05fa ldstr \"startAnim\"",
+        "05ff callvirt Animator::SetTrigger",
+        "0604 ldloc.1",
+        "0605 ldfld buttonAnimatorArray",
+        "060a ldloc.2",
+        "060b ldelem.ref",
+        "060c ldstr \"activeAnim\"",
+        "0611 ldc.i4.0"
+      ]
+    },
+    {
+      "id": "GoalSprite+<Dialogue>d__58::MoveNext@060c",
+      "source": "activeAnim",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "060a ldloc.2",
+        "060b ldelem.ref",
+        "060c ldstr \"activeAnim\"",
+        "0611 ldc.i4.0",
+        "0612 callvirt Animator::SetBool",
+        "0617 ldloc.1",
+        "0618 ldfld buttonTextArray",
+        "061d ldloc.2",
+        "061e ldelem.ref",
+        "061f ldloc.1"
+      ]
+    },
+    {
+      "id": "GoalSprite+<Dialogue>d__58::MoveNext@0672",
+      "source": "activeAnim",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0670 ldc.i4.0",
+        "0671 ldelem.ref",
+        "0672 ldstr \"activeAnim\"",
+        "0677 ldc.i4.1",
+        "0678 callvirt Animator::SetBool",
+        "067d ldarg.0",
+        "067e ldc.r4 0,4",
+        "0683 newobj WaitForSeconds::.ctor",
+        "0688 stfld <>2__current",
+        "068d ldarg.0"
+      ]
+    },
+    {
+      "id": "Player+<GameOver>d__43::MoveNext@00f7",
+      "source": "gameOver",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00f1 ldloc.1",
+        "00f2 ldfld door",
+        "00f7 ldstr \"gameOver\"",
+        "00fc callvirt Animator::SetTrigger",
+        "0101 ldarg.0",
+        "0102 ldc.r4 1",
+        "0107 newobj WaitForSeconds::.ctor",
+        "010c stfld <>2__current",
+        "0111 ldarg.0",
+        "0112 ldc.i4.2"
+      ]
+    },
+    {
+      "id": "Player+<Win>d__53::MoveNext@0046",
+      "source": "playerWin",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0040 ldloc.1",
+        "0041 ldfld animator",
+        "0046 ldstr \"playerWin\"",
+        "004b callvirt Animator::SetTrigger",
+        "0050 ldsfld instance",
+        "0055 ldc.i4.0",
+        "0056 ldc.i4.1",
+        "0057 newarr AudioClip",
+        "005c dup",
+        "005d ldc.i4.0"
+      ]
+    },
+    {
+      "id": "Player+<Win>d__53::MoveNext@014d",
+      "source": "gameOver",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0147 ldloc.1",
+        "0148 ldfld door",
+        "014d ldstr \"gameOver\"",
+        "0152 callvirt Animator::SetTrigger",
+        "0157 ldarg.0",
+        "0158 ldc.r4 1",
+        "015d newobj WaitForSeconds::.ctor",
+        "0162 stfld <>2__current",
+        "0167 ldarg.0",
+        "0168 ldc.i4.6"
+      ]
+    },
+    {
+      "id": "secret_V+<Ending>d__17::MoveNext@014b",
+      "source": "",
+      "role": "empty-display-reset-or-comparison",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0145 ldloc.1",
+        "0146 ldfld threat2",
+        "014b ldstr \"\"",
+        "0150 dup",
+        "0151 stloc.2",
+        "0152 callvirt Text::set_text",
+        "0157 ldloc.2",
+        "0158 callvirt Text::set_text",
+        "015d ldloc.1",
+        "015e ldfld player"
+      ]
+    },
+    {
+      "id": "sinSpikeScript+<SpikeChange>d__8::MoveNext@00ed",
+      "source": "ascending",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00e7 ldfld opener",
+        "00ec ldelem.ref",
+        "00ed ldstr \"ascending\"",
+        "00f2 ldc.i4.1",
+        "00f3 callvirt Animator::SetBool",
+        "00f8 ldloc.1",
+        "00f9 ldfld spikeAnimator",
+        "00fe ldloc.1",
+        "00ff ldfld closer",
+        "0104 ldelem.ref"
+      ]
+    },
+    {
+      "id": "sinSpikeScript+<SpikeChange>d__8::MoveNext@0105",
+      "source": "ascending",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00ff ldfld closer",
+        "0104 ldelem.ref",
+        "0105 ldstr \"ascending\"",
+        "010a ldc.i4.0",
+        "010b callvirt Animator::SetBool",
+        "0110 ldarg.0",
+        "0111 ldc.r4 0,3",
+        "0116 newobj WaitForSeconds::.ctor",
+        "011b stfld <>2__current",
+        "0120 ldarg.0"
+      ]
+    },
+    {
+      "id": "Spikes+<Hurt>d__7::MoveNext@004c",
+      "source": "blockingLayer",
+      "role": "physics-layer-name",
+      "treatment": "preserve-exactly",
+      "context": [
+        "004a dup",
+        "004b ldc.i4.0",
+        "004c ldstr \"blockingLayer\"",
+        "0051 stelem.ref",
+        "0052 call LayerMask::GetMask",
+        "0057 callvirt Collider2D::IsTouchingLayers",
+        "005c brfalse.s 80",
+        "005e ldloc.1",
+        "005f ldfld victim",
+        "0064 callvirt GameObject::get_tag"
+      ]
+    },
+    {
+      "id": "Spikes+<Hurt>d__7::MoveNext@0069",
+      "source": "breakable",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "005f ldfld victim",
+        "0064 callvirt GameObject::get_tag",
+        "0069 ldstr \"breakable\"",
+        "006e call String::op_Equality",
+        "0073 brfalse.s 18",
+        "0075 ldloc.1",
+        "0076 ldfld victim",
+        "007b callvirt GameObject::GetComponent<Asset>",
+        "0080 callvirt Asset::Broken",
+        "0085 br.s 39"
+      ]
+    },
+    {
+      "id": "Spikes+<Hurt>d__7::MoveNext@0092",
+      "source": "player",
+      "role": "collision-tag-or-direction-key",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0088 ldfld victim",
+        "008d callvirt GameObject::get_tag",
+        "0092 ldstr \"player\"",
+        "0097 call String::op_Equality",
+        "009c brfalse.s 16",
+        "009e ldloc.1",
+        "009f ldfld victim",
+        "00a4 callvirt GameObject::GetComponent<Player>",
+        "00a9 callvirt Player::Spiked",
+        "00ae ldc.i4.0"
+      ]
+    },
+    {
+      "id": "LaserBeam+<Puzzle>d__21::MoveNext@002b",
+      "source": "puzzle",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0025 ldloc.1",
+        "0026 ldfld animator",
+        "002b ldstr \"puzzle\"",
+        "0030 callvirt Animator::SetTrigger",
+        "0035 ldloc.1",
+        "0036 ldfld orb",
+        "003b ldc.i4.1",
+        "003c callvirt GameObject::SetActive",
+        "0041 ldarg.0",
+        "0042 ldc.r4 0,13"
+      ]
+    },
+    {
+      "id": "LaserBeam+<Active>d__22::MoveNext@002f",
+      "source": "activate",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "0029 ldloc.1",
+        "002a ldfld animator",
+        "002f ldstr \"activate\"",
+        "0034 callvirt Animator::SetTrigger",
+        "0039 ldloc.1",
+        "003a ldfld orb",
+        "003f ldc.i4.1",
+        "0040 callvirt GameObject::SetActive",
+        "0045 ldarg.0",
+        "0046 ldc.r4 0,13"
+      ]
+    },
+    {
+      "id": "LaserBeam+<Active>d__22::MoveNext@00ba",
+      "source": "shot",
+      "role": "animation-parameter",
+      "treatment": "preserve-exactly",
+      "context": [
+        "00b4 ldloc.1",
+        "00b5 ldfld animator",
+        "00ba ldstr \"shot\"",
+        "00bf callvirt Animator::SetTrigger",
+        "00c4 ldarg.0",
+        "00c5 ldfld <i>5__2",
+        "00ca stloc.2",
+        "00cb ldarg.0",
+        "00cc ldloc.2",
+        "00cd ldc.i4.1"
+      ]
+    }
+  ],
+  "scope": "All 177 ldstr occurrences in 439 inspected Assembly-CSharp methods; no additional translatable prose identified.",
+  "limits": "Does not classify arbitrary other assemblies, serialized fields or externally loaded tables. Diagnostics remain original engine logs/exceptions."
+}

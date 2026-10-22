@@ -1,0 +1,6858 @@
+{
+  "schemaVersion": 1,
+  "bindings": {
+    "resources/initial-text-classification.json": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+    "evidence/initial-text-consumers-01.json": "741dee6006ee74f007055261f7488271274c2e90f5d46b90626902e15c3057db",
+    "evidence/scene-fields-v2/objects.json": "820dde366944785b34a7ba5eaca0349e882afa40c33a3b883e08106224380f9c",
+    "evidence/scene-fields-v2/all-game-qualified-v2.il.txt": "69a1cedd8c67db38ffd22be3934b4f6be63433a64aad274b693615319aba5e2e",
+    "resources/source.json": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c"
+  },
+  "scope": "All 404 localizable initial fields, with reviewed runtime table alternatives. This does not authorize replacement of distinct source wording or establish visibility.",
+  "records": [
+    {
+      "id": "level0:392:m_Text",
+      "initialSource": "Chapter II - The Love-Starved Demon",
+      "runtimeRule": "widgetScript.OnEnable loads m2; ChapterChange selects chapterTxt[currentIndex] for 0..9, or dlcTxt[0] for currentIndex 10. Initial Love-Starved is a distinct source string, not the current chapter title.",
+      "runtimeSources": [
+        {
+          "id": "local/m2.json:L0001",
+          "text": "Chapter I - The Tired Demon"
+        },
+        {
+          "id": "local/m2.json:L0002",
+          "text": "Chapter II - The Lustful Demon"
+        },
+        {
+          "id": "local/m2.json:L0003",
+          "text": "Chapter III - The Triple Demon"
+        },
+        {
+          "id": "local/m2.json:L0004",
+          "text": "Chapter IV - The Sour Demon"
+        },
+        {
+          "id": "local/m2.json:L0005",
+          "text": "Chapter V - The Bitch Demon"
+        },
+        {
+          "id": "local/m2.json:L0006",
+          "text": "Chapter VI - The Curious Angel"
+        },
+        {
+          "id": "local/m2.json:L0007",
+          "text": "Chapter VII - The Awesome Demon"
+        },
+        {
+          "id": "local/m2.json:L0008",
+          "text": "Chapter VIII - The CEO of Hell"
+        },
+        {
+          "id": "local/m2.json:L0009",
+          "text": "Chapter IX - Judgement"
+        },
+        {
+          "id": "local/m2.json:L0010",
+          "text": "Chapter X - Epilogue"
+        },
+        {
+          "id": "localHM/hm_m.json:L0001",
+          "text": "Bonus Chapter - Examtaker"
+        }
+      ]
+    },
+    {
+      "id": "level0:402:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level0:415:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level0:430:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level0:446:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level0:459:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level0:474:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level0:475:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level0:476:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level0:477:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level0:481:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level0:482:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level0:483:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level0:484:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level1:638:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level1:685:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level1:689:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level1:695:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level1:698:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level1:708:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level1:709:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level1:710:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level1:711:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level1:715:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level1:716:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level1:717:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level1:718:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level10:362:m_Text",
+      "initialSource": "Chapter II - The Love-Starved Demon",
+      "runtimeRule": "widgetScript.OnEnable loads m2; ChapterChange selects chapterTxt[currentIndex] for 0..9, or dlcTxt[0] for currentIndex 10. Initial Love-Starved is a distinct source string, not the current chapter title.",
+      "runtimeSources": [
+        {
+          "id": "local/m2.json:L0001",
+          "text": "Chapter I - The Tired Demon"
+        },
+        {
+          "id": "local/m2.json:L0002",
+          "text": "Chapter II - The Lustful Demon"
+        },
+        {
+          "id": "local/m2.json:L0003",
+          "text": "Chapter III - The Triple Demon"
+        },
+        {
+          "id": "local/m2.json:L0004",
+          "text": "Chapter IV - The Sour Demon"
+        },
+        {
+          "id": "local/m2.json:L0005",
+          "text": "Chapter V - The Bitch Demon"
+        },
+        {
+          "id": "local/m2.json:L0006",
+          "text": "Chapter VI - The Curious Angel"
+        },
+        {
+          "id": "local/m2.json:L0007",
+          "text": "Chapter VII - The Awesome Demon"
+        },
+        {
+          "id": "local/m2.json:L0008",
+          "text": "Chapter VIII - The CEO of Hell"
+        },
+        {
+          "id": "local/m2.json:L0009",
+          "text": "Chapter IX - Judgement"
+        },
+        {
+          "id": "local/m2.json:L0010",
+          "text": "Chapter X - Epilogue"
+        },
+        {
+          "id": "localHM/hm_m.json:L0001",
+          "text": "Bonus Chapter - Examtaker"
+        }
+      ]
+    },
+    {
+      "id": "level10:372:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level10:384:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level10:397:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level10:412:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level10:424:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level10:439:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level10:440:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level10:441:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level10:442:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level10:446:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level10:447:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level10:448:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level10:449:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level11:4101:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level11:4104:m_Text",
+      "initialSource": "XX. Chains of X",
+      "runtimeRule": "bossHp.Start selects menuTxt[currentLevel]; serialized currentLevel=18. Initial X remains a placeholder, not a chain name.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0019",
+          "text": "I. Chains of Superbia"
+        }
+      ]
+    },
+    {
+      "id": "level11:4146:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level11:4155:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level11:4184:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level11:4267:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level11:4401:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level11:4402:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level11:4403:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level11:4404:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level11:4425:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level11:4426:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level11:4427:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level11:4428:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level12:4099:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level12:4141:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level12:4151:m_Text",
+      "initialSource": "XX. Chains of X",
+      "runtimeRule": "bossHp.Start selects menuTxt[currentLevel]; serialized currentLevel=19. Initial X remains a placeholder, not a chain name.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0020",
+          "text": "II. Chains of Avaritia"
+        }
+      ]
+    },
+    {
+      "id": "level12:4155:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level12:4184:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level12:4267:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level12:4401:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level12:4402:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level12:4403:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level12:4404:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level12:4425:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level12:4426:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level12:4427:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level12:4428:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level13:4099:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level13:4141:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level13:4150:m_Text",
+      "initialSource": "XX. Chains of X",
+      "runtimeRule": "bossHp.Start selects menuTxt[currentLevel]; serialized currentLevel=20. Initial X remains a placeholder, not a chain name.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0021",
+          "text": "III. Chains of Luxuria"
+        }
+      ]
+    },
+    {
+      "id": "level13:4155:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level13:4184:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level13:4267:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level13:4401:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level13:4402:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level13:4403:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level13:4404:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level13:4425:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level13:4426:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level13:4427:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level13:4428:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level14:4121:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level14:4163:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level14:4176:m_Text",
+      "initialSource": "XX. Chains of X",
+      "runtimeRule": "bossHp.Start selects menuTxt[currentLevel]; serialized currentLevel=21. Initial X remains a placeholder, not a chain name.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0022",
+          "text": "IV. Chains of Despair"
+        }
+      ]
+    },
+    {
+      "id": "level14:4180:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level14:4209:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level14:4293:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level14:4429:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level14:4430:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level14:4431:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level14:4432:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level14:4454:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level14:4455:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level14:4456:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level14:4457:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level15:362:m_Text",
+      "initialSource": "Chapter II - The Love-Starved Demon",
+      "runtimeRule": "widgetScript.OnEnable loads m2; ChapterChange selects chapterTxt[currentIndex] for 0..9, or dlcTxt[0] for currentIndex 10. Initial Love-Starved is a distinct source string, not the current chapter title.",
+      "runtimeSources": [
+        {
+          "id": "local/m2.json:L0001",
+          "text": "Chapter I - The Tired Demon"
+        },
+        {
+          "id": "local/m2.json:L0002",
+          "text": "Chapter II - The Lustful Demon"
+        },
+        {
+          "id": "local/m2.json:L0003",
+          "text": "Chapter III - The Triple Demon"
+        },
+        {
+          "id": "local/m2.json:L0004",
+          "text": "Chapter IV - The Sour Demon"
+        },
+        {
+          "id": "local/m2.json:L0005",
+          "text": "Chapter V - The Bitch Demon"
+        },
+        {
+          "id": "local/m2.json:L0006",
+          "text": "Chapter VI - The Curious Angel"
+        },
+        {
+          "id": "local/m2.json:L0007",
+          "text": "Chapter VII - The Awesome Demon"
+        },
+        {
+          "id": "local/m2.json:L0008",
+          "text": "Chapter VIII - The CEO of Hell"
+        },
+        {
+          "id": "local/m2.json:L0009",
+          "text": "Chapter IX - Judgement"
+        },
+        {
+          "id": "local/m2.json:L0010",
+          "text": "Chapter X - Epilogue"
+        },
+        {
+          "id": "localHM/hm_m.json:L0001",
+          "text": "Bonus Chapter - Examtaker"
+        }
+      ]
+    },
+    {
+      "id": "level15:372:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level15:384:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level15:397:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level15:412:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level15:424:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level15:439:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level15:440:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level15:441:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level15:442:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level15:446:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level15:447:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level15:448:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level15:449:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level16:1605:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level16:1695:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level16:1721:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level16:1739:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level16:1754:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level16:1778:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level16:1779:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level16:1780:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level16:1781:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level16:1785:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level16:1786:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level16:1787:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level16:1788:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level17:390:m_Text",
+      "initialSource": "Chapter II - The Love-Starved Demon",
+      "runtimeRule": "widgetScript.OnEnable loads m2; ChapterChange selects chapterTxt[currentIndex] for 0..9, or dlcTxt[0] for currentIndex 10. Initial Love-Starved is a distinct source string, not the current chapter title.",
+      "runtimeSources": [
+        {
+          "id": "local/m2.json:L0001",
+          "text": "Chapter I - The Tired Demon"
+        },
+        {
+          "id": "local/m2.json:L0002",
+          "text": "Chapter II - The Lustful Demon"
+        },
+        {
+          "id": "local/m2.json:L0003",
+          "text": "Chapter III - The Triple Demon"
+        },
+        {
+          "id": "local/m2.json:L0004",
+          "text": "Chapter IV - The Sour Demon"
+        },
+        {
+          "id": "local/m2.json:L0005",
+          "text": "Chapter V - The Bitch Demon"
+        },
+        {
+          "id": "local/m2.json:L0006",
+          "text": "Chapter VI - The Curious Angel"
+        },
+        {
+          "id": "local/m2.json:L0007",
+          "text": "Chapter VII - The Awesome Demon"
+        },
+        {
+          "id": "local/m2.json:L0008",
+          "text": "Chapter VIII - The CEO of Hell"
+        },
+        {
+          "id": "local/m2.json:L0009",
+          "text": "Chapter IX - Judgement"
+        },
+        {
+          "id": "local/m2.json:L0010",
+          "text": "Chapter X - Epilogue"
+        },
+        {
+          "id": "localHM/hm_m.json:L0001",
+          "text": "Bonus Chapter - Examtaker"
+        }
+      ]
+    },
+    {
+      "id": "level17:402:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level17:414:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level17:427:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level17:442:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level17:456:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level17:471:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level17:472:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level17:473:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level17:474:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level17:478:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level17:479:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level17:480:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level17:481:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level18:419:m_Text",
+      "initialSource": "Chapter II - The Love-Starved Demon",
+      "runtimeRule": "widgetScript.OnEnable loads m2; ChapterChange selects chapterTxt[currentIndex] for 0..9, or dlcTxt[0] for currentIndex 10. Initial Love-Starved is a distinct source string, not the current chapter title.",
+      "runtimeSources": [
+        {
+          "id": "local/m2.json:L0001",
+          "text": "Chapter I - The Tired Demon"
+        },
+        {
+          "id": "local/m2.json:L0002",
+          "text": "Chapter II - The Lustful Demon"
+        },
+        {
+          "id": "local/m2.json:L0003",
+          "text": "Chapter III - The Triple Demon"
+        },
+        {
+          "id": "local/m2.json:L0004",
+          "text": "Chapter IV - The Sour Demon"
+        },
+        {
+          "id": "local/m2.json:L0005",
+          "text": "Chapter V - The Bitch Demon"
+        },
+        {
+          "id": "local/m2.json:L0006",
+          "text": "Chapter VI - The Curious Angel"
+        },
+        {
+          "id": "local/m2.json:L0007",
+          "text": "Chapter VII - The Awesome Demon"
+        },
+        {
+          "id": "local/m2.json:L0008",
+          "text": "Chapter VIII - The CEO of Hell"
+        },
+        {
+          "id": "local/m2.json:L0009",
+          "text": "Chapter IX - Judgement"
+        },
+        {
+          "id": "local/m2.json:L0010",
+          "text": "Chapter X - Epilogue"
+        },
+        {
+          "id": "localHM/hm_m.json:L0001",
+          "text": "Bonus Chapter - Examtaker"
+        }
+      ]
+    },
+    {
+      "id": "level18:434:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level18:450:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level18:467:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level18:482:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level18:498:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level18:519:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level18:520:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level18:521:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level18:522:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level18:526:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level18:527:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level18:528:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level18:529:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level19:389:m_Text",
+      "initialSource": "Chapter II - The Love-Starved Demon",
+      "runtimeRule": "widgetScript.OnEnable loads m2; ChapterChange selects chapterTxt[currentIndex] for 0..9, or dlcTxt[0] for currentIndex 10. Initial Love-Starved is a distinct source string, not the current chapter title.",
+      "runtimeSources": [
+        {
+          "id": "local/m2.json:L0001",
+          "text": "Chapter I - The Tired Demon"
+        },
+        {
+          "id": "local/m2.json:L0002",
+          "text": "Chapter II - The Lustful Demon"
+        },
+        {
+          "id": "local/m2.json:L0003",
+          "text": "Chapter III - The Triple Demon"
+        },
+        {
+          "id": "local/m2.json:L0004",
+          "text": "Chapter IV - The Sour Demon"
+        },
+        {
+          "id": "local/m2.json:L0005",
+          "text": "Chapter V - The Bitch Demon"
+        },
+        {
+          "id": "local/m2.json:L0006",
+          "text": "Chapter VI - The Curious Angel"
+        },
+        {
+          "id": "local/m2.json:L0007",
+          "text": "Chapter VII - The Awesome Demon"
+        },
+        {
+          "id": "local/m2.json:L0008",
+          "text": "Chapter VIII - The CEO of Hell"
+        },
+        {
+          "id": "local/m2.json:L0009",
+          "text": "Chapter IX - Judgement"
+        },
+        {
+          "id": "local/m2.json:L0010",
+          "text": "Chapter X - Epilogue"
+        },
+        {
+          "id": "localHM/hm_m.json:L0001",
+          "text": "Bonus Chapter - Examtaker"
+        }
+      ]
+    },
+    {
+      "id": "level19:399:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level19:411:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level19:428:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level19:443:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level19:459:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level19:480:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level19:481:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level19:482:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level19:483:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level19:487:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level19:488:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level19:489:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level19:490:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level2:661:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level2:707:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level2:711:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level2:717:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level2:720:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level2:736:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level2:737:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level2:738:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level2:739:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level2:743:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level2:744:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level2:745:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level2:746:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level20:375:m_Text",
+      "initialSource": "Chapter II - The Love-Starved Demon",
+      "runtimeRule": "widgetScript.OnEnable loads m2; ChapterChange selects chapterTxt[currentIndex] for 0..9, or dlcTxt[0] for currentIndex 10. Initial Love-Starved is a distinct source string, not the current chapter title.",
+      "runtimeSources": [
+        {
+          "id": "local/m2.json:L0001",
+          "text": "Chapter I - The Tired Demon"
+        },
+        {
+          "id": "local/m2.json:L0002",
+          "text": "Chapter II - The Lustful Demon"
+        },
+        {
+          "id": "local/m2.json:L0003",
+          "text": "Chapter III - The Triple Demon"
+        },
+        {
+          "id": "local/m2.json:L0004",
+          "text": "Chapter IV - The Sour Demon"
+        },
+        {
+          "id": "local/m2.json:L0005",
+          "text": "Chapter V - The Bitch Demon"
+        },
+        {
+          "id": "local/m2.json:L0006",
+          "text": "Chapter VI - The Curious Angel"
+        },
+        {
+          "id": "local/m2.json:L0007",
+          "text": "Chapter VII - The Awesome Demon"
+        },
+        {
+          "id": "local/m2.json:L0008",
+          "text": "Chapter VIII - The CEO of Hell"
+        },
+        {
+          "id": "local/m2.json:L0009",
+          "text": "Chapter IX - Judgement"
+        },
+        {
+          "id": "local/m2.json:L0010",
+          "text": "Chapter X - Epilogue"
+        },
+        {
+          "id": "localHM/hm_m.json:L0001",
+          "text": "Bonus Chapter - Examtaker"
+        }
+      ]
+    },
+    {
+      "id": "level20:385:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level20:397:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level20:410:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level20:429:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level20:441:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level20:456:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level20:457:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level20:458:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level20:459:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level20:463:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level20:464:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level20:465:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level20:466:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level21:876:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level21:911:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level21:915:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level21:924:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level21:927:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level21:942:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level21:943:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level21:944:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level21:945:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level21:949:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level21:950:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level21:951:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level21:952:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level22:1125:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level22:1166:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level22:1170:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level22:1182:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level22:1186:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level22:1203:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level22:1204:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level22:1205:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level22:1206:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level22:1210:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level22:1211:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level22:1212:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level22:1213:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level23:1027:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level23:1064:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level23:1068:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level23:1078:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level23:1082:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level23:1103:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level23:1104:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level23:1105:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level23:1106:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level23:1110:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level23:1111:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level23:1112:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level23:1113:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level24:1236:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level24:1276:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level24:1280:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level24:1295:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level24:1300:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level24:1326:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level24:1327:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level24:1328:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level24:1329:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level24:1333:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level24:1334:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level24:1335:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level24:1336:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level25:1045:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level25:1081:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level25:1085:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level25:1095:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level25:1099:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level25:1121:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level25:1122:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level25:1123:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level25:1124:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level25:1128:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level25:1129:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level25:1130:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level25:1131:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level26:1646:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level26:1700:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level26:1704:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level26:1720:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level26:1725:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level26:1754:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level26:1755:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level26:1756:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level26:1757:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level26:1761:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level26:1762:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level26:1763:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level26:1764:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level27:2819:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level27:2889:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level27:2895:m_Text",
+      "initialSource": "XX. Chains of X",
+      "runtimeRule": "bossHp.Start selects menuTxt[currentLevel]; serialized currentLevel=22. Initial X remains a placeholder, not a chain name.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0023",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "level27:2899:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level27:3029:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level27:3034:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level27:3055:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level27:3056:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level27:3057:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level27:3058:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level27:3097:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level27:3098:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level27:3099:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level27:3100:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level28:375:m_Text",
+      "initialSource": "Chapter II - The Love-Starved Demon",
+      "runtimeRule": "widgetScript.OnEnable loads m2; ChapterChange selects chapterTxt[currentIndex] for 0..9, or dlcTxt[0] for currentIndex 10. Initial Love-Starved is a distinct source string, not the current chapter title.",
+      "runtimeSources": [
+        {
+          "id": "local/m2.json:L0001",
+          "text": "Chapter I - The Tired Demon"
+        },
+        {
+          "id": "local/m2.json:L0002",
+          "text": "Chapter II - The Lustful Demon"
+        },
+        {
+          "id": "local/m2.json:L0003",
+          "text": "Chapter III - The Triple Demon"
+        },
+        {
+          "id": "local/m2.json:L0004",
+          "text": "Chapter IV - The Sour Demon"
+        },
+        {
+          "id": "local/m2.json:L0005",
+          "text": "Chapter V - The Bitch Demon"
+        },
+        {
+          "id": "local/m2.json:L0006",
+          "text": "Chapter VI - The Curious Angel"
+        },
+        {
+          "id": "local/m2.json:L0007",
+          "text": "Chapter VII - The Awesome Demon"
+        },
+        {
+          "id": "local/m2.json:L0008",
+          "text": "Chapter VIII - The CEO of Hell"
+        },
+        {
+          "id": "local/m2.json:L0009",
+          "text": "Chapter IX - Judgement"
+        },
+        {
+          "id": "local/m2.json:L0010",
+          "text": "Chapter X - Epilogue"
+        },
+        {
+          "id": "localHM/hm_m.json:L0001",
+          "text": "Bonus Chapter - Examtaker"
+        }
+      ]
+    },
+    {
+      "id": "level28:385:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level28:397:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level28:410:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level28:429:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level28:441:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level28:456:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level28:457:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level28:458:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level28:459:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level28:463:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level28:464:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level28:465:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level28:466:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level29:419:m_Text",
+      "initialSource": "Chapter II - The Love-Starved Demon",
+      "runtimeRule": "widgetScript.OnEnable loads m2; ChapterChange selects chapterTxt[currentIndex] for 0..9, or dlcTxt[0] for currentIndex 10. Initial Love-Starved is a distinct source string, not the current chapter title.",
+      "runtimeSources": [
+        {
+          "id": "local/m2.json:L0001",
+          "text": "Chapter I - The Tired Demon"
+        },
+        {
+          "id": "local/m2.json:L0002",
+          "text": "Chapter II - The Lustful Demon"
+        },
+        {
+          "id": "local/m2.json:L0003",
+          "text": "Chapter III - The Triple Demon"
+        },
+        {
+          "id": "local/m2.json:L0004",
+          "text": "Chapter IV - The Sour Demon"
+        },
+        {
+          "id": "local/m2.json:L0005",
+          "text": "Chapter V - The Bitch Demon"
+        },
+        {
+          "id": "local/m2.json:L0006",
+          "text": "Chapter VI - The Curious Angel"
+        },
+        {
+          "id": "local/m2.json:L0007",
+          "text": "Chapter VII - The Awesome Demon"
+        },
+        {
+          "id": "local/m2.json:L0008",
+          "text": "Chapter VIII - The CEO of Hell"
+        },
+        {
+          "id": "local/m2.json:L0009",
+          "text": "Chapter IX - Judgement"
+        },
+        {
+          "id": "local/m2.json:L0010",
+          "text": "Chapter X - Epilogue"
+        },
+        {
+          "id": "localHM/hm_m.json:L0001",
+          "text": "Bonus Chapter - Examtaker"
+        }
+      ]
+    },
+    {
+      "id": "level29:429:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level29:441:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level29:467:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level29:482:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level29:498:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level29:519:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level29:520:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level29:521:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level29:522:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level29:526:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level29:527:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level29:528:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level29:529:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level3:790:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level3:841:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level3:847:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level3:855:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level3:859:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level3:877:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level3:878:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level3:879:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level3:880:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level3:884:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level3:885:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level3:886:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level3:887:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level4:644:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level4:693:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level4:697:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level4:703:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level4:707:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level4:719:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level4:720:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level4:721:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level4:722:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level4:727:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level4:728:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level4:729:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level4:730:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level5:669:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level5:716:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level5:720:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level5:726:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level5:736:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level5:746:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level5:747:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level5:748:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level5:749:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level5:753:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level5:754:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level5:755:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level5:756:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level6:753:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level6:811:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level6:815:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level6:821:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level6:827:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level6:837:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level6:838:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level6:839:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level6:840:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level6:844:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level6:845:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level6:846:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level6:847:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level7:701:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level7:751:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level7:755:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level7:761:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level7:768:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level7:778:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level7:779:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level7:780:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level7:781:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level7:785:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level7:786:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level7:787:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level7:788:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level8:950:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level8:1022:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level8:1026:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level8:1032:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level8:1039:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level8:1049:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level8:1050:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level8:1051:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level8:1052:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level8:1056:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level8:1057:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level8:1058:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level8:1059:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level9:762:m_Text",
+      "initialSource": "•  paus  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0005",
+          "text": "•  PAUSE MENU  •"
+        }
+      ]
+    },
+    {
+      "id": "level9:823:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level9:827:m_Text",
+      "initialSource": "res",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0009",
+          "text": "RESUME"
+        }
+      ]
+    },
+    {
+      "id": "level9:833:m_Text",
+      "initialSource": "•  REST4RT [R or RB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0003",
+          "text": "•  RESTART [R or RB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level9:837:m_Text",
+      "initialSource": "•  LIF3 ADVICE [L or LB]  •",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start. Assignment occurs only when restart.activeSelf; initial leetspeak remains separately inventoried and control tokens stay exact.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0004",
+          "text": "•  LIFE ADVICE [L or LB]  •"
+        }
+      ]
+    },
+    {
+      "id": "level9:847:m_Text",
+      "initialSource": "rest",
+      "runtimeRule": "pauseMenu.Start assigns menuTxt[9], then dlcTxt[1] if goalScript.chapterNumber == XX, otherwise dlcTxt[2] when bossHPscript is non-null. Preserve priority; do not unify the three labels.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0010",
+          "text": "SKIP PUZZLE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0002",
+          "text": "GOD MODE"
+        },
+        {
+          "id": "localHM/hm_m.json:L0003",
+          "text": "SKIP SUFFERING"
+        }
+      ]
+    },
+    {
+      "id": "level9:848:m_Text",
+      "initialSource": "ext",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0008",
+          "text": "MAIN MENU"
+        }
+      ]
+    },
+    {
+      "id": "level9:849:m_Text",
+      "initialSource": "mus",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0006",
+          "text": "MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "level9:850:m_Text",
+      "initialSource": "snd",
+      "runtimeRule": "Bound pauseMenu field gets this external value at Start.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0007",
+          "text": "SOUND"
+        }
+      ]
+    },
+    {
+      "id": "level9:855:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level9:856:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "Bound volume label selects menuTxt[14 + saved volume 0..3].",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level9:857:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "id": "level9:858:m_Text",
+      "initialSource": "High",
+      "runtimeRule": "No direct volume consumer found; preserve distinct initial High in translation inventory, with terminology shared with menuTxt[17]. No overwrite claim.",
+      "runtimeSources": [
+        {
+          "id": "local/m.json:L0015",
+          "text": "Mute"
+        },
+        {
+          "id": "local/m.json:L0016",
+          "text": "Low"
+        },
+        {
+          "id": "local/m.json:L0017",
+          "text": "Medium"
+        },
+        {
+          "id": "local/m.json:L0018",
+          "text": "High"
+        }
+      ]
+    }
+  ],
+  "status": "Source mapping reviewed; locale initial wording and runtime acceptance pending."
+}
