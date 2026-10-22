@@ -1024,5 +1024,34 @@
     "next": "Join source records to native consumers and validate actual font 359 routes, overflow-safe bounds, rich text and row-preserving wrapped serialization.",
     "newTranslation": false,
     "textureChanges": false
+  },
+  "displayConsumerBindings": {
+    "status": "source-to-consumer mapping substantially bound; runtime gate remains open",
+    "review": "evidence/display-consumer-review-01.json",
+    "sha256": "931d2b6caf7d860c8b7420713462afc0997eced0e90a04d9bbdc0a35a2cfdd6c",
+    "externalRuntimeMappings": "562 of 565 visible source rows; three explicit unresolved routes retained",
+    "initialDisplayFields": 404,
+    "dialogueNodes": 439,
+    "font359Route": {
+      "sourceIds": [
+        "local/m.json:L0015",
+        "local/m.json:L0016",
+        "local/m.json:L0017",
+        "local/m.json:L0018"
+      ],
+      "font": "sharedassets0.assets:359",
+      "serializedSize": 30,
+      "serializedStyle": 0,
+      "actualFields": 60,
+      "examples": [
+        "level0:481",
+        "level0:482"
+      ],
+      "caution": "The 90 additional unbound initial High fields remain initial translation units; terminology references do not prove runtime replacement."
+    },
+    "testsPassed": 6,
+    "next": "Resolve the three remaining source dispatch questions; implement consumer-bound compiler constraints and actual font 359 settings-menu QA when foreground is available.",
+    "newTranslation": false,
+    "textureChanges": false
   }
 }

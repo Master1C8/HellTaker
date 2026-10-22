@@ -1,0 +1,78 @@
+{
+  "status": "source-to-consumer mapping substantially bound; runtime gate remains open",
+  "bindings": "evidence/display-consumer-bindings-04.json",
+  "sha256": "3d9b1dc125fbf66c642d2b9eebd5c39d2d94ebfbf6d2c9402093b3275ab35ba6",
+  "counts": {
+    "externalVisibleRecords": 565,
+    "externalWithRuntimeBinding": 562,
+    "initialDisplayFields": 404,
+    "initialProtectedFields": 331,
+    "dialogueNodes": 439,
+    "knownMissingSourceReferences": {
+      "source-index-out-of-range": 16,
+      "unresolved-table": 6
+    },
+    "runtimeRoles": {
+      "speaker-header": 198,
+      "dialogue-body": 429,
+      "choice-label": 37,
+      "menu-label": 210,
+      "conditional-menu-label": 90,
+      "volume-level": 240,
+      "boss-title": 4,
+      "credit-line": 21,
+      "chapter-title": 99
+    }
+  },
+  "remaining": [
+    {
+      "id": "local/m.json:L0001",
+      "text": "English version of Helltaker",
+      "status": "No confirmed renderer dispatch in this joined evidence; retained in translation scope."
+    },
+    {
+      "id": "local/m.json:L0014",
+      "text": "THERE IS NO ESCAPE!",
+      "status": "No confirmed renderer dispatch in this joined evidence; retained in translation scope."
+    },
+    {
+      "id": "localHM/hm_m.json:L0013",
+      "text": "Thanks for playing!",
+      "status": "No confirmed renderer dispatch in this joined evidence; retained in translation scope."
+    }
+  ],
+  "font359Route": {
+    "sourceIds": [
+      "local/m.json:L0015",
+      "local/m.json:L0016",
+      "local/m.json:L0017",
+      "local/m.json:L0018"
+    ],
+    "font": "sharedassets0.assets:359",
+    "serializedSize": 30,
+    "serializedStyle": 0,
+    "actualFields": 60,
+    "examples": [
+      "level0:481",
+      "level0:482"
+    ],
+    "caution": "The 90 additional unbound initial High fields remain initial translation units; terminology references do not prove runtime replacement."
+  },
+  "styleBoundary": "Serialized style is not effective runtime style: speaker control 666 sets dialogue body bold. This state transition and rich-text effects remain explicit compiler inputs.",
+  "tests": {
+    "passed": 6,
+    "boundary": "Three new join tests plus three native-layout tests. Positive original mapping; unknown source ID, missing renderer field and changed Credits.Start method each reject at the intended boundary. URLs/blank/control rows remain protected despite display consumers."
+  },
+  "attemptAccounting": [
+    "Initial join rejected protected-but-displayed URL/blank rows; preserved them in a separate non-translation binding set.",
+    "Unresolved original-table references and out-of-range indices are retained separately with their existing source dispositions.",
+    "Initial classification contains all 735 fields; filtered localize-display versus preserve-exactly rather than treating all as translation units.",
+    "Intermediate reports 01 through 03 retained locally; final report 04 includes Credits dispatch and upstream input binding validation."
+  ],
+  "limits": [
+    "The mapping does not certify reachability, successful layout, native rendering, translation or editorial acceptance.",
+    "No game launch or input: foreground remained SC2 at initial read-only check.",
+    "No original installation, textures, engine or game translations changed."
+  ],
+  "next": "Resolve the three remaining source dispatch questions; implement consumer-bound compiler constraints and actual font 359 settings-menu QA when foreground is available."
+}

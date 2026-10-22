@@ -144,6 +144,21 @@ handled generally. For 535 overflow-enabled fields, local rectangle dimensions
 also do not establish visible safe bounds. Preserve these distinctions when
 joining source records to native budgets.
 
+The initial join is now `evidence/display-consumer-bindings-04.json`: 562/565
+external visible records have concrete field mappings, all 404 initial display
+fields retain their own identities, and all 439 dialogue nodes retain ordered body
+records and engine composition. Conditional pause labels preserve their dispatch
+priority. Credits bind their serialized index/table selector to the exact reviewed
+method. Known missing original references remain explicit; no words are invented.
+
+Font 359 QA should use the actual pause-menu volume fields (for example level0:481
+and level0:482) and local/m.json rows 15–18, not the dialogue header. Regression:
+an unbound initial High field with a terminology reference must not be promoted
+to a proven runtime overwrite. Protected displayed URLs and empty rows remain
+protected. Speaker control 666 makes effective body style state-dependent; do not
+use the serialized regular style as unconditional runtime truth. Three external
+records still lack a confirmed display route in the joined evidence.
+
 `evidence/latin-layout-review-01/review.json` establishes a layout regression:
 extending the first body record to wrap onto two lines hides the unchanged next
 record. The compiler must validate assembled native dialogue blocks against both

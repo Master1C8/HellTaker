@@ -829,3 +829,17 @@ all 60 GoalSprite components reference font 358 for both nameText and dialogueTe
 Header/body readability and sample continuation remain valid bounded evidence;
 native added-glyph coverage of font 359 remains unverified. The current matrix and
 probe recipe descriptions reflect this correction; historical receipts are retained.
+
+`evidence/display-consumer-bindings-04.json` joins 562 of 565 external visible
+records to concrete renderer dispatch, alongside all 404 initial display fields,
+331 protected initial fields and 439 dialogue nodes. Source text, native pointers
+and upstream evidence hashes are checked. Credits dispatch is bound to the reviewed
+method bytes. Three external records retain explicit unresolved renderer mappings;
+they are not removed from translation scope. Protected URLs/blank rows can have
+display consumers without becoming translation units.
+
+The four volume labels bind to 60 font-359 fields at size 30; the 90 other initial
+High occurrences retain terminology-only references and separate initial mappings.
+`evidence/display-consumer-review-01.json` records six passing tests and the remaining
+runtime/style/serialization constraints. Serialized font style does not establish
+effective style after speaker-control or rich-text changes.
