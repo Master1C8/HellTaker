@@ -1,0 +1,79 @@
+{
+  "status": "capture-pending-review",
+  "beforeSha256": "493499f7af63166f080cb0a778485bd8bb2498ed80973f1a2e5846cdb5dbab36",
+  "probeSha256": "dda867c34d3755c63252ef435e50aef0e8e31f5959d743cc00ea865c265d9bc6",
+  "probePack": "/Users/antonkrutov/Desktop/HellTaker/build/alphabet-feasibility-vi-03-nfc/pack",
+  "target": "/Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/local/m1.json",
+  "backup": "/Users/antonkrutov/Desktop/HellTaker/evidence/sample-continuation-02-vi/original-m1.bin",
+  "restoration": "passed",
+  "arguments": [
+    "--output",
+    "/Users/antonkrutov/Desktop/HellTaker/evidence/sample-continuation-02-vi",
+    "--probe-pack",
+    "/Users/antonkrutov/Desktop/HellTaker/build/alphabet-feasibility-vi-03-nfc/pack",
+    "--font-patch",
+    "/Users/antonkrutov/Desktop/HellTaker/build/alphabet-feasibility-vi-03-nfc",
+    "--capture-backend",
+    "native-window",
+    "--start-from-configuration",
+    "--advance-once",
+    "--opening-reference-locale",
+    "en",
+    "--advance-reviewed-sample",
+    "vi"
+  ],
+  "recipes": {
+    "run_guarded_renderer_probe.py": "beb97d3647fa6e77f8fb0f9d4bc31e991e5cab38a07dde2fa1c97500809138a1",
+    "probe_advance_opening.swift": "9ce82d6d259c8008d05c55db780eda0806795bc010ac03a4a51ba98bf1819ca0",
+    "probe_start_configuration.swift": "f36ce78be76386ea190621fb833dccc55aca96dbfccd7d9e934a76d3f5351eb5",
+    "probe_window_inventory.swift": "91a2af2d4e23aad5ccc52aeaf3903595828210657c100836fb3204dbacebb5ba",
+    "probe_opening_guard.py": "b33d2967fccfe6839ad895193c7699fb08e396dc80c52b1c9ab6bf6784bbe087",
+    "probe_menu_guard.py": "c6c033130929c1d9ac434625df2845fd39a540e6595179c5f57ac95ff7c542d7",
+    "probe_chapter_guard.py": "041dce0257ff1ec045f0c8d77119e97978d3fbc4d945bff175361041e159d588",
+    "probe_examtaker_intro_guard.py": "68d43c306ffee8134fd6bc2a928bb31c4a8b13d952a639e35b8112624fecaedb",
+    "probe_phase1_guard.py": "9ab2d7f6d645d67aa3ea873cd0be089424a1486440b6f28daef0424cb94112b8",
+    "probe_sample_guard.py": "db9fa93d9cc35649248c8edaca31865db88bccdbe5500849e351396aadd01846"
+  },
+  "fontPatch": {
+    "sourceSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+    "patchSha256": "41cbc898bd6b9e51ceaae8bbcdbf5073f6335a6e85e6e7b85ff105a5c57aa877",
+    "restoration": "passed"
+  },
+  "sampleBinding": {
+    "locale": "vi",
+    "status": "visually-reviewed",
+    "packFingerprint": "ffe12348cfa66b4a5a6fa8dcd90a928af85b13d3561d09950c3e31bfce233d94",
+    "fontPatchSha256": "41cbc898bd6b9e51ceaae8bbcdbf5073f6335a6e85e6e7b85ff105a5c57aa877",
+    "m1Sha256": "dda867c34d3755c63252ef435e50aef0e8e31f5959d743cc00ea865c265d9bc6",
+    "referenceFrame": "evidence/alphabet-feasibility-runtime-02-vi-nfc/after-advance.png",
+    "referenceSha256": "7b4f458d0f9c07254edd57a69e38405ae9d6a1a5a766a569cc8dd3d77e3e1b3d",
+    "crops": [
+      [
+        300,
+        540,
+        980,
+        580
+      ],
+      [
+        300,
+        582,
+        980,
+        638
+      ]
+    ]
+  },
+  "sampleRegistrySha256": "d050572f9a7b7ed35265a5e247d3f904bd9a86e6d002f199e145ac2a51da5108",
+  "originalRepairs": [],
+  "inputHelper": {
+    "sourceSha256": "9ce82d6d259c8008d05c55db780eda0806795bc010ac03a4a51ba98bf1819ca0",
+    "executableSha256": "29aa3370666de4866374301e72832462aad15777262675b5f577778332bb05ca",
+    "mode": "one immutable compiled helper per run"
+  },
+  "pid": 68845,
+  "captureBackend": "native-window",
+  "captureExitCode": 0,
+  "detectedInitialScreen": "opening-prompt",
+  "progression": "next-state capture pending visual review",
+  "sampleContinuation": "menu capture pending visual review",
+  "processExitCode": -15
+}

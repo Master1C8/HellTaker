@@ -1,0 +1,221 @@
+{
+  "status": "passed-bounded-sample-continuation",
+  "scope": "vi NFC, el, ro, zh, zh-TW, ko diagnostic samples to original English menu; Japanese reviewed separately",
+  "resultSha256": "6e1ff5c20483eea82a23f4d02461ed52d46002d227357745ce970a429327fc39",
+  "planSha256": "04f47b8c795c782ee37f599e19bb095f09d8b9ef27bccf10840d70e02f8583a2",
+  "runnerSha256": "fffecbc09d1a674895a90d42e4e24288f11bfb9d85332ee5419131a83f07f6ee",
+  "testsSha256": "13a0cd755aaa258249f30a879dc123404a11f85fa134d0e569f8c16e4a62b975",
+  "tests": {
+    "passed": 10,
+    "boundary": "Batch stop/continue logic uses a mocked child with actual saved menu/dialogue images; real process execution is established by six separate native Unity runs."
+  },
+  "visualReview": {
+    "status": "passed",
+    "frames": "All six final sample-menu.png native full-window frames reviewed; no missing menu labels, clipping or notification overlays observed. Sample header preserved in each menu.",
+    "intermediateFrames": "Retained opening/sample frames passed pinned region guards; continuation scope relies on reviewed final menus, not a new full-corpus typography assessment."
+  },
+  "restoration": {
+    "original": {
+      "nativeFilesVerified": 258,
+      "tablesVerified": 47
+    },
+    "preview": {
+      "nativeFilesVerified": 258,
+      "tablesVerified": 47
+    }
+  },
+  "runs": [
+    {
+      "locale": "vi",
+      "run": "evidence/sample-continuation-02-vi",
+      "pid": 68845,
+      "processAbsent": true,
+      "fontPatchSha256": "41cbc898bd6b9e51ceaae8bbcdbf5073f6335a6e85e6e7b85ff105a5c57aa877",
+      "sampleCropErrors": [
+        0.0,
+        0.0
+      ],
+      "evidenceSha256": {
+        "native-window-windows.json": "d0df984fc2bd1f3b92eb0702bd5536938a0435bde858ef6ff65e350cc483390d",
+        "state.json": "6e11f9558a7fd117b37a1cae16034bcc888401c57e799eaae852c096db716659",
+        "configuration-action.txt": "bfcd9a27f6e791b396fc341cb37bdf4ffff063f5716f715e6e27f87ee866f8a0",
+        "readonly.sb": "0ae7d68992ff41ceeced9e8a3677f18a3c928afb7c38c90cc0e0076e4e81132a",
+        "sample-menu.png": "f7dd0df08182948885746fc70206867197f755e2acaed9779781238e446d7b2d",
+        "advance-action.json": "cc9069898a4942f6f413a23d3332bd029178ff176dbffbdbb77d5ea0e160e8b2",
+        "sample-menu-windows.json": "d0df984fc2bd1f3b92eb0702bd5536938a0435bde858ef6ff65e350cc483390d",
+        "capture.json": "c494c0486b02607d6bd8a40c41cfc22405d65da24f9f832b2ccb01f6d27979e8",
+        "opening-guard.json": "168370f9aad74809f3363fab4381b489365b7e53abffcde262e6c562046fc7fb",
+        "windows.json": "d0df984fc2bd1f3b92eb0702bd5536938a0435bde858ef6ff65e350cc483390d",
+        "after-advance.png": "7c4ea6f4f2d2c17f3fcf37938e384aa2672de28194f8ffdf06342e1c35813a3e",
+        "configuration-stderr.txt": "1eaaaea1b939890a8022563ff0c91de6c824c7c2703fcf0fcf5ad1ed4513be58",
+        "sample-advance-action.json": "7e53fa443a691de85127135bc4629202efa2edc3f9545b06f098c572ef69569d",
+        "unity.log": "6808d464f19994ca6a0524f54f38771af72ea28f07dbc82ef23a83aaacd2cf62",
+        "sample-guard.json": "8e9932529209256a6d7a7b06ef4bddc46c023a57240d50e05637af548a3a78b2",
+        "launcher.log": "db3889082d5962e51f88a8e3a68a2419bdef5a7ff442816be34691d89bda1515",
+        "after-advance-windows.json": "d0df984fc2bd1f3b92eb0702bd5536938a0435bde858ef6ff65e350cc483390d",
+        "native-window.png": "8460b30ac19f3eb7bb7d5c4d1d8c6727ee6e9f39b666fcac8681a86db2bdc8a5"
+      }
+    },
+    {
+      "locale": "el",
+      "run": "evidence/sample-continuation-03-el",
+      "pid": 68987,
+      "processAbsent": true,
+      "fontPatchSha256": "41cbc898bd6b9e51ceaae8bbcdbf5073f6335a6e85e6e7b85ff105a5c57aa877",
+      "sampleCropErrors": [
+        0.0,
+        0.0
+      ],
+      "evidenceSha256": {
+        "native-window-windows.json": "415330c5c842bc3926311f8beae5220885df60f4501c09cb09577c1679067c53",
+        "state.json": "c328a784f60834dd9cf08eabe4822382cf78c027aac46ebee4569b8e52deeb08",
+        "configuration-action.txt": "e6cc3a4044abfc2ac8f2b802c102ebed30718fbd3f7451fd791e16a452382217",
+        "readonly.sb": "8ae8adc5297e9e8a295fb13771e9bc678657d38597d0b07473dd2d62c416145c",
+        "sample-menu.png": "4cf1e44d975248e29f896325de11704979fc5e3140f13350b240575f0c465c24",
+        "advance-action.json": "e435f6cc44245b98395b8d6e3a2354defd531809407ebd774696a7f4cd178a34",
+        "sample-menu-windows.json": "415330c5c842bc3926311f8beae5220885df60f4501c09cb09577c1679067c53",
+        "capture.json": "3f372961f2c4e4fa293883d596722b6efff1a30ddb82ffe8bc6c7fc506c3be04",
+        "opening-guard.json": "84a573ce21cfadc19dff59e30f0dd582f6f37207fe83b7f14a152314cfdd5bf1",
+        "windows.json": "415330c5c842bc3926311f8beae5220885df60f4501c09cb09577c1679067c53",
+        "after-advance.png": "8ce1be875e8f669f9850a6edc37bfd216a1eb78450eb301f07dfcc7a4ad1f86a",
+        "configuration-stderr.txt": "23935671aac6d7fc0fd196457ea7983a4ffdaf1421133961396bb0f7e5164659",
+        "sample-advance-action.json": "4d85a5683e5290d45a12c4037ff1429553d0ef5ef55aca5febcfb7142ed8054b",
+        "unity.log": "b0322794afc564c46f422cba455e3a7a3a4232ee09e8d2dda0017514f6c4997d",
+        "sample-guard.json": "8398775ae43b7e8cbc384126b144b6a56f29a2256fa90006bc24d761ec4b0dc1",
+        "launcher.log": "90c404b50aec3bf8334878028568c526a61b34ceae21f52e078197993f08c5b3",
+        "after-advance-windows.json": "415330c5c842bc3926311f8beae5220885df60f4501c09cb09577c1679067c53",
+        "native-window.png": "fee48c1a4475f869cf3f994cf0b951446c0b14c0f35b5bbebf1c696514ecc09e"
+      }
+    },
+    {
+      "locale": "ro",
+      "run": "evidence/sample-continuation-04-ro",
+      "pid": 69154,
+      "processAbsent": true,
+      "fontPatchSha256": "41cbc898bd6b9e51ceaae8bbcdbf5073f6335a6e85e6e7b85ff105a5c57aa877",
+      "sampleCropErrors": [
+        0.0,
+        0.0
+      ],
+      "evidenceSha256": {
+        "native-window-windows.json": "aaf7de733b0020414bc0723cb2bb3ae01ea2dd53ca9e1c26ba2aae9eae456e96",
+        "state.json": "196cc6650474fa0e9d7a60754afd5e3979bc325174198e21a700221fcccf6195",
+        "configuration-action.txt": "1a0fcb24f72dd1645dda1882e44ec089223eb8a991ed47ac3dd3e28fd6f5db92",
+        "readonly.sb": "ceb571604863087238df922d3ee10de254fe6ed6538fffd7a685ac1af1c0aa65",
+        "sample-menu.png": "5d9e728b99a4eb9568472414199007d7eef89a55e14eaaa302ea14fbd6b37731",
+        "advance-action.json": "aa6553fc9439f263b74b264a30dfed1f522245de950055f8f912b94f8fff3022",
+        "sample-menu-windows.json": "aaf7de733b0020414bc0723cb2bb3ae01ea2dd53ca9e1c26ba2aae9eae456e96",
+        "capture.json": "7b89f13a5fc387063257918a0351e2c0064e2fa5d06e1e3ec286c95f9dd6af95",
+        "opening-guard.json": "5da9697047cdffc128f043e8ddba3efa6052bb45e1942d91255676391727e1d9",
+        "windows.json": "aaf7de733b0020414bc0723cb2bb3ae01ea2dd53ca9e1c26ba2aae9eae456e96",
+        "after-advance.png": "5646b515a13bb41c74c6168c4ba0ae4b0577393b2790fb2a19489bc175ae0103",
+        "configuration-stderr.txt": "3b64518a840162afe985ff1f778b835d0924c859414bac6c6d5a3650bdf307fd",
+        "sample-advance-action.json": "742c1bfa2b3aa634126fe734f3411175e07733d5e3d074c38179fdb9214a2c5e",
+        "unity.log": "3fd5997a54d144cf702144fd872524cb40685de2e34c9bb896cb7c614fd94919",
+        "sample-guard.json": "2f23416ee20b59b1f764532c004a0057b74f97a714bda1aa0e2d321e1fc780d2",
+        "launcher.log": "d61092e231a85e4cb850732095b2dcec44535b7fd8b823de6f02f95e55425fb3",
+        "after-advance-windows.json": "aaf7de733b0020414bc0723cb2bb3ae01ea2dd53ca9e1c26ba2aae9eae456e96",
+        "native-window.png": "c8460084dfc7de30b22b51372b06a4e91e4b40af220537cae35f79df5280d5b0"
+      }
+    },
+    {
+      "locale": "zh",
+      "run": "evidence/sample-continuation-05-zh",
+      "pid": 69250,
+      "processAbsent": true,
+      "fontPatchSha256": "b9b5e745bee189d3cf534886c3e1da7ab0746226fd2fd4d0a5043a07eade89ca",
+      "sampleCropErrors": [
+        0.0,
+        0.0
+      ],
+      "evidenceSha256": {
+        "native-window-windows.json": "9507ef267b6d923ebc7ec324bbacd88a26eb3722802497ad2c71329ad6a4335f",
+        "state.json": "bd8fb2eab8f9aca5af9c6ddbcb8456acd28d116db59a06344ff5f20d537a832e",
+        "configuration-action.txt": "a71c88c8e0143431c3ea9c80f00226c79017e3b7f4df0b54c8ff2cb850ca6dd2",
+        "readonly.sb": "bd2f68144776fe87512007b6a07b73369f0f9f43b4ae29888c698a9a3323eca1",
+        "sample-menu.png": "2525fe5cea98ca5465854d008b40aee53671ee440f5ac26fafeafc2a842d2292",
+        "advance-action.json": "cd86daaa22b66d3b1d523b75f2efe3022055e3060e19a8261cd4a202052e3e46",
+        "sample-menu-windows.json": "9507ef267b6d923ebc7ec324bbacd88a26eb3722802497ad2c71329ad6a4335f",
+        "capture.json": "e88384339f467dacd919076d6b1c3d0f4e9ce417ff6d8d6b8759578257f90c34",
+        "opening-guard.json": "ff8c7b1e6b287f259c43c8985726efac139b02aee55e10fe5d1aec140e598c92",
+        "windows.json": "9507ef267b6d923ebc7ec324bbacd88a26eb3722802497ad2c71329ad6a4335f",
+        "after-advance.png": "67ee55883746763b0794143f988a5fba6cc2a85992513dfa538e391be6d0e92d",
+        "configuration-stderr.txt": "6df36a3c7ccc7c510146d6880bd31872a884da73c84edb316b1b13bfea263afc",
+        "sample-advance-action.json": "ef3373cf7ab3d0667cf31f34424c4744cb284913d4e947ed0ab31083c45aab12",
+        "unity.log": "c80b4e3e89d25f7b6c3d0c5b0e835741b0676070899008562d0b650725f26c1a",
+        "sample-guard.json": "0174c3360f39237b238fa74e9199c1c14666a197362a111dd41dcc5b6a151335",
+        "launcher.log": "c79f9578ebf84659f238eeba0299f1842447b8718404f2529aa9eb66ec9d6b0f",
+        "after-advance-windows.json": "9507ef267b6d923ebc7ec324bbacd88a26eb3722802497ad2c71329ad6a4335f",
+        "native-window.png": "a474e5a0e838db49353056a545a6ccdd7142491ac961fdaaee361044ba0107ca"
+      }
+    },
+    {
+      "locale": "zh-TW",
+      "run": "evidence/sample-continuation-06-zh-TW",
+      "pid": 69352,
+      "processAbsent": true,
+      "fontPatchSha256": "c0a65c700d16b0db688b9b3b399c631db74d453e10e0171b33d41cde4e35ee46",
+      "sampleCropErrors": [
+        0.0,
+        0.0
+      ],
+      "evidenceSha256": {
+        "native-window-windows.json": "845387f139ecd2bc755a85c7a81998e7f102bbf56d2b5ea4c050d05832405518",
+        "state.json": "e315223f19df9c2c5102bb0c06848804a64bc0c5a2f5a56b0343c5b7686d5415",
+        "configuration-action.txt": "17860ddbad14784c2071ecee047fae4e82da2fc462bf09f8747dca4ebe2d5fe8",
+        "readonly.sb": "cd918735ba357352108cbf0583ce9bc801aa2d4495e050b8cbaa705eaa5bfb1d",
+        "sample-menu.png": "60b7f81230f2e5102d3f7d0a78576028575acb8471629f1e3a10d758313ee99a",
+        "advance-action.json": "c44ff5e9294d2f169bf589676cc468878e263a9e7440e7ab850cccec51fdf98f",
+        "sample-menu-windows.json": "845387f139ecd2bc755a85c7a81998e7f102bbf56d2b5ea4c050d05832405518",
+        "capture.json": "871370d9d9b2e753acd9112c337be5a3e95394ebe61237ca3d9e1c67b838d840",
+        "opening-guard.json": "cdfb8f5e907dd973135d919882088be86afda53d5cf61b87a2e828638c9eae86",
+        "windows.json": "845387f139ecd2bc755a85c7a81998e7f102bbf56d2b5ea4c050d05832405518",
+        "after-advance.png": "55026227f711e82ab5e5003bcc63cf7b724f24f080939e7e7a889915c97da126",
+        "configuration-stderr.txt": "a372765415e8b93e5c42dbf6dfe60451f3c76397e15985226abc96cbb29273fa",
+        "sample-advance-action.json": "586a99658a30de9f2162e7dcc608472624b152808146a43789770de88c9ec2ca",
+        "unity.log": "5c4334426e07357c2f588628b98b961e223d34476f148fa6eaaa202bfb53e25d",
+        "sample-guard.json": "cfb8bb42b39cf5efa2cdbade7a47c1f74f3520a3fb630fc73bfa2b34fd421b96",
+        "launcher.log": "584d72800ade2cb6111e4a18d9e30febeab3fee962f78cae1e866d43108b9b4a",
+        "after-advance-windows.json": "845387f139ecd2bc755a85c7a81998e7f102bbf56d2b5ea4c050d05832405518",
+        "native-window.png": "c9560413b26965b8f860c44f44c7646aaaf96ea4038981f9e9562e46461fde6a"
+      }
+    },
+    {
+      "locale": "ko",
+      "run": "evidence/sample-continuation-07-ko",
+      "pid": 69424,
+      "processAbsent": true,
+      "fontPatchSha256": "fc12e5dc8d664f5930c26a8d623b56dec281f6492270023fb22749d0f5339c94",
+      "sampleCropErrors": [
+        0.0,
+        0.0
+      ],
+      "evidenceSha256": {
+        "native-window-windows.json": "8549c7a2dce2182d57c2c247c6be039461f79932600527dfd84a471cf6df4fc5",
+        "state.json": "c8da923f770b18e8480105af0ec53ac986c7d2d15f75b74a0c351d58ede78174",
+        "configuration-action.txt": "28c7caadbf2772d094306eb6db3611b73ada34ae89ae89f8183c77584af5abb4",
+        "readonly.sb": "4c3db7222cc3db8aa5686159578f69495df2a286a68c4411c7cf6edc75303a31",
+        "sample-menu.png": "2a36f0d96f57a47ad89b888c4cf9ed5c47897125d6f2cfd42f69d386adfe902b",
+        "advance-action.json": "caa75f0c2b1f95b9b75c7e483f510c3a5a51d0fd22c671b818a5d003b5cbdd44",
+        "sample-menu-windows.json": "8549c7a2dce2182d57c2c247c6be039461f79932600527dfd84a471cf6df4fc5",
+        "capture.json": "ed0517ddc9bea3a9722c30bc96a9af4772eba05f5e810beed7a5a0f7b4f7a419",
+        "opening-guard.json": "167a5b79afa8a67a5976dbd2adbbc9310d91f80790b5f0733e6c2e4ebc9514c1",
+        "windows.json": "8549c7a2dce2182d57c2c247c6be039461f79932600527dfd84a471cf6df4fc5",
+        "after-advance.png": "68b5ae7566c762983d5f01832cc7db6e4482fda6ad4b5337d6fc9e42c61ff357",
+        "configuration-stderr.txt": "87ed3168b12bbc1a91c5b6f1971a9f5f8324bf52496e675ba55fdcca7b15ac42",
+        "sample-advance-action.json": "b077791e771d1738ebc3d99598b88d08353c7202d043d5200642db89b620d691",
+        "unity.log": "41b2fd87f94761acdbc58244be1400f9a67969055e09ebbc00300bdb732a3fab",
+        "sample-guard.json": "d558901e90f7dcf71b48a3f0cc5c719df5d5f3c45324529c9655e6238e08e6a6",
+        "launcher.log": "61598cab2d3fdd49aad1b07a09b43b40b4ee136e5f711517fd0d3085ac5e729a",
+        "after-advance-windows.json": "8549c7a2dce2182d57c2c247c6be039461f79932600527dfd84a471cf6df4fc5",
+        "native-window.png": "7439de7b75dbf6b1507c96e5d1fcce1774dd2e88f966c732479ac51f9d23d710"
+      }
+    }
+  ],
+  "limits": [
+    "No game or glossary translation added; textures unchanged.",
+    "Synthetic diagnostic samples only; full corpus, dense wrapping, small UI and release acceptance remain pending.",
+    "Vietnamese test uses NFC, not raw decomposed marks; production normalization remains unimplemented.",
+    "Other target writing systems still require renderer feasibility work."
+  ]
+}

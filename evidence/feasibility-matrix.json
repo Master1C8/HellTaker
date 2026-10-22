@@ -56,6 +56,12 @@
         "sha256": "2201737832d28a42a89410b4748d8514964c471479fd1cf495c3da3ba1b99071",
         "fontPatchSha256": "b9b5e745bee189d3cf534886c3e1da7ab0746226fd2fd4d0a5043a07eade89ca",
         "regionalFace": "SC"
+      },
+      "sampleContinuation": {
+        "status": "passed-bounded",
+        "evidence": "evidence/sample-continuation-batch-01/review.json",
+        "run": "evidence/sample-continuation-05-zh",
+        "scope": "Reviewed synthetic dialogue to original English menu only"
       }
     },
     {
@@ -224,6 +230,12 @@
         "sha256": "2201737832d28a42a89410b4748d8514964c471479fd1cf495c3da3ba1b99071",
         "fontPatchSha256": "fc12e5dc8d664f5930c26a8d623b56dec281f6492270023fb22749d0f5339c94",
         "regionalFace": "KR"
+      },
+      "sampleContinuation": {
+        "status": "passed-bounded",
+        "evidence": "evidence/sample-continuation-batch-01/review.json",
+        "run": "evidence/sample-continuation-07-ko",
+        "scope": "Reviewed synthetic dialogue to original English menu only"
       }
     },
     {
@@ -312,6 +324,12 @@
         "sha256": "2201737832d28a42a89410b4748d8514964c471479fd1cf495c3da3ba1b99071",
         "fontPatchSha256": "c0a65c700d16b0db688b9b3b399c631db74d453e10e0171b33d41cde4e35ee46",
         "regionalFace": "TC"
+      },
+      "sampleContinuation": {
+        "status": "passed-bounded",
+        "evidence": "evidence/sample-continuation-batch-01/review.json",
+        "run": "evidence/sample-continuation-06-zh-TW",
+        "scope": "Reviewed synthetic dialogue to original English menu only"
       }
     },
     {
@@ -381,6 +399,12 @@
         "path": "evidence/alphabet-feasibility-review-01/review.json",
         "sha256": "bf5d4b55db03de21a43689238978f1f84051fa7970abfc5f50adb31f837f8412",
         "fontPatchSha256": "41cbc898bd6b9e51ceaae8bbcdbf5073f6335a6e85e6e7b85ff105a5c57aa877"
+      },
+      "sampleContinuation": {
+        "status": "passed-bounded",
+        "evidence": "evidence/sample-continuation-batch-01/review.json",
+        "run": "evidence/sample-continuation-02-vi",
+        "scope": "Reviewed synthetic dialogue to original English menu only"
       }
     },
     {
@@ -559,6 +583,12 @@
         "path": "evidence/alphabet-feasibility-review-01/review.json",
         "sha256": "bf5d4b55db03de21a43689238978f1f84051fa7970abfc5f50adb31f837f8412",
         "fontPatchSha256": "41cbc898bd6b9e51ceaae8bbcdbf5073f6335a6e85e6e7b85ff105a5c57aa877"
+      },
+      "sampleContinuation": {
+        "status": "passed-bounded",
+        "evidence": "evidence/sample-continuation-batch-01/review.json",
+        "run": "evidence/sample-continuation-04-ro",
+        "scope": "Reviewed synthetic dialogue to original English menu only"
       }
     },
     {
@@ -628,6 +658,12 @@
         "path": "evidence/alphabet-feasibility-review-01/review.json",
         "sha256": "bf5d4b55db03de21a43689238978f1f84051fa7970abfc5f50adb31f837f8412",
         "fontPatchSha256": "41cbc898bd6b9e51ceaae8bbcdbf5073f6335a6e85e6e7b85ff105a5c57aa877"
+      },
+      "sampleContinuation": {
+        "status": "passed-bounded",
+        "evidence": "evidence/sample-continuation-batch-01/review.json",
+        "run": "evidence/sample-continuation-03-el",
+        "scope": "Reviewed synthetic dialogue to original English menu only"
       }
     },
     {

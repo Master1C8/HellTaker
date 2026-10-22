@@ -1,0 +1,132 @@
+{
+  "planSha256": "04f47b8c795c782ee37f599e19bb095f09d8b9ef27bccf10840d70e02f8583a2",
+  "runs": [
+    {
+      "locale": "vi",
+      "build": "build/alphabet-feasibility-vi-03-nfc",
+      "output": "evidence/sample-continuation-02-vi",
+      "status": "automated-pass-visual-review-pending",
+      "exitCode": 0,
+      "menuMetrics": {
+        "labelMaskErrors": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "redBorderPixels": [
+          4722,
+          0,
+          0
+        ]
+      },
+      "menuSha256": "f7dd0df08182948885746fc70206867197f755e2acaed9779781238e446d7b2d",
+      "stateSha256": "6e11f9558a7fd117b37a1cae16034bcc888401c57e799eaae852c096db716659"
+    },
+    {
+      "locale": "el",
+      "build": "build/alphabet-feasibility-el-01",
+      "output": "evidence/sample-continuation-03-el",
+      "status": "automated-pass-visual-review-pending",
+      "exitCode": 0,
+      "menuMetrics": {
+        "labelMaskErrors": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "redBorderPixels": [
+          4722,
+          0,
+          0
+        ]
+      },
+      "menuSha256": "4cf1e44d975248e29f896325de11704979fc5e3140f13350b240575f0c465c24",
+      "stateSha256": "c328a784f60834dd9cf08eabe4822382cf78c027aac46ebee4569b8e52deeb08"
+    },
+    {
+      "locale": "ro",
+      "build": "build/alphabet-feasibility-ro-01",
+      "output": "evidence/sample-continuation-04-ro",
+      "status": "automated-pass-visual-review-pending",
+      "exitCode": 0,
+      "menuMetrics": {
+        "labelMaskErrors": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "redBorderPixels": [
+          4722,
+          0,
+          0
+        ]
+      },
+      "menuSha256": "5d9e728b99a4eb9568472414199007d7eef89a55e14eaaa302ea14fbd6b37731",
+      "stateSha256": "196cc6650474fa0e9d7a60754afd5e3979bc325174198e21a700221fcccf6195"
+    },
+    {
+      "locale": "zh",
+      "build": "build/cjk-feasibility-zh-01",
+      "output": "evidence/sample-continuation-05-zh",
+      "status": "automated-pass-visual-review-pending",
+      "exitCode": 0,
+      "menuMetrics": {
+        "labelMaskErrors": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "redBorderPixels": [
+          4722,
+          0,
+          0
+        ]
+      },
+      "menuSha256": "2525fe5cea98ca5465854d008b40aee53671ee440f5ac26fafeafc2a842d2292",
+      "stateSha256": "bd8fb2eab8f9aca5af9c6ddbcb8456acd28d116db59a06344ff5f20d537a832e"
+    },
+    {
+      "locale": "zh-TW",
+      "build": "build/cjk-feasibility-zh-TW-01",
+      "output": "evidence/sample-continuation-06-zh-TW",
+      "status": "automated-pass-visual-review-pending",
+      "exitCode": 0,
+      "menuMetrics": {
+        "labelMaskErrors": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "redBorderPixels": [
+          4722,
+          0,
+          0
+        ]
+      },
+      "menuSha256": "60b7f81230f2e5102d3f7d0a78576028575acb8471629f1e3a10d758313ee99a",
+      "stateSha256": "e315223f19df9c2c5102bb0c06848804a64bc0c5a2f5a56b0343c5b7686d5415"
+    },
+    {
+      "locale": "ko",
+      "build": "build/cjk-feasibility-ko-01",
+      "output": "evidence/sample-continuation-07-ko",
+      "status": "automated-pass-visual-review-pending",
+      "exitCode": 0,
+      "menuMetrics": {
+        "labelMaskErrors": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "redBorderPixels": [
+          4722,
+          0,
+          0
+        ]
+      },
+      "menuSha256": "2a36f0d96f57a47ad89b888c4cf9ed5c47897125d6f2cfd42f69d386adfe902b",
+      "stateSha256": "c8da923f770b18e8480105af0ec53ac986c7d2d15f75b74a0c351d58ede78174"
+    }
+  ],
+  "status": "automated-pass-visual-review-pending"
+}

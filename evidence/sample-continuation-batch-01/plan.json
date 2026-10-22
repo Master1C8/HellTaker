@@ -1,0 +1,36 @@
+{
+  "menuReference": "evidence/sample-continuation-01-ja/sample-menu.png",
+  "menuReferenceSha256": "2a47aa7ee5c95b3b6af5c1a07a19cffa008f3f081292d45ae189f0dc52efa02e",
+  "runs": [
+    {
+      "locale": "vi",
+      "build": "build/alphabet-feasibility-vi-03-nfc",
+      "output": "evidence/sample-continuation-02-vi"
+    },
+    {
+      "locale": "el",
+      "build": "build/alphabet-feasibility-el-01",
+      "output": "evidence/sample-continuation-03-el"
+    },
+    {
+      "locale": "ro",
+      "build": "build/alphabet-feasibility-ro-01",
+      "output": "evidence/sample-continuation-04-ro"
+    },
+    {
+      "locale": "zh",
+      "build": "build/cjk-feasibility-zh-01",
+      "output": "evidence/sample-continuation-05-zh"
+    },
+    {
+      "locale": "zh-TW",
+      "build": "build/cjk-feasibility-zh-TW-01",
+      "output": "evidence/sample-continuation-06-zh-TW"
+    },
+    {
+      "locale": "ko",
+      "build": "build/cjk-feasibility-ko-01",
+      "output": "evidence/sample-continuation-07-ko"
+    }
+  ]
+}

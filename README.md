@@ -697,6 +697,15 @@ payloads were restored and independently rehashed. Nine guard tests pass,
 including wrong locale/font, changed installed text/font, erased header/body,
 and rejection of the unchanged dialogue as a menu. Installed-payload unit fixtures
 are synthetic; the separate run supplies actual Unity transition evidence.
-Other registered locales still require their own continuation checks. The earlier
-CJK report's pending continuation limitation is superseded for this Japanese
-sample only; full corpus and release acceptance remain open.
+`evidence/sample-continuation-batch-01/review.json` adds separate successful
+continuation checks for Vietnamese NFC, Greek, Romanian, simplified/traditional
+Chinese and Korean. All six final menu frames were visually reviewed. The batch
+driver verifies the English menu labels and selected row before launching the
+next locale, and stops on the first failure. Its positive/negative control uses
+saved menu/dialogue images with a mocked child; actual Unity execution is recorded
+separately. All ten guard/batch tests pass. Original and restored preview each
+match 258 native files and 47 tables; all six task processes ended.
+
+The earlier alphabet/CJK reports' pending continuation limitation is superseded
+only for these exact seven samples. This does not establish production NFC,
+full-corpus typography, dense wrapping, small UI or release acceptance.

@@ -1,0 +1,17 @@
+test_menu_transition_controls_next_launch (tests.test_sample_batch.SampleBatchTests) ... vi: menu verified; restored
+el: menu verified; restored
+ok
+test_exact_pack_and_font_binding (tests.test_sample_guard.SampleGuardTests) ... ok
+test_installed_inputs_and_both_visual_regions (tests.test_sample_guard.SampleGuardTests) ... ok
+test_menu_postcondition_rejects_unchanged_dialogue (tests.test_sample_guard.SampleGuardTests) ... ok
+test_intro_guard_accepts_intro_but_rejects_opening (tests.test_probe_guard.OpeningGuardTests) ... ok
+test_missing_prompt_rejected_at_matching_dimensions (tests.test_probe_guard.OpeningGuardTests) ... ok
+test_reviewed_prompt_is_accepted (tests.test_probe_guard.OpeningGuardTests) ... ok
+test_russian_prompt_and_missing_prompt (tests.test_probe_guard.OpeningGuardTests) ... ok
+test_uk_probe_requires_letter_sample_and_prompt (tests.test_probe_guard.OpeningGuardTests) ... ok
+test_wrong_locale_reference_rejected (tests.test_probe_guard.OpeningGuardTests) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.726s
+
+OK

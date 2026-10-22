@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "pid": 68987,
+  "stateKey": "sample-dialogue",
+  "locale": "el",
+  "packFingerprint": "15a2c1a051eca75ea02c9045083ad9032d7340f41898b23dbf191bb0b5e399d0",
+  "fontPatchSha256": "41cbc898bd6b9e51ceaae8bbcdbf5073f6335a6e85e6e7b85ff105a5c57aa877",
+  "referenceSha256": "ac155de9761f1b7e36cd479ce7f2bdbc244db2853d708e06af3bd97ed7691112",
+  "frameSha256": "8ce1be875e8f669f9850a6edc37bfd216a1eb78450eb301f07dfcc7a4ad1f86a",
+  "cropErrors": [
+    0.0,
+    0.0
+  ],
+  "action": "One Return to original English choice menu; next-state verification required"
+}

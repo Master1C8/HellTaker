@@ -900,5 +900,23 @@
     "preservation": "Original and preview 258 native files plus 47 tables match baselines; four task PIDs absent.",
     "newTranslation": false,
     "textureChanges": false
+  },
+  "sampleContinuationReview": {
+    "status": "passed-bounded-seven-samples",
+    "evidence": [
+      "evidence/sample-continuation-01-ja/review.json",
+      "evidence/sample-continuation-batch-01/review.json"
+    ],
+    "locales": [
+      "ja",
+      "vi",
+      "el",
+      "ro",
+      "zh",
+      "zh-TW",
+      "ko"
+    ],
+    "boundary": "Exact diagnostic samples advance into original English menu; no full corpus or release acceptance. Vietnamese NFC remains probe-only.",
+    "next": "Complete remaining writing-system feasibility and production rendering mechanisms before new game translation; preserve owner texture exclusion."
   }
 }
