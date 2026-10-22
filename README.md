@@ -312,3 +312,30 @@ and before the font write; both original hashes are verified afterward and no
 game starts. Runs 07/10 verify the successful write/launch/restore path. The
 original installation and restored preview retain all 258 native-file hashes;
 all 47 installed original text-table hashes also remain unchanged.
+
+### Script-family baselines and normalization
+
+`tools/build_opening_script_probes.py` reuses the recorded synthetic samples at
+the verified opening record without executing the legacy probe builder. It
+preserves previous evidence, supports a selected locale list, and can apply NFC
+to a render sample while keeping its logical input in the manifest.
+
+`evidence/script-family-review-01.json` links 11 original-font locale samples
+and one Vietnamese NFC comparison. These are representative early probes, not
+30 accepted locale runs. Russian and NFC Vietnamese also advance to the next
+scene. Short Polish, Greek, Chinese and Thai samples show readable glyphs, but
+font identity, complete coverage and wrapping remain open. Russian and Greek
+visibly use a different fallback style from retained Latin text.
+
+Hindi fails vowel/conjunct shaping. Hebrew and Persian fail directional/shaping
+requirements. Japanese and Korean lose the unchanged second-line continuation
+prompt despite readable first-line glyphs. Their source rows remain present;
+the dialogue renderer has vertical truncation enabled. Do not declare a metric
+cause established until the actual font/layout repair is tested. Vietnamese's
+decomposed accent failure is resolved by NFC in the same renderer; this does
+not establish NFC as a replacement for complex-script shaping.
+
+The translation CLI selects targets by excluding the source locale's code,
+not by catalog position. Regression: the catalog starts with `zh`, then `en`;
+Chinese and Russian must be accepted and English rejected. Direct invocation
+from outside the project must still resolve the project's local package.

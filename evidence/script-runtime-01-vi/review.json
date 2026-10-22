@@ -1,0 +1,7 @@
+{
+  "locale": "vi",
+  "status": "failed",
+  "observation": "Precomposed Vietnamese characters render, but the decomposed final a+breve+acute has displaced marks instead of a composed glyph. Normalize/shape the render payload and verify without losing logical content.",
+  "imageSha256": "2203d4d29d31f5d1d85a47926ca39ea54b1958bc2384b8d82dd45850adad1954",
+  "scope": "Synthetic short opening sample only; loaded fallback face unverified"
+}

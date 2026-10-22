@@ -1,0 +1,9 @@
+{
+  "locale": "ru",
+  "status": "limited-sample-pass",
+  "observation": "Cyrillic letters and Ё/Й marks are visible and readable. Cyrillic uses a visibly different sans-serif fallback from retained Latin; exact loaded face is unverified. One guarded advance reaches Beelzebub.",
+  "renderer": "UnityEngine.UI.Text opening dialogue, original font resource",
+  "imageSha256": "190b221b97c0e9e32881adbaecbf5e0ce537a4285efb3bd68f404f14b9b5430d",
+  "scope": "Synthetic opening sample only; no full locale acceptance",
+  "nextAction": "Verify intended font resources and full corpus layout; resolve shaping where needed."
+}

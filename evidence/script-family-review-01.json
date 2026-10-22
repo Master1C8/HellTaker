@@ -1,0 +1,133 @@
+{
+  "status": "shared feasibility remains incomplete",
+  "runs": [
+    {
+      "run": "evidence/script-runtime-01-el",
+      "locale": "el",
+      "status": "limited-sample-pass",
+      "review": "evidence/script-runtime-01-el/review.json",
+      "reviewSha256": "61a10f85b8ae8ae82e40d82e98b93bb92c539b82cdabca9684dfb79c178b8593",
+      "tableSha256": "31ebd31544782c1b240814b6df4bb5760d46020d39d1aa6afd769e54fa23b861",
+      "progression": "not tested"
+    },
+    {
+      "run": "evidence/script-runtime-01-fa",
+      "locale": "fa",
+      "status": "failed",
+      "review": "evidence/script-runtime-01-fa/review.json",
+      "reviewSha256": "53fa8ee7644ac4d203831e921c04ae5209db1802e8391f0411b4c15916d80352",
+      "tableSha256": "7ccac5e5ea88a9d8f095e413903be00be5276757e6a8936b4bd98a6533aa6e02",
+      "progression": "not tested"
+    },
+    {
+      "run": "evidence/script-runtime-01-he",
+      "locale": "he",
+      "status": "failed",
+      "review": "evidence/script-runtime-01-he/review.json",
+      "reviewSha256": "a74cc12d4bc3360589e04c7a96150910473d81985d2bac3f87c2269ea709ccbe",
+      "tableSha256": "afeed47238dd10ba73641efac6d4dc7d5343402ec7b2228be6716b98336e8a31",
+      "progression": "not tested"
+    },
+    {
+      "run": "evidence/script-runtime-01-hi",
+      "locale": "hi",
+      "status": "failed",
+      "review": "evidence/script-runtime-01-hi/review.json",
+      "reviewSha256": "4e7e432b9dc8d5e315d953334b51d07c4423f775e21b2393fa723472cbfae586",
+      "tableSha256": "804f568eb566c96131fc0540aeb168aa0945d849105c097469cee22d5b2dd92f",
+      "progression": "not tested"
+    },
+    {
+      "run": "evidence/script-runtime-01-ja",
+      "locale": "ja",
+      "status": "failed",
+      "review": "evidence/script-runtime-01-ja/review.json",
+      "reviewSha256": "674e7ffb94ab6c23549f861d44e30cf43f79843499ae4ded16ff460a262fac7e",
+      "tableSha256": "24ef72104fa03e9e9521d58f2c310f17e68ef3ffdf5c3e5d6d413d4e445bfa47",
+      "progression": "not tested"
+    },
+    {
+      "run": "evidence/script-runtime-01-ko",
+      "locale": "ko",
+      "status": "failed",
+      "review": "evidence/script-runtime-01-ko/review.json",
+      "reviewSha256": "bb9a9265b0999fc06549670a719309e96a6af158d37fa37e429183dbefe0e9fa",
+      "tableSha256": "2e7775e3198aea495eb709b16b5ad2dea9031388a17d325f2c8415ba326f9a70",
+      "progression": "not tested"
+    },
+    {
+      "run": "evidence/script-runtime-01-pl",
+      "locale": "pl",
+      "status": "limited-sample-pass",
+      "review": "evidence/script-runtime-01-pl/review.json",
+      "reviewSha256": "b28b978b6c7cd719b6ffdd073d39686717e407a3a2a46728d340a55ef1d53877",
+      "tableSha256": "e7d3c762305e544c2d14257853d7d606e1a08cd6c04428e057b0a2b97a23e6fd",
+      "progression": "not tested"
+    },
+    {
+      "run": "evidence/script-runtime-01-ru",
+      "locale": "ru",
+      "status": "limited-sample-pass",
+      "review": "evidence/script-runtime-01-ru/review.json",
+      "reviewSha256": "05aebea2626dee3b42fb1986328ffc4b18ac33226a77e063018ab6a5e92587bc",
+      "tableSha256": "c89cdc3de283980cdbf9e7c5ef30469a18b5be4fd3fcc48bde9962212c28b7d5",
+      "progression": "next-state capture pending visual review"
+    },
+    {
+      "run": "evidence/script-runtime-01-th",
+      "locale": "th",
+      "status": "limited-sample-pass",
+      "review": "evidence/script-runtime-01-th/review.json",
+      "reviewSha256": "8531831190903fb14ad9cfd98e1c58bbb2f98509c09fc743ae518b93b0790717",
+      "tableSha256": "850e7ebcbd6b3eb999101d7af8157ec017771a6a8914845c195ead08dfbf505b",
+      "progression": "not tested"
+    },
+    {
+      "run": "evidence/script-runtime-01-vi",
+      "locale": "vi",
+      "status": "failed",
+      "review": "evidence/script-runtime-01-vi/review.json",
+      "reviewSha256": "ec6b5f6a7ae124246e059f8c606973cf6ff67c8780512df8d487b9dcbcde19c1",
+      "tableSha256": "a9bd2815d2a830ac31be02b334e949630d483016165afaa369aa1792a7bc7932",
+      "progression": "not tested"
+    },
+    {
+      "run": "evidence/script-runtime-01-zh",
+      "locale": "zh",
+      "status": "limited-sample-pass",
+      "review": "evidence/script-runtime-01-zh/review.json",
+      "reviewSha256": "a2348d9ef2c2202a5359579fbf43d517d9141fbff4a3fb37d60ea586bc50f126",
+      "tableSha256": "bd718366e7e5bf4acaa1d6d72714f37c9e67f6dde335f62b6dea818c5721a5a8",
+      "progression": "not tested"
+    },
+    {
+      "run": "evidence/script-runtime-02-vi-nfc",
+      "locale": "vi",
+      "status": "limited-sample-and-progression-pass",
+      "review": "evidence/script-runtime-02-vi-nfc/review.json",
+      "reviewSha256": "269247077aec2d274ea8ba3ef4a050d7603da48db8706677c856ba4a64a2b509",
+      "tableSha256": "53dfc8e51617a9bb1afcca0682209b0427b6f72e0aaacddd94ae8fda8e6be946",
+      "progression": "next-state capture pending visual review"
+    }
+  ],
+  "scope": "11 original-font locale samples plus one Vietnamese NFC comparison; Arabic baseline and shaped sample are recorded separately. No extrapolation to all 30 locales.",
+  "restoration": "All runs restored preview table; original 47 tables and installed/restored-preview 258 native files match source hashes; no live preview process.",
+  "layoutFinding": {
+    "surface": "level0:458",
+    "fontSize": 36,
+    "lineSpacing": 1.0,
+    "verticalOverflow": 0,
+    "rectTransform": "level0:300",
+    "sizeDelta": [
+      960,
+      120
+    ],
+    "observation": "Japanese and Korean second prompt line absent despite unchanged source row. Truncation is enabled; exact runtime metric cause not yet verified."
+  },
+  "nextActions": [
+    "Pin and verify final font faces, starting with Russian style/coverage.",
+    "Resolve Japanese/Korean missing second line using the shared font/layout mechanism.",
+    "Extend shaped resource approach to Indic and other RTL cases; test mixed text and wrapping.",
+    "Use NFC-preserved render payload where proven; retain logical authored content."
+  ]
+}

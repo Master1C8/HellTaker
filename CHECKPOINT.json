@@ -177,7 +177,7 @@
       "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
     }
   },
-  "activeWork": "Shaped-word font probe passed the short Arabic sample and one guarded progression step. Plain and presentation-form baselines retained as failures. Full wrapping, font roles, script families and locale acceptance remain pending.",
+  "activeWork": "11 original-font script samples and a Vietnamese NFC comparison captured/reviewed. Hindi/Hebrew/Persian shaping and Japanese/Korean second-line failures are confirmed. Russian and NFC Vietnamese advancement verified. Final font faces, full wrapping and corpus acceptance remain open.",
   "glossaryLocaleStatus": {
     "status": "passed",
     "source": "en",
@@ -614,6 +614,12 @@
     "scope": "Four Arabic words at opening, mixed with Helltaker; no general corpus/layout acceptance",
     "restoration": "47 original tables and 258 native files unchanged; restored preview native files match all 258 baseline hashes",
     "rollback": "Injected failure between table/font writes restored both; evidence/renderer-probe-11-rollback/state.json",
-    "nextAction": "Verify wrapping and remaining font roles/script families using bounded samples before mass translation."
+    "nextAction": "Pin final font faces starting with Russian; resolve shared line-metric and shaping failures using recorded baseline samples.",
+    "familyReview": "evidence/script-family-review-01.json"
+  },
+  "translationCliRepair": {
+    "status": "verified",
+    "change": "Exclude source locale by code rather than first catalog position; resolve local imports for direct CLI invocation.",
+    "regressions": "Two CLI tests pass: zh/ru accepted, en rejected, invoked from /tmp."
   }
 }

@@ -1,0 +1,15 @@
+{
+  "samplesRecipeSha256": "5fe0f67b17e6cbeb91b158aae55d87913a6193180a5c503f3550ecb3b3e45386",
+  "record": "local/m1.json:L0020",
+  "rows": [
+    {
+      "locale": "vi",
+      "logicalSample": "Tiếng Việt Ắ ấ ệ ộ ắ — Helltaker",
+      "sample": "Tiếng Việt Ắ ấ ệ ộ ắ — Helltaker",
+      "normalization": "NFC",
+      "packFingerprint": "83ac4cf24ce34f105038de3fb5e13cc5746b26846aee15552a7e665447d61380",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    }
+  ]
+}

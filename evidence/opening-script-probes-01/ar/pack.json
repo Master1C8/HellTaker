@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "game": "helltaker",
+  "steamBuildId": "6791993",
+  "locale": "ar",
+  "kind": "probe",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "files": {
+    "local/1.json": {
+      "sourceSha256": "f19b0de55fe39278d28ba3142192cf0630b85bea1471e74ad95afe44832ec774",
+      "sha256": "f19b0de55fe39278d28ba3142192cf0630b85bea1471e74ad95afe44832ec774",
+      "lineCount": 9
+    },
+    "local/10.json": {
+      "sourceSha256": "b4a6cdfdfb6781493348230a6f8ab7660af6e9bcdbc67748cd492adaec2c2749",
+      "sha256": "b4a6cdfdfb6781493348230a6f8ab7660af6e9bcdbc67748cd492adaec2c2749",
+      "lineCount": 7
+    },
+    "local/10_az.json": {
+      "sourceSha256": "98a209acd95029b8c289d10916bbebe6e2421d1e065fa08d4951e9716bff80f4",
+      "sha256": "98a209acd95029b8c289d10916bbebe6e2421d1e065fa08d4951e9716bff80f4",
+      "lineCount": 12
+    },
+    "local/10_ce.json": {
+      "sourceSha256": "436f305efb2c2c4ac121a5481c6c74ff1720818126d88eaf0ee4d7ab82e8fc16",
+      "sha256": "436f305efb2c2c4ac121a5481c6c74ff1720818126d88eaf0ee4d7ab82e8fc16",
+      "lineCount": 7
+    },
+    "local/10_ed.json": {
+      "sourceSha256": "00cfb2820fee7823469b763f26d84a42fa7f54d4f3240b1cb4960294d3d76836",
+      "sha256": "00cfb2820fee7823469b763f26d84a42fa7f54d4f3240b1cb4960294d3d76836",
+      "lineCount": 19
+    },
+    "local/10_ju.json": {
+      "sourceSha256": "119e1e1ed8c25eae51ba5d7028cb817e0f9c5dbad76d29d7e48a53abd199820c",
+      "sha256": "119e1e1ed8c25eae51ba5d7028cb817e0f9c5dbad76d29d7e48a53abd199820c",
+      "lineCount": 14
+    },
+    "local/10_lu.json": {
+      "sourceSha256": "0df906f0084f2f331604215d638f7b6635bb7b3d84bdbce2dd6d8ca6bd0fffc9",
+      "sha256": "0df906f0084f2f331604215d638f7b6635bb7b3d84bdbce2dd6d8ca6bd0fffc9",
+      "lineCount": 10
+    },
+    "local/10_ma.json": {
+      "sourceSha256": "4c9447bc6e0518e0f4e209129869c9b2b9829dfd5baa696cb9f793e4080537da",
+      "sha256": "4c9447bc6e0518e0f4e209129869c9b2b9829dfd5baa696cb9f793e4080537da",
+      "lineCount": 8
+    },
+    "local/10_mo.json": {
+      "sourceSha256": "f1b668b56f80f666036f85b6cef2ca91f6c77a9b1f50c3b753ccf2f0b69b4631",
+      "sha256": "f1b668b56f80f666036f85b6cef2ca91f6c77a9b1f50c3b753ccf2f0b69b4631",
+      "lineCount": 9
+    },
+    "local/10_pm.json": {
+      "sourceSha256": "5356228dec1c901d626acf28f799f3b8e0897acdb2bdf0b6f1c2b298152aa999",
+      "sha256": "5356228dec1c901d626acf28f799f3b8e0897acdb2bdf0b6f1c2b298152aa999",
+      "lineCount": 16
+    },
+    "local/10_xx.json": {
+      "sourceSha256": "30acf3e40f64e2f9c0fbd549fe4b050b726f80585704d5617fa50c15f7f3fb33",
+      "sha256": "30acf3e40f64e2f9c0fbd549fe4b050b726f80585704d5617fa50c15f7f3fb33",
+      "lineCount": 6
+    },
+    "local/10_zd.json": {
+      "sourceSha256": "24122c80fb57fd3e8f50b30c2176e1e8ded9b1ca40b7bdf33b7f947cdf199921",
+      "sha256": "24122c80fb57fd3e8f50b30c2176e1e8ded9b1ca40b7bdf33b7f947cdf199921",
+      "lineCount": 8
+    },
+    "local/11.json": {
+      "sourceSha256": "aefa6148bd05a1faafdece6cb9473c0739c26d7fd8d92709158db87d729aaace",
+      "sha256": "aefa6148bd05a1faafdece6cb9473c0739c26d7fd8d92709158db87d729aaace",
+      "lineCount": 24
+    },
+    "local/11_1.json": {
+      "sourceSha256": "62a6f904256be25680cc1106149cdd82b800c8789cf214683b84c84ba6ad2c39",
+      "sha256": "62a6f904256be25680cc1106149cdd82b800c8789cf214683b84c84ba6ad2c39",
+      "lineCount": 46
+    },
+    "local/1h.json": {
+      "sourceSha256": "4cc440bbafb23fe8c08635b8e83932230ff5ab70472505e42387a91547b974d3",
+      "sha256": "4cc440bbafb23fe8c08635b8e83932230ff5ab70472505e42387a91547b974d3",
+      "lineCount": 5
+    },
+    "local/2.json": {
+      "sourceSha256": "4993781042bb66eb3c868d4624610885a453b2549756c97ac14ede1074aac69e",
+      "sha256": "4993781042bb66eb3c868d4624610885a453b2549756c97ac14ede1074aac69e",
+      "lineCount": 8
+    },
+    "local/2h.json": {
+      "sourceSha256": "1c602118f3956ac952952a9ed8d5a9561615e9edcdb477e349bae6234ecdc40a",
+      "sha256": "1c602118f3956ac952952a9ed8d5a9561615e9edcdb477e349bae6234ecdc40a",
+      "lineCount": 9
+    },
+    "local/3.json": {
+      "sourceSha256": "fbde4a9a3cd37a5049bbcbf4601d6f8d1cdeb6525709e6fa2363a44b22d7b1e0",
+      "sha256": "fbde4a9a3cd37a5049bbcbf4601d6f8d1cdeb6525709e6fa2363a44b22d7b1e0",
+      "lineCount": 7
+    },
+    "local/3h.json": {
+      "sourceSha256": "efc39446f1274b105ddae68351f96b4cf918faa3cefb271474351efdd8aa795f",
+      "sha256": "efc39446f1274b105ddae68351f96b4cf918faa3cefb271474351efdd8aa795f",
+      "lineCount": 7
+    },
+    "local/4.json": {
+      "sourceSha256": "a8af6d57b04cb6c549da8f7047da12f469d92bba2229b1ecc82cccd41b0cadec",
+      "sha256": "a8af6d57b04cb6c549da8f7047da12f469d92bba2229b1ecc82cccd41b0cadec",
+      "lineCount": 8
+    },
+    "local/4h.json": {
+      "sourceSha256": "52b8e3bd72cb9222f6a90a7580d29a1bdce74d043f9e3f9d46b375b23aacc4d6",
+      "sha256": "52b8e3bd72cb9222f6a90a7580d29a1bdce74d043f9e3f9d46b375b23aacc4d6",
+      "lineCount": 8
+    },
+    "local/5.json": {
+      "sourceSha256": "a4e0d5c5cf6b300c6ab931667042ed9ca021ee4d9f1e540fce4e772f7a54dd16",
+      "sha256": "a4e0d5c5cf6b300c6ab931667042ed9ca021ee4d9f1e540fce4e772f7a54dd16",
+      "lineCount": 7
+    },
+    "local/5h.json": {
+      "sourceSha256": "57dba112b5b926e76c4f5e739837d923a3ca6e67d4db521414755d7724d84e1d",
+      "sha256": "57dba112b5b926e76c4f5e739837d923a3ca6e67d4db521414755d7724d84e1d",
+      "lineCount": 6
+    },
+    "local/6.json": {
+      "sourceSha256": "f2fd7f427e7376c5ae9d3dee80ca78a7a9cf2dc09a066acad0e6bcc81d1d07cc",
+      "sha256": "f2fd7f427e7376c5ae9d3dee80ca78a7a9cf2dc09a066acad0e6bcc81d1d07cc",
+      "lineCount": 9
+    },
+    "local/6h.json": {
+      "sourceSha256": "60e350303abdc3a962d64464b419f8a89a475e507622c255f581d76129f92351",
+      "sha256": "60e350303abdc3a962d64464b419f8a89a475e507622c255f581d76129f92351",
+      "lineCount": 18
+    },
+    "local/7.json": {
+      "sourceSha256": "6f3ca8318e0fdce1383cb145c0d29d830b8e8bfe060dd6e7a677614d6fc0d94f",
+      "sha256": "6f3ca8318e0fdce1383cb145c0d29d830b8e8bfe060dd6e7a677614d6fc0d94f",
+      "lineCount": 7
+    },
+    "local/7h.json": {
+      "sourceSha256": "cf6efc3d652241e72d870865eb9d8a4fb1a2683fbcfdf68cff1b80c0a153ca7a",
+      "sha256": "cf6efc3d652241e72d870865eb9d8a4fb1a2683fbcfdf68cff1b80c0a153ca7a",
+      "lineCount": 6
+    },
+    "local/8.json": {
+      "sourceSha256": "11f86af1a7459a82178c824b5fabda7fd80c09d5da37da4a00d8b9bba75c7d7c",
+      "sha256": "11f86af1a7459a82178c824b5fabda7fd80c09d5da37da4a00d8b9bba75c7d7c",
+      "lineCount": 15
+    },
+    "local/9.json": {
+      "sourceSha256": "ea7fd1e681c821ffc9633a56d8d224529f2cb25e7757162c922a5fc14dc6a84b",
+      "sha256": "ea7fd1e681c821ffc9633a56d8d224529f2cb25e7757162c922a5fc14dc6a84b",
+      "lineCount": 10
+    },
+    "local/9_1.json": {
+      "sourceSha256": "84065b21f522e7332a1624cc6ae2db608c58ad3be46f7575f25471e12be8b7f4",
+      "sha256": "84065b21f522e7332a1624cc6ae2db608c58ad3be46f7575f25471e12be8b7f4",
+      "lineCount": 11
+    },
+    "local/9_2.json": {
+      "sourceSha256": "b5e65bf4020d2af583883aa22abebb276a44cd964b7afef4c7128aec5a774ddd",
+      "sha256": "b5e65bf4020d2af583883aa22abebb276a44cd964b7afef4c7128aec5a774ddd",
+      "lineCount": 11
+    },
+    "local/9_3.json": {
+      "sourceSha256": "a1944be6b7f0e1cb523ba64357651e0d526ae2c760e5ec62b9fc2f6358213f73",
+      "sha256": "a1944be6b7f0e1cb523ba64357651e0d526ae2c760e5ec62b9fc2f6358213f73",
+      "lineCount": 18
+    },
+    "local/9_4.json": {
+      "sourceSha256": "680a9e1f48995bc924f56f215bfe7167ecb49508632c29bf8da0bd21e6536575",
+      "sha256": "680a9e1f48995bc924f56f215bfe7167ecb49508632c29bf8da0bd21e6536575",
+      "lineCount": 21
+    },
+    "local/9h.json": {
+      "sourceSha256": "530f7d5defe816a3c72b1788f6b24d97f9e4de014c70fff2a81e3f939297cdf7",
+      "sha256": "530f7d5defe816a3c72b1788f6b24d97f9e4de014c70fff2a81e3f939297cdf7",
+      "lineCount": 10
+    },
+    "local/m.json": {
+      "sourceSha256": "9cb09e3777ab58d9e0b7148e863e4e065a0b2c633903daf85a9565b93f3f2010",
+      "sha256": "9cb09e3777ab58d9e0b7148e863e4e065a0b2c633903daf85a9565b93f3f2010",
+      "lineCount": 35
+    },
+    "local/m1.json": {
+      "sourceSha256": "3e93cb06d5f6d45715a534410cb906bed0763f5ba5bc8d2c28192c31c0bfc9d2",
+      "sha256": "4fa5c6252ab43048711e8ab0bf7c718bd6664c27a61a8e1fb88942da9acbea50",
+      "lineCount": 23
+    },
+    "local/m2.json": {
+      "sourceSha256": "d6bcc207901ef2f2eb6b30c69494d2c5025b905b2103f2530443b3a0c9c3b46e",
+      "sha256": "d6bcc207901ef2f2eb6b30c69494d2c5025b905b2103f2530443b3a0c9c3b46e",
+      "lineCount": 11
+    },
+    "localHM/hm_0.json": {
+      "sourceSha256": "a72f215cba8b131b29b6a556471e5b1a5e4cba42e9367069f5abad5052bfd6fd",
+      "sha256": "a72f215cba8b131b29b6a556471e5b1a5e4cba42e9367069f5abad5052bfd6fd",
+      "lineCount": 6
+    },
+    "localHM/hm_1.json": {
+      "sourceSha256": "71075dbeb8f85d52a5d3bb2575cbd3d9cee6e6b7ca2f372ac912b9b3da773a27",
+      "sha256": "71075dbeb8f85d52a5d3bb2575cbd3d9cee6e6b7ca2f372ac912b9b3da773a27",
+      "lineCount": 9
+    },
+    "localHM/hm_2.json": {
+      "sourceSha256": "dcc11e87a2c67051c67e0a6dd268ee172d9f873e7420fe9cb495d5febca34315",
+      "sha256": "dcc11e87a2c67051c67e0a6dd268ee172d9f873e7420fe9cb495d5febca34315",
+      "lineCount": 11
+    },
+    "localHM/hm_3.json": {
+      "sourceSha256": "d0a2d4d97db0f17af1c516db91b106d2e6ee9447b911139768e0af57896cacf2",
+      "sha256": "d0a2d4d97db0f17af1c516db91b106d2e6ee9447b911139768e0af57896cacf2",
+      "lineCount": 11
+    },
+    "localHM/hm_4.json": {
+      "sourceSha256": "0aa95d7505d210bb80eef2c37f906b10daf1d5e31876f73609a04f69de70efd1",
+      "sha256": "0aa95d7505d210bb80eef2c37f906b10daf1d5e31876f73609a04f69de70efd1",
+      "lineCount": 11
+    },
+    "localHM/hm_5.json": {
+      "sourceSha256": "1f27c956c7c7331741bb3234e68f9c3298e7d6bae70f6b6f63305318252d171f",
+      "sha256": "1f27c956c7c7331741bb3234e68f9c3298e7d6bae70f6b6f63305318252d171f",
+      "lineCount": 9
+    },
+    "localHM/hm_6.json": {
+      "sourceSha256": "164d34e13ee907e8486a66551c2dd64db43ad94cf296472f18f5dda0fbde81e9",
+      "sha256": "164d34e13ee907e8486a66551c2dd64db43ad94cf296472f18f5dda0fbde81e9",
+      "lineCount": 11
+    },
+    "localHM/hm_7.json": {
+      "sourceSha256": "668b6d7a89af67fea9088847b784ad254ee6b277e17b96940002611eb521c138",
+      "sha256": "668b6d7a89af67fea9088847b784ad254ee6b277e17b96940002611eb521c138",
+      "lineCount": 22
+    },
+    "localHM/hm_8.json": {
+      "sourceSha256": "77330cc74ec78a672644965737a62cd9c5b0fa92f596b1c81fb931c4d622d4e8",
+      "sha256": "77330cc74ec78a672644965737a62cd9c5b0fa92f596b1c81fb931c4d622d4e8",
+      "lineCount": 18
+    },
+    "localHM/hm_m.json": {
+      "sourceSha256": "daf12f7acf880615c105a9d5fb9e0875f4f4d518a45bc14f2f3ce3f15e27670b",
+      "sha256": "daf12f7acf880615c105a9d5fb9e0875f4f4d518a45bc14f2f3ce3f15e27670b",
+      "lineCount": 13
+    }
+  },
+  "rendering": "unverified in the real game; logical Unicode is not shaping proof",
+  "fingerprint": "baa84d0f36eb2a2396054c9f50c7404cbf201c764dfa8781f13e9a4f4ad6fb7c"
+}

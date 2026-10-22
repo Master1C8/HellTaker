@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "observation": "Hebrew characters render in logical left-to-right order rather than correct visual RTL order; marks are also displaced.",
+  "imageHashes": {
+    "native-window.png": "eab259eea8f5e07c757340162ccf04cb53223b7aed445c573bc74e3c7b37ee95"
+  },
+  "scope": "Synthetic opening sample only; no full corpus or locale acceptance"
+}

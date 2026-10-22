@@ -1,0 +1,7 @@
+{
+  "locale": "ko",
+  "status": "failed",
+  "observation": "First-line glyphs are readable, but the unchanged English continuation prompt on the second source row is absent. This is a layout failure; fallback/line-height cause still needs verification.",
+  "imageSha256": "fdc5090a5b5b3abb6197d88e76669c26184d3e331dd7bbfdd80537d3d783d8e3",
+  "scope": "Original font resources, one opening dialogue surface"
+}

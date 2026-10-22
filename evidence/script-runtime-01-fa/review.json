@@ -1,0 +1,7 @@
+{
+  "locale": "fa",
+  "status": "failed",
+  "observation": "Persian sample has disconnected letters and incorrect reading order. ZWNJ-containing text is not accepted by glyph coverage alone.",
+  "imageSha256": "2ec0a9bee21fdfa575b91ffbfea1b65e5c396e5ae78aa99de66a0775fdd63813",
+  "scope": "Original font resources, synthetic opening sample"
+}

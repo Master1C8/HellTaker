@@ -1,0 +1,223 @@
+{
+  "samplesRecipeSha256": "5fe0f67b17e6cbeb91b158aae55d87913a6193180a5c503f3550ecb3b3e45386",
+  "record": "local/m1.json:L0020",
+  "rows": [
+    {
+      "locale": "en",
+      "sample": "English Aa Zz café Ω — Helltaker",
+      "packFingerprint": "0994d1ff8f596a4280b547a88d6509a435dd0604a47b59fb9d35d475e523c0b0",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "zh",
+      "sample": "简体中文 汉字 龍 汉 — Helltaker",
+      "packFingerprint": "6285c9804132795045b333e406856ea7a26923a2ee186b1ceebf6857ef7d5a73",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "ru",
+      "sample": "Русский Ёё Йй Жж — Helltaker",
+      "packFingerprint": "092e3a4b17ce7c0751ad3447f16acad9296e7426d50e58b2ca9e117461eafb45",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "es",
+      "sample": "Español áéíóú ñ ¿¡ — Helltaker",
+      "packFingerprint": "b95d28f75a9b42101d7c076e3563da9af09fda3737578fb0cce610edfd6d6fec",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "es-419",
+      "sample": "Español latinoamericano áéíóú ñ ¿¡ — Helltaker",
+      "packFingerprint": "5e80ac988245bedb5e5207f8639e801cd631b3d831933f7a128323f54be1a52c",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "pt-BR",
+      "sample": "Português ãõ ç Áé — Helltaker",
+      "packFingerprint": "62b680129e3fb606515ff38ccfa77d88e8e32a3240b4ca1c5abbe429ad55898b",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "ja",
+      "sample": "日本語 ひらがな カタカナ 漢字 — Helltaker",
+      "packFingerprint": "741381465d8788db0c98511e935d76b2f0a79fb3cb737304ae9d9ebe862cbf13",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "de",
+      "sample": "Deutsch ÄÖÜ äöü ß — Helltaker",
+      "packFingerprint": "c7cad01e1a5b73bf4c387208aa0239fbedde024c855e0983476104ff6fc14568",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "ko",
+      "sample": "한국어 한글 가각 가나다 — Helltaker",
+      "packFingerprint": "99069f287661082b5fa1e06e12f802d633746dbf88bcbc556605dceeb610c52e",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "fr",
+      "sample": "Français éèêë àù ç œ — Helltaker",
+      "packFingerprint": "36dfff3d8127c1bc06746a53c8e154b251ab93fef9529763cfccdd66fa1f03f9",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "tr",
+      "sample": "Türkçe İı Şş Ğğ Çç — Helltaker",
+      "packFingerprint": "0624e1fd146fd126f20486ad5e1da181d0b6e5a1b7b08e726ca1175896d19b9f",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "pl",
+      "sample": "Polski Ąą Ćć Ęę Łł Ńń Óó Śś Źź Żż — Helltaker",
+      "packFingerprint": "47f7e5d05f61831ef686d18fb334ec558d936313fe8bb61ce83b2a2ce93c745e",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "zh-TW",
+      "sample": "繁體中文 龍 臺灣 漢字 — Helltaker",
+      "packFingerprint": "bbf1f5343625146ba93ccfbd0ab8da992aca29fdf48021877dcbada5bf434a1e",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "it",
+      "sample": "Italiano àèéìòù — Helltaker",
+      "packFingerprint": "0cd980d27db2771ff93260c471cdad59116abf77a1f9eef105bc22f772a02369",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "th",
+      "sample": "ไทย ก ก้ เก เก้า น้ำ — Helltaker",
+      "packFingerprint": "af19f8485b96eb1923cf2d9248f0c997ddfefe92ca39607a95bbf9d6b3510bf2",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "vi",
+      "sample": "Tiếng Việt Ắ ấ ệ ộ ắ — Helltaker",
+      "packFingerprint": "f4d317be072e9e5b112cc079b8824baac33def1b176014137a2d2ff697d6050c",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "id",
+      "sample": "Indonesia Aa Zz — Helltaker",
+      "packFingerprint": "97fd782a202d7a4b9984b62141cbd359322ad8511816b5fb39ebbc4073d57f51",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "uk",
+      "sample": "Українська Ґґ Єє Іі Її — Helltaker",
+      "packFingerprint": "0ac00858f76a7ff0a054029db0b9b1b04d95d9b4ab1ebcd7e8308ae9cdae6a72",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "ar",
+      "sample": "العربية لا لَا عَرَبِيّ — Helltaker",
+      "packFingerprint": "baa84d0f36eb2a2396054c9f50c7404cbf201c764dfa8781f13e9a4f4ad6fb7c",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "cs",
+      "sample": "Čeština čďěňřšťůž — Helltaker",
+      "packFingerprint": "d8b819baae49ad8dcf9b36af9c899548fedf1aa7686fcce189305a9bbbe0e508",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "hu",
+      "sample": "Magyar áéíóöőúüű — Helltaker",
+      "packFingerprint": "b34849999a27a4b9603bb0cc181f6d4a02a8944d7ba4a152af5a713d53b13ab6",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "nl",
+      "sample": "Nederlands ëéï ĳ — Helltaker",
+      "packFingerprint": "7f4c6292255f6f3196ff3d1bbc39274caef19170a10546799bfe877d6b93e822",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "fa",
+      "sample": "فارسی می‌روم پ چ ژ گ — Helltaker",
+      "packFingerprint": "2d473e8b8efd0e348e1bde736403d4e5943884cb1c99d404431af61ced8942df",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "ro",
+      "sample": "Română ăâîșț — Helltaker",
+      "packFingerprint": "44f2f3ad15370687a52d53d6616364b0498890358458b47a244ca1da1faf2e1a",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "hi",
+      "sample": "हिन्दी कि क्त क्ष ज्ञ प्र — Helltaker",
+      "packFingerprint": "2310ded0754ede11767a1323e8325e7a5517e27543bf333bd37770a57b8c85c4",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "fil",
+      "sample": "Filipino Ññ ng — Helltaker",
+      "packFingerprint": "3b810221b3ad5d506571c86bb8f8df3d5db246289529a5ca7ac859b6c8e8879d",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "el",
+      "sample": "Ελληνικά άέήίόύώ ΐΰ — Helltaker",
+      "packFingerprint": "e4631a8b8c64d0f2b7187e9ba0f7596ed39c91ac44a2e63470dce97f7e548fa3",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "bg",
+      "sample": "Български Ѝѝ Щщ Ъъ — Helltaker",
+      "packFingerprint": "c9d8c4cf2dc3056988a68d59ba3cabbde822f50259d557944bb2eba7ae7f1c55",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "sr",
+      "sample": "Српски Ђђ Ћћ Љљ Њњ Џџ — Helltaker",
+      "packFingerprint": "5cb31707d21f3545ff97d4d00c97ae0d2efeb15d7224442babd822a1bd25e0b6",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "sw",
+      "sample": "Kiswahili Aa Zz — Helltaker",
+      "packFingerprint": "4a24fc1677d26499a2baeb9ecc597763d88145c39b834525cedb4ba3dd8bfc5f",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    },
+    {
+      "locale": "he",
+      "sample": "עברית שָׁלוֹם אבג — Helltaker",
+      "packFingerprint": "f51905baeb95fa17fcd9f66f2a85e7b3a84c3c51492a569db7fe16759c3014b9",
+      "runtime": "not-run",
+      "acceptance": "synthetic probe only; not translated game text"
+    }
+  ]
+}

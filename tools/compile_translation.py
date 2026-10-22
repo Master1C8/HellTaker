@@ -3,6 +3,9 @@
 import argparse
 import json
 from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from helltaker_localization import core
 
@@ -62,7 +65,9 @@ def compile_wording(source, wording, locale):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--locale', required=True, choices=core.LOCALES[1:])
+    source_locale = core.read_json(core.SOURCE)['sourceLocale']
+    parser.add_argument('--locale', required=True,
+                        choices=[code for code in core.LOCALES if code != source_locale])
     parser.add_argument('--input', required=True)
     parser.add_argument('--output', required=True)
     args = parser.parse_args()

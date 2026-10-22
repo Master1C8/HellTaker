@@ -1,0 +1,9 @@
+{
+  "locale": "hi",
+  "status": "failed",
+  "observation": "Devanagari glyphs are visible but pre-base vowels and conjunct sequences are not composed correctly. Coverage is not shaping acceptance.",
+  "renderer": "UnityEngine.UI.Text opening dialogue, original font resource",
+  "imageSha256": "92e270b8d4ec386d34c0ee689e1601cc74147daff13aeace1dfc9b6d02ebc015",
+  "scope": "Synthetic opening sample only; no full locale acceptance",
+  "nextAction": "Verify intended font resources and full corpus layout; resolve shaping where needed."
+}
