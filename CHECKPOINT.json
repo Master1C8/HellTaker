@@ -1,0 +1,617 @@
+{
+  "game": "helltaker",
+  "sourceLocale": "en",
+  "intendedUse": "standard localization (owner-selected in prior visible context)",
+  "scope": "Complete standard localization of Helltaker and Examtaker for every non-source shared site locale; retain English as the original baseline.",
+  "status": "in-progress",
+  "sourceEntries": 72,
+  "sourceSha256": "0895b45b301d83a40deed3265a3ef94b7baf9e59dbe4519973bec439f3c59762",
+  "structure": "passed; see review/review-2026-10-22.json",
+  "editorialLayer1": "passed for declared glossary scope; author self-review plus recorded correction rechecks",
+  "editorialLayer2": "passed for declared glossary scope; author self-review plus recorded correction rechecks",
+  "independentReview": "CLI reviewer authorized by owner; not launched; full review prerequisites pending",
+  "roster": "complete for named speakers in the declared text corpus; ??? retained as a display placeholder, not a new identity",
+  "canonicalIntegration": "Local main repository initialized with owner-provided author identity. Initial QA tooling/evidence milestone is committed separately; remaining localization work is not yet integrated or accepted.",
+  "publication": "not-run; explicitly prohibited by owner",
+  "nextSteps": [
+    "Resolve shared source findings, finish embedded source/secret-mechanic contracts and applicable rendering probes; then finish Russian acceptance and process remaining locales sequentially."
+  ],
+  "supersedes": "The Excel file is a mistaken earlier deliverable and is not the project glossary.",
+  "size": {
+    "schemaVersion": 1,
+    "file": "/Users/antonkrutov/Desktop/HellTaker/data/games/helltaker/glossary.json",
+    "entries": 72,
+    "sourceLocale": "en",
+    "tokenizer": {
+      "package": "js-tiktoken",
+      "version": "1.0.21",
+      "encoding": "o200k_base"
+    },
+    "scope": "Local text count for a fixed encoding; not model request usage, billed tokens, or a speed prediction.",
+    "artifact": {
+      "sha256": "0895b45b301d83a40deed3265a3ef94b7baf9e59dbe4519973bec439f3c59762",
+      "bytes": 14045,
+      "tokens": 4174
+    },
+    "reference": {
+      "format": "source-reference-v1: compact JSON {sourceLocale,entries:[{id,term,meaning}]}, original order, no trailing newline",
+      "sha256": "a3547fe05e3bfb140b09cd6472512e3f69e12ec70804ba149a3c689d2de9c145",
+      "tokens": 2156,
+      "excluded": "Other source metadata, evidence, shared instructions, target locale and conversation history; count the actual working file separately when used."
+    },
+    "meanings": {
+      "tokens": 1056,
+      "format": "Meanings joined by one newline; diagnostic only, not additive with reference tokens.",
+      "largest": [
+        {
+          "id": "ht-012",
+          "tokens": 38
+        },
+        {
+          "id": "ht-007",
+          "tokens": 33
+        },
+        {
+          "id": "ht-008",
+          "tokens": 30
+        },
+        {
+          "id": "ht-013",
+          "tokens": 30
+        },
+        {
+          "id": "police",
+          "tokens": 30
+        }
+      ]
+    },
+    "notice": {
+      "level": "info",
+      "message": "Report size at drafting milestones; no size-driven compression is indicated."
+    },
+    "policy": "Project editorial thresholds, not model limits. Advisory only; preserve required facts and IDs. Empty/partial drafts are not complete or accepted."
+  },
+  "reviewRecord": "data/games/helltaker/review/review-2026-10-22.json",
+  "subject66Decision": "Owner specified male on 2026-10-22; use he/him. U01 resolved.",
+  "reviewDelta": "data/games/helltaker/review/subject-66-owner-decision.json",
+  "acceptanceScope": "English source glossary for the 47 installed local/ and localHM/ text files, with targeted supporting character/reference research.",
+  "openGlossaryFindings": [],
+  "acceptanceResolution": "data/games/helltaker/review/acceptance-resolution.json",
+  "sourceGlossaryStatus": "passed",
+  "mechanism": {
+    "game": "helltaker",
+    "steamBuildId": "6791993",
+    "date": "2026-10-22",
+    "scope": "Offline resource adapter and external language selection; no game launch or installed-game mutation",
+    "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+    "sourceFiles": 47,
+    "physicalLines": 586,
+    "visibleRecords": 565,
+    "preservedRecords": 21,
+    "adapterHashes": {
+      "helltaker_localization/__init__.py": "4934bf89c96b5dac5107e4e31ccce8511f47c3c07964e2493901833e23a02409",
+      "helltaker_localization/__main__.py": "33091cda1777d987d4cdd32d9094e9ddeacf085aa8564d07311098291dfe8a21",
+      "helltaker_localization/core.py": "7e66d3d625ef30167e65eb5bffb5a1172024fa986a31166de59de26044022e0c"
+    },
+    "engineAssemblySha256": "19da36048bcae55786e097ad2901ed4cab1937a9268628095218bfb9733819f7",
+    "tests": {
+      "status": "passed",
+      "count": 30,
+      "evidence": "evidence/adapter-tests.txt",
+      "sha256": "a50b8c469a1c34d419f4469ca5838fd812b63081db6dd34bd54b169aad0aa007",
+      "boundary": "isolated actual-table fixtures, not a running game"
+    },
+    "probes": {
+      "staticBuildAndReadback": "passed",
+      "locales": [
+        "en",
+        "zh",
+        "ru",
+        "es",
+        "es-419",
+        "pt-BR",
+        "ja",
+        "de",
+        "ko",
+        "fr",
+        "tr",
+        "pl",
+        "zh-TW",
+        "it",
+        "th",
+        "vi",
+        "id",
+        "uk",
+        "ar",
+        "cs",
+        "hu",
+        "nl",
+        "fa",
+        "ro",
+        "hi",
+        "fil",
+        "el",
+        "bg",
+        "sr",
+        "sw",
+        "he"
+      ],
+      "count": 31,
+      "matrix": "evidence/feasibility-matrix.json",
+      "runtime": "not-run",
+      "fonts": "not-run",
+      "shapingBidiLayout": "not-run",
+      "feasibility": "unverified"
+    },
+    "installedSourceParity": "passed; all 47 original hashes unchanged",
+    "canonicalIntegration": "not-run; SiteForMods outside writable roots; HellTaker has no git repository",
+    "publication": "not-run; prohibited",
+    "modelRequestUsage": "unavailable"
+  },
+  "glossaryLocaleProgress": "data/games/helltaker/locale-progress.json",
+  "processBinding": {
+    "guide": "README.md",
+    "commands": {
+      "source": "python3 -m helltaker_localization extract",
+      "package": "python3 -m helltaker_localization build",
+      "verify": "python3 -m helltaker_localization verify",
+      "select": "python3 -m helltaker_localization select",
+      "restore": "python3 -m helltaker_localization restore",
+      "tests": "python3 -m unittest discover -s tests -v"
+    },
+    "stages": {
+      "scope": "passed",
+      "probe": "Russian opening observed; all 735 font bindings analyzed; other-script rendering/shaping feasibility remains unverified",
+      "source": "external tables retained; native object/scene discovery and no-op verified; embedded wording, source findings and special-scene acceptance pending",
+      "glossary": "source passed; locale queue retained",
+      "translate-edit": "not-run for game text",
+      "editorial": "not-run for game text",
+      "resources": "fonts/shaping/textures not-run",
+      "package": "offline adapter and synthetic packs passed; no full game release",
+      "runtime": "not-run",
+      "delivery": "local mechanism tested; canonical integration/publication not-run"
+    },
+    "references": {
+      "/Users/antonkrutov/.codex/instructions/game-localization-prompt.md": "ff9d350389685ea11ee91f404c014c702c0d46fbb2fa4ac0f5a6b3652c66dd48",
+      "/Users/antonkrutov/.codex/instructions/game-localization-audit-workflow.md": "d48c07764d092293837d679bf9ccdba082c5d7b665b7db43d0e23e080e3af4b6",
+      "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
+    }
+  },
+  "activeWork": "Native task-owned window capture recovered. Guarded Play! reaches actual game renderer. Arabic opening sample visibly fails joining/directional order; preview restored exactly. Other script families and progression remain unverified.",
+  "glossaryLocaleStatus": {
+    "status": "passed",
+    "source": "en",
+    "translations": 30,
+    "entriesPerLocale": 72,
+    "totalTranslatedEntries": 2160,
+    "sourceRawSha256": "0895b45b301d83a40deed3265a3ef94b7baf9e59dbe4519973bec439f3c59762",
+    "evidence": "data/games/helltaker/locale-progress.json",
+    "review": "two full author self-review layers per locale; not independent",
+    "publication": "not-run"
+  },
+  "russianLocalization": {
+    "locale": "ru",
+    "status": "draft-prepared; release blocked",
+    "scope": "External local/ and localHM/ text tables; embedded image and serialized UI inventory remains pending.",
+    "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+    "glossarySha256": "771b5746765482d51d266ad1f3625539e636a000259d123b5f3641c444f50aed",
+    "stages": {
+      "scope": "passed for table-only draft",
+      "probe": "Arabic baseline rendered but fails shaping/directional order; Russian opening previously observed; shared feasibility gate remains open.",
+      "source": "47-table draft retained; native scene graph and embedded findings extracted; full source acceptance needs review",
+      "glossary": "passed: retained reviewed Russian glossary",
+      "translate-edit": "complete author draft for 565 external visible IDs; universal entry gates were not established",
+      "editorial": "complete author table semantic review and correction delta; independent review pending",
+      "resources": "needs-review: font bindings/fallback and embedded image inventory",
+      "package": "passed for review-only draft, not a release",
+      "runtime": "partial pass: Russian opening and Beelzebub text visibly confirmed; full game/Examtaker not certified",
+      "delivery": "draft prepared; full localization remains blocked"
+    },
+    "nextAction": "Resolve shared source findings, finish embedded source/secret-mechanic contracts and applicable rendering probes; then finish Russian acceptance and process remaining locales sequentially.",
+    "authorizationContext": "Owner requested Russian localization after being told runtime was unverified. No explicit feasibility-gate waiver was obtained; this output remains a nonaccepted table-only draft.",
+    "coverage": {
+      "authoredVisibleIds": 565,
+      "totalExternalVisibleIds": 565,
+      "unchangedVisibleWithReasons": 21,
+      "fullEmbeddedCoverage": "unknown"
+    },
+    "evidence": "evidence/ru/delivery-report.json",
+    "artifact": "deliverables/Helltaker_Russian_Text_DRAFT.zip",
+    "lastLaunchAttempt": "evidence/ru/launch-fixed.json",
+    "runtimePreview": {
+      "launcher": "build/Helltaker-Russian-Preview.app",
+      "root": "build/ru-runtime",
+      "evidence": "evidence/ru/launch-fixed.json",
+      "installedTables": "47 original hashes unchanged"
+    }
+  },
+  "goal": {
+    "id": "helltaker-all-site-locales",
+    "title": "Complete Helltaker and Examtaker localization for all site languages",
+    "createdDate": "2026-10-22",
+    "status": "in-progress",
+    "requestedBy": "Owner explicitly requested setting this goal in the current conversation.",
+    "catalog": {
+      "path": "/Users/antonkrutov/Desktop/SiteForMods/lib/language-data/site-locales.ts",
+      "sha256": "7394141eacabf515a99e0fbf7788ed613a7c3ae26ef81ad859104fe0bf315463",
+      "snapshot": "shared/site-locales.json"
+    },
+    "sourceLocale": "en",
+    "targetLocales": [
+      "zh",
+      "ru",
+      "es",
+      "es-419",
+      "pt-BR",
+      "ja",
+      "de",
+      "ko",
+      "fr",
+      "tr",
+      "pl",
+      "zh-TW",
+      "it",
+      "th",
+      "vi",
+      "id",
+      "uk",
+      "ar",
+      "cs",
+      "hu",
+      "nl",
+      "fa",
+      "ro",
+      "hi",
+      "fil",
+      "el",
+      "bg",
+      "sr",
+      "sw",
+      "he"
+    ],
+    "targetCount": 30,
+    "catalogCountIncludingSource": 31,
+    "scope": "Main game and Examtaker: all visible text, menus, dialogues, hints, credits, embedded text/images where applicable, locale selection, fonts and required shaping/layout.",
+    "acceptanceCriteria": [
+      "Complete common version-pinned source inventory and preserve-exactly manifest for all target locales.",
+      "Verify script/font/shaping/bidi and layout feasibility before dependent mass translation; reuse applicable evidence.",
+      "Retain existing 30 locale glossaries and verify applicable hashes and reviews.",
+      "Complete direct translation and editing in coherent batches, one locale at a time.",
+      "Pass shared semantic, independent diff/delta and protected-value review gates; leave independent review pending until a distinct reviewer is authorized and available.",
+      "Build reproducible locale packages with verified locale selection, fonts and required images.",
+      "Verify actual rendering, dialogue progression, menus and Examtaker against final artifacts through authorized safe runtime checks.",
+      "Record each locale separately and deliver verified local packages; keep unverified criteria open."
+    ],
+    "queue": [
+      "ru",
+      "zh",
+      "es",
+      "es-419",
+      "pt-BR",
+      "ja",
+      "de",
+      "ko",
+      "fr",
+      "tr",
+      "pl",
+      "zh-TW",
+      "it",
+      "th",
+      "vi",
+      "id",
+      "uk",
+      "ar",
+      "cs",
+      "hu",
+      "nl",
+      "fa",
+      "ro",
+      "hi",
+      "fil",
+      "el",
+      "bg",
+      "sr",
+      "sw",
+      "he"
+    ],
+    "nextAction": "Resolve shared source findings, finish embedded source/secret-mechanic contracts and applicable rendering probes; then finish Russian acceptance and process remaining locales sequentially.",
+    "locales": {
+      "zh": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "ru": {
+        "status": "in-progress",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "565/565 external records drafted",
+        "runtime": "opening and Beelzebub Russian text visibly confirmed; full acceptance pending",
+        "accepted": false
+      },
+      "es": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "es-419": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "pt-BR": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "ja": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "de": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "ko": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "fr": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "tr": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "pl": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "zh-TW": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "it": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "th": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "vi": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "id": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "uk": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "ar": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "cs": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "hu": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "nl": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "fa": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "ro": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "hi": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "fil": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "el": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "bg": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "sr": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "sw": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      },
+      "he": {
+        "status": "queued",
+        "glossary": "existing author-reviewed locale glossary; independent review pending",
+        "gameText": "not-started",
+        "runtime": "not-run",
+        "accepted": false
+      }
+    },
+    "publication": "Not authorized; no site publication, visibility change, push or deployment.",
+    "execution": "Active execution in this conversation; no system goal or background automation created.",
+    "delegation": "No sub-agent or independent-review delegation authorized by this goal-setting request.",
+    "nativeGoal": {
+      "status": "not-created-tools-unavailable",
+      "skill": "/Users/antonkrutov/.codex/skills/define-goal/SKILL.md",
+      "requiredTools": [
+        "get_goal",
+        "create_goal"
+      ],
+      "reason": "Neither tool is exposed in this session. Project metadata is not a system goal."
+    },
+    "currentStage": "shared source and technical feasibility"
+  },
+  "sharedAssetDiscovery": {
+    "date": "2026-10-22T16:19:57.286490+00:00",
+    "status": "shared discovery advanced; complete source/renderer acceptance pending",
+    "evidence": {
+      "nativeInventory": "evidence/unity-discovery-v2/report.json",
+      "fontBindings": "evidence/unity-discovery-v2/font-bindings.json",
+      "nativeRoundTrip": "evidence/unity-discovery-v2/noop-roundtrip.json",
+      "customSceneFields": "evidence/scene-fields-v2/report.json",
+      "sceneContract": "evidence/scene-fields-v2/scene-contract-v3.json",
+      "sourceFindingContext": "evidence/scene-fields-v2/source-finding-context.json",
+      "embeddedTextFindings": "resources/embedded-text-findings.json"
+    },
+    "counts": {
+      "serializedFiles": 63,
+      "objects": 45798,
+      "textRenderers": 735,
+      "nonemptyInitialTextValues": 654,
+      "distinctNonemptyInitialValues": 28,
+      "fonts": 3,
+      "textures": 1000,
+      "exportedTextures": 997,
+      "customComponents": 2602,
+      "serializedStringFields": 799,
+      "dialogueElements": 439,
+      "choicePanels": 18,
+      "choiceLabels": 37,
+      "sourceFindings": 18,
+      "embeddedFindingGroups": 10,
+      "embeddedGroupTextureOccurrences": 67
+    },
+    "checks": {
+      "repeatDiscovery": "identical inventories",
+      "installedDataParity": "all 258 files unchanged",
+      "nativeRoundTrip": "all object payloads, object/type/script identities and checked metadata/external references preserved in all 63 rebuilt serialized files; 10 files also byte-identical",
+      "adapterTests": "33 passed",
+      "pythonSyntax": "passed for all six new Python tools",
+      "metadataInspectorBuild": "passed; 0 warnings, 0 errors",
+      "customFieldConsumption": "all 2602 custom components fully consumed; zero unresolved parser failures",
+      "ocr": "failed: nilError on all 997 requests; no acceptance inferred"
+    },
+    "limits": [
+      "Initial renderer values may be overwritten at runtime; correspondence review remains pending.",
+      "Texture overview review does not certify absence of small lettering or decoded signs.",
+      "Native no-op reserialization is not a translated resource/runtime test.",
+      "18 findings are original source index/path anomalies; actual reachability is not certified.",
+      "Other locales have no new game-text translation or runtime acceptance.",
+      "Independent editorial review remains pending."
+    ],
+    "nextAction": "Resolve shared source findings, finish embedded source/secret-mechanic contracts and applicable rendering probes; then finish Russian acceptance and process remaining locales sequentially."
+  },
+  "systemGoal": {
+    "status": "active",
+    "threadId": "01a16479-30ac-7502-a315-ab61ddc5833c",
+    "createdDate": "2026-10-22",
+    "scope": "All 30 target languages; Russian first; full Helltaker and Examtaker delivery"
+  },
+  "sourceFindingAnalysis": {
+    "status": "needs-review",
+    "report": "evidence/scene-fields-v2/source-finding-analysis-v1.json",
+    "reportSha256": "cc30af70356bd0a89465a5fadbda1d778980126fcee1e352889ecc2629821fe5",
+    "sceneContract": "evidence/scene-fields-v2/scene-contract-v4.json",
+    "retainedFindings": 18,
+    "testsPassed": 37,
+    "nextAction": "Inspect secret_VI loader activity and remaining native event paths; proceed to shared renderer probes through guarded QA.",
+    "entrypointReview": "evidence/scene-fields-v2/entrypoint-review-v1.json"
+  },
+  "rendererProbe": {
+    "status": "visual-review-failed",
+    "evidence": "evidence/renderer-probe-05/review.json",
+    "isolation": "Read-only sandbox; task-owned process stopped; preview m1 restored exactly",
+    "runtime": "Actual synthetic Arabic opening captured; joining and reading order fail",
+    "nextAction": "Implement an isolated shaping/layout probe; then verify remaining script families and progression."
+  }
+}

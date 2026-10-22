@@ -1,0 +1,11 @@
+{
+  "status": "capture-failed",
+  "beforeSha256": "493499f7af63166f080cb0a778485bd8bb2498ed80973f1a2e5846cdb5dbab36",
+  "probeSha256": "4fa5c6252ab43048711e8ab0bf7c718bd6664c27a61a8e1fb88942da9acbea50",
+  "target": "/Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/local/m1.json",
+  "backup": "/Users/antonkrutov/Desktop/HellTaker/evidence/renderer-probe-03/original-m1.bin",
+  "restoration": "passed",
+  "pid": 5420,
+  "captureExitCode": 1,
+  "processExitCode": -15
+}

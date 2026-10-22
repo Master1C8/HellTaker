@@ -1,0 +1,68 @@
+#!/usr/bin/env python3
+"""One isolated synthetic probe; restore the preview on success or failure."""
+from pathlib import Path
+import argparse,hashlib,json,subprocess,time,os
+ROOT=Path(__file__).resolve().parents[1]
+sha=lambda b:hashlib.sha256(b).hexdigest()
+ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--output',type=Path,required=True)
+ap.add_argument('--capture-backend',choices=['oculix','native-window'],default='oculix')
+ap.add_argument('--start-from-configuration',action='store_true');args=ap.parse_args()
+run=args.output.resolve();run.mkdir(exist_ok=False)
+runtime=ROOT/'build/ru-runtime';exe=runtime/'helltaker_osx.app/Contents/MacOS/Helltaker'
+processes=subprocess.check_output(['ps','-axo','command='],text=True).splitlines()
+if any(line.startswith(str(exe)+' ') or line==str(exe) for line in processes):raise RuntimeError('Preview already running')
+reference=json.loads((ROOT/'evidence/ru/launch-fixed.json').read_text())
+target=runtime/'local/m1.json';original=target.read_bytes()
+if sha(original)!=reference['payloadHashes']['local/m1.json']:raise RuntimeError('Preview table changed')
+backup=run/'original-m1.bin';backup.write_bytes(original)
+probe=(ROOT/'evidence/renderer-probe-01/pack/files/local/m1.json').read_bytes()
+state={'status':'prepared','beforeSha256':sha(original),'probeSha256':sha(probe),'target':str(target),'backup':str(backup),'restoration':'pending'}
+def record(): (run/'state.json').write_text(json.dumps(state,indent=2)+'\n')
+record()
+profile='(version 1)(allow default)(deny file-write*)(allow file-write* (literal '+json.dumps(str(run/'unity.log'))+'))(deny mach-lookup (global-name "com.apple.cfprefsd.agent") (global-name "com.apple.cfprefsd.daemon"))'
+(run/'readonly.sb').write_text(profile)
+proc=None
+try:
+    target.write_bytes(probe)
+    with (run/'launcher.log').open('wb') as launchlog:
+        proc=subprocess.Popen(['/usr/bin/sandbox-exec','-p',profile,str(exe),'-show-screen-selector','0','-screen-fullscreen','0','-screen-width','1280','-screen-height','720','-logFile',str(run/'unity.log')],cwd=runtime,stdout=launchlog,stderr=subprocess.STDOUT)
+        state['pid']=proc.pid;state['status']='running';record()
+        time.sleep(5)
+        if proc.poll() is not None:raise RuntimeError('Game exited before capture: '+str(proc.returncode))
+        if args.start_from_configuration:
+            action=subprocess.check_output(['/usr/bin/swift',str(ROOT/'tools/probe_start_configuration.swift'),str(proc.pid)],text=True,timeout=45)
+            (run/'configuration-action.txt').write_text(action)
+            time.sleep(10)
+            if proc.poll() is not None:raise RuntimeError('Game exited after configuration: '+str(proc.returncode))
+        state['captureBackend']=args.capture_backend
+        if args.capture_backend=='native-window':
+            # Oculix's startup cursor-position test is incompatible with concurrent
+            # cursor movement. This fallback neither focuses nor sends input.
+            raw=subprocess.check_output(['/usr/bin/swift',str(ROOT/'tools/probe_window_inventory.swift'),str(proc.pid)],text=True,timeout=45)
+            (run/'windows.json').write_text(raw)
+            windows=[w for w in json.loads(raw) if w.get('kCGWindowLayer')==0 and w.get('kCGWindowBounds',{}).get('Width',0)>=100 and w.get('kCGWindowBounds',{}).get('Height',0)>=100]
+            if len(windows)!=1:raise RuntimeError('Expected one task-owned game window; found '+str(len(windows)))
+            window=windows[0]
+            subprocess.run(['/usr/sbin/screencapture','-x','-o','-l',str(window['kCGWindowNumber']),str(run/'native-window.png')],check=True,timeout=10)
+            (run/'capture.json').write_text(json.dumps({'pid':proc.pid,'window':window,'visualReview':'pending','inputActions':'guarded AXPress Play! in configuration' if args.start_from_configuration else 'none','method':'native window-ID capture; Oculix cursor startup incompatible'},indent=2)+'\n')
+            state['captureExitCode']=0
+        else:
+            with (run/'oculix.log').open('wb') as log:
+                result=subprocess.run(['/opt/homebrew/opt/openjdk@17/bin/java','-jar','/Users/antonkrutov/Applications/Oculix/oculixide-4.0.0-macos.jar','-c','-r',str(ROOT/'tools/renderer_probe.sikuli'),'--',str(proc.pid),str(run)],stdout=log,stderr=subprocess.STDOUT,timeout=45)
+            state['captureExitCode']=result.returncode
+        state['status']='capture-pending-review' if state['captureExitCode']==0 and (run/'capture.json').exists() else 'capture-failed'
+except Exception as error:
+    state['status']='failed';state['error']=str(error)
+finally:
+    if proc is not None and proc.poll() is None:
+        proc.terminate()
+        try:proc.wait(timeout=10)
+        except subprocess.TimeoutExpired:proc.kill();proc.wait(timeout=5)
+    state['processExitCode']=None if proc is None else proc.poll()
+    if target.read_bytes()==probe:
+        target.write_bytes(original)
+        state['restoration']='passed' if target.read_bytes()==original else 'failed'
+    else:state['restoration']='blocked: preview changed externally; backup retained'
+    record()
+print(json.dumps(state))
+raise SystemExit(0 if state['status']=='capture-pending-review' and state['restoration']=='passed' else 1)

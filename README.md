@@ -1,0 +1,270 @@
+# Helltaker localization
+
+An offline text adapter for the installed Steam English tables from build **6791993**. It exports stable line IDs, validates authored translations, builds native UTF-16 resources, selects a language pack, and restores the exact original files. The game itself is not launched by any command.
+
+The adapter covers both the main game (`local/`) and Examtaker (`localHM/`): **47 files, 586 physical lines, 565 visible-text records and 21 preserved records**. It does not pretend that glossary translations are translated game dialogue.
+
+## Commands
+
+Python 3.9 or newer; standard library only. Run commands from this project directory.
+
+```sh
+python3 -m helltaker_localization locales
+python3 -m helltaker_localization extract --game-root "/path/to/Helltaker"
+python3 -m helltaker_localization template --locale ru --output translation-ru.json
+```
+
+`extract` reads the installed source without changing it and pins its hashes in `resources/source.json`. It refuses a modified source, another table set, or overwriting an existing export. A macOS `.app` or Windows `.exe` path may be supplied instead of its containing Steam directory. The shortcut app in the user’s Applications folder is not the actual resource directory.
+
+The authoring template contains English source values and is explicitly marked **not translated**. Its keys are positional stable IDs such as `local/1.json:L0008`; neither keys nor line positions may change. Write each translation directly from English and the reviewed locale glossary. Each translation record retains its `sourceSha256` and receives its authored `text`. Explain deliberately unchanged visible strings using `unchangedReason`. Only after the project’s editorial gate is satisfied, set the authoring document’s status to `editor-reviewed`.
+
+```sh
+python3 -m helltaker_localization build --locale ru --input translation-ru.json --output build/ru
+python3 -m helltaker_localization verify build/ru
+```
+
+The status field is an editorial declaration, not an automated proof of translation quality. The adapter proves structure, source binding and exact protected values. It rejects incomplete or stale translations, blanked visible lines, inserted physical newlines, changed control prompts/URLs/numbers, changed chapter numerals, new rich-text tags and changed credit attribution. Blank rows, separator rows, BOM and original newline conventions survive exactly.
+
+### Language selection and restoration
+
+Close the game before selection: the game caches menu arrays at startup. Selection takes effect on the next game start; there is no unsupported promise of changing the running game’s language.
+
+```sh
+python3 -m helltaker_localization select --game-root "/path/to/Helltaker" --pack build/ru
+python3 -m helltaker_localization status --game-root "/path/to/Helltaker"
+python3 -m helltaker_localization restore --game-root "/path/to/Helltaker"
+```
+
+`select` is the explicit installation command. It backs up the original 47 files once, verifies every payload, and changes only those tables. Switching to another pack keeps the same original backup. It preserves other game files, code, fonts and saves. It refuses to overwrite files modified by another tool. The backup/journal lives in `.vnrevival-helltaker` inside the selected game directory.
+
+An interrupted multi-file update is recorded before any table replacement. `recover` restores the previous active language, not an arbitrary original or guessed state. A normal write failure also attempts this verified rollback. A partially created initial backup can resume while the game tables remain original. If an external change or corrupt backup is found, recovery stops rather than overwriting that change.
+
+```sh
+python3 -m helltaker_localization recover --game-root "/path/to/Helltaker"
+```
+
+The journal is process-interruption recovery, not a substitute for filesystem or hardware backups. No Steam process is killed and no player preferences, achievements or saves are touched. Start the actual game with its Steam installation directory as the working directory: `Manager.Awake` uses `Directory.GetCurrentDirectory`, not the app bundle location.
+
+## What has been verified
+
+- The real managed assembly was inspected without executing the game: `Manager.Awake` and `GoalSprite.Start` load external tables using `File.ReadAllLines`; menu/dialogue consumers index the resulting arrays.
+- `GoalSprite` supplies selected lines and a possible engine-added newline to legacy `UnityEngine.UI.Text`. Speaker headers and choice labels are display text, while indices and branching fields stay in serialized scene data.
+- An English no-op pack preserves every source file byte for byte.
+- Synthetic packs exist for all 31 exact shared site locale codes. Their UTF-16 encoding, row positions and protected values were built and read back.
+- Automated tests exercise switching, restoration, interrupted initialization, rollback after partial writes, recovery after interruption, external changes, corrupt backups, symlinks, malformed inputs and the real command-line flow, all in isolated game-table fixtures.
+
+## Rendering boundary
+
+This is a working **text-resource and language-selection mechanism**, not a finished localized game or font patch. The game has not been launched or installed into during development. No real in-game glyph coverage, wrapping, complex shaping, bidi, clipping or dialogue progression has been certified. Windows execution is not tested; the static engine investigation used the macOS installation. Python’s Windows locking branch is implemented but not exercised on this Mac.
+
+`evidence/feasibility-matrix.json` records all 31 locales separately. Arabic/Persian require joining and bidi; Hebrew requires bidi and marks; Hindi requires Devanagari shaping; Thai requires mark placement and appropriate line breaking; CJK/Hangul require their glyph sets. Cyrillic, Latin diacritics and Vietnamese combining marks also need real renderer checks. Replacing a font alone is not asserted to solve these requirements. Logical Unicode remains distinct from any future shaped display representation.
+
+Before mass game-text work, run the actual renderer probes in an authorized isolated game copy and implement the concrete font/shaping adapter required by the results. The narrow, separately requested glossary translations remain reusable linguistic artifacts.
+
+## Development checks
+
+```sh
+python3 -m unittest discover -s tests -v
+python3 -m helltaker_localization build --locale en --kind identity --output build/identity-en-new
+PYTHONPATH=. python3 tools/build_script_probes.py
+```
+
+Probe outputs must not already exist. A synthetic pack is marked `probe`; selecting it requires `--allow-probe` and is intended for an isolated lab copy. Samples are character/number probes, not translated game dialogue. `tools/sync_site_locale_catalog.py` exports the unchanged shared SiteForMods catalog into `shared/site-locales.json`; the game has no separate language catalog.
+
+`tools/engine-inspector.csproj` is an optional .NET 8 metadata/IL inspector used for investigation. It reads the assembly as a PE file and never loads or executes game types. The Python adapter has no .NET dependency. Raw inspection evidence is under `evidence/engine/`; original assembly SHA-256 is `19da36048bcae55786e097ad2901ed4cab1937a9268628095218bfb9733819f7`.
+
+Nothing here publishes to VN Revival, changes site visibility, deploys the site or creates a finished release. Current project state and the remaining glossary queue are recorded in `CHECKPOINT.json`.
+
+## Glossary deliveries
+
+The English source glossary has 72 entries. All 30 non-source site locales are in `data/games/helltaker/locales/`, with the canonical translation-layer shape in `glossary-translations.json`. Each locale preserves all source IDs/order, includes directly authored terms and meanings, and has two complete author self-review layers recorded under `review/locales/`. These are not independent reviews. The owner approved preserving meaningful character names as names, either retained or transcribed, across all locales. Source wording remains unchanged. Nothing was published or written to the SiteForMods checkout.
+
+## Russian external-table draft
+
+The Russian draft covers all **565 visible records** in the 47 external tables,
+including Examtaker. `translations/ru/wording.json` contains directly authored
+wording; `translation.json` binds it to every source ID/hash. Compile and inspect:
+
+```sh
+PYTHONPATH=. python3 tools/compile_translation.py --locale ru --input translations/ru/wording.json --output translations/ru/translation.json
+python3 -m helltaker_localization build --locale ru --kind draft --input translations/ru/translation.json --output build/ru-draft-new
+python3 -m helltaker_localization verify build/ru-draft-new
+```
+
+`draft` packages require complete visible-ID coverage and all structural protections,
+but **cannot be selected into a game**. They do not meet the `editor-reviewed`
+release gate. A full author semantic read and correction delta are recorded under
+`evidence/ru/`; independent review is pending. Existing `probe` behavior is unchanged.
+The numeric comparison now preserves display ordinal values while allowing their
+linguistic suffix to change (`6th` → `6-й`); complete URLs and input brackets remain exact.
+
+This is a table-text draft, not a complete localized game. Embedded UI/image inventory,
+serialized route/special-scene validation, font integration, real rendering/progression
+and independent editorial acceptance remain pending. Three embedded SFNT fonts were
+found: Crimson Pro Medium, Amiri and Segment7. Their Unicode maps contain none of the
+66 Russian letters; actual bindings and OS fallback are unverified. The dependency
+download failed because package-host DNS/network access is unavailable. A bounded
+read-only-isolation preflight (`sandbox-exec` with `/usr/bin/true`, not the game) failed
+with `sandbox_apply: Operation not permitted`; no protected runtime session was started.
+No installed game files or saves were changed.
+
+The draft special-scene registry was reconciled after initial drafting and explicitly
+does **not** claim that the pretranslation source/feasibility gates had passed.
+Keep those gates open before turning this draft into a release.
+
+## Russian runtime preview (2026-10-22)
+
+The existing `build/Helltaker-Russian-Preview.app` now launches the unchanged
+game executable from `build/ru-runtime/helltaker_osx.app`, with the verified draft
+Russian `local/` and `localHM/` tables beside that app. Keep this directory together.
+The installed Steam game is unchanged. If the Unity configuration dialog appears,
+press **Play!**.
+
+The previous wrapper was redirected by `SteamAPI.RestartAppIfNecessary` to the
+installed English version. The isolated copy now has `steam_appid.txt` containing
+the actual app ID `1289310`, using Steam's documented direct development-launch
+mechanism. Steam remains available; no Steam library or managed assembly was patched.
+This is a local test arrangement, not a redistributable game bundle.
+
+Russian opening text and a subsequent Beelzebub frame were visibly confirmed,
+including readable Cyrillic. Actual fallback/font selection was not instrumented.
+This limited observation does not certify full-game layout, Examtaker or all
+branches. The owner interacted during observation; do not treat it as an automated
+progression test or claim that save/preference writes were audited.
+See `evidence/ru/launch-fixed.json`. Earlier not-run statements above describe
+the original static-development stage; this section records the later runtime check.
+
+## Shared native resource discovery (2026-10-22)
+
+All 30 target locales use the same discovery. `evidence/shared-discovery-report.json`
+records current counts, exact evidence and pending acceptance. The new read-only
+Unity tools enumerate native objects and initial renderer values, resolve fonts,
+export original artwork for review, decode custom scene fields using actual managed
+metadata, bind dialogue indices to source lines and verify in-memory serialization.
+They never write into the installed or preview game's Data directory.
+
+Dependencies are UnityPy 1.25.4, Pillow and fontTools. The existing interpreter at
+`/Users/antonkrutov/Desktop/This is police/.venv-localization/bin/python` was reused
+without changing that project. The metadata inspector uses the installed .NET 8 SDK
+and PE metadata APIs, without executing game assemblies. A dependency download
+failed; source discovery did not depend on a successful network installation.
+
+Example commands (choose new output paths; existing evidence is immutable):
+
+```sh
+python tools/inventory_unity_assets.py --data-root /path/to/Data --output evidence/new-inventory
+python tools/export_unity_texture_review.py --discovery evidence/new-inventory --output evidence/new-texture-review
+python tools/analyze_font_bindings.py --data-root /path/to/Data --output evidence/new-font-bindings.json
+python tools/verify_unity_roundtrip.py --data-root /path/to/Data --output evidence/new-roundtrip.json
+dotnet /path/to/engine-inspector.dll /path/to/Data/Managed/Assembly-CSharp.dll --fields > evidence/new-game-fields.json
+python tools/extract_scene_fields.py --data-root /path/to/Data --metadata evidence/new-game-fields.json --output evidence/new-scenes
+python tools/build_scene_contract.py --scenes evidence/new-scenes --output evidence/new-scenes/scene-contract.json
+```
+
+The round trip preserved all 45,798 original object payloads and checked identities,
+metadata and external references across 63 serialized files. Only 10 rebuilt files
+were byte-identical as whole files; this is structural/object preservation evidence,
+not a claim that all native files retain their original bytes.
+
+`resources/embedded-text-findings.json` identifies baked wording omitted from the
+external-table inventory: success/bad-ending animations, Examtaker phase labels,
+the Modeus book cover and portrait/vehicle labels, plus branding and encoded signs.
+No localized textures have been produced. All 21 texture overview sheets were
+inspected; small/encoded lettering and runtime consumer review remain pending.
+Vision OCR failed for every request and provides no text-absence evidence.
+
+All 2,602 custom components were completely decoded. The scene contract retains
+799 serialized strings and 439 dialogue elements, including 18 choice panels/37
+labels. It records 18 original index/path findings; disabled or locally unvisited
+objects are not automatically declared unreachable. Full source acceptance and
+real gameplay remain separate from successful parsing. Historical table reviews
+are retained as table-scope evidence; they do not cover newly discovered artwork.
+
+The earlier session lacked goal tools. On resuming on 2026-10-22, the actual system
+goal was created for all 30 target languages, with Russian first. `CHECKPOINT.json`
+remains project state, not the goal mechanism.
+
+### Bounded source-route analysis
+
+`tools/build_scene_contract.py` now records the actual distinction between ordinary
+continuations and choice outcomes: for example, 101 restarts an ordinary dialogue
+but opens a widget after a choice. Song-offset dispatch applies only to ordinary
+continuations. Trigger entry overrides and the `dlcProgress` variant are explicit.
+
+`evidence/scene-fields-v2/scene-contract-v4.json` retains all 18 original findings,
+2,602 protected objects and 799 protected strings. Eleven invalid references in
+the phase-6 goal lie outside its trigger/continuation closure. That does not prove
+global unreachability: widget callbacks, native events and collision conditions
+remain separate checks. The other findings concern three hint objects. Exact
+evidence and remaining questions are in `source-finding-analysis-v1.json` beside
+the contract. No missing source text was invented and no original game file changed.
+
+The 37-test suite passes, including four new route regressions. These exercise
+Python analysis and isolated table operations, not Unity gameplay. Full source,
+renderer and editorial acceptance remain pending. Git integration is pending. The canonical folder now has a local `main`
+repository with the owner-provided author identity; no remote was created.
+
+`tools/inspect_scene_entrypoints.py` supplements that analysis. It verifies all
+258 pinned source-file hashes and all decoded custom object payloads before
+collecting incoming GoalSprite references and all native animation events:
+
+```sh
+python tools/inspect_scene_entrypoints.py --data-root /path/to/Data --scenes evidence/scene-fields-v2 --output evidence/new-entrypoints.json
+```
+
+Use the existing UnityPy environment. `entrypoints-v2.json` records 162 clips,
+58 events and 31 incoming component references with no unresolved external
+reference indices. It does not cover dynamic references or UnityEvents in other
+framework components. `entrypoint-review-v1.json` records the bounded conclusions,
+native-size laboratory-sign review and a newly identified `secret_VI` path question.
+
+The metadata inspector now qualifies nested types with their enclosing type.
+Regression: `secret_V+<Ending>d__17::MoveNext` and
+`secret_VI+<Ending>d__17::MoveNext` must remain distinct. The final build has zero
+warnings/errors; all 439 methods are retained and the six formerly duplicated
+method-name groups are eliminated. New qualified IL evidence is separate from
+the historical unqualified output. Do not identify secret-scene coroutines by
+their nested short name alone.
+
+### Guarded renderer probe
+
+`evidence/renderer-probe-01/state.json` records a synthetic Arabic opening-screen
+probe. The read-only sandbox negative control denied a file write as intended.
+UI launch could not read the external sandbox profile; passing the identical
+policy inline started the game and initialized Mono, but the UI tool could not
+bind its window. No frame or progression was verified, so this establishes
+neither Arabic support nor an Arabic rendering defect. The exact task-owned
+process was stopped and the prior Russian preview table restored byte-for-byte.
+The probe launcher is diagnostic tooling, not a user deliverable. Do not launch
+it again without diagnosing the window-registration boundary and preparing a
+fresh verified sample/restoration record.
+
+
+### Recovered native capture and RTL baseline
+
+The configuration dialog appears despite `-show-screen-selector 0`. Capture it
+by verified process/window ID, then press only its observed `Play!` AX button.
+`tools/probe_start_configuration.swift` checks both the window title and unique
+button before acting. `tools/probe_window_inventory.swift` restricts window
+metadata to the task-owned PID. This fallback is required because Oculix's
+startup cursor-position test fails while cursor positions keep changing; Java
+reports both Accessibility and Screen Recording permission granted. Do not
+interpret that cursor-test failure as proof of missing permission.
+
+```sh
+python3 tools/run_guarded_renderer_probe.py --output evidence/new-probe --capture-backend native-window --start-from-configuration
+```
+
+The output directory must be new. The runner refuses an already-running preview,
+backs up the exact Russian table, and stops its child process and restores that
+table on success or failure. The native path sends no mouse or keyboard events.
+The original Steam installation is not the launch target.
+
+`evidence/renderer-probe-04` proves that the earlier process was waiting in the
+configuration dialog. `evidence/renderer-probe-05` captures the actual synthetic
+Arabic opening at 2× scale. Its letters are visibly disconnected and ordered
+incorrectly: RTL feasibility fails. This is diagnostic evidence with window
+chrome, not a release screenshot. Progression has not been tested. Preserve
+this baseline when testing shaping/layout changes; font coverage alone does
+not establish correct rendering. Both runs stopped their owned process and
+restored the Russian preview table exactly.

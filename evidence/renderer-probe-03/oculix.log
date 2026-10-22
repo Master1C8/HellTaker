@@ -1,0 +1,20 @@
+[DEBUG STARTUP] [OculiX] Running on ARM64/Apple Silicon (aarch64)
+[DEBUG STARTUP] [OculiX] Native library path: darwin-aarch64
+[DEBUG STARTUP] [OculiX] OpenCV loaded via nu.pattern.OpenCV.loadLocally()
+[DEBUG STARTUP] [OculiX] Tesseract loaded via Legerix (Tesseract 5.5.0, tessdata=/Users/antonkrutov/.cache/legerix/5.5.0/tessdata)
+[DEBUG STARTUP] final runtime CLI args: [-c -r /Users/antonkrutov/Desktop/HellTaker/tools/renderer_probe.sikuli]
+[DEBUG STARTUP] Jython ready: version 2.7.4  ( 5,1 sec)
+FATAL ERROR: Mouse.init: Mouse not useable (blocked) - Screenshots might not work either!
+Exception in thread "Thread-2" Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/Users/antonkrutov/Applications/Oculix/oculixide-4.0.0-macos.jar/Lib/sikuli/__init__.py", line 3, in <module>
+  File "/Users/antonkrutov/Applications/Oculix/oculixide-4.0.0-macos.jar/Lib/sikuli/Sikuli.py", line 683, in <module>
+	at org.sikuli.support.Commons.terminate(Commons.java:342)
+	at org.sikuli.support.devices.MouseDevice.start(MouseDevice.java:72)
+	at org.sikuli.script.Screen.initScreens(Screen.java:85)
+	at org.sikuli.script.Screen.getPrimaryScreen(Screen.java:282)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+org.sikuli.script.SikuliXception: org.sikuli.script.SikuliXception: FATAL: Mouse.init: Mouse not useable (blocked) - Screenshots might not work either!
