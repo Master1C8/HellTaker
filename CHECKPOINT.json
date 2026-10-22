@@ -177,7 +177,7 @@
       "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
     }
   },
-  "activeWork": "Source/UI consumer classification: initial text mapped across all scenes; remaining inactive placeholder activation, source anomalies and texture consumers require closure before Russian acceptance.",
+  "activeWork": "Native initial text roles classified; reconcile initial/runtime wording, complete remaining texture and source-anomaly contracts, then Russian editorial/resource acceptance.",
   "glossaryLocaleStatus": {
     "status": "passed",
     "source": "en",
@@ -661,5 +661,11 @@
       "numeric-display": 24,
       "numeric-initial": 7
     }
+  },
+  "initialTextClassification": {
+    "manifest": "resources/initial-text-classification.json",
+    "recipe": "tools/classify_initial_text.py",
+    "status": "All 735 field roles classified: 404 display, 331 preserve exactly. Includes all 90 inactive High duplicates; no unreachable exclusion. Initial/runtime wording reconciliation remains pending.",
+    "checks": "Matching full-source positive control; all 331 preserve-value mutation negatives; missing/extra IDs; dormant-label inclusion. Four tests passed."
   }
 }

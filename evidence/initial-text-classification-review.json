@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "manifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "counts": {
+    "total": 735,
+    "localizeDisplay": 404,
+    "preserveExactly": 331
+  },
+  "validation": {
+    "testCommand": "python3 -m unittest discover -s tests -p test_initial_text_contract.py -v",
+    "passedTests": 4,
+    "preserveMutationCases": 331
+  },
+  "boundary": "Exact initial-value preservation and complete ID coverage only; no fluency, target acceptance, runtime or renderer claim.",
+  "sourceDifferences": [
+    "Nine initial chapter titles use Love-Starved Demon; external chapter II table uses Lustful Demon.",
+    "Thirty restart and thirty advice initial labels use REST4RT/LIF3; runtime tables use RESTART/LIFE.",
+    "Fifth menu-button placeholder rest is replaced by SKIP PUZZLE, GOD MODE or SKIP SUFFERING according to runtime branch."
+  ],
+  "nextAction": "Choose explicit initial-display mappings and review source differences before generating native locale replacements."
+}
