@@ -34,7 +34,7 @@ def outlines(font):
     return result
 
 
-def extend(original, donor_bytes, required, family):
+def extend(original, donor_bytes, required, family, *, allowed_ranges=((0x400, 0x52F),), glyph_prefix='vnCyrl'):
     font = TTFont(BytesIO(original))
     original_outlines = outlines(font)
     original_metrics = dict(font['hmtx'].metrics)
@@ -46,12 +46,12 @@ def extend(original, donor_bytes, required, family):
     scale = font['OS/2'].sCapHeight / donor['OS/2'].sCapHeight
     added = []
     for cp in sorted(required - set(cmap)):
-        if not 0x400 <= cp <= 0x52F:
-            raise ValueError('Missing non-Cyrillic character requires a separate recipe: U+%04X' % cp)
+        if not any(start <= cp <= end for start, end in allowed_ranges):
+            raise ValueError('Missing character outside the declared extension ranges: U+%04X' % cp)
         if cp not in donor_cmap:
             raise ValueError('Donor is missing U+%04X' % cp)
         donor_name = donor_cmap[cp]
-        name = 'vnCyrl%04X' % cp
+        name = glyph_prefix + '%04X' % cp
         if name in font.getGlyphOrder():
             raise ValueError('Glyph name collision')
         recording = DecomposingRecordingPen(glyphs)

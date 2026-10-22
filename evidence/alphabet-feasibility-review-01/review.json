@@ -1,0 +1,113 @@
+{
+  "status": "limited-alphabet-role-acceptance-with-recorded-NFD-failure",
+  "builds": {
+    "vi-raw": {
+      "build": "build/alphabet-feasibility-vi-02",
+      "reportSha256": "93ba68ae9e717cd4c1a9e5f2a0b7a1a2d47e1408d7b11ed025ff99d05dc8f1c8",
+      "packSha256": "9e670d8e9c78ba44289e67d1e4483ed6a78f69dbf949764b8af7887de2cf69f5"
+    },
+    "vi-nfc": {
+      "build": "build/alphabet-feasibility-vi-03-nfc",
+      "reportSha256": "a7faeba4199adb3f81973c0f5d4674b18b4b038444f15f8093af3aa1a411fd2d",
+      "packSha256": "85c821297e356a6a394fbeb092faf04338ba56b47bc55f9ac2d580be8e33cf2d"
+    },
+    "el": {
+      "build": "build/alphabet-feasibility-el-01",
+      "reportSha256": "6db40b2d0c074445c64f45152722180b9b429b274f1dfcc99c951619c14d65cf",
+      "packSha256": "739845c9362cb6f75ba6d68d07d6a1c5312c049344256bd68d38786d449df7cf"
+    },
+    "ro": {
+      "build": "build/alphabet-feasibility-ro-01",
+      "reportSha256": "bcc631cd55b01a989e713a75a3bf5b0ae7d030fea0d3fe13a19f40bf30bae23e",
+      "packSha256": "d090345b79771eaacd1269c367ba0a62ca0796eb562ca5dd9fc2281a6eaaa87e"
+    }
+  },
+  "attempts": [
+    {
+      "run": "alphabet-feasibility-runtime-01-vi",
+      "stateSha256": "58b2d1f8fe791fb2368331a4a1336457eb32b94cf855203cf20860820c48d677",
+      "visualReview": "failed-decomposed-mark-placement",
+      "frames": {
+        "after-advance.png": "e9c8488a579207179322794fc2003479158e97613eb179afcc569eebf7a00071",
+        "native-window.png": "d0d11f2c6cd8753055a58b56d99ca02309884758ec0aed73f601cf8b40beac17"
+      },
+      "processExitCode": -15
+    },
+    {
+      "run": "alphabet-feasibility-runtime-02-vi-nfc",
+      "stateSha256": "481e4016615c7f52b1de9c2cf53be3122640ad86e4cf73d2f6a5d530966bf5d2",
+      "visualReview": "passed-limited-glyph-sample",
+      "frames": {
+        "after-advance.png": "7b4f458d0f9c07254edd57a69e38405ae9d6a1a5a766a569cc8dd3d77e3e1b3d",
+        "native-window.png": "f2b7d05b55fc63a39582bb429b225f96ba0034c9f59cf78f78aee8b479a9fe3f"
+      },
+      "processExitCode": -15
+    },
+    {
+      "run": "alphabet-feasibility-runtime-03-el",
+      "stateSha256": "3fd3ffd341b5e486c039d092e2d3a9e11da7b639e0bc3d0dbdfac72156d32b19",
+      "visualReview": "passed-limited-glyph-sample",
+      "frames": {
+        "after-advance.png": "ac155de9761f1b7e36cd479ce7f2bdbc244db2853d708e06af3bd97ed7691112",
+        "native-window.png": "606c6a0ab346f23e5d44fba963158a6b224b64709751969ea43901233813a726"
+      },
+      "processExitCode": -15
+    },
+    {
+      "run": "alphabet-feasibility-runtime-04-ro",
+      "stateSha256": "f7d47f7e01eb5ed8d77f9dba0fe71b4ec9cbdb3e6bb9f367dee4e9a1b3146b6f",
+      "visualReview": "passed-limited-glyph-sample",
+      "frames": {
+        "after-advance.png": "25134c3188d68816d671bb6cc2ec4376bdd7afb4dd579aa4574780459422513b",
+        "native-window.png": "dbc3e5a7c0763d6ab835c437d8f9938407dd03eea81c6f929f4ae100982cc78e"
+      },
+      "processExitCode": -15
+    }
+  ],
+  "fontPatchSha256": "41cbc898bd6b9e51ceaae8bbcdbf5073f6335a6e85e6e7b85ff105a5c57aa877",
+  "diagnosis": {
+    "baseline": "Crimson Pro lacked Greek samples; Amiri lacked Greek plus selected Vietnamese precomposed characters and Romanian comma-below letters. Existing Latin outline coverage alone did not cover both roles.",
+    "rawVietnamese": "The final decomposed a+breve+acute displays displaced marks to its right in both header and body. Precomposed glyph pairs remain readable. Raw logical NFD rendering is rejected.",
+    "NFCComparison": "Identical font bytes and logical sample; only composed display serialization changes. Canonically equivalent precomposed ắ renders with marks attached in header and body.",
+    "greek": "Reviewed Greek capitals/lowercase vowels, tonos and diaeresis-with-tonos in both header and body; readable without observed clipping.",
+    "romanian": "Reviewed breve, circumflex and comma-below pairs in header/body; visible below-baseline comma marks, not missing glyphs."
+  },
+  "staticChecks": {
+    "addedGlyphs": {
+      "358": 53,
+      "359": 74
+    },
+    "changedNativeObjects": [
+      358,
+      359
+    ],
+    "verifiedNativeObjects": 735,
+    "preservation": "Original glyph outlines, cmap assignments, advances and preserved vertical bounds checked; positive space advance retained. No texture object changed.",
+    "defaultCyrillicRegression": "Rebuilt default Cyrillic candidate byte-identical: 2cc0ed41d331ece4c6923d377af5f867c8287dc67656777dce52ac18369bc23b"
+  },
+  "tests": {
+    "count": 3,
+    "scope": [
+      "Default extension rejects Greek before explicitly allowing its range; positive control adds the same Greek codepoint.",
+      "Greek-only range still rejects a missing Cyrillic codepoint.",
+      "NFC composes Vietnamese marks while preserving controls, compatibility characters and ZWNJ; NFKC is rejected; logical inputs unchanged."
+    ]
+  },
+  "restoration": {
+    "originalNative": 258,
+    "originalTables": 47,
+    "previewNative": 258,
+    "previewTables": 47,
+    "allFourPidsAbsent": true,
+    "saveProtection": "Per-run deny-write sandbox, with only Unity log allowed and cfprefsd blocked"
+  },
+  "limits": [
+    "All eight frames inspected. No OS/storefront notification overlays observed.",
+    "One guarded Return advances the original English opening into each synthetic dialogue. Advancement out of the localized sample itself has not been exercised.",
+    "Only header and body at these sizes, no dense wrapping, narrow UI, every glyph or full target corpus acceptance.",
+    "NFC is an explicit diagnostic builder option, not yet a production text or native-field serialization policy.",
+    "NFC does not solve arbitrary noncomposable combining clusters, Arabic/Indic shaping or bidi; those requirements remain separate.",
+    "Existing Russian and Cyrillic candidates remain unchanged; these font additions have not been composed into a final all-language release.",
+    "No new game/glossary translation, texture editing, publication or deployment."
+  ]
+}

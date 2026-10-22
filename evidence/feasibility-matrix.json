@@ -285,19 +285,34 @@
       "locale": "vi",
       "requirements": "vietnamese-combining-marks",
       "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
-      "packFingerprint": "c646ba663eeb3f103edcb1e69683edc72db65a51e03b4cf20c3576e5da9aef6c",
+      "packFingerprint": "ffe12348cfa66b4a5a6fa8dcd90a928af85b13d3561d09950c3e31bfce233d94",
       "sampleIds": [
-        "local/10_pm.json:L0012",
-        "local/m.json:L0014"
+        "local/m1.json:L0001",
+        "local/m1.json:L0002",
+        "local/m1.json:L0003"
       ],
-      "sample": "Tiếng Việt Ắ ấ ệ ộ ắ Helltaker 5:15pm",
-      "textSurface": "legacy UnityEngine.UI.Text; one menu label and one dialogue line",
+      "sample": "•  Ắắ Ấấ Ếế Ệệ Ộộ Ưư Đđ ắ  • / Ắắ Ấấ Ếế Ệệ Ộộ Ưư Đđ ắ / Helltaker — café Åå Čč Őő",
+      "textSurface": "Legacy Unity dialogue header font 359 and body font 358",
       "staticEncodingAndReadback": "passed",
-      "fontGlyphCoverage": "not-run",
-      "shapingBidiLayout": "not-run",
-      "runtimeAndProgression": "not-run",
-      "feasibility": "unverified",
-      "nextAction": "Test this exact probe on the actual game renderer, including wrapping and progression; inspect its font assets."
+      "fontGlyphCoverage": "53 additions in body and 74 in header font; original glyphs preserved; bounded Latin/Greek sample corpus.",
+      "shapingBidiLayout": "NFC diagnostic sample visually reviewed in both roles; raw Vietnamese decomposed marks fail placement.",
+      "runtimeAndProgression": "Original opening advanced into the synthetic sample; continuation out of sample not run.",
+      "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
+      "nextAction": "Verify sample continuation, dense/narrow UI and full corpus; integrate tested NFC policy into final serialization only with explicit source/target bindings.",
+      "initialSerializationProbe": {
+        "packFingerprint": "c646ba663eeb3f103edcb1e69683edc72db65a51e03b4cf20c3576e5da9aef6c",
+        "sampleIds": [
+          "local/10_pm.json:L0012",
+          "local/m.json:L0014"
+        ],
+        "sample": "Tiếng Việt Ắ ấ ệ ộ ắ Helltaker 5:15pm",
+        "textSurface": "legacy UnityEngine.UI.Text; one menu label and one dialogue line"
+      },
+      "runtimeEvidence": {
+        "path": "evidence/alphabet-feasibility-review-01/review.json",
+        "sha256": "bf5d4b55db03de21a43689238978f1f84051fa7970abfc5f50adb31f837f8412",
+        "fontPatchSha256": "41cbc898bd6b9e51ceaae8bbcdbf5073f6335a6e85e6e7b85ff105a5c57aa877"
+      }
     },
     {
       "locale": "id",
@@ -448,19 +463,34 @@
       "locale": "ro",
       "requirements": "latin-and-diacritics",
       "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
-      "packFingerprint": "c85052a36f955075acd630db793c156d375aece1715ff201016708569014ff8c",
+      "packFingerprint": "c3fc8e97aba097aaf6a1fedeae7687a3755fbe981f206bfccff25123968706e2",
       "sampleIds": [
-        "local/10_pm.json:L0012",
-        "local/m.json:L0014"
+        "local/m1.json:L0001",
+        "local/m1.json:L0002",
+        "local/m1.json:L0003"
       ],
-      "sample": "Română ăâîșț Helltaker 5:15pm",
-      "textSurface": "legacy UnityEngine.UI.Text; one menu label and one dialogue line",
+      "sample": "•  Ăă Ââ Îî Șș Țț  • / Ăă Ââ Îî Șș Țț / Helltaker — café Åå Čč Őő",
+      "textSurface": "Legacy Unity dialogue header font 359 and body font 358",
       "staticEncodingAndReadback": "passed",
-      "fontGlyphCoverage": "not-run",
-      "shapingBidiLayout": "not-run",
-      "runtimeAndProgression": "not-run",
-      "feasibility": "unverified",
-      "nextAction": "Test this exact probe on the actual game renderer, including wrapping and progression; inspect its font assets."
+      "fontGlyphCoverage": "53 additions in body and 74 in header font; original glyphs preserved; bounded Latin/Greek sample corpus.",
+      "shapingBidiLayout": "Reviewed selected precomposed diacritics and letter pairs in header/body; full layout pending.",
+      "runtimeAndProgression": "Original opening advanced into the synthetic sample; continuation out of sample not run.",
+      "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
+      "nextAction": "Verify sample continuation, dense/narrow UI and full corpus; integrate tested NFC policy into final serialization only with explicit source/target bindings.",
+      "initialSerializationProbe": {
+        "packFingerprint": "c85052a36f955075acd630db793c156d375aece1715ff201016708569014ff8c",
+        "sampleIds": [
+          "local/10_pm.json:L0012",
+          "local/m.json:L0014"
+        ],
+        "sample": "Română ăâîșț Helltaker 5:15pm",
+        "textSurface": "legacy UnityEngine.UI.Text; one menu label and one dialogue line"
+      },
+      "runtimeEvidence": {
+        "path": "evidence/alphabet-feasibility-review-01/review.json",
+        "sha256": "bf5d4b55db03de21a43689238978f1f84051fa7970abfc5f50adb31f837f8412",
+        "fontPatchSha256": "41cbc898bd6b9e51ceaae8bbcdbf5073f6335a6e85e6e7b85ff105a5c57aa877"
+      }
     },
     {
       "locale": "hi",
@@ -500,21 +530,36 @@
     },
     {
       "locale": "el",
-      "requirements": "latin-and-diacritics",
+      "requirements": "greek-and-diacritics",
       "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
-      "packFingerprint": "854c553ce987c4e985b4f203b00f8fb1847fe5fd647e28a07d18c83a02ff80a5",
+      "packFingerprint": "15a2c1a051eca75ea02c9045083ad9032d7340f41898b23dbf191bb0b5e399d0",
       "sampleIds": [
-        "local/10_pm.json:L0012",
-        "local/m.json:L0014"
+        "local/m1.json:L0001",
+        "local/m1.json:L0002",
+        "local/m1.json:L0003"
       ],
-      "sample": "Ελληνικά άέήίόύώ ΐΰ Helltaker 5:15pm",
-      "textSurface": "legacy UnityEngine.UI.Text; one menu label and one dialogue line",
+      "sample": "•  Αα Εε Ηη Ιι Οο Υυ Ωω άέήίόύώ ΐΰ  • / Αα Εε Ηη Ιι Οο Υυ Ωω άέήίόύώ ΐΰ / Helltaker — café Åå Čč Őő",
+      "textSurface": "Legacy Unity dialogue header font 359 and body font 358",
       "staticEncodingAndReadback": "passed",
-      "fontGlyphCoverage": "not-run",
-      "shapingBidiLayout": "not-run",
-      "runtimeAndProgression": "not-run",
-      "feasibility": "unverified",
-      "nextAction": "Test this exact probe on the actual game renderer, including wrapping and progression; inspect its font assets."
+      "fontGlyphCoverage": "53 additions in body and 74 in header font; original glyphs preserved; bounded Latin/Greek sample corpus.",
+      "shapingBidiLayout": "Reviewed selected precomposed diacritics and letter pairs in header/body; full layout pending.",
+      "runtimeAndProgression": "Original opening advanced into the synthetic sample; continuation out of sample not run.",
+      "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
+      "nextAction": "Verify sample continuation, dense/narrow UI and full corpus; integrate tested NFC policy into final serialization only with explicit source/target bindings.",
+      "initialSerializationProbe": {
+        "packFingerprint": "854c553ce987c4e985b4f203b00f8fb1847fe5fd647e28a07d18c83a02ff80a5",
+        "sampleIds": [
+          "local/10_pm.json:L0012",
+          "local/m.json:L0014"
+        ],
+        "sample": "Ελληνικά άέήίόύώ ΐΰ Helltaker 5:15pm",
+        "textSurface": "legacy UnityEngine.UI.Text; one menu label and one dialogue line"
+      },
+      "runtimeEvidence": {
+        "path": "evidence/alphabet-feasibility-review-01/review.json",
+        "sha256": "bf5d4b55db03de21a43689238978f1f84051fa7970abfc5f50adb31f837f8412",
+        "fontPatchSha256": "41cbc898bd6b9e51ceaae8bbcdbf5073f6335a6e85e6e7b85ff105a5c57aa877"
+      }
     },
     {
       "locale": "bg",

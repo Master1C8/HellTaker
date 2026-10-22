@@ -631,3 +631,30 @@ The Ukrainian opening guard matches both the script sample and the control line.
 Its regression rejects a Russian opening and a missing script line even when the
 Latin control line is retained. Six opening-guard tests pass. All runtime swaps
 were restored; original and preview native trees and tables were checked afterward.
+
+## Greek and Latin diacritic role probes
+
+`tools/build_alphabet_feasibility_probe.py --locale vi --normalization NFC
+--output <new-directory>` prepares diagnostic pairs for `vi`, `ro` or `el` in
+the actual header and body fields. The original English opening is retained, so
+the established English guard can advance into the sample. These are synthetic
+font tests, not translated game content. Original Crimson Pro lacks the Greek
+sample coverage; Amiri also lacks selected Vietnamese and Romanian characters.
+The candidate adds 53 and 74 glyphs respectively while preserving existing
+outlines and metrics. The extension helper now accepts explicit ranges; its
+default remains Cyrillic-only and produces the same earlier Cyrillic asset bytes.
+
+`evidence/alphabet-feasibility-review-01/review.json` retains all four runs and
+eight reviewed frames. Raw Vietnamese decomposed marks drift right in both roles.
+With the same font bytes, NFC converts the diagnostic value to canonically
+equivalent precomposed characters and the marks render attached. Greek and
+Romanian sample pairs render in both header and body. This is limited role
+acceptance: continuation out of the sample, dense/narrow UI and full corpus
+coverage remain pending. NFC is currently a probe option, not an implemented
+production policy, and does not repair arbitrary shaping or bidi requirements.
+
+Three focused tests cover default/explicit font ranges, rejection of an unrelated
+script and preservation of controls and compatibility characters under NFC.
+Keep logical and displayed values bound separately when adopting this mechanism;
+never use NFKC, strip marks or change wording to conceal renderer failures.
+Original game and restored preview hashes were verified after every run group.
