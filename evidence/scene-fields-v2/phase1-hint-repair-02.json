@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate; static checks passed; runtime pending",
+  "inputs": {
+    "Managed/Assembly-CSharp.dll": "19da36048bcae55786e097ad2901ed4cab1937a9268628095218bfb9733819f7",
+    "globalgamemanagers": "60874ace9eb7271602938cd00b53dc9d5d0f5064d9c4242bf82d9cee6f9a1e2c",
+    "level21": "977d477dce57a84cc6e79e4340115a7bc6c4afcbb07d919c5ac570c531e0de40",
+    "sharedassets21.assets": "51256001f4c2f803ceaee4db76a730c6b5606315c6769e41e4f6017e4442db30",
+    "sharedassets0.assets": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75"
+  },
+  "recipeSha256": "51c496116747d6a1d6d8d3e2e2ed21907ff67822dff61fe25832c62eb97f85f2",
+  "reviewedIlSha256": "69a1cedd8c67db38ffd22be3934b4f6be63433a64aad274b693615319aba5e2e",
+  "decodedObjectsSha256": "820dde366944785b34a7ba5eaca0349e882afa40c33a3b883e08106224380f9c",
+  "outputSha256": "41373b13d1432bcbb8a2a51b0c1fdaf94c2fbfbe4864657d09ec8ae57ced8789",
+  "changedObject": "level21:62",
+  "changedField": "m_IsActive",
+  "before": 1,
+  "after": 0,
+  "verifiedObjects": 958,
+  "allOtherObjectsByteExact": true,
+  "texturesUnchanged": true,
+  "sourceWrites": false,
+  "translationChanges": false,
+  "ordinaryMovementBound": {
+    "start": [
+      0.5,
+      -1.0
+    ],
+    "hint": [
+      25.5,
+      -1.0
+    ],
+    "initialWill": 21,
+    "requiredHorizontalTravel": 24.30000001192093,
+    "inputAxes": [
+      {
+        "m_Name": "Horizontal",
+        "descriptiveName": "",
+        "descriptiveNegativeName": "",
+        "negativeButton": "left",
+        "positiveButton": "right",
+        "altNegativeButton": "a",
+        "altPositiveButton": "d",
+        "gravity": 100.0,
+        "dead": 0.0010000000474974513,
+        "sensitivity": 3.0,
+        "snap": true,
+        "invert": false,
+        "type": 0,
+        "axis": 0,
+        "joyNum": 0
+      },
+      {
+        "m_Name": "Vertical",
+        "descriptiveName": "",
+        "descriptiveNegativeName": "",
+        "negativeButton": "down",
+        "positiveButton": "up",
+        "altNegativeButton": "s",
+        "altPositiveButton": "w",
+        "gravity": 1000.0,
+        "dead": 0.0010000000474974513,
+        "sensitivity": 3.0,
+        "snap": true,
+        "invert": false,
+        "type": 0,
+        "axis": 0,
+        "joyNum": 0
+      },
+      {
+        "m_Name": "Horizontal",
+        "descriptiveName": "",
+        "descriptiveNegativeName": "",
+        "negativeButton": "",
+        "positiveButton": "",
+        "altNegativeButton": "",
+        "altPositiveButton": "",
+        "gravity": 0.0,
+        "dead": 0.1899999976158142,
+        "sensitivity": 1.0,
+        "snap": false,
+        "invert": false,
+        "type": 2,
+        "axis": 0,
+        "joyNum": 0
+      },
+      {
+        "m_Name": "Horizontal",
+        "descriptiveName": "",
+        "descriptiveNegativeName": "",
+        "negativeButton": "",
+        "positiveButton": "",
+        "altNegativeButton": "",
+        "altPositiveButton": "",
+        "gravity": 0.0,
+        "dead": 0.1899999976158142,
+        "sensitivity": 1.0,
+        "snap": false,
+        "invert": false,
+        "type": 2,
+        "axis": 2,
+        "joyNum": 0
+      },
+      {
+        "m_Name": "Vertical",
+        "descriptiveName": "",
+        "descriptiveNegativeName": "",
+        "negativeButton": "",
+        "positiveButton": "",
+        "altNegativeButton": "",
+        "altPositiveButton": "",
+        "gravity": 0.0,
+        "dead": 0.1899999976158142,
+        "sensitivity": 1.0,
+        "snap": false,
+        "invert": true,
+        "type": 2,
+        "axis": 1,
+        "joyNum": 0
+      },
+      {
+        "m_Name": "Vertical",
+        "descriptiveName": "",
+        "descriptiveNegativeName": "",
+        "negativeButton": "",
+        "positiveButton": "",
+        "altNegativeButton": "",
+        "altPositiveButton": "",
+        "gravity": 0.0,
+        "dead": 0.1899999976158142,
+        "sensitivity": 1.0,
+        "snap": false,
+        "invert": false,
+        "type": 2,
+        "axis": 3,
+        "joyNum": 0
+      }
+    ],
+    "effectivePlayerClips": [
+      {
+        "name": "sub67_idle_S",
+        "sha256": "d6b748ea2f7b986b248e60618b98dae0387ccf92c4cc0c150a7f0bcbb534b78f"
+      },
+      {
+        "name": "sub67__kick",
+        "sha256": "6f945190be8ebb7f7f1c9857b952b1ca431e838a34dc305c82d4dfd8f3ca9d9f"
+      },
+      {
+        "name": "hero100_win",
+        "sha256": "8d8a36bb7eb156d85148ec6de992f3983e86ef164b2d597da174f5cd34b9ec16"
+      },
+      {
+        "name": "hero100_laugh",
+        "sha256": "18ef4d9d77bb70c115f88a190a6b69451efc7dafa6aa612f8cad3df9354e25b1"
+      },
+      {
+        "name": "sub67_dash",
+        "sha256": "2a6165107b60284e854c76bfc24ba436bf6c3817541e752cbed34129687d0936"
+      }
+    ]
+  },
+  "limits": [
+    "Bound assumes normal cardinal input, serialized initial state and inspected game code.",
+    "Not proof about external modifications, engine bugs or arbitrary coroutine manipulation.",
+    "Disabling a GameObject also skips its Start; in-game neighboring behavior is unverified."
+  ]
+}
