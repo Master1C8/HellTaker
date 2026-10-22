@@ -797,3 +797,11 @@ This is a bounded prototype, not a completed localization compiler. Combined
 shaped dialogue, continuation, header/small UI, final corpus and Hebrew/Hindi/Thai
 remain unverified. The original and restored preview each match 258 native files
 and 47 tables; all five probe processes are absent. New translation remains on hold.
+
+`evidence/complex-itemization-01/review.json` extends static shaping/layout/baking
+to Hebrew, Hindi and Thai using pinned OFL donors and explicit script runs.
+Twenty-one focused tests pass. Arabic/Persian assets reproduce the previously
+reviewed native bytes; the three new scripts have unlaunched diagnostic builds.
+A font/pack-bound opening guard passed, but the foreground safety check rejected
+Return while another application was active. No key was sent; original and preview
+files remain verified. Combined dialogue and continuation are still pending.

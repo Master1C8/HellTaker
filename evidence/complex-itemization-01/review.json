@@ -1,0 +1,117 @@
+{
+  "status": "five-script-static-foundation; three new native candidates unlaunched",
+  "builds": [
+    {
+      "locale": "ar",
+      "patchSha256": "69313c415efb219033ed8f96bcea6139e3da3a7574c2ff92b06b9bfb570e3b2d",
+      "fontSha256": "bdb450b65e2f1941512c8f532e3ca4cf95f5f8e15bec2f207af0cd4d48ff5ae5",
+      "lineHeightHypothesis": 57.796875,
+      "staticNativeObjects": 735,
+      "changedObjects": [
+        358
+      ],
+      "runtime": "Byte-identical to prior bounded native sample; no broader acceptance."
+    },
+    {
+      "locale": "fa",
+      "patchSha256": "6924065ef2631e929df16fca82acacaa54f79a8ecee3ee76e546ffbb0c5515cc",
+      "fontSha256": "8e1273197fd26c8d613e363005a935fff065d8cadb511d2c4c5720fb275dc493",
+      "lineHeightHypothesis": 55.0546875,
+      "staticNativeObjects": 735,
+      "changedObjects": [
+        358
+      ],
+      "runtime": "Byte-identical to prior bounded native sample; no broader acceptance."
+    },
+    {
+      "locale": "he",
+      "patchSha256": "60936ad3f8fd0c3ddd18d0b376b0356afe83e91cef47f1878f23fe04020746ca",
+      "fontSha256": "f7cece0775265e9605547f2bad951068302dd1a7064fdea2370cce8d3535dde0",
+      "lineHeightHypothesis": 40.21875,
+      "staticNativeObjects": 735,
+      "changedObjects": [
+        358
+      ],
+      "runtime": "not-run for new script"
+    },
+    {
+      "locale": "hi",
+      "patchSha256": "2704bc5886cc5955557bdd713e562b8aa1489add70a4bd53c828d307d8cb4ac7",
+      "fontSha256": "806f997d225c94328bd1dcd76f86fd8939e60c751738503b2b5668b4491c5f5f",
+      "lineHeightHypothesis": 40.0078125,
+      "staticNativeObjects": 735,
+      "changedObjects": [
+        358
+      ],
+      "runtime": "not-run for new script"
+    },
+    {
+      "locale": "th",
+      "patchSha256": "51e50c24d2cdab6b02d145f65d11cfc6388a21f49ac88753a39d18606a93a5db",
+      "fontSha256": "5a2951879269abccc19a0393940f0cd14941692cfdf52c09d15e590a2fc8ceb9",
+      "lineHeightHypothesis": 45.84375,
+      "staticNativeObjects": 735,
+      "changedObjects": [
+        358
+      ],
+      "runtime": "not-run for new script"
+    }
+  ],
+  "tests": {
+    "passed": 21,
+    "boundary": "Actual pinned fonts and ICU/HarfBuzz: Hebrew mark offsets and mixed numeric direction; Hindi prebase vowel and conjunct substitutions with Latin script boundaries; Thai mark positioning and dictionary wrapping without lost logical content. Existing shaping/layout/baking and sample guard regressions included. Guard test rejects stale font metrics and stale prompt pixels. These tests do not replace native rendering."
+  },
+  "firstTestFailure": "CJK input now rejected at explicit script boundary before missing donor glyph; test expectation updated. Separate missing-donor negative uses allowed Hebrew script with a font lacking Hebrew, plus the matching covered-font positive case.",
+  "dialogueAttempt": {
+    "path": "evidence/shaped-clusters-dialogue-01-ar",
+    "pid": 75347,
+    "processAbsent": true,
+    "openingGuard": "passed with exact pack/font binding; actual original English opening frame reviewed",
+    "outcome": "Foreground guard stopped before any Return. Combined shaped dialogue and continuation remain untested.",
+    "diagnosticObservation": "Tool stderr reported expected PID 75347, AppKit foreground PID 73229, active false, hidden false, policy 0; no key sent. Read-only ps identified foreground PID as /Volumes/KINGSTONMAC/StarCraft II/Versions/Base98310/SC2.app/Contents/MacOS/SC2. This is an observation recorded from tool output, not a retained raw stderr file.",
+    "recovery": "No retry or focus override. Runner now saves first advance stderr for future failures. Continue independent static work while foreground input cannot safely proceed.",
+    "files": {
+      "native-window-windows.json": "62c7322390c5e769bb4e7343fc8134be0657e7f524081a349c9397874b319699",
+      "state.json": "c66df48b14c7d16e12b9cd9c03624287ce2f7544e3c037d3afde4d21f45ab413",
+      "configuration-action.txt": "88f4c998f0d58c79ea3d8372b34f0e3923b399f9f91d46dc7d165b352151f600",
+      "readonly.sb": "c2a7beac411fa502a8bf87ed425f7c2a07caac5f51bf17a8061d9b348847dc07",
+      "capture.json": "a940ac5ff47d7e44c133b9025ea282cc766d59c54b4aa8019f293d400ee989a7",
+      "opening-guard.json": "d0d1bbe42ceae325fa4dc56d1ac87cc9a053fa6f8a80e5e263b91dd295dbcb79",
+      "failure-windows.txt": "62c7322390c5e769bb4e7343fc8134be0657e7f524081a349c9397874b319699",
+      "windows.json": "62c7322390c5e769bb4e7343fc8134be0657e7f524081a349c9397874b319699",
+      "configuration-stderr.txt": "0b6dabdf6024fba195efd74f18006e8d49730f82958b340a5874d388c2ff6b10",
+      "unity.log": "88ef20a4af7ad2a092e13ce5a90c9386c73b6c2d6dbf3d8690b1e612d013cb0d",
+      "launcher.log": "26aa05f20871da51b5c085d582e33b88586680f2ff6ffd1e6c1abc77c7f76ae7",
+      "native-window.png": "5aac219b4044bf974b2387750d07a1ad23b16808eafcf2cb0c52bf3ba141c344"
+    }
+  },
+  "restoration": {
+    "original": {
+      "nativeFiles": 258,
+      "tables": 47
+    },
+    "preview": {
+      "nativeFiles": 258,
+      "tables": 47
+    }
+  },
+  "recipes": {
+    "helltaker_localization/display_shaping.py": "412a4d077716e6c180bbeaef9e304203a5542bb72401c510993e43060d504f80",
+    "helltaker_localization/display_layout.py": "305059eb61b551b13b7ad4f626783d4a460dcb5d8163b85841ac60387c878285",
+    "helltaker_localization/display_baking.py": "d602707ccb3f11d169f824c71b174c83d631c74bff7d131b1c945573b16433cc",
+    "tools/build_shaped_dialogue_probe.py": "a41d9cb8aeefa50d993369eb57f241ba0b95a4e93289d4acc3b54069fc21e29f",
+    "tools/probe_sample_guard.py": "446f60b932b232cc92af36be3ce47302d0e461e55238f6e86ef73dc91f8a196a",
+    "tools/run_guarded_renderer_probe.py": "7ff6a8eb19f7d7d06d094e058db763fe0df1459b3d16fba7d277f08f188686d1",
+    "tests/test_complex_scripts.py": "fd9c6ccd5874a2616d7a0b2b9efb6c5fab482cabc70f3f737455113e02621f72",
+    "tests/test_sample_guard.py": "dd4cf805ee06023c5b69bbbc207c5b660839b67e28294f4e812f64cae97f45e3",
+    "resources/renderer-sample-guards.json": "ab99c9638d7abf1c46cbce8d8ae0d1304cf3334b8a98c4599898afd3903a374f",
+    "resources/fonts/vendor/noto-complex/provenance.json": "2de1317e9bdd19ea6c9bf6425baa69e79a978e8d53aa49f9703f226cbfcaafe4"
+  },
+  "limits": [
+    "Donors are OFL diagnostic Noto Sans merges; final font styling/weight remains undecided.",
+    "Only Latin plus each locale script is supported per shaping run; other scripts reject explicitly. General multilingual fallback and full Unicode paired-punctuation/script-extension behavior are not claimed.",
+    "No game translation, texture changes, engine changes, publication or deployment.",
+    "New Hebrew/Hindi/Thai native candidates not launched; all complex-script combined dialogues and progression still require actual evidence."
+  ],
+  "next": "Native review of new candidates and combined Arabic/Persian dialogue when task-owned foreground can be verified. Complete font roles, layout consumers and corpus integration before new translation."
+}

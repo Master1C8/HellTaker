@@ -17,6 +17,9 @@ from tools.inventory_unity_assets import ui_text
 SAMPLES = {
     'ar': ['العربية ١٢٣ Helltaker 45', 'لَا عَرَبِيّ ٦٧٨ END'],
     'fa': ['می\u200cبینم ۱۲۳ Helltaker 45', 'فارسی ۶۷۸ END'],
+    'he': ['שָׁלוֹם 123 Helltaker 45', 'עִבְרִית 678 END'],
+    'hi': ['हिन्दी कि क्षि १२३ Helltaker', 'त्रि श्री ४५६ END'],
+    'th': ['ภาษาไทย น้ำ กิ่ ๑๒๓ Helltaker', 'ผู้เล่น ๔๕๖ END'],
 }
 
 
@@ -55,6 +58,14 @@ def build(locale, output, clusters=False):
     tree = asset.objects[358].read_typetree()
     target_bytes = bytes(tree['m_FontData'])
     donor_bytes = bytes(asset.objects[359].read_typetree()['m_FontData'])
+    if locale in ('he', 'hi', 'th'):
+        names = {'he': 'Hebrew', 'hi': 'Devanagari', 'th': 'Thai'}
+        vendor = core.PROJECT / 'resources/fonts/vendor/noto-complex'
+        name = 'NotoSans' + names[locale] + 'Latin-Regular.ttf'
+        provenance = core.read_json(vendor / 'provenance.json')
+        donor_bytes = (vendor / name).read_bytes()
+        core.require(core.sha(donor_bytes) == provenance['outputs'][name]['sha256'], 'Pinned complex donor changed')
+        core.require(clusters, 'New script probes require positioned cluster baking')
     target, donor = TTFont(BytesIO(target_bytes)), TTFont(BytesIO(donor_bytes))
     original_outlines = outlines(target)
     original_metrics = dict(target['hmtx'].metrics)
@@ -187,7 +198,7 @@ def build(locale, output, clusters=False):
               'recipes': {p: core.sha((core.PROJECT / p).read_bytes()) for p in ['tools/build_shaped_dialogue_probe.py', 'helltaker_localization/display_shaping.py', 'helltaker_localization/display_layout.py', 'helltaker_localization/display_baking.py']},
               'limits': ['Two synthetic lines only; no new translation or texture changes.',
                          'Hhea-derived line height is a runtime hypothesis, not yet established Unity behavior.',
-                         'Baked Latin glyphs use donor Amiri styling in this diagnostic; original mapped Latin glyphs remain unchanged.',
+                         'Baked Latin uses the selected diagnostic donor style; original mapped Latin glyphs remain unchanged. Final style selection pending.',
                          'Header font and scene fields unchanged; original installation untouched.']}
     (output / 'patch.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
     return {'locale': locale, 'lineHeight': native_line_height, 'output': str(output)}

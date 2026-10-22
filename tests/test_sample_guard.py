@@ -10,6 +10,20 @@ from tools.probe_menu_guard import compare_menu
 
 
 class SampleGuardTests(unittest.TestCase):
+    def test_metric_bound_opening_rejects_stale_font_and_prompt(self):
+        build = core.PROJECT / 'build/shaped-clusters-ar-03'
+        row = binding('ar', build / 'pack', build, 'opening-prompt')
+        self.assertEqual(row['stateKey'], 'opening-prompt')
+        stale = core.PROJECT / 'build/shaped-clusters-ar-01'
+        # Same encoded dialogue payload; only native font metrics differ.
+        with self.assertRaisesRegex(ValueError, 'Sample font changed'):
+            binding('ar', stale / 'pack', stale, 'opening-prompt')
+        from tools.probe_opening_guard import compare
+        with Image.open(core.PROJECT / row['referenceFrame']) as current, Image.open(core.PROJECT / 'evidence/shaped-clusters-runtime-02-ar-marks/native-window.png') as old:
+            self.assertEqual(compare(current, current, tuple(row['crops'][0])), 0)
+            with self.assertRaisesRegex(ValueError, 'Opening prompt mismatch'):
+                compare(old, current, tuple(row['crops'][0]))
+
     def test_exact_pack_and_font_binding(self):
         build = core.PROJECT / 'build/cjk-feasibility-ja-01'
         row = binding('ja', build / 'pack', build)

@@ -7,6 +7,10 @@ ICU C API: https://unicode-org.github.io/icu-docs/apidoc/released/icu4c/ubidi_8h
 import ctypes as C
 import hashlib
 import uharfbuzz as hb
+from fontTools.unicodedata import script
+
+LOCALES = {'ar': ('rtl', 'Arab'), 'fa': ('rtl', 'Arab'),
+           'he': ('rtl', 'Hebr'), 'hi': ('ltr', 'Deva'), 'th': ('ltr', 'Thai')}
 
 PARAGRAPH_SEPARATORS = '\n\r\v\f\x85\u2028\u2029\x1c\x1d\x1e'
 
@@ -97,11 +101,45 @@ class IcuBidi:
             self.lib.ubidi_close(handle)
 
 
-def shape_arabic_runs(text, font_bytes, locale, line_range=None):
-    if locale not in ('ar', 'fa'):
-        raise ValueError('Only Arabic/Persian shaping is implemented in this stage')
+def script_runs(run, primary_script):
+    """Split one bidi run without dropping common/inherited characters.
+
+    The bounded donor contract permits Latin plus the locale script. Common and
+    inherited characters follow the preceding explicit script, or the next one
+    at a leading boundary. Unsupported scripts fail rather than guessing fonts.
+    """
+    text = run['logical']
+    kinds = [script(c) for c in text]
+    strong = [k for k in kinds if k not in ('Zyyy', 'Zinh')]
+    if any(k not in ('Latn', primary_script) for k in strong):
+        raise ValueError('Unsupported script in locale shaping run')
+    current = strong[0] if strong else primary_script
+    resolved = []
+    for kind in kinds:
+        if kind not in ('Zyyy', 'Zinh'):
+            current = kind
+        resolved.append(current)
+    parts = []
+    start = 0
+    while start < len(text):
+        end = start + 1
+        while end < len(text) and resolved[end] == resolved[start]:
+            end += 1
+        first = run['startUtf16'] + len(text[:start].encode('utf-16-le')) // 2
+        limit = first + len(text[start:end].encode('utf-16-le')) // 2
+        parts.append(dict(startUtf16=first, endUtf16=limit, logical=text[start:end],
+                          direction=run['direction'], script=resolved[start]))
+        start = end
+    return list(reversed(parts)) if run['direction'] == 'rtl' else parts
+
+
+def shape_runs(text, font_bytes, locale, line_range=None):
+    if locale not in LOCALES:
+        raise ValueError('Unsupported shaping locale')
+    direction, primary = LOCALES[locale]
     icu = IcuBidi()
-    runs = icu.runs(text, 'rtl', line_range)
+    bidi_runs = icu.runs(text, direction, line_range)
+    runs = [part for run in bidi_runs for part in script_runs(run, primary)]
     face = hb.Face(font_bytes)
     font = hb.Font(face)
     font.scale = (face.upem, face.upem)
@@ -109,6 +147,7 @@ def shape_arabic_runs(text, font_bytes, locale, line_range=None):
         buffer = hb.Buffer()
         buffer.add_str(run['logical'])
         buffer.guess_segment_properties()
+        buffer.script = run['script']
         buffer.direction = run['direction']
         buffer.language = locale
         hb.shape(font, buffer)
@@ -122,7 +161,14 @@ def shape_arabic_runs(text, font_bytes, locale, line_range=None):
                            'advance': [position.x_advance, position.y_advance],
                            'offset': [position.x_offset, position.y_offset]})
         run['glyphs'] = glyphs
-    return {'logical': text, 'locale': locale, 'baseDirection': 'rtl',
+    return {'logical': text, 'locale': locale, 'baseDirection': direction,
             'fontSha256': hashlib.sha256(font_bytes).hexdigest(), 'unitsPerEm': face.upem,
             'versions': icu.versions, 'runsInVisualOrder': runs,
             'status': 'static-directional-shaping-only; layout and runtime pending'}
+
+
+def shape_arabic_runs(text, font_bytes, locale, line_range=None):
+    """Compatibility entry point for the original Arabic/Persian contract."""
+    if locale not in ('ar', 'fa'):
+        raise ValueError('Only Arabic/Persian shaping is implemented in this entry point')
+    return shape_runs(text, font_bytes, locale, line_range)

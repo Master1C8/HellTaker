@@ -91,6 +91,24 @@ replace the protected opening control prompt with a second sample was rejected
 by pack validation before launch; that optional route was removed. The existing
 control protection remains in force. New translation remains on hold.
 
+The five-script static foundation is recorded in
+`evidence/complex-itemization-01/review.json`. Bidi runs are subdivided into the
+locale script and Latin, with explicit HarfBuzz script tags. Common/inherited
+characters retain contextual script assignment; other scripts reject explicitly.
+Pinned OFL Noto Sans merged donors supply Hebrew, Devanagari and Thai diagnostic
+glyphs. Tests cover Hebrew marks/numbers, Hindi prebase vowels/conjuncts and Thai
+mark positioning/dictionary breaks. All five synthetic resource builds pass
+serialization checks; Arabic and Persian assets remain byte-identical to the
+previous native candidates. The three new scripts have no native acceptance yet.
+
+The exact font/pack-bound opening guard passed in
+`evidence/shaped-clusters-dialogue-01-ar`, but the foreground guard stopped Return:
+the observed active PID belonged to StarCraft II. No input or repeat activation
+attempt followed; restoration passed. This is a current runtime-input constraint,
+not a renderer defect or a reason to bypass focus protection. Resume the preserved
+candidate only when task-owned foreground can be verified. Before additional runs,
+reconcile any live task process; do not treat a recorded receipt as proof of one.
+
 `evidence/latin-layout-review-01/review.json` establishes a layout regression:
 extending the first body record to wrap onto two lines hides the unchanged next
 record. The compiler must validate assembled native dialogue blocks against both

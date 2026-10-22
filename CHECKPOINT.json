@@ -935,7 +935,7 @@
     "textureChanges": false,
     "ownerReply": "Да, разработать обработчик по плану",
     "implementationEvidence": "evidence/display-shaping-foundation-01/report.json",
-    "remaining": "Verify combined native dialogue and continuation with metric-bound guards, then extend script itemization/font binding to Hebrew, Hindi and Thai.",
+    "remaining": "Native review of new candidates and combined Arabic/Persian dialogue when task-owned foreground can be verified. Complete font roles, layout consumers and corpus integration before new translation.",
     "layoutEvidence": "evidence/display-layout-foundation-01/report.json",
     "layoutStatus": "Static Arabic/Persian paragraph-aware layout and whole-block budget checks passed; native renderer unverified."
   },
@@ -983,6 +983,22 @@
         "tables": 47
       }
     },
+    "newTranslation": false,
+    "textureChanges": false
+  },
+  "complexScriptItemization": {
+    "status": "five-script-static-foundation; three new native candidates unlaunched",
+    "review": "evidence/complex-itemization-01/review.json",
+    "sha256": "e8f9a9186a18f93c60849567116a4dfa7f0b172f66c9cf73dd0d7b42caf62f34",
+    "testsPassed": 21,
+    "nativeArabicPersian": "Current recipes reproduce previously reviewed native assets byte-for-byte.",
+    "newNativeCandidates": [
+      "he",
+      "hi",
+      "th"
+    ],
+    "runtimeConstraint": "Bound opening passed; foreground check stopped before Return because another application was active. No repeat or guard bypass.",
+    "next": "Native review of new candidates and combined Arabic/Persian dialogue when task-owned foreground can be verified. Complete font roles, layout consumers and corpus integration before new translation.",
     "newTranslation": false,
     "textureChanges": false
   }

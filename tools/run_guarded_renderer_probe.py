@@ -12,6 +12,7 @@ ap.add_argument('--composed-bundle',type=Path,help='Verified Russian draft bundl
 ap.add_argument('--test-failure-after-bundle-writes',type=int,help='Inject failure after this many bundle writes; never launches')
 ap.add_argument('--advance-once',action='store_true')
 ap.add_argument('--advance-reviewed-sample',help='Exact registered probe locale; one guarded Return after the sample dialogue')
+ap.add_argument('--opening-reviewed-sample',help='Exact font/pack-bound opening guard locale')
 ap.add_argument('--initial-screen',choices=['opening-prompt','beelzebub-intro','auto'],default='opening-prompt')
 ap.add_argument('--opening-reference-locale',choices=['en','ru','uk-probe'],default='en')
 ap.add_argument('--advance-to-main-menu',action='store_true',help='One additional guarded Return after the reviewed Russian introduction')
@@ -30,6 +31,8 @@ ap.add_argument('--test-failure-after-table',action='store_true',help='Exercise 
 ap.add_argument('--start-from-configuration',action='store_true');args=ap.parse_args()
 if args.composed_bundle and (args.font_patch or args.phase1_repair or args.secret_path_repair):
     raise ValueError('Composed bundle cannot be mixed with individual native layers')
+if args.opening_reviewed_sample and (not args.advance_once or not args.font_patch or args.composed_bundle or args.advance_to_main_menu or args.opening_reference_locale!='en' or args.initial_screen!='opening-prompt' or args.capture_backend!='native-window'):
+    raise ValueError('Bound opening requires an isolated native font probe with one advance')
 if args.advance_reviewed_sample and (not args.advance_once or not args.font_patch or args.composed_bundle or args.advance_to_main_menu or args.initial_screen!='opening-prompt' or args.opening_reference_locale!='en' or args.capture_backend!='native-window'):
     raise ValueError('Sample continuation requires an isolated font probe and the guarded English opening only')
 if args.test_failure_after_bundle_writes is not None and (not args.composed_bundle or not 1 <= args.test_failure_after_bundle_writes <= 50):
@@ -84,7 +87,13 @@ if args.font_patch:
     if sha(font_original)!=patch['sourceSha256'] or sha(font_payload)!=patch['patchSha256']:raise RuntimeError('Font patch hash mismatch')
     (run/'original-sharedassets0.assets').write_bytes(font_original)
     state['fontPatch']={'sourceSha256':sha(font_original),'patchSha256':sha(font_payload),'restoration':'pending'}
-sample_binding=None
+sample_binding=opening_binding=None
+if args.opening_reviewed_sample:
+    from tools.probe_sample_guard import binding, inspect as inspect_sample
+    opening_binding=binding(args.opening_reviewed_sample,args.probe_pack,args.font_patch,'opening-prompt')
+    state['openingBinding']=opening_binding
+    state['recipes']['probe_sample_guard.py']=sha((ROOT/'tools/probe_sample_guard.py').read_bytes())
+    state['sampleRegistrySha256']=sha((ROOT/'resources/renderer-sample-guards.json').read_bytes())
 if args.advance_reviewed_sample:
     from tools.probe_sample_guard import binding, inspect as inspect_sample
     sample_binding=binding(args.advance_reviewed_sample,args.probe_pack,args.font_patch)
@@ -169,9 +178,13 @@ try:
                     initial_screen=detect_russian_entry(run/'native-window.png')
                 state['detectedInitialScreen']=initial_screen
                 if initial_screen=='opening-prompt':
-                    guard=subprocess.check_output(['/Users/antonkrutov/Desktop/This is police/.venv-localization/bin/python',str(ROOT/'tools/probe_opening_guard.py'),str(run/'native-window.png'),'--pid',str(proc.pid),'--reference-locale',args.opening_reference_locale],text=True,timeout=10)
+                    if opening_binding:
+                        guard=json.dumps(inspect_sample(run/'native-window.png',proc.pid,opening_binding,runtime))
+                    else:
+                        guard=subprocess.check_output(['/Users/antonkrutov/Desktop/This is police/.venv-localization/bin/python',str(ROOT/'tools/probe_opening_guard.py'),str(run/'native-window.png'),'--pid',str(proc.pid),'--reference-locale',args.opening_reference_locale],text=True,timeout=10)
                     (run/'opening-guard.json').write_text(guard)
-                    action=subprocess.check_output([str(advance_helper),str(proc.pid),str(run/'opening-guard.json')],text=True,timeout=45)
+                    with (run/'advance-stderr.txt').open('w') as errors:
+                        action=subprocess.check_output([str(advance_helper),str(proc.pid),str(run/'opening-guard.json')],stderr=errors,text=True,timeout=45)
                     (run/'advance-action.json').write_text(action)
                     time.sleep(3)
                     if proc.poll() is not None:raise RuntimeError('Game exited during progression probe')

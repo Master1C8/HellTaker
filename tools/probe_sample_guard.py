@@ -6,11 +6,13 @@ from tools.probe_opening_guard import compare
 REGISTRY=core.PROJECT/'resources/renderer-sample-guards.json'
 
 
-def binding(locale, pack, font_patch):
-    samples=core.read_json(REGISTRY)['samples']
+def binding(locale, pack, font_patch, state='sample-dialogue'):
+    core.require(state in ('sample-dialogue','opening-prompt'),'Unsupported bound probe state')
+    samples=core.read_json(REGISTRY)['openings' if state=='opening-prompt' else 'samples']
     core.require(locale in samples,'Unknown sample guard locale')
     row=samples[locale]
     core.require(row['status']=='visually-reviewed','Sample not visually reviewed')
+    core.require(row.get('stateKey','sample-dialogue')==state,'Bound probe state mismatch')
     core.verify_pack(pack)
     # verify_pack validates the payload; read the versioned manifest for binding.
     info=core.read_json(pack/'pack.json')
@@ -31,7 +33,9 @@ def inspect(frame_path, pid, row, runtime):
     core.require(core.sha(reference.read_bytes())==row['referenceSha256'],'Reviewed sample frame changed')
     with Image.open(frame_path) as frame,Image.open(reference) as expected:
         errors=[compare(frame,expected,tuple(crop)) for crop in row['crops']]
-    return dict(status='passed',pid=pid,stateKey='sample-dialogue',locale=row['locale'],
+    state=row.get('stateKey','sample-dialogue')
+    core.require(state in ('sample-dialogue','opening-prompt'),'Unsupported bound probe state')
+    return dict(status='passed',pid=pid,stateKey=state,locale=row['locale'],
                 packFingerprint=row['packFingerprint'],fontPatchSha256=row['fontPatchSha256'],
                 referenceSha256=row['referenceSha256'],frameSha256=core.sha(frame_path.read_bytes()),
-                cropErrors=errors,action='One Return to original English choice menu; next-state verification required')
+                cropErrors=errors,action='One Return; next-state verification required')

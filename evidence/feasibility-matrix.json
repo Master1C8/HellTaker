@@ -418,7 +418,11 @@
       "shapingBidiLayout": "not-run",
       "runtimeAndProgression": "not-run",
       "feasibility": "unverified",
-      "nextAction": "Test this exact probe on the actual game renderer, including wrapping and progression; inspect its font assets."
+      "nextAction": "Native review of new candidates and combined Arabic/Persian dialogue when task-owned foreground can be verified. Complete font roles, layout consumers and corpus integration before new translation.",
+      "itemizedCompilerProbe": {
+        "review": "evidence/complex-itemization-01/review.json",
+        "status": "static candidate; native review pending"
+      }
     },
     {
       "locale": "vi",
@@ -531,7 +535,7 @@
       "shapingBidiLayout": "Limited shaped opening prototype observed; complete bidi, mixed text and wrapping remain unverified.",
       "runtimeAndProgression": "Shaped synthetic opening advanced to Beelzebub dialogue.",
       "feasibility": "limited-prototype-pass; full locale feasibility unverified",
-      "nextAction": "Verify combined native dialogue and continuation with metric-bound guards, then extend script itemization/font binding to Hebrew, Hindi and Thai.",
+      "nextAction": "Native review of new candidates and combined Arabic/Persian dialogue when task-owned foreground can be verified. Complete font roles, layout consumers and corpus integration before new translation.",
       "runtimeEvidence": {
         "path": "evidence/renderer-probe-10/review.json",
         "sha256": "b43484a46ac5b138505f6600e6a17316047bd57febe45a5eb79ad39de82a4fba",
@@ -592,6 +596,10 @@
         },
         "newTranslation": false,
         "textureChanges": false
+      },
+      "itemizedCompilerProbe": {
+        "review": "evidence/complex-itemization-01/review.json",
+        "status": "reproduces prior limited native sample bytes; combined dialogue pending"
       }
     },
     {
@@ -682,7 +690,7 @@
       "shapingBidiLayout": "Original-font opening baseline: disconnected letters and wrong reading order; ZWNJ handling not accepted.",
       "runtimeAndProgression": "Original-font opening baseline failed direction/shaping requirements; progression not accepted.",
       "feasibility": "baseline-failed; replacement mechanism not yet established",
-      "nextAction": "Verify combined native dialogue and continuation with metric-bound guards, then extend script itemization/font binding to Hebrew, Hindi and Thai.",
+      "nextAction": "Native review of new candidates and combined Arabic/Persian dialogue when task-owned foreground can be verified. Complete font roles, layout consumers and corpus integration before new translation.",
       "baselineRuntimeEvidence": {
         "run": "evidence/script-runtime-01-fa",
         "status": "failed",
@@ -726,6 +734,10 @@
         },
         "newTranslation": false,
         "textureChanges": false
+      },
+      "itemizedCompilerProbe": {
+        "review": "evidence/complex-itemization-01/review.json",
+        "status": "reproduces prior limited native sample bytes; combined dialogue pending"
       }
     },
     {
@@ -789,13 +801,17 @@
       "shapingBidiLayout": "Original-font opening baseline: pre-base vowels and conjuncts not composed correctly.",
       "runtimeAndProgression": "Original-font opening baseline failed direction/shaping requirements; progression not accepted.",
       "feasibility": "baseline-failed; replacement mechanism not yet established",
-      "nextAction": "Implement the owner-approved build-time shaping/layout compiler; static bidi foundation does not grant native-renderer acceptance.",
+      "nextAction": "Native review of new candidates and combined Arabic/Persian dialogue when task-owned foreground can be verified. Complete font roles, layout consumers and corpus integration before new translation.",
       "baselineRuntimeEvidence": {
         "run": "evidence/script-runtime-01-hi",
         "status": "failed",
         "review": "evidence/script-runtime-01-hi/review.json",
         "reviewSha256": "4e7e432b9dc8d5e315d953334b51d07c4423f775e21b2393fa723472cbfae586",
         "tableSha256": "804f568eb566c96131fc0540aeb168aa0945d849105c097469cee22d5b2dd92f"
+      },
+      "itemizedCompilerProbe": {
+        "review": "evidence/complex-itemization-01/review.json",
+        "status": "static candidate; native review pending"
       }
     },
     {
@@ -965,13 +981,17 @@
       "shapingBidiLayout": "Original-font opening baseline: incorrect LTR visual order and displaced marks.",
       "runtimeAndProgression": "Original-font opening baseline failed direction/shaping requirements; progression not accepted.",
       "feasibility": "baseline-failed; replacement mechanism not yet established",
-      "nextAction": "Implement the owner-approved build-time shaping/layout compiler; static bidi foundation does not grant native-renderer acceptance.",
+      "nextAction": "Native review of new candidates and combined Arabic/Persian dialogue when task-owned foreground can be verified. Complete font roles, layout consumers and corpus integration before new translation.",
       "baselineRuntimeEvidence": {
         "run": "evidence/script-runtime-01-he",
         "status": "failed",
         "review": "evidence/script-runtime-01-he/review.json",
         "reviewSha256": "a74cc12d4bc3360589e04c7a96150910473d81985d2bac3f87c2269ea709ccbe",
         "tableSha256": "afeed47238dd10ba73641efac6d4dc7d5343402ec7b2228be6716b98336e8a31"
+      },
+      "itemizedCompilerProbe": {
+        "review": "evidence/complex-itemization-01/review.json",
+        "status": "static candidate; native review pending"
       }
     }
   ]

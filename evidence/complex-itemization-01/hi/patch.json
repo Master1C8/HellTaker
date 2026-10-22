@@ -1,0 +1,1726 @@
+{
+  "status": "static-native-line-probe-passed; actual renderer pending",
+  "locale": "hi",
+  "asset": "sharedassets0.assets",
+  "bakingMode": "clusters",
+  "sourceSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+  "patchSha256": "2704bc5886cc5955557bdd713e562b8aa1489add70a4bd53c828d307d8cb4ac7",
+  "fontSha256": "806f997d225c94328bd1dcd76f86fd8939e60c751738503b2b5668b4491c5f5f",
+  "donorSha256": "0170c95346aa3984f3b9d96260333e7f58d8b15608c17810aa527b898fbec794",
+  "spans": [
+    {
+      "sourceId": "local/m1.json:L0002",
+      "logical": "हिन्दी कि क्षि १२३ Helltaker",
+      "encoded": "",
+      "clusters": [
+        {
+          "codepoint": 57600,
+          "glyph": "vnShapedClusterE100",
+          "advance": 809,
+          "bounds": [
+            0,
+            -145,
+            824,
+            918
+          ],
+          "sourceClusterUtf16": 0,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 4355,
+              "sourceClusterUtf16": 0,
+              "advance": [
+                259,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            },
+            {
+              "glyphId": 3809,
+              "sourceClusterUtf16": 0,
+              "advance": [
+                531,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 0,
+          "nativeStart": 0
+        },
+        {
+          "codepoint": 57601,
+          "glyph": "vnShapedClusterE101",
+          "advance": 316,
+          "bounds": [
+            0,
+            193,
+            394,
+            637
+          ],
+          "sourceClusterUtf16": 2,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 3950,
+              "sourceClusterUtf16": 2,
+              "advance": [
+                309,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 790,
+          "nativeStart": 809
+        },
+        {
+          "codepoint": 57602,
+          "glyph": "vnShapedClusterE102",
+          "advance": 798,
+          "bounds": [
+            0,
+            -59,
+            812,
+            918
+          ],
+          "sourceClusterUtf16": 4,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 3790,
+              "sourceClusterUtf16": 4,
+              "advance": [
+                520,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            },
+            {
+              "glyphId": 4401,
+              "sourceClusterUtf16": 4,
+              "advance": [
+                259,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 1099,
+          "nativeStart": 1125
+        },
+        {
+          "codepoint": 57603,
+          "glyph": "vnShapedClusterE103",
+          "advance": 266,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sourceClusterUtf16": 6,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 3751,
+              "sourceClusterUtf16": 6,
+              "advance": [
+                260,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 1878,
+          "nativeStart": 1923
+        },
+        {
+          "codepoint": 57604,
+          "glyph": "vnShapedClusterE104",
+          "advance": 1046,
+          "bounds": [
+            0,
+            0,
+            1061,
+            918
+          ],
+          "sourceClusterUtf16": 7,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 4355,
+              "sourceClusterUtf16": 7,
+              "advance": [
+                259,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            },
+            {
+              "glyphId": 3773,
+              "sourceClusterUtf16": 7,
+              "advance": [
+                762,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 2138,
+          "nativeStart": 2189
+        },
+        {
+          "codepoint": 57605,
+          "glyph": "vnShapedClusterE105",
+          "advance": 266,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sourceClusterUtf16": 9,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 3751,
+              "sourceClusterUtf16": 9,
+              "advance": [
+                260,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 3159,
+          "nativeStart": 3235
+        },
+        {
+          "codepoint": 57606,
+          "glyph": "vnShapedClusterE106",
+          "advance": 994,
+          "bounds": [
+            0,
+            -67,
+            1010,
+            918
+          ],
+          "sourceClusterUtf16": 10,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 4358,
+              "sourceClusterUtf16": 10,
+              "advance": [
+                259,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            },
+            {
+              "glyphId": 3927,
+              "sourceClusterUtf16": 10,
+              "advance": [
+                712,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 3419,
+          "nativeStart": 3501
+        },
+        {
+          "codepoint": 57607,
+          "glyph": "vnShapedClusterE107",
+          "advance": 267,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sourceClusterUtf16": 14,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 3751,
+              "sourceClusterUtf16": 14,
+              "advance": [
+                260,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 4390,
+          "nativeStart": 4495
+        },
+        {
+          "codepoint": 57608,
+          "glyph": "vnShapedClusterE108",
+          "advance": 564,
+          "bounds": [
+            131,
+            -81,
+            443,
+            647
+          ],
+          "sourceClusterUtf16": 15,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 3855,
+              "sourceClusterUtf16": 15,
+              "advance": [
+                551,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 4650,
+          "nativeStart": 4762
+        },
+        {
+          "codepoint": 57609,
+          "glyph": "vnShapedClusterE109",
+          "advance": 564,
+          "bounds": [
+            86,
+            -12,
+            488,
+            647
+          ],
+          "sourceClusterUtf16": 16,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 3856,
+              "sourceClusterUtf16": 16,
+              "advance": [
+                551,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 5201,
+          "nativeStart": 5326
+        },
+        {
+          "codepoint": 57610,
+          "glyph": "vnShapedClusterE10A",
+          "advance": 564,
+          "bounds": [
+            92,
+            -69,
+            461,
+            647
+          ],
+          "sourceClusterUtf16": 17,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 3857,
+              "sourceClusterUtf16": 17,
+              "advance": [
+                551,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 5752,
+          "nativeStart": 5890
+        },
+        {
+          "codepoint": 57611,
+          "glyph": "vnShapedClusterE10B",
+          "advance": 267,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sourceClusterUtf16": 18,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 3751,
+              "sourceClusterUtf16": 18,
+              "advance": [
+                260,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 6303,
+          "nativeStart": 6454
+        },
+        {
+          "codepoint": 57612,
+          "glyph": "vnShapedClusterE10C",
+          "advance": 758,
+          "bounds": [
+            99,
+            0,
+            658,
+            731
+          ],
+          "sourceClusterUtf16": 19,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 43,
+              "sourceClusterUtf16": 19,
+              "advance": [
+                741,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 6563,
+          "nativeStart": 6721
+        },
+        {
+          "codepoint": 57613,
+          "glyph": "vnShapedClusterE10D",
+          "advance": 578,
+          "bounds": [
+            57,
+            -10,
+            526,
+            559
+          ],
+          "sourceClusterUtf16": 20,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 72,
+              "sourceClusterUtf16": 20,
+              "advance": [
+                564,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 7304,
+          "nativeStart": 7479
+        },
+        {
+          "codepoint": 57614,
+          "glyph": "vnShapedClusterE10E",
+          "advance": 264,
+          "bounds": [
+            87,
+            0,
+            177,
+            778
+          ],
+          "sourceClusterUtf16": 21,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 79,
+              "sourceClusterUtf16": 21,
+              "advance": [
+                258,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 7868,
+          "nativeStart": 8057
+        },
+        {
+          "codepoint": 57615,
+          "glyph": "vnShapedClusterE10F",
+          "advance": 264,
+          "bounds": [
+            87,
+            0,
+            177,
+            778
+          ],
+          "sourceClusterUtf16": 22,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 79,
+              "sourceClusterUtf16": 22,
+              "advance": [
+                258,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 8126,
+          "nativeStart": 8321
+        },
+        {
+          "codepoint": 57616,
+          "glyph": "vnShapedClusterE110",
+          "advance": 370,
+          "bounds": [
+            17,
+            -10,
+            347,
+            675
+          ],
+          "sourceClusterUtf16": 23,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 87,
+              "sourceClusterUtf16": 23,
+              "advance": [
+                361,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 8384,
+          "nativeStart": 8585
+        },
+        {
+          "codepoint": 57617,
+          "glyph": "vnShapedClusterE111",
+          "advance": 574,
+          "bounds": [
+            47,
+            -10,
+            491,
+            558
+          ],
+          "sourceClusterUtf16": 24,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 68,
+              "sourceClusterUtf16": 24,
+              "advance": [
+                561,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 8745,
+          "nativeStart": 8955
+        },
+        {
+          "codepoint": 57618,
+          "glyph": "vnShapedClusterE112",
+          "advance": 547,
+          "bounds": [
+            87,
+            0,
+            538,
+            778
+          ],
+          "sourceClusterUtf16": 25,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 78,
+              "sourceClusterUtf16": 25,
+              "advance": [
+                534,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 9306,
+          "nativeStart": 9529
+        },
+        {
+          "codepoint": 57619,
+          "glyph": "vnShapedClusterE113",
+          "advance": 578,
+          "bounds": [
+            56,
+            -10,
+            525,
+            559
+          ],
+          "sourceClusterUtf16": 26,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 72,
+              "sourceClusterUtf16": 26,
+              "advance": [
+                564,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 9840,
+          "nativeStart": 10076
+        },
+        {
+          "codepoint": 57620,
+          "glyph": "vnShapedClusterE114",
+          "advance": 423,
+          "bounds": [
+            87,
+            0,
+            407,
+            559
+          ],
+          "sourceClusterUtf16": 27,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 85,
+              "sourceClusterUtf16": 27,
+              "advance": [
+                413,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 10404,
+          "nativeStart": 10654
+        }
+      ]
+    },
+    {
+      "sourceId": "local/m1.json:L0003",
+      "logical": "त्रि श्री ४५६ END",
+      "encoded": "",
+      "clusters": [
+        {
+          "codepoint": 57621,
+          "glyph": "vnShapedClusterE115",
+          "advance": 830,
+          "bounds": [
+            0,
+            0,
+            845,
+            918
+          ],
+          "sourceClusterUtf16": 0,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 4355,
+              "sourceClusterUtf16": 0,
+              "advance": [
+                259,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            },
+            {
+              "glyphId": 4017,
+              "sourceClusterUtf16": 0,
+              "advance": [
+                552,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 0,
+          "nativeStart": 0
+        },
+        {
+          "codepoint": 57622,
+          "glyph": "vnShapedClusterE116",
+          "advance": 267,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sourceClusterUtf16": 4,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 3751,
+              "sourceClusterUtf16": 4,
+              "advance": [
+                260,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 811,
+          "nativeStart": 830
+        },
+        {
+          "codepoint": 57623,
+          "glyph": "vnShapedClusterE117",
+          "advance": 989,
+          "bounds": [
+            28,
+            0,
+            1003,
+            918
+          ],
+          "sourceClusterUtf16": 5,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 4032,
+              "sourceClusterUtf16": 5,
+              "advance": [
+                707,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            },
+            {
+              "glyphId": 3816,
+              "sourceClusterUtf16": 5,
+              "advance": [
+                259,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 1071,
+          "nativeStart": 1097
+        },
+        {
+          "codepoint": 57624,
+          "glyph": "vnShapedClusterE118",
+          "advance": 266,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sourceClusterUtf16": 9,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 3751,
+              "sourceClusterUtf16": 9,
+              "advance": [
+                260,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 2037,
+          "nativeStart": 2086
+        },
+        {
+          "codepoint": 57625,
+          "glyph": "vnShapedClusterE119",
+          "advance": 564,
+          "bounds": [
+            64,
+            -2,
+            502,
+            647
+          ],
+          "sourceClusterUtf16": 10,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 3858,
+              "sourceClusterUtf16": 10,
+              "advance": [
+                551,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 2297,
+          "nativeStart": 2352
+        },
+        {
+          "codepoint": 57626,
+          "glyph": "vnShapedClusterE11A",
+          "advance": 565,
+          "bounds": [
+            86,
+            -69,
+            563,
+            647
+          ],
+          "sourceClusterUtf16": 11,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 3859,
+              "sourceClusterUtf16": 11,
+              "advance": [
+                551,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 2848,
+          "nativeStart": 2916
+        },
+        {
+          "codepoint": 57627,
+          "glyph": "vnShapedClusterE11B",
+          "advance": 564,
+          "bounds": [
+            105,
+            -69,
+            555,
+            647
+          ],
+          "sourceClusterUtf16": 12,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 3860,
+              "sourceClusterUtf16": 12,
+              "advance": [
+                551,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 3399,
+          "nativeStart": 3481
+        },
+        {
+          "codepoint": 57628,
+          "glyph": "vnShapedClusterE11C",
+          "advance": 266,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sourceClusterUtf16": 13,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 3751,
+              "sourceClusterUtf16": 13,
+              "advance": [
+                260,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 3950,
+          "nativeStart": 4045
+        },
+        {
+          "codepoint": 57629,
+          "glyph": "vnShapedClusterE11D",
+          "advance": 569,
+          "bounds": [
+            99,
+            0,
+            508,
+            731
+          ],
+          "sourceClusterUtf16": 14,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 40,
+              "sourceClusterUtf16": 14,
+              "advance": [
+                556,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 4210,
+          "nativeStart": 4311
+        },
+        {
+          "codepoint": 57630,
+          "glyph": "vnShapedClusterE11E",
+          "advance": 779,
+          "bounds": [
+            100,
+            0,
+            679,
+            731
+          ],
+          "sourceClusterUtf16": 15,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 49,
+              "sourceClusterUtf16": 15,
+              "advance": [
+                760,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 4766,
+          "nativeStart": 4880
+        },
+        {
+          "codepoint": 57631,
+          "glyph": "vnShapedClusterE11F",
+          "advance": 747,
+          "bounds": [
+            99,
+            0,
+            685,
+            731
+          ],
+          "sourceClusterUtf16": 16,
+          "direction": "ltr",
+          "sourceGlyphs": [
+            {
+              "glyphId": 39,
+              "sourceClusterUtf16": 16,
+              "advance": [
+                730,
+                0
+              ],
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "donorStart": 5526,
+          "nativeStart": 5659
+        }
+      ]
+    }
+  ],
+  "nativeField": {
+    "field": "m_Text",
+    "offset": 124,
+    "utf8Bytes": 0,
+    "text": "",
+    "font": {
+      "fileId": 2,
+      "pathId": 358
+    },
+    "fontSize": 36,
+    "fontStyle": 0,
+    "fontDataRawSha256": "b9edce3c4d6f96d94ca54d1b0b43b803984da336101566f5c7a37570880127d3",
+    "protectedPrefixSha256": "92a0ad04527001eac202317f258a69024c8ec9da40dc60307b540323e0f67dcb"
+  },
+  "rectangle": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 3
+    },
+    "m_LocalRotation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 1.0
+    },
+    "m_LocalPosition": {
+      "x": 0.0,
+      "y": -310.0,
+      "z": 0.0
+    },
+    "m_LocalScale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    },
+    "m_Children": [],
+    "m_Father": {
+      "m_FileID": 0,
+      "m_PathID": 313
+    },
+    "m_AnchorMin": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "m_AnchorMax": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "m_AnchoredPosition": {
+      "x": 0.0,
+      "y": -310.0
+    },
+    "m_SizeDelta": {
+      "x": 960.0,
+      "y": 120.0
+    },
+    "m_Pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "sceneSha256": "bab7d65cd7fcec18f622738dc378488d640b14629c1f5cc881fb82f7938ed4d8",
+  "sourceTextObjectSha256": "9bc00d069001cda24424e999659082441bc5c3d03d9bbed550b2bb8dcdb20b89",
+  "originalHhea": {
+    "ascent": 918,
+    "descent": -220,
+    "lineGap": 0
+  },
+  "expandedHhea": {
+    "ascent": 918,
+    "descent": -220,
+    "lineGap": 0
+  },
+  "nativeLineHeightHypothesis": 40.0078125,
+  "layout": {
+    "status": "static-budget-passed; native renderer unverified",
+    "locale": "hi",
+    "records": [
+      {
+        "id": "local/m1.json:L0002",
+        "text": "हिन्दी कि क्षि १२३ Helltaker"
+      },
+      {
+        "id": "local/m1.json:L0003",
+        "text": "त्रि श्री ४५६ END"
+      }
+    ],
+    "lines": [
+      {
+        "sourceId": "local/m1.json:L0002",
+        "logical": "हिन्दी कि क्षि १२३ Helltaker",
+        "startUtf16": 0,
+        "endUtf16": 28,
+        "shaped": {
+          "logical": "हिन्दी कि क्षि १२३ Helltaker",
+          "locale": "hi",
+          "baseDirection": "ltr",
+          "fontSha256": "0170c95346aa3984f3b9d96260333e7f58d8b15608c17810aa527b898fbec794",
+          "unitsPerEm": 1000,
+          "versions": {
+            "icu": [
+              78,
+              1,
+              0,
+              0
+            ],
+            "unicode": [
+              17,
+              0,
+              0,
+              0
+            ]
+          },
+          "runsInVisualOrder": [
+            {
+              "startUtf16": 0,
+              "endUtf16": 19,
+              "logical": "हिन्दी कि क्षि १२३ ",
+              "direction": "ltr",
+              "script": "Deva",
+              "glyphs": [
+                {
+                  "glyphId": 4355,
+                  "sourceClusterUtf16": 0,
+                  "advance": [
+                    259,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 3809,
+                  "sourceClusterUtf16": 0,
+                  "advance": [
+                    531,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 3950,
+                  "sourceClusterUtf16": 2,
+                  "advance": [
+                    309,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 3790,
+                  "sourceClusterUtf16": 4,
+                  "advance": [
+                    520,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 4401,
+                  "sourceClusterUtf16": 4,
+                  "advance": [
+                    259,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 3751,
+                  "sourceClusterUtf16": 6,
+                  "advance": [
+                    260,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 4355,
+                  "sourceClusterUtf16": 7,
+                  "advance": [
+                    259,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 3773,
+                  "sourceClusterUtf16": 7,
+                  "advance": [
+                    762,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 3751,
+                  "sourceClusterUtf16": 9,
+                  "advance": [
+                    260,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 4358,
+                  "sourceClusterUtf16": 10,
+                  "advance": [
+                    259,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 3927,
+                  "sourceClusterUtf16": 10,
+                  "advance": [
+                    712,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 3751,
+                  "sourceClusterUtf16": 14,
+                  "advance": [
+                    260,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 3855,
+                  "sourceClusterUtf16": 15,
+                  "advance": [
+                    551,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 3856,
+                  "sourceClusterUtf16": 16,
+                  "advance": [
+                    551,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 3857,
+                  "sourceClusterUtf16": 17,
+                  "advance": [
+                    551,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 3751,
+                  "sourceClusterUtf16": 18,
+                  "advance": [
+                    260,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "startUtf16": 19,
+              "endUtf16": 28,
+              "logical": "Helltaker",
+              "direction": "ltr",
+              "script": "Latn",
+              "glyphs": [
+                {
+                  "glyphId": 43,
+                  "sourceClusterUtf16": 19,
+                  "advance": [
+                    741,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 72,
+                  "sourceClusterUtf16": 20,
+                  "advance": [
+                    564,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 79,
+                  "sourceClusterUtf16": 21,
+                  "advance": [
+                    258,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 79,
+                  "sourceClusterUtf16": 22,
+                  "advance": [
+                    258,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 87,
+                  "sourceClusterUtf16": 23,
+                  "advance": [
+                    361,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 68,
+                  "sourceClusterUtf16": 24,
+                  "advance": [
+                    561,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 78,
+                  "sourceClusterUtf16": 25,
+                  "advance": [
+                    534,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 72,
+                  "sourceClusterUtf16": 26,
+                  "advance": [
+                    564,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 85,
+                  "sourceClusterUtf16": 27,
+                  "advance": [
+                    413,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                }
+              ]
+            }
+          ],
+          "status": "static-directional-shaping-only; layout and runtime pending"
+        },
+        "widthPx": 389.412,
+        "inkHeightPx": 37.367999999999995,
+        "inkBoundsPx": [
+          0.0,
+          -5.111999999999999,
+          388.87199999999996,
+          32.256
+        ],
+        "advancePx": 389.412
+      },
+      {
+        "sourceId": "local/m1.json:L0003",
+        "logical": "त्रि श्री ४५६ END",
+        "startUtf16": 0,
+        "endUtf16": 17,
+        "shaped": {
+          "logical": "त्रि श्री ४५६ END",
+          "locale": "hi",
+          "baseDirection": "ltr",
+          "fontSha256": "0170c95346aa3984f3b9d96260333e7f58d8b15608c17810aa527b898fbec794",
+          "unitsPerEm": 1000,
+          "versions": {
+            "icu": [
+              78,
+              1,
+              0,
+              0
+            ],
+            "unicode": [
+              17,
+              0,
+              0,
+              0
+            ]
+          },
+          "runsInVisualOrder": [
+            {
+              "startUtf16": 0,
+              "endUtf16": 14,
+              "logical": "त्रि श्री ४५६ ",
+              "direction": "ltr",
+              "script": "Deva",
+              "glyphs": [
+                {
+                  "glyphId": 4355,
+                  "sourceClusterUtf16": 0,
+                  "advance": [
+                    259,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 4017,
+                  "sourceClusterUtf16": 0,
+                  "advance": [
+                    552,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 3751,
+                  "sourceClusterUtf16": 4,
+                  "advance": [
+                    260,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 4032,
+                  "sourceClusterUtf16": 5,
+                  "advance": [
+                    707,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 3816,
+                  "sourceClusterUtf16": 5,
+                  "advance": [
+                    259,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 3751,
+                  "sourceClusterUtf16": 9,
+                  "advance": [
+                    260,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 3858,
+                  "sourceClusterUtf16": 10,
+                  "advance": [
+                    551,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 3859,
+                  "sourceClusterUtf16": 11,
+                  "advance": [
+                    551,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 3860,
+                  "sourceClusterUtf16": 12,
+                  "advance": [
+                    551,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 3751,
+                  "sourceClusterUtf16": 13,
+                  "advance": [
+                    260,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "startUtf16": 14,
+              "endUtf16": 17,
+              "logical": "END",
+              "direction": "ltr",
+              "script": "Latn",
+              "glyphs": [
+                {
+                  "glyphId": 40,
+                  "sourceClusterUtf16": 14,
+                  "advance": [
+                    556,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 49,
+                  "sourceClusterUtf16": 15,
+                  "advance": [
+                    760,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "glyphId": 39,
+                  "sourceClusterUtf16": 16,
+                  "advance": [
+                    730,
+                    0
+                  ],
+                  "offset": [
+                    0,
+                    0
+                  ]
+                }
+              ]
+            }
+          ],
+          "status": "static-directional-shaping-only; layout and runtime pending"
+        },
+        "widthPx": 225.21599999999998,
+        "inkHeightPx": 34.668,
+        "inkBoundsPx": [
+          0.0,
+          -2.412,
+          223.01999999999998,
+          32.256
+        ],
+        "advancePx": 225.21599999999998
+      }
+    ],
+    "budget": {
+      "width_px": 960.0,
+      "height_px": 120.0,
+      "line_height_px": 40.0078125,
+      "font_size_px": 36
+    },
+    "usedHeightPx": 80.015625,
+    "limits": [
+      "Explicit line-cell budget; actual native baseline/metrics must be bound separately.",
+      "Trailing spaces preserved and measured conservatively.",
+      "No script itemization, native resource integration or runtime acceptance yet."
+    ]
+  },
+  "nativeFontMetricsBefore": {
+    "m_FontSize": 16.0,
+    "m_Ascent": 14.34375,
+    "m_Descent": -3.4375,
+    "m_LineSpacing": 17.78125
+  },
+  "nativeFontMetricsAfter": {
+    "m_FontSize": 16.0,
+    "m_Ascent": 14.34375,
+    "m_Descent": -3.4375,
+    "m_LineSpacing": 17.78125
+  },
+  "changedObjects": [
+    358
+  ],
+  "verifiedNativeObjects": 735,
+  "recipes": {
+    "tools/build_shaped_dialogue_probe.py": "a41d9cb8aeefa50d993369eb57f241ba0b95a4e93289d4acc3b54069fc21e29f",
+    "helltaker_localization/display_shaping.py": "412a4d077716e6c180bbeaef9e304203a5542bb72401c510993e43060d504f80",
+    "helltaker_localization/display_layout.py": "305059eb61b551b13b7ad4f626783d4a460dcb5d8163b85841ac60387c878285",
+    "helltaker_localization/display_baking.py": "d602707ccb3f11d169f824c71b174c83d631c74bff7d131b1c945573b16433cc"
+  },
+  "limits": [
+    "Two synthetic lines only; no new translation or texture changes.",
+    "Hhea-derived line height is a runtime hypothesis, not yet established Unity behavior.",
+    "Baked Latin uses the selected diagnostic donor style; original mapped Latin glyphs remain unchanged. Final style selection pending.",
+    "Header font and scene fields unchanged; original installation untouched."
+  ]
+}

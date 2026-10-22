@@ -53,7 +53,7 @@ class DisplayShapingTests(unittest.TestCase):
             IcuBidi().runs('a\nb', 'rtl')
         with self.assertRaisesRegex(ValueError, 'Only Arabic/Persian'):
             shape_arabic_runs('a', self.font, 'hi')
-        with self.assertRaisesRegex(ValueError, 'Missing donor glyph'):
+        with self.assertRaisesRegex(ValueError, 'Unsupported script'):
             shape_arabic_runs('漢', self.font, 'ar')
 
 

@@ -7,7 +7,7 @@ import ctypes as C
 import math
 from dataclasses import dataclass
 import uharfbuzz as hb
-from .display_shaping import IcuBidi, shape_arabic_runs, PARAGRAPH_SEPARATORS
+from .display_shaping import IcuBidi, shape_runs, LOCALES, PARAGRAPH_SEPARATORS
 
 
 @dataclass(frozen=True)
@@ -88,8 +88,8 @@ def layout_block(records, font_bytes, locale, budget):
     Long unbreakable runs are rejected, never forcibly split or transliterated.
     """
     budget.validate()
-    if locale not in ('ar', 'fa'):
-        raise ValueError('Only Arabic/Persian layout is implemented in this stage')
+    if locale not in LOCALES:
+        raise ValueError('Unsupported layout locale')
     if not records or len({record['id'] for record in records}) != len(records):
         raise ValueError('Nonempty unique ordered source records required')
     lines = []
@@ -111,7 +111,7 @@ def layout_block(records, font_bytes, locale, budget):
                 for end in breaks:
                     if end <= start or end not in paths:
                         continue
-                    shaped = shape_arabic_runs(text, font_bytes, locale, (start, end))
+                    shaped = shape_runs(text, font_bytes, locale, (start, end))
                     metrics = measure(shaped, font_bytes, budget.font_size_px)
                     if metrics['widthPx'] <= budget.width_px and metrics['inkHeightPx'] <= budget.line_height_px:
                         line = {'sourceId': record['id'],

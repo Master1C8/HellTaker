@@ -57,7 +57,7 @@ class DisplayLayoutTests(unittest.TestCase):
         def fake_measure(shaped, font, size):
             return {'widthPx': 1 if shaped['span'] in allowed else 100,
                     'inkHeightPx': 1}
-        with patch('helltaker_localization.display_layout.shape_arabic_runs', side_effect=fake_shape), \
+        with patch('helltaker_localization.display_layout.shape_runs', side_effect=fake_shape), \
              patch('helltaker_localization.display_layout.measure', side_effect=fake_measure):
             result = layout_block([{'id': 'record', 'text': 'A B C D'}], b'', 'ar', LayoutBudget(10, 20, 10, 10))
         self.assertEqual([(line['startUtf16'], line['endUtf16']) for line in result['lines']], [(0, 2), (2, 7)])
