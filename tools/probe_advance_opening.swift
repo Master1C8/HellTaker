@@ -8,7 +8,8 @@ guard CommandLine.arguments.count == 3, let pid = Int32(CommandLine.arguments[1]
 }
 let receipt = try JSONSerialization.jsonObject(with: Data(contentsOf: URL(fileURLWithPath: CommandLine.arguments[2]))) as? [String: Any]
 guard receipt?["status"] as? String == "passed", receipt?["pid"] as? Int == Int(pid),
-      receipt?["marker"] as? String == "Press [ENTER or A] to continue." else { fatalError("Missing matching opening guard") }
+      let stateKey = receipt?["stateKey"] as? String,
+      ["opening-prompt", "beelzebub-intro"].contains(stateKey) else { fatalError("Missing matching scene guard") }
 let app = AXUIElementCreateApplication(pid)
 var value: CFTypeRef?
 guard AXUIElementCopyAttributeValue(app, kAXWindowsAttribute as CFString, &value) == .success,

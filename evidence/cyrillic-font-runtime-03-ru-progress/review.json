@@ -1,0 +1,22 @@
+{
+  "status": "limited-runtime-pass",
+  "locale": "ru",
+  "observations": "Reviewed Russian introduction: speaker name and both full dialogue lines are readable, with no visible missing glyphs or clipping. One guarded Return advanced from the opening.",
+  "images": {
+    "after-advance.png": "39df1ddce80f93b3c6955c224dc9323ab8024994b6cf61bc4c1e0fd5cf0e223c"
+  },
+  "fontAssetSha256": "b38e5d1313fb5b1f2b5bf63148aae665f94b4304d51e91c49af6e7c107a3c658",
+  "translationSha256": "4031615a02251231d61e0e0cf0e2d63c17ce88979bc444bcfb04648cda173cb3",
+  "restoration": "Preview native files restored: all 258 baseline hashes verified. Installed original 47 tables and 258 native files verified unchanged. Task game processes exited.",
+  "saveProtection": "Sandbox denies writes except run log and denies cfprefsd lookups.",
+  "limitations": [
+    "No chapter-selection activation or gameplay route tested in this run.",
+    "Examtaker and full corpus layout remain unverified.",
+    "Native initial-text patch not applied.",
+    "Editorial acceptance and final packaging remain pending."
+  ],
+  "runtimeDiagnostics": "Steam initialization and Unity telemetry connections fail in isolated preview; game reaches requested screens.",
+  "tests": "53 automated tests passed for current runner/adapter/source-contract suite.",
+  "currentRunnerSha256": "cb731c198dfa8d733df92c3f778dd984025bf89b52bda0d07420b4f3a0681d82",
+  "executionRunnerSha256": "not captured; this run preceded addition of the second guarded transition"
+}

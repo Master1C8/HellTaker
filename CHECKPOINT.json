@@ -698,5 +698,12 @@
     "report": "evidence/initial-runtime-reconciliation.json",
     "status": "404 initial display fields mapped to runtime table alternatives; distinct initial wording retained, no target text authored.",
     "remaining": "Initial target wording, shared source acceptance, and runtime verification."
+  },
+  "russianMenuRuntime": {
+    "status": "Russian opening -> Beelzebub introduction -> three-choice main menu passed with extended Cyrillic fonts.",
+    "evidence": "evidence/cyrillic-font-runtime-04-ru-menu/review.json",
+    "tests": 53,
+    "textures": "Unchanged",
+    "remaining": "Initial-field translation, chapter selection, gameplay/Examtaker, full editorial and packaged-delivery acceptance."
   }
 }

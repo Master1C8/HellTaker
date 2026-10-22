@@ -1,9 +1,31 @@
 import unittest
 from PIL import Image
-from tools.probe_opening_guard import compare, REFERENCE, PROMPT
+from tools.probe_opening_guard import compare, REFERENCE, PROMPT, REFERENCES, RUSSIAN_INTRO
 
 
 class OpeningGuardTests(unittest.TestCase):
+    def test_intro_guard_accepts_intro_but_rejects_opening(self):
+        path, _, crop, _ = RUSSIAN_INTRO
+        with Image.open(path) as intro, Image.open(REFERENCES['ru'][0]) as opening:
+            self.assertEqual(compare(intro.copy(), intro, crop), 0)
+            with self.assertRaisesRegex(ValueError, 'Opening prompt mismatch'):
+                compare(opening, intro, crop)
+
+    def test_russian_prompt_and_missing_prompt(self):
+        path, _, crop, _ = REFERENCES['ru']
+        with Image.open(path) as reference:
+            self.assertEqual(compare(reference.copy(), reference, crop), 0)
+            altered = reference.convert('RGB')
+            altered.paste((0, 0, 0), crop)
+            with self.assertRaisesRegex(ValueError, 'Opening prompt mismatch'):
+                compare(altered, reference, crop)
+
+    def test_wrong_locale_reference_rejected(self):
+        path, _, crop, _ = REFERENCES['ru']
+        with Image.open(path) as russian, Image.open(REFERENCE) as english:
+            with self.assertRaisesRegex(ValueError, 'Opening prompt mismatch'):
+                compare(english, russian, crop)
+
     def test_reviewed_prompt_is_accepted(self):
         with Image.open(REFERENCE) as reference:
             self.assertEqual(compare(reference.copy(), reference), 0)

@@ -9,8 +9,12 @@ ap.add_argument('--capture-backend',choices=['oculix','native-window'],default='
 ap.add_argument('--probe-pack',type=Path,default=ROOT/'evidence/renderer-probe-01/pack')
 ap.add_argument('--font-patch',type=Path)
 ap.add_argument('--advance-once',action='store_true')
+ap.add_argument('--opening-reference-locale',choices=['en','ru'],default='en')
+ap.add_argument('--advance-to-main-menu',action='store_true',help='One additional guarded Return after the reviewed Russian introduction')
 ap.add_argument('--test-failure-after-table',action='store_true',help='Exercise cleanup between temporary writes; never starts the game')
 ap.add_argument('--start-from-configuration',action='store_true');args=ap.parse_args()
+if args.advance_to_main_menu and (not args.advance_once or args.opening_reference_locale!='ru' or args.capture_backend!='native-window'):
+    raise ValueError('Main-menu route requires Russian guarded native-window progression')
 run=args.output.resolve();run.mkdir(exist_ok=False)
 runtime=ROOT/'build/ru-runtime';exe=runtime/'helltaker_osx.app/Contents/MacOS/Helltaker'
 processes=subprocess.check_output(['ps','-axo','command='],text=True).splitlines()
@@ -66,7 +70,7 @@ try:
             (run/'capture.json').write_text(json.dumps({'pid':proc.pid,'window':window,'visualReview':'pending','inputActions':'guarded AXPress Play! in configuration' if args.start_from_configuration else 'none','method':'native window-ID capture; Oculix cursor startup incompatible'},indent=2)+'\n')
             state['captureExitCode']=0
             if args.advance_once:
-                guard=subprocess.check_output(['/Users/antonkrutov/Desktop/This is police/.venv-localization/bin/python',str(ROOT/'tools/probe_opening_guard.py'),str(run/'native-window.png'),'--pid',str(proc.pid)],text=True,timeout=10)
+                guard=subprocess.check_output(['/Users/antonkrutov/Desktop/This is police/.venv-localization/bin/python',str(ROOT/'tools/probe_opening_guard.py'),str(run/'native-window.png'),'--pid',str(proc.pid),'--reference-locale',args.opening_reference_locale],text=True,timeout=10)
                 (run/'opening-guard.json').write_text(guard)
                 action=subprocess.check_output(['/usr/bin/swift',str(ROOT/'tools/probe_advance_opening.swift'),str(proc.pid),str(run/'opening-guard.json')],text=True,timeout=45)
                 (run/'advance-action.json').write_text(action)
@@ -74,6 +78,15 @@ try:
                 if proc.poll() is not None:raise RuntimeError('Game exited during progression probe')
                 subprocess.run(['/usr/sbin/screencapture','-x','-o','-l',str(window['kCGWindowNumber']),str(run/'after-advance.png')],check=True,timeout=10)
                 state['progression']='next-state capture pending visual review'
+                if args.advance_to_main_menu:
+                    guard=subprocess.check_output(['/Users/antonkrutov/Desktop/This is police/.venv-localization/bin/python',str(ROOT/'tools/probe_opening_guard.py'),str(run/'after-advance.png'),'--pid',str(proc.pid),'--reference-locale','ru','--state','beelzebub-intro'],text=True,timeout=10)
+                    (run/'intro-guard.json').write_text(guard)
+                    action=subprocess.check_output(['/usr/bin/swift',str(ROOT/'tools/probe_advance_opening.swift'),str(proc.pid),str(run/'intro-guard.json')],text=True,timeout=45)
+                    (run/'intro-advance-action.json').write_text(action)
+                    time.sleep(3)
+                    if proc.poll() is not None:raise RuntimeError('Game exited during menu progression')
+                    subprocess.run(['/usr/sbin/screencapture','-x','-o','-l',str(window['kCGWindowNumber']),str(run/'main-menu.png')],check=True,timeout=10)
+                    state['menuProgression']='menu capture pending visual review'
         else:
             with (run/'oculix.log').open('wb') as log:
                 result=subprocess.run(['/opt/homebrew/opt/openjdk@17/bin/java','-jar','/Users/antonkrutov/Applications/Oculix/oculixide-4.0.0-macos.jar','-c','-r',str(ROOT/'tools/renderer_probe.sikuli'),'--',str(proc.pid),str(run)],stdout=log,stderr=subprocess.STDOUT,timeout=45)

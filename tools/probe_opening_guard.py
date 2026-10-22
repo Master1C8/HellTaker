@@ -1,4 +1,4 @@
-"""Match the reviewed English opening prompt before sending one Return key."""
+"""Match a pinned, reviewed locale opening prompt before one Return key."""
 from pathlib import Path
 import argparse
 import hashlib
@@ -9,13 +9,25 @@ ROOT = Path(__file__).resolve().parents[1]
 REFERENCE = ROOT / 'evidence/renderer-probe-07/native-window.png'
 REFERENCE_SHA256 = 'c089ea4a465b0ac09200f800f2623c99c0e53bb29a4314b639b3f0f3c8ca2307'
 PROMPT = (480, 614, 802, 640)  # Reviewed physical pixels at 2x, 1280x776 window.
+REFERENCES = {
+    'en': (REFERENCE, REFERENCE_SHA256, PROMPT, 'Press [ENTER or A] to continue.'),
+    'ru': (ROOT / 'evidence/cyrillic-font-runtime-02-ru/native-window.png',
+           '0b9a7fe29f15e11b8e457dbcf65b9e6a00373cfc675ab929746c2a01f9003683',
+           (430, 614, 850, 640), 'Нажми [ENTER or A], чтобы продолжить.'),
+}
+RUSSIAN_INTRO = (
+    ROOT / 'evidence/cyrillic-font-runtime-03-ru-progress/after-advance.png',
+    '39df1ddce80f93b3c6955c224dc9323ab8024994b6cf61bc4c1e0fd5cf0e223c',
+    (350, 585, 930, 640),
+    'Приветствую, малыш. Не обращай на меня внимания. / Это всего лишь я, старая добрая Вельзевул.',
+)
 
 
-def compare(frame, reference):
+def compare(frame, reference, crop=PROMPT):
     if frame.size != (1280, 776) or reference.size != frame.size:
         raise ValueError('Unexpected capture scale or dimensions')
-    actual = frame.convert('RGB').crop(PROMPT)
-    expected = reference.convert('RGB').crop(PROMPT)
+    actual = frame.convert('RGB').crop(crop)
+    expected = reference.convert('RGB').crop(crop)
     difference = ImageStat.Stat(ImageChops.difference(actual, expected))
     error = sum(difference.mean) / 3
     if error > 1.0:
@@ -27,16 +39,23 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('frame', type=Path)
     parser.add_argument('--pid', type=int, required=True)
+    parser.add_argument('--reference-locale', choices=sorted(REFERENCES), default='en')
+    parser.add_argument('--state', choices=['opening-prompt', 'beelzebub-intro'], default='opening-prompt')
     args = parser.parse_args()
-    if hashlib.sha256(REFERENCE.read_bytes()).hexdigest() != REFERENCE_SHA256:
+    if args.state == 'beelzebub-intro' and args.reference_locale != 'ru':
+        raise ValueError('Only the Russian intro reference has been reviewed')
+    reference_path, expected_hash, crop, marker = REFERENCES[args.reference_locale]
+    if args.state == 'beelzebub-intro':
+        reference_path, expected_hash, crop, marker = RUSSIAN_INTRO
+    if hashlib.sha256(reference_path.read_bytes()).hexdigest() != expected_hash:
         raise ValueError('Reviewed opening reference changed')
-    with Image.open(args.frame) as frame, Image.open(REFERENCE) as reference:
-        error = compare(frame, reference)
+    with Image.open(args.frame) as frame, Image.open(reference_path) as reference:
+        error = compare(frame, reference, crop)
     print(json.dumps({'status': 'passed', 'pid': args.pid,
-                      'marker': 'Press [ENTER or A] to continue.',
+                      'marker': marker, 'stateKey': args.state, 'referenceLocale': args.reference_locale,
                       'frameSha256': hashlib.sha256(args.frame.read_bytes()).hexdigest(),
-                      'referenceSha256': hashlib.sha256(REFERENCE.read_bytes()).hexdigest(),
-                      'meanPixelDifference': error, 'crop': PROMPT}))
+                      'referenceSha256': expected_hash,
+                      'meanPixelDifference': error, 'crop': crop}))
 
 
 if __name__ == '__main__':
