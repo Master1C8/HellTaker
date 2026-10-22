@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "status": "all six existing discovery inputs reproduced byte-for-byte before canonical Git integration",
+  "gameWrites": false,
+  "nativeObjects": 45798,
+  "customComponents": 2602,
+  "customStrings": 799,
+  "animationClips": 162,
+  "animationEvents": 58,
+  "nativeSourceFiles": 258,
+  "failures": 0,
+  "comparisons": [
+    {
+      "canonical": "evidence/unity-discovery-v2/objects.json",
+      "reproduced": "build/source-input-recheck-01/native/objects.json",
+      "sha256": "4b1c997af819e9a2260c2226c5dfc50a16d3218aea3569b620f4535723ef3b4f",
+      "byteExact": true
+    },
+    {
+      "canonical": "evidence/unity-discovery-v2/game-fields.json",
+      "reproduced": "build/source-input-recheck-01/game-fields.json",
+      "sha256": "203b52d61dae116f516a292bdb83e669bb71dfdf5d9ceedd3fa7c07f234332b8",
+      "byteExact": true
+    },
+    {
+      "canonical": "evidence/scene-fields-v2/objects.json",
+      "reproduced": "build/source-input-recheck-01/custom/objects.json",
+      "sha256": "820dde366944785b34a7ba5eaca0349e882afa40c33a3b883e08106224380f9c",
+      "byteExact": true
+    },
+    {
+      "canonical": "evidence/scene-fields-v2/string-fields.json",
+      "reproduced": "build/source-input-recheck-01/custom/string-fields.json",
+      "sha256": "5fc8afb616622bbd0a16ee5ef5e473420d5fcf5fe3d4878944dbcf2d2d731ea9",
+      "byteExact": true
+    },
+    {
+      "canonical": "evidence/scene-fields-v2/scene-contract-v4.json",
+      "reproduced": "build/source-input-recheck-01/scene-contract.json",
+      "sha256": "853536ce367acd4361cbd8023f9245f7645274f5e2459c241577e9cae60a696d",
+      "byteExact": true
+    },
+    {
+      "canonical": "evidence/scene-fields-v2/entrypoints-v2.json",
+      "reproduced": "build/source-input-recheck-01/entrypoints.json",
+      "sha256": "f9c3fc919967f96cce874eaf24790b6ddef0e7a5295f562065b424c316b42ca9",
+      "byteExact": true
+    }
+  ],
+  "recipes": {
+    "tools/inventory_unity_assets.py": "514aae54287159cd9b9c5e359840cae247572be054cfab4ae0f00e25007156e9",
+    "tools/extract_scene_fields.py": "b91e2266323385f2b2d6da40726ffb4f79a69e3d837652f5ece4f981653ea019",
+    "tools/inspect_scene_entrypoints.py": "1321f6c75fc0e22ef0907df2ebd35e2cdfa9a8568d7a1b7e8f75050f7f2ca97b",
+    "tools/build_scene_contract.py": "af951c7848930c43a555732bf03f719311b2f4f0e611c759cb96ff2d30a6ed8c",
+    "tools/engine-inspector-Program.cs": "9652ae2f79a00fc4726bbbfb882d409a9066aef173a84f0dc5f8dcc7d6eed3b6"
+  },
+  "managedInspectorSha256": "77cf81757906492ebd6ab91f66b9afc16638aef969a7a310225f31614c3b8cec",
+  "metadataAssembly": "Original Steam Assembly-CSharp.dll via inspector --fields",
+  "limits": [
+    "Reproduction establishes discovery integrity, not editorial or full gameplay acceptance.",
+    "No textures are extracted to images, edited or replaced; native inventory is read-only metadata/hash verification."
+  ]
+}

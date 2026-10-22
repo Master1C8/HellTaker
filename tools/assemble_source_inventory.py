@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Bind discovered source surfaces into one locale-independent inventory.
 
-This consolidates coverage; unresolved original references remain explicit blockers.
-It neither translates content nor certifies unavailable source or runtime behavior.
+This consolidates coverage and retains original findings with bounded dispositions.
+It neither translates content nor certifies uninspected source or runtime behavior.
 """
 import argparse
 import collections
@@ -13,6 +13,50 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from helltaker_localization import core
+
+
+def validate_findings_review(scene, review, files):
+    core.require(review['status'] == 'technical-dispositions-reviewed; full source handoff pending',
+                 'Unexpected source-review status')
+    expected = {(r['id'], r['kind']) for r in scene['findings']}
+    rows = review['findings']
+    core.require(len(rows) == len(expected) and {(r['id'], r['kind']) for r in rows} == expected,
+                 'Source-review finding coverage mismatch')
+    allowed = {'retained-inactive', 'retained-outside-reviewed-routes', 'disabled-invalid-offboard-hint'}
+    core.require(all(r['disposition'] in allowed and r['evidence'] in review['inputSha256'] for r in rows),
+                 'Unknown or unbound finding disposition')
+    repairs = review['nativeRepairExceptions']
+    core.require(len(repairs) == 2 and {r['asset'] for r in repairs} == {'level21','Managed/Assembly-CSharp.dll'},
+                 'Unexpected native repair scope')
+    for repair in repairs:
+        core.require(repair['sourceSha256'] == files[repair['asset']]['sha256'], 'Repair/source mismatch')
+        core.require(repair['runtimeEvidence'] in review['inputSha256'], 'Unbound runtime evidence')
+        if repair['asset'] == 'level21':
+            core.require((repair.get('object'),repair['field'],repair['before'],repair['after']) ==
+                         ('level21:62','m_IsActive',1,0), 'Unexpected scene repair fields')
+        else:
+            core.require((repair['before'],repair['after']) == ('\\local\\9.json','/local/9.json'),
+                         'Unexpected managed path repair')
+    core.require(review['texturesChanged'] is False and review['translationAuthored'] is False,
+                 'Review exceeded authorized scope')
+    core.require(review['missingRequiredLinesForReviewedRoutes'] is False, 'Required source gaps remain')
+    return dict(collections.Counter(r['disposition'] for r in rows))
+
+
+def validate_review_evidence(review, evidence):
+    for row in review['findings']:
+        bound = evidence[row['evidence']]
+        if row['disposition'] in ('retained-inactive','retained-outside-reviewed-routes'):
+            core.require(row['id'] in bound.get('findingIds',[]), 'Finding missing from bound review')
+        else:
+            core.require(row['id'].startswith('level21:909:') and bound['candidate']['asset']=='level21',
+                         'Disabled hint does not match runtime review')
+    for repair in review['nativeRepairExceptions']:
+        bound = evidence[repair['runtimeEvidence']]
+        candidate = bound['candidate'] if repair['asset']=='level21' else bound['controlledInputs']['assemblyRepair']
+        core.require(candidate['asset']==repair['asset'] and candidate['beforeSha256']==repair['sourceSha256']
+                     and candidate['candidateSha256']==repair['candidateSha256'], 'Runtime repair fingerprint mismatch')
+        core.require(candidate['restoration']=='passed', 'Runtime repair restoration not verified')
 
 
 def assemble(game_root):
@@ -32,6 +76,13 @@ def assemble(game_root):
     files = read('evidence/unity-discovery-v2/source-files.json')
     textures = read('evidence/unity-discovery-v2/textures.json')
     policy = read('resources/embedded-text-policy.json')
+    finding_review = read('resources/original-findings-review.json')
+    dispositions = validate_findings_review(scene, finding_review, files)
+    evidence = {}
+    for path, expected_hash in finding_review['inputSha256'].items():
+        evidence[path] = read(path)
+        core.require(inputs[path] == expected_hash, 'Source-review evidence changed: ' + path)
+    validate_review_evidence(finding_review, evidence)
     core.require(scene['sourceFingerprint'] == source['fingerprint'], 'Scene/table version mismatch')
     core.require(policy['counts']['localizeVisibleWording'] == 0, 'Owner texture preservation policy changed')
     for path, row in source['files'].items():
@@ -82,13 +133,16 @@ def assemble(game_root):
                                 'meaning': 'Original Texture2D payloads and streamed resources stay exact; includes artwork with English wording.'},
         'protectedObjectManifest': 'evidence/scene-fields-v2/scene-contract-v4.json',
         'sourceExceptions': scene['findings'], 'missingOriginalTables': missing,
+        'sourceExceptionReview': finding_review,
+        'sourceDispositionCounts': dispositions,
         'sourceExceptionCounts': dict(collections.Counter(r['kind'] for r in scene['findings'])),
-        'status': 'Discovered source surfaces consolidated; source handoff remains needs-review.',
+        'status': 'Discovered surfaces and enumerated original findings reviewed; full source handoff remains needs-review.',
         'acceptance': {'inventoryBindings': 'passed', 'installedSourceHashes': 'passed',
-                       'allSourceAvailable': 'failed: missing original table and invalid original indices',
+                       'allSourceAvailable': 'Reviewed routes need no missing lines; dormant original gaps retained. Full source handoff pending.',
+                       'nativeRepairs': 'Runtime bounds recorded; composition into locale packages remains pending',
                        'specialScenes': 'separate acceptance required', 'runtime': 'not established by this tool'},
         'limits': ['No missing English text is reconstructed or counted as translated.',
-                   'The source exceptions are retained, not declared unreachable.',
+                   'Source exceptions retain their bounded classifications; no global unreachability claim.',
                    '969 discovered visible occurrences are not 969 unique phrases or accepted translations.',
                    'Coverage of any undiscovered surface is not asserted by consolidation.'],
         'recipeSha256': core.sha(Path(__file__).read_bytes()), 'gameWrites': False,

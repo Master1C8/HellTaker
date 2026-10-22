@@ -779,5 +779,22 @@
     ],
     "textures": "unchanged by owner instruction",
     "next": "Resolve phase-six unused dialogue references and consolidate the shared source handoff before further translation."
+  },
+  "originalSourceFindingsDisposition": {
+    "status": "All 18 enumerated findings have bounded technical dispositions; full source handoff and native repair composition remain pending. No new translation.",
+    "ledger": "resources/original-findings-review.json",
+    "inventory": "resources/localization-inventory.json",
+    "phase6Review": "evidence/scene-fields-v2/phase6-route-review-02.json",
+    "sourceReproduction": "evidence/source-input-recheck-01.json",
+    "counts": {
+      "retainedInactive": 5,
+      "phase6Dormant": 11,
+      "phase1DisabledReferences": 2
+    },
+    "sourceInputsReproducedByteExact": 6,
+    "focusedTestsPassed": 8,
+    "unchangedVisibleOccurrences": 969,
+    "textures": "all original identities preserved",
+    "next": "Complete final shared source handoff and compose the two bounded native repair exceptions into localized build validation before new translation."
   }
 }

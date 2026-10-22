@@ -1,0 +1,5595 @@
+[
+  {
+    "id": "level0:391:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level0:414:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "x",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level0:414:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level0:414:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level0:414:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level0:414:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level0:414:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level0:414:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level0:414:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level0:414:dialogueArray[7].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[7].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level0:414:dialogueArray[8].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[8].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level0:414:dialogueArray[9].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[9].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level0:414:dialogueArray[10].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[10].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level0:414:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/m1.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level0:414:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level1:630:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level1:683:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level1:683:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level1:683:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level1:683:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level1:683:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level1:683:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/1h.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level1:683:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level1:684:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level1:684:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level1:684:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level1:684:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level1:684:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level1:684:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level1:684:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/1.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level1:684:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level10:361:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level10:383:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level10:383:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level10:383:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level10:383:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level10:383:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level10:383:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/9.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level10:383:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level11:4091:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level11:4144:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "XX",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level11:4144:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level11:4144:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level11:4144:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level11:4144:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level11:4144:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level11:4144:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level11:4144:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level11:4144:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/9_1.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level11:4144:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level12:4091:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level12:4139:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "XX",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level12:4139:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level12:4139:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level12:4139:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level12:4139:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level12:4139:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level12:4139:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level12:4139:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level12:4139:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/9_2.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level12:4139:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level13:4091:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level13:4139:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "XX",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level13:4139:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level13:4139:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level13:4139:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level13:4139:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level13:4139:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level13:4139:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level13:4139:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level13:4139:dialogueArray[7].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[7].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level13:4139:dialogueArray[8].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[8].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level13:4139:dialogueArray[9].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[9].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level13:4139:dialogueArray[10].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[10].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level13:4139:dialogueArray[11].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[11].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level13:4139:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/9_3.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level13:4139:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4113:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "XX",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:dialogueArray[7].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[7].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:dialogueArray[8].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[8].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:dialogueArray[9].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[9].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:dialogueArray[10].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[10].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:dialogueArray[11].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[11].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:dialogueArray[12].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[12].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:dialogueArray[13].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[13].achiev",
+    "value": "achiev_05",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:dialogueArray[14].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[14].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:dialogueArray[15].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[15].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:dialogueArray[16].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[16].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/9_4.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level14:4161:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level15:361:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level15:383:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level15:383:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level15:383:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level15:383:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level15:383:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level15:383:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/10.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level15:383:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1596:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1693:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1693:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1693:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1693:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1693:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1693:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/1h.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1693:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1694:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "VIII",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1694:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1694:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1694:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1694:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1694:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1694:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1694:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1694:dialogueArray[7].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[7].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1694:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/10_lu.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1694:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "VIII",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[7].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[7].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[8].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[8].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[9].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[9].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[10].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[10].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[11].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[11].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[12].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[12].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[13].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[13].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[14].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[14].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[15].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[15].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[16].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[16].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[17].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[17].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[18].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[18].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:dialogueArray[19].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[19].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/11.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1697:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1698:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "VIII",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1698:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1698:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1698:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1698:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1698:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1698:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1698:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/10_zd.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1698:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1699:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "VIII",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1699:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1699:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1699:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1699:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1699:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1699:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1699:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/10_ce.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1699:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1700:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "VIII",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1700:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1700:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1700:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1700:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1700:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1700:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1700:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1700:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/10_mo.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1700:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1701:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "VIII",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1701:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1701:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1701:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1701:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1701:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/10_xx.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1701:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1702:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "VIII",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1702:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1702:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1702:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1702:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1702:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1702:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1702:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1702:dialogueArray[7].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[7].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1702:dialogueArray[8].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[8].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1702:dialogueArray[9].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[9].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1702:dialogueArray[10].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[10].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1702:dialogueArray[11].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[11].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1702:dialogueArray[12].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[12].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1702:dialogueArray[13].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[13].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1702:dialogueArray[14].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[14].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1702:dialogueArray[15].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[15].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1702:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/10_ed.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1702:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1703:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "VIII",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1703:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1703:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1703:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1703:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1703:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1703:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1703:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/10_ma.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1703:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1704:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "VIII",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1704:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1704:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1704:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1704:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1704:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1704:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1704:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1704:dialogueArray[7].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[7].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1704:dialogueArray[8].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[8].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1704:dialogueArray[9].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[9].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1704:dialogueArray[10].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[10].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1704:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/10_pm.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1704:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1705:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "VIII",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1705:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1705:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1705:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1705:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1705:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1705:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1705:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1705:dialogueArray[7].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[7].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1705:dialogueArray[8].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[8].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1705:dialogueArray[9].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[9].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1705:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/10_ju.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1705:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1706:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "VIII",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1706:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1706:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1706:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1706:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1706:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1706:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1706:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1706:dialogueArray[7].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[7].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1706:dialogueArray[8].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[8].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1706:dialogueArray[9].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[9].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1706:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/10_az.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1706:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level16:1758:achievement",
+    "class": "Achiever",
+    "field": "achievement",
+    "value": "achiev_07",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:389:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[7].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[7].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[8].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[8].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[9].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[9].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[10].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[10].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[11].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[11].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[12].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[12].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[13].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[13].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[14].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[14].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[15].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[15].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[16].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[16].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[17].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[17].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[18].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[18].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[19].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[19].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[20].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[20].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[21].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[21].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[22].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[22].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[23].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[23].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[24].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[24].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[25].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[25].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[26].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[26].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[27].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[27].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[28].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[28].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[29].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[29].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[30].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[30].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[31].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[31].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[32].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[32].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[33].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[33].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[34].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[34].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[35].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[35].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[36].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[36].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[37].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[37].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[38].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[38].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[39].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[39].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[40].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[40].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:dialogueArray[41].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[41].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/11_1.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level17:413:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level18:418:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level18:449:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level18:449:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level18:449:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/m.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level18:449:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level19:388:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level19:410:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level19:410:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level19:410:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/m.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level19:410:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:650:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:657:roman[0]",
+    "class": "widgetScript_ch2",
+    "field": "roman[0]",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:657:roman[1]",
+    "class": "widgetScript_ch2",
+    "field": "roman[1]",
+    "value": "II",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:657:roman[2]",
+    "class": "widgetScript_ch2",
+    "field": "roman[2]",
+    "value": "III",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:657:roman[3]",
+    "class": "widgetScript_ch2",
+    "field": "roman[3]",
+    "value": "IV",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:657:roman[4]",
+    "class": "widgetScript_ch2",
+    "field": "roman[4]",
+    "value": "V",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:657:roman[5]",
+    "class": "widgetScript_ch2",
+    "field": "roman[5]",
+    "value": "VI",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:657:roman[6]",
+    "class": "widgetScript_ch2",
+    "field": "roman[6]",
+    "value": "VII",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:705:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "II",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:705:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:705:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:705:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:705:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:705:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:705:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:705:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:705:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/2h.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:705:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:706:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "II",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:706:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:706:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:706:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:706:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:706:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:706:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/2.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level2:706:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level20:374:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level20:396:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "dlcIntro",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level20:396:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level20:396:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level20:396:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level20:396:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level20:396:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/localHM/hm_0.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level20:396:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level20:417:roman[0]",
+    "class": "widgetScript_ch2",
+    "field": "roman[0]",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level20:417:roman[1]",
+    "class": "widgetScript_ch2",
+    "field": "roman[1]",
+    "value": "II",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level20:417:roman[2]",
+    "class": "widgetScript_ch2",
+    "field": "roman[2]",
+    "value": "III",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level20:417:roman[3]",
+    "class": "widgetScript_ch2",
+    "field": "roman[3]",
+    "value": "IV",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level20:417:roman[4]",
+    "class": "widgetScript_ch2",
+    "field": "roman[4]",
+    "value": "V",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level20:417:roman[5]",
+    "class": "widgetScript_ch2",
+    "field": "roman[5]",
+    "value": "VI",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level20:417:roman[6]",
+    "class": "widgetScript_ch2",
+    "field": "roman[6]",
+    "value": "VII",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level21:863:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level21:909:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level21:909:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level21:909:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/localHM/hm_1.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level21:909:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level21:910:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level21:910:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level21:910:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level21:910:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level21:910:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level21:910:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level21:910:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level21:910:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/localHM/hm_1.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level21:910:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level22:1112:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level22:1164:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level22:1164:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level22:1164:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level22:1164:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level22:1164:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level22:1164:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/1h.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level22:1164:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level22:1165:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level22:1165:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level22:1165:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level22:1165:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level22:1165:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level22:1165:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level22:1165:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level22:1165:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level22:1165:dialogueArray[7].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[7].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level22:1165:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/localHM/hm_2.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level22:1165:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level23:1014:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level23:1062:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level23:1062:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level23:1062:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level23:1062:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level23:1062:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level23:1062:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/1h.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level23:1062:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level23:1063:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level23:1063:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level23:1063:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level23:1063:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level23:1063:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level23:1063:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level23:1063:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level23:1063:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level23:1063:dialogueArray[7].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[7].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level23:1063:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/localHM/hm_3.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level23:1063:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1223:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1274:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1274:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1274:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1274:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1274:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1274:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/1h.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1274:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1275:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1275:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1275:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1275:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1275:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1275:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1275:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1275:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1275:dialogueArray[7].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[7].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1275:dialogueArray[8].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[8].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1275:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/localHM/hm_4.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level24:1275:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level25:1032:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level25:1079:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level25:1079:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level25:1079:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level25:1079:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level25:1079:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level25:1079:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/1h.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level25:1079:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level25:1080:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level25:1080:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "achiev_08",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level25:1080:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level25:1080:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level25:1080:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level25:1080:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level25:1080:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level25:1080:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/localHM/hm_5.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level25:1080:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1633:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1698:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1698:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1698:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1698:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1698:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1698:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/1h.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1698:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[7].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[7].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[8].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[8].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[9].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[9].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[10].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[10].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[11].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[11].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[12].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[12].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[13].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[13].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[14].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[14].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[15].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[15].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[16].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[16].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[17].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[17].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[18].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[18].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:dialogueArray[19].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[19].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/localHM/hm_6.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level26:1699:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2769:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2770:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "left",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2772:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2774:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2775:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2777:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2778:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2779:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "left",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2780:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2781:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "raise",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2782:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "right",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2784:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "right",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2792:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2793:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2794:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2801:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "right",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2804:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2805:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2806:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2813:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2814:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2818:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2820:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "left",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2822:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "raise",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2823:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2826:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2829:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2830:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2831:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2832:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2833:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2836:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2842:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2844:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "raise",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2886:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2886:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2886:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2886:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2886:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/localHM/hm_7a.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2886:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "achiev_09",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:dialogueArray[7].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[7].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:dialogueArray[8].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[8].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:dialogueArray[9].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[9].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:dialogueArray[10].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[10].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:dialogueArray[11].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[11].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:dialogueArray[12].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[12].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:dialogueArray[13].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[13].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:dialogueArray[14].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[14].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:dialogueArray[15].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[15].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:dialogueArray[16].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[16].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:dialogueArray[17].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[17].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/localHM/hm_7.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2887:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2905:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2906:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2907:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2908:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "eraserGun",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2909:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "eraserGun",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2910:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2911:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "death",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2912:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2913:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2914:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2915:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2916:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2917:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2918:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2919:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "eraserGun",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2920:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "dance",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2921:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2922:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2923:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2924:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "dance",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2925:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2926:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2927:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2928:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2929:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2930:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2931:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2932:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "right",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2933:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2934:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2935:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2936:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2937:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2938:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "eraserGun",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2939:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2940:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "dance",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2941:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2942:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2943:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2944:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2945:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2946:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2947:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2948:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2949:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2950:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2951:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2952:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2953:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2954:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2955:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2956:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2957:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2958:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2959:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2960:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2961:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2962:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2963:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2964:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2965:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2966:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2967:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2968:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2969:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2970:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2971:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2972:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2973:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2974:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2975:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2976:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "dance",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2977:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2978:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2979:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2980:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2981:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2982:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2983:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "start",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2984:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "eraserGun",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2985:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "eraserGun",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2986:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "dance",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2987:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2988:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2989:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2990:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2991:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2992:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2993:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2994:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2995:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:2996:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level27:3043:attack",
+    "class": "AMDLoop",
+    "field": "attack",
+    "value": "mid",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:374:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:dialogueArray[7].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[7].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:dialogueArray[8].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[8].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:dialogueArray[9].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[9].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:dialogueArray[10].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[10].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:dialogueArray[11].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[11].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:dialogueArray[12].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[12].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:dialogueArray[13].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[13].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:dialogueArray[14].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[14].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:dialogueArray[15].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[15].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:dialogueArray[16].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[16].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/localHM/hm_8.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:396:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:417:roman[0]",
+    "class": "widgetScript_ch2",
+    "field": "roman[0]",
+    "value": "I",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:417:roman[1]",
+    "class": "widgetScript_ch2",
+    "field": "roman[1]",
+    "value": "II",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:417:roman[2]",
+    "class": "widgetScript_ch2",
+    "field": "roman[2]",
+    "value": "III",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:417:roman[3]",
+    "class": "widgetScript_ch2",
+    "field": "roman[3]",
+    "value": "IV",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:417:roman[4]",
+    "class": "widgetScript_ch2",
+    "field": "roman[4]",
+    "value": "V",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:417:roman[5]",
+    "class": "widgetScript_ch2",
+    "field": "roman[5]",
+    "value": "VI",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level28:417:roman[6]",
+    "class": "widgetScript_ch2",
+    "field": "roman[6]",
+    "value": "VII",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level29:418:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level29:440:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level29:440:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level29:440:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/localHM/hm_m.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level29:440:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level3:782:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level3:839:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "III",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level3:839:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level3:839:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level3:839:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level3:839:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/3h.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level3:839:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level3:840:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "III",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level3:840:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level3:840:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level3:840:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level3:840:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level3:840:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level3:840:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/3.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level3:840:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:636:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:690:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "IV",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:690:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:690:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:690:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:690:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:690:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/4h.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:690:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:691:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "IV",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:691:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:691:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:691:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:691:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:691:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:691:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/4.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:691:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:692:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "IV",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:692:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:692:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/m.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:692:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "Alfa",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level4:724:achievement",
+    "class": "Achiever",
+    "field": "achievement",
+    "value": "achiev_06",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:661:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:713:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "V",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:713:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:713:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:713:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:713:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:713:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/5h.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:713:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:714:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "V",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:714:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:714:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:714:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:714:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:714:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:714:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/5.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:714:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:715:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "V",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:715:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:715:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/m.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level5:715:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "Beta",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:745:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:808:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:808:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:808:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:808:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:808:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:808:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:808:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:808:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:808:dialogueArray[7].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[7].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:808:dialogueArray[8].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[8].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:808:dialogueArray[9].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[9].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:808:dialogueArray[10].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[10].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:808:dialogueArray[11].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[11].achiev",
+    "value": "achiev_01",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:808:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/6h.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:808:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:809:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:809:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:809:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/m.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:809:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "Gamma",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:810:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "VI",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:810:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:810:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:810:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:810:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:810:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:810:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "achiev_02",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:810:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/6.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level6:810:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level7:693:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level7:749:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "VII",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level7:749:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level7:749:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level7:749:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level7:749:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level7:749:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/7h.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level7:749:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level7:750:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "VII",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level7:750:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level7:750:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level7:750:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level7:750:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level7:750:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/7.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level7:750:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:942:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1020:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1020:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1020:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1020:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1020:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1020:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1020:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "\\local\\1h.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1020:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1021:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "VIII",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1021:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1021:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1021:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1021:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1021:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1021:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1021:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1021:dialogueArray[7].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[7].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1021:dialogueArray[8].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[8].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1021:dialogueArray[9].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[9].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1021:dialogueArray[10].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[10].achiev",
+    "value": "achiev_03",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1021:dialogueArray[11].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[11].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1021:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/8.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level8:1021:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level9:753:directory",
+    "class": "Manager",
+    "field": "directory",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level9:821:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level9:821:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level9:821:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level9:821:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level9:821:dialogueArray[3].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[3].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level9:821:dialogueArray[4].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[4].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level9:821:dialogueArray[5].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[5].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level9:821:dialogueArray[6].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[6].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level9:821:dialogueArray[7].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[7].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level9:821:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/9h.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level9:821:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level9:822:chapterNumber",
+    "class": "GoalSprite",
+    "field": "chapterNumber",
+    "value": "IX",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level9:822:dialogueArray[0].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[0].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level9:822:dialogueArray[1].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[1].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level9:822:dialogueArray[2].achiev",
+    "class": "GoalSprite",
+    "field": "dialogueArray[2].achiev",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level9:822:txtDir",
+    "class": "GoalSprite",
+    "field": "txtDir",
+    "value": "/local/9.json",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level9:822:ritualNumber",
+    "class": "GoalSprite",
+    "field": "ritualNumber",
+    "value": "",
+    "classification": "runtime-role review pending; preserve until resolved"
+  },
+  {
+    "id": "level9:852:achievement",
+    "class": "Achiever",
+    "field": "achievement",
+    "value": "achiev_04",
+    "classification": "runtime-role review pending; preserve until resolved"
+  }
+]

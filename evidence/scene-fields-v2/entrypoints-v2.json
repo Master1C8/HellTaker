@@ -1,0 +1,1911 @@
+{
+  "schemaVersion": 1,
+  "status": "static-entrypoint-inventory",
+  "UnityPy": "1.25.4",
+  "sourceObjectsSha256": "820dde366944785b34a7ba5eaca0349e882afa40c33a3b883e08106224380f9c",
+  "sourceManifestSha256": "5e6fbe473234e9185e41a6cb497c6536be799525121742d984bc8e37ae0c9863",
+  "verifiedSourceFiles": 258,
+  "scriptSha256": "1321f6c75fc0e22ef0907df2ebd35e2cdfa9a8568d7a1b7e8f75050f7f2ca97b",
+  "counts": {
+    "customComponents": 2602,
+    "goalComponents": 60,
+    "incomingGoalReferences": 31,
+    "animationClips": 162,
+    "animationEvents": 58,
+    "unresolvedExternalReferences": 0
+  },
+  "incomingGoalReferences": [
+    {
+      "id": "level0:401",
+      "class": "widgetScript",
+      "field": "goalScript",
+      "target": "level0:414"
+    },
+    {
+      "id": "level0:403",
+      "class": "MainMenuStart",
+      "field": "menuDialogue",
+      "target": "level0:414"
+    },
+    {
+      "id": "level10:371",
+      "class": "widgetScript",
+      "field": "goalScript",
+      "target": "level10:383"
+    },
+    {
+      "id": "level11:4105",
+      "class": "bossHp",
+      "field": "dialogue",
+      "target": "level11:4144"
+    },
+    {
+      "id": "level12:4152",
+      "class": "bossHp",
+      "field": "dialogue",
+      "target": "level12:4139"
+    },
+    {
+      "id": "level13:4151",
+      "class": "bossHp",
+      "field": "dialogue",
+      "target": "level13:4139"
+    },
+    {
+      "id": "level14:4177",
+      "class": "bossHp",
+      "field": "dialogue",
+      "target": "level14:4161"
+    },
+    {
+      "id": "level15:371",
+      "class": "widgetScript",
+      "field": "goalScript",
+      "target": "level15:383"
+    },
+    {
+      "id": "level17:401",
+      "class": "widgetScript",
+      "field": "goalScript",
+      "target": "level17:413"
+    },
+    {
+      "id": "level18:433",
+      "class": "widgetScript",
+      "field": "goalScript",
+      "target": "level18:449"
+    },
+    {
+      "id": "level19:398",
+      "class": "widgetScript",
+      "field": "goalScript",
+      "target": "level19:410"
+    },
+    {
+      "id": "level2:657",
+      "class": "widgetScript_ch2",
+      "field": "goalScript",
+      "target": "level2:705"
+    },
+    {
+      "id": "level20:384",
+      "class": "widgetScript",
+      "field": "goalScript",
+      "target": "level20:396"
+    },
+    {
+      "id": "level20:417",
+      "class": "widgetScript_ch2",
+      "field": "goalScript",
+      "target": "level20:396"
+    },
+    {
+      "id": "level21:877",
+      "class": "LabScript",
+      "field": "dialogue",
+      "target": "level21:910"
+    },
+    {
+      "id": "level22:1126",
+      "class": "LabScript",
+      "field": "dialogue",
+      "target": "level22:1165"
+    },
+    {
+      "id": "level23:1028",
+      "class": "LabScript",
+      "field": "dialogue",
+      "target": "level23:1063"
+    },
+    {
+      "id": "level24:1237",
+      "class": "LabScript",
+      "field": "dialogue",
+      "target": "level24:1275"
+    },
+    {
+      "id": "level25:1046",
+      "class": "LabScript",
+      "field": "dialogue",
+      "target": "level25:1080"
+    },
+    {
+      "id": "level26:1647",
+      "class": "LabScript",
+      "field": "dialogue",
+      "target": "level26:1699"
+    },
+    {
+      "id": "level27:2824",
+      "class": "LabScript",
+      "field": "dialogue",
+      "target": "level27:2887"
+    },
+    {
+      "id": "level27:2896",
+      "class": "bossHp",
+      "field": "dialogue",
+      "target": "level27:2887"
+    },
+    {
+      "id": "level27:2909",
+      "class": "AMDLoop",
+      "field": "goalSprite",
+      "target": "level27:2887"
+    },
+    {
+      "id": "level27:2911",
+      "class": "AMDLoop",
+      "field": "goalSprite",
+      "target": "level27:2887"
+    },
+    {
+      "id": "level27:2930",
+      "class": "AMDLoop",
+      "field": "goalSprite",
+      "target": "level27:2887"
+    },
+    {
+      "id": "level27:2945",
+      "class": "AMDLoop",
+      "field": "goalSprite",
+      "target": "level27:2887"
+    },
+    {
+      "id": "level27:2978",
+      "class": "AMDLoop",
+      "field": "goalSprite",
+      "target": "level27:2887"
+    },
+    {
+      "id": "level27:2995",
+      "class": "AMDLoop",
+      "field": "goalSprite",
+      "target": "level27:2887"
+    },
+    {
+      "id": "level28:384",
+      "class": "widgetScript",
+      "field": "goalScript",
+      "target": "level28:396"
+    },
+    {
+      "id": "level28:417",
+      "class": "widgetScript_ch2",
+      "field": "goalScript",
+      "target": "level28:396"
+    },
+    {
+      "id": "level29:428",
+      "class": "widgetScript",
+      "field": "goalScript",
+      "target": "level29:440"
+    }
+  ],
+  "animationClips": [
+    {
+      "id": "sharedassets0.assets:266",
+      "name": "D_text_showup",
+      "sha256": "9927dfdaed90b517261ca1cc04d4be849b81d897e4398826d10e1d2cdededacd",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:267",
+      "name": "dialogue_bringStatuesAnim",
+      "sha256": "f53126a68d1012a6ca909ea85dd15a6334207d5181f773ec69b496320b145d29",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:268",
+      "name": "dialogue_clearStatuesAnim",
+      "sha256": "04a88f664545196d9a9ebd346c7787392047e5b506b5756da66179bed4c53153",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:269",
+      "name": "dialogue_idleStatuesAnim",
+      "sha256": "0ff896e49dca632218a64855033dbb173dea579ad39d4629cbd3d59d31a6e16c",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:270",
+      "name": "abyssBGloop",
+      "sha256": "6e213d583cd7febd7a5ab495624e3498eb164ede29a1404f6339fb079c7cd713",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:271",
+      "name": "booper_click",
+      "sha256": "e4b307ad6981680effb00827a83d451b44ac1ef63b46a7b55707daf8150f53a2",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:272",
+      "name": "booper_idle",
+      "sha256": "aa2a1164f9ac0edbdf5f81aa70a47d50b8c4c0ba264dd86b45cf89f699953dd3",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:273",
+      "name": "button_active",
+      "sha256": "645b278829cd5be77c3b4285ba30b6d79c8c78ecc9b369d1b9df3f0612de8181",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:274",
+      "name": "button_depress",
+      "sha256": "12796a4d0f59820c96c79ca3b98664085b36d1dd33ee19c9d7ef63911f86fb04",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:275",
+      "name": "button_hidden",
+      "sha256": "3fae1867c30ae365961c8e180ecb949aa3c2bcc20a75100f484862b04b5ceb1b",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:276",
+      "name": "button_idle",
+      "sha256": "ae06290950e1068021505de3414ac0556e392f11a3d4ee60aca2473676473299",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:277",
+      "name": "button_start",
+      "sha256": "a316cef1b749001e5921a4f83f40120f82c0d7c5a4e2e56467be071071a3b679",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:278",
+      "name": "chapter_active",
+      "sha256": "e718070abf2ae353718bf2f119866478efe03b0cf397c01de0657aab0bf00d5b",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:279",
+      "name": "chapter_idle",
+      "sha256": "f8841b3367b39729ff71685799f5c24cc6e51f87aef31ab365fa4dfc79c120b1",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:280",
+      "name": "chapter_inActive",
+      "sha256": "9c8cc9e3dc388e4196a5c225e98eef6b3cadaef3d96db223aa6d91623f9e4f91",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:281",
+      "name": "widget_emerge",
+      "sha256": "261f5108bde036903157c99cd144d42c725841d015cea2fa4e041048b30ebfee",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:282",
+      "name": "cutscene_alt",
+      "sha256": "603600c7596ca02fe81e087ef2b0d859541cd923eb64b7213f326f6997fabb0e",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:283",
+      "name": "cutscene_anim",
+      "sha256": "c42bc1298e74e9c4099125d1893d973090d31b8c4b15055e219edd8d96dbab94",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:284",
+      "name": "successAnim",
+      "sha256": "21a9d45583f0af1933dc9100b07ca777072662e0dc9c664dda16c4289a99a0de",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:285",
+      "name": "deathGround_anim",
+      "sha256": "b2ccf32eae04844a3bed78dd0d54cf2fdeefb8412242d1d3a7e1e0e66ee12ea6",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:286",
+      "name": "hero100_dash_V2",
+      "sha256": "66341788bf41dfeeb102f57d25f2391c7534886c100ce3bd88b75b097bb7a188",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:287",
+      "name": "hero100_idle_S",
+      "sha256": "0232c6919aa28ae996a1d66fc88fcc8fdf089df28e6bf18631342086981d4a36",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:288",
+      "name": "hero100_kick",
+      "sha256": "8323a65b0e9dca05bb148ea84c61d37e68880b2255f32bac715ff7e2875756da",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:289",
+      "name": "hero100_laugh",
+      "sha256": "18ef4d9d77bb70c115f88a190a6b69451efc7dafa6aa612f8cad3df9354e25b1",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:290",
+      "name": "hero100_win",
+      "sha256": "8d8a36bb7eb156d85148ec6de992f3983e86ef164b2d597da174f5cd34b9ec16",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:291",
+      "name": "blood01",
+      "sha256": "896087158c22aa8d4d28f2b418bfef291253ea549206e3b1d68d8bc13c1eb18c",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:292",
+      "name": "blood02",
+      "sha256": "6c4b4faf90952510811b3f9dc75249d23e9fd0eae884a00aa10466e8c27a6f15",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:293",
+      "name": "blood03",
+      "sha256": "f19a5cda3e2907e903bc7d3965ad049563f9b09e1c4fe9583791906e6b5a5ae6",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:294",
+      "name": "key_vfx",
+      "sha256": "53f3d296b4a0249ffa63f34a92ec2a21d4484bd31fd759fbf5a89fed28c25227",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:295",
+      "name": "lovePlosion",
+      "sha256": "c6d73bf98753aa65be30540ef3ceb41d7ae90dd317d2033f2f10119cdcb13a34",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:296",
+      "name": "dust_anim1",
+      "sha256": "c6f3aeb63fc8472108b231aa52ec956cde2bde7fdb26adb0ecd4da8c89ffdc0f",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:297",
+      "name": "dust_anim2",
+      "sha256": "e09339d673a6936e5c22ec19f7c1d110c5a5428e1865f3b1a0ef9416734ab51a",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:298",
+      "name": "dust_anim3",
+      "sha256": "f52b8cdb86213d785cd2365563671f5d5b67c6b741ace6c2915c1244fb79ddac",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:299",
+      "name": "hit_small_1",
+      "sha256": "366015cfb34063ec858b7ceb6f62db1b034e49ab55f75072b3e066825329ead2",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:300",
+      "name": "hit_small_2",
+      "sha256": "d232681e227d1f2f9a05a732d57c92f739bbaac99879eb187a29c11c3ed218ba",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:301",
+      "name": "transition_close",
+      "sha256": "0842a47ef629885b7a3ca73219d5168dff75508458690c1721369fa09e576341",
+      "events": [
+        {
+          "time": 0.0833333358168602,
+          "functionName": "Closing",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets0.assets:302",
+      "name": "transition_inProgress",
+      "sha256": "c4a8beaad8b95355dedb0cf60a6c52083e139994ceca7b2deff441888ac793f4",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:303",
+      "name": "transition_null",
+      "sha256": "ef83867f587e0adee1a6fc5b58c38ddcbd500f6231aa60acadef6a8179a099f0",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:304",
+      "name": "transition_open",
+      "sha256": "c0407cf86673204cd7a4ef793ae98c58d8ec59b3746aa62756875345f5418728",
+      "events": [
+        {
+          "time": 0.0833333358168602,
+          "functionName": "Opening",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 0.8333333134651184,
+          "functionName": "DoorSwap",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets0.assets:305",
+      "name": "demonGetAnim",
+      "sha256": "5451e837b2f9bd91ce8c5374ea65d0b0712078bf58e8a8e9b7c5f2a200ba258b",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:306",
+      "name": "demonGetAnimProper",
+      "sha256": "7ed214f44716ba7c71a64f1a7f6a591e3d1b9f6e33b1a27085f4eff9a421c444",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:307",
+      "name": "demon_pand",
+      "sha256": "2678b6f7abb14d3b1061920512e042e8e2c82274fdfc084b46374f8dcb939bfd",
+      "events": []
+    },
+    {
+      "id": "sharedassets0.assets:308",
+      "name": "loveAnim",
+      "sha256": "64f5ad7cc3e19c1cbec5aa2d43a0ee542ab19ebe6111e045ddd0c460b27fc4c4",
+      "events": []
+    },
+    {
+      "id": "sharedassets1.assets:70",
+      "name": "D_deathAnim",
+      "sha256": "e81e1d766da7a308f57969145f53dfd3b10d87354278827ceff2ae6633d307df",
+      "events": []
+    },
+    {
+      "id": "sharedassets1.assets:71",
+      "name": "skeleton_hitV2",
+      "sha256": "ded9de2046eaf590dc50d0b6b540fd4809f65bf143b9ff78f952f0e22339940d",
+      "events": []
+    },
+    {
+      "id": "sharedassets1.assets:72",
+      "name": "skeleton_idleV2",
+      "sha256": "088646d5f231795807c88e03fd8850656cff51b0425497e1f2f8d6095ab42396",
+      "events": []
+    },
+    {
+      "id": "sharedassets1.assets:73",
+      "name": "flameBurnAnim",
+      "sha256": "22046f9cd2d2b5d51ef79c619e32c7e70ee6b48825b5f2fdbeb69b5620f27b12",
+      "events": []
+    },
+    {
+      "id": "sharedassets1.assets:74",
+      "name": "flameDeadAnim",
+      "sha256": "78dea660f895252a2c234ed2eedea30f8ee2a1879d00ec72240b4b58a8766d1b",
+      "events": []
+    },
+    {
+      "id": "sharedassets1.assets:75",
+      "name": "particleFade",
+      "sha256": "4ce1869bde9b797665eee241acad869b9145fa0bd04011b01ee597366c8ea4c7",
+      "events": []
+    },
+    {
+      "id": "sharedassets1.assets:76",
+      "name": "impact01",
+      "sha256": "aa1f786fcc48ddb1419943455b09a7f857f893b978bb384a1538b5401ef7b2fa",
+      "events": []
+    },
+    {
+      "id": "sharedassets1.assets:77",
+      "name": "impact02",
+      "sha256": "6dff974cbf0b6d8ae3a97e71a4859630ade975d97db6662bc4338ec55fda33da",
+      "events": []
+    },
+    {
+      "id": "sharedassets10.assets:14",
+      "name": "D_ch_intro_fade",
+      "sha256": "45a8a36d26e12ee55139ffb52eb521da336f545774f1ab17549ba22b10c933b8",
+      "events": []
+    },
+    {
+      "id": "sharedassets10.assets:15",
+      "name": "introChain_idle",
+      "sha256": "d0049ee6906ba0856dae0abea521d7ccc12bd0152c664f36cf78243a9db13065",
+      "events": []
+    },
+    {
+      "id": "sharedassets10.assets:16",
+      "name": "introChain_summon",
+      "sha256": "7498793c16a986dcd9f6a8ed4842527427bb6a5a681c97988495d1e9ea051e19",
+      "events": []
+    },
+    {
+      "id": "sharedassets10.assets:17",
+      "name": "introChain_wait_L",
+      "sha256": "c54dbb48b62de3d3d62e06a95be9328e51381cae26fb39360b20c4d5f816f59d",
+      "events": []
+    },
+    {
+      "id": "sharedassets10.assets:18",
+      "name": "introChain_wait_M",
+      "sha256": "01a6dd328a0c56f2b81f9986fb416c21f5ae4b661a43a71df83c754c46a976e5",
+      "events": []
+    },
+    {
+      "id": "sharedassets10.assets:19",
+      "name": "introChain_wait_S",
+      "sha256": "bc5098940f1b9e7ac9a769df438a51c1c6f798ba21545832faa2935b616a5253",
+      "events": []
+    },
+    {
+      "id": "sharedassets10.assets:20",
+      "name": "intro_start",
+      "sha256": "cedd9ca18fecec51718310b34760b1477dd5f6f0889fdbd1b5bd688805bb9eba",
+      "events": [
+        {
+          "time": 0.10000000149011612,
+          "functionName": "singlePlay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets11.assets:74",
+      "name": "SinAscend",
+      "sha256": "df7b2d35eea3cb4b5f4bdb3c8359fb94a210c4b5f824d67a9cdee367bb2f07ff",
+      "events": []
+    },
+    {
+      "id": "sharedassets11.assets:75",
+      "name": "gigachain_appear",
+      "sha256": "93659bf095f300776aee425ffbb5d71bc6881b513a43ba2baf4c980feb488876",
+      "events": []
+    },
+    {
+      "id": "sharedassets11.assets:76",
+      "name": "gigachain_break",
+      "sha256": "861602b8d1d1051fadc20027254eba3f197554ac18a6c7541d53df396ec5d04f",
+      "events": []
+    },
+    {
+      "id": "sharedassets11.assets:77",
+      "name": "gigachain_idle",
+      "sha256": "4bb263e4af39799599a49bdbf64b713a32ffe0a5f15bfd3e4100ba54bf348616",
+      "events": []
+    },
+    {
+      "id": "sharedassets11.assets:78",
+      "name": "sin_move",
+      "sha256": "e6ecd0d2944f7f5a1d33074bd85270f2dc4722777492278cf22e1712f52b1c9a",
+      "events": []
+    },
+    {
+      "id": "sharedassets11.assets:79",
+      "name": "sinFireAnim",
+      "sha256": "fba7a47ce18357a031ad678da34f9ccb87466a6855631292fb4dbc43126dcc24",
+      "events": []
+    },
+    {
+      "id": "sharedassets11.assets:80",
+      "name": "sinGearsAnim",
+      "sha256": "eba6916883449ed3876c07db532120d769987e0f89d0c06728a48b7ba1265494",
+      "events": []
+    },
+    {
+      "id": "sharedassets11.assets:81",
+      "name": "sinGearsEnd",
+      "sha256": "fa09aac9ae82ef350f8e36b98507e3b2b6e4cca21710d496584d3890034e7953",
+      "events": []
+    },
+    {
+      "id": "sharedassets11.assets:82",
+      "name": "sinGearsIdle",
+      "sha256": "becec09b995ed450426dd57fa30f9be023442579df83e7bbc4fd6e841c3b725d",
+      "events": [
+        {
+          "time": 0.23333333432674408,
+          "functionName": "SpinCounter",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets11.assets:83",
+      "name": "sinSideAnim",
+      "sha256": "58b379c64e4ae8c26ee52457f0392913505d53c7d7142e2500c363284b05456e",
+      "events": [
+        {
+          "time": 1.5166666507720947,
+          "functionName": "CamShaker",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 1.5333333015441895,
+          "functionName": "sinMachineOn",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 2.2666666507720947,
+          "functionName": "CamShaker",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 22.683332443237305,
+          "functionName": "CamShaker",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 22.700000762939453,
+          "functionName": "sinMachineOff",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 23.433332443237305,
+          "functionName": "CamShaker",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets11.assets:84",
+      "name": "Judge_landing",
+      "sha256": "00274d42f986213611ae2936d2adf0c712e0f308af042d4332b93fbe05966809",
+      "events": [
+        {
+          "time": 0.03333333507180214,
+          "functionName": "singlePlay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 0.10000000149011612,
+          "functionName": "CamShaker",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets11.assets:85",
+      "name": "demon_judg",
+      "sha256": "f7e23f429c679e4480a7bf4c93d7c4beab3ff684e1b0057f2aae3a0eab3d7377",
+      "events": []
+    },
+    {
+      "id": "sharedassets13.assets:23",
+      "name": "J_awakenAnim",
+      "sha256": "b7f9119cdbe043b4a766198f5bdca1fee30adcb3b38a06db8f5209daa23fe4f1",
+      "events": [
+        {
+          "time": 0.1666666716337204,
+          "functionName": "singlePlay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets13.assets:24",
+      "name": "J_awakenIdle",
+      "sha256": "069bc344b80138ebbd6ea6c5afbc14c9bbc69e38bd59d2ab0cac626faae80fee",
+      "events": []
+    },
+    {
+      "id": "sharedassets13.assets:25",
+      "name": "J_bindIdle",
+      "sha256": "7d1d7246f1971531ce2ff5b5762d289cfa7bd8aca2ef504d2fd5b6a98936353c",
+      "events": [
+        {
+          "time": 0.6499999761581421,
+          "functionName": "twoPlay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 1.2000000476837158,
+          "functionName": "fourPlay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 1.4833333492279053,
+          "functionName": "fourPlay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 1.9833333492279053,
+          "functionName": "twoPlay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 3.9000000953674316,
+          "functionName": "fourPlay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets13.assets:26",
+      "name": "J_bindStart",
+      "sha256": "caefd29ea4bd24e4df29e89457f1262331814179a0e10b0c49cfdd6af3409194",
+      "events": [
+        {
+          "time": 0.1666666716337204,
+          "functionName": "singlePlay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets13.assets:27",
+      "name": "J_chainIdle",
+      "sha256": "78bb0c53be17ae831d23c61f5225961d7aa54eed76954de2b9779d282e8c7641",
+      "events": []
+    },
+    {
+      "id": "sharedassets13.assets:28",
+      "name": "J_chainSummon",
+      "sha256": "85a9538b9db35d955575b2c6dd405a8ce7916b47e001b478710f556dade26dd3",
+      "events": [
+        {
+          "time": 0.06666667014360428,
+          "functionName": "singlePlay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets14.assets:36",
+      "name": "sucessGAnim",
+      "sha256": "8f69b94ae4b84c6219dc1bf903198ffa7d9c006a68b190744af27ea3f65a4691",
+      "events": []
+    },
+    {
+      "id": "sharedassets14.assets:37",
+      "name": "sucessGIdle",
+      "sha256": "d351a9328238c3bb6c3b462b456f8a0b090779f64160bc6a8aae74929a612a81",
+      "events": []
+    },
+    {
+      "id": "sharedassets16.assets:88",
+      "name": "D_zdrada",
+      "sha256": "4928ffe17ce40e70efbafc3d102ad71e9f8084650ba29ca6d72cf01b58d887a9",
+      "events": [
+        {
+          "time": 0.75,
+          "functionName": "fourPlay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 2.25,
+          "functionName": "fourPlay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 2.6666667461395264,
+          "functionName": "fourPlay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 3.75,
+          "functionName": "fourPlay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets16.assets:89",
+      "name": "abyssPortal_anim",
+      "sha256": "54418f16d9700543c4ec3770556c56dd67c942d0f22f0f02bdcde32a794b06a3",
+      "events": []
+    },
+    {
+      "id": "sharedassets16.assets:90",
+      "name": "abyssPortal_summ",
+      "sha256": "0e7aae52fefb96de53b087f4ff7e89d60a4fb471baacf62af09d8523ca26e95d",
+      "events": [
+        {
+          "time": 0.01666666753590107,
+          "functionName": "SoundPlay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 0.03333333507180214,
+          "functionName": "CamShaker",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets16.assets:91",
+      "name": "heroA_dash",
+      "sha256": "fc572440f02be1a740ca731a55b505e8f24c97bfe0d8de5680a79d60bdf75516",
+      "events": []
+    },
+    {
+      "id": "sharedassets16.assets:92",
+      "name": "heroA_idle",
+      "sha256": "b43ff4ef8bc70ba80f53b71c63a9717ed808cf688f375675e6ec44b1bfb311f3",
+      "events": []
+    },
+    {
+      "id": "sharedassets16.assets:93",
+      "name": "demon_lucH",
+      "sha256": "8765407205d7592cb45445a9e877f5d446b86746f33e59624774c431af74ff45",
+      "events": []
+    },
+    {
+      "id": "sharedassets17.assets:15",
+      "name": "D_beelSwipe",
+      "sha256": "0af46781a6d024f2fd0f95a1df2406bcbb4c89ddf58f1e9b78654309b39f5fff",
+      "events": []
+    },
+    {
+      "id": "sharedassets2.assets:28",
+      "name": "SinDescend",
+      "sha256": "d64e09b9bff0dc90447497f345405294fc263c7a99f4279218b22bd2b7dbf2e4",
+      "events": []
+    },
+    {
+      "id": "sharedassets2.assets:29",
+      "name": "SpikeAscend",
+      "sha256": "9ce740262c5939310d51b93354a9be37aa085bc90e73fc0e9c17afd1fda5c034",
+      "events": []
+    },
+    {
+      "id": "sharedassets2.assets:30",
+      "name": "SpikeDown",
+      "sha256": "e11e7223c234c5d44581ed47f414d97c6a492a274294445d5b40044a9fba7b67",
+      "events": []
+    },
+    {
+      "id": "sharedassets2.assets:31",
+      "name": "SpikeUp",
+      "sha256": "e41860527bcab11875652bde77b5e67d420914d95e769e33e45a1e519df9e11c",
+      "events": []
+    },
+    {
+      "id": "sharedassets2.assets:32",
+      "name": "demon_mode",
+      "sha256": "1ca805215a5ad574629e1630cc1de9d53f5ddd5dfa53b3c680e2aa5420272329",
+      "events": []
+    },
+    {
+      "id": "sharedassets21.assets:101",
+      "name": "beaconActive",
+      "sha256": "236340f0b19afaa03e69efb914a9042651c518a78e1038ceba6a516dc6edadd3",
+      "events": []
+    },
+    {
+      "id": "sharedassets21.assets:102",
+      "name": "beaconBroken",
+      "sha256": "766a152a562ac5fdf71d10acf4293f0b842a2c6941009874a350c166dfb51976",
+      "events": []
+    },
+    {
+      "id": "sharedassets21.assets:103",
+      "name": "breakVfxAnimation",
+      "sha256": "c4f3bb779100277f9cfe0e2f1830d906dd86fbf48dad7bc2b1bfb67677c76a64",
+      "events": []
+    },
+    {
+      "id": "sharedassets21.assets:104",
+      "name": "laserActivate",
+      "sha256": "ee8948bce541f8fd697d38e8916b372e011a8e90519e9dafed1f9be185a0d0e6",
+      "events": []
+    },
+    {
+      "id": "sharedassets21.assets:105",
+      "name": "laserActive",
+      "sha256": "cc3dddd1ff06016ee295afb4b8c0949419322d364896f3580efcda9c3f0ae965",
+      "events": []
+    },
+    {
+      "id": "sharedassets21.assets:106",
+      "name": "laserDeactivate",
+      "sha256": "ef0f152110dced83f4c2fd8e45ddb3ff0d4b69bbf018e8a1a954e5f0c6882457",
+      "events": []
+    },
+    {
+      "id": "sharedassets21.assets:107",
+      "name": "laserPuzzle",
+      "sha256": "b3bd47c71c43226b1c306dc7760c90f0d6b5e335514bd37f7bca24d394ff0a4e",
+      "events": []
+    },
+    {
+      "id": "sharedassets21.assets:108",
+      "name": "laserShot",
+      "sha256": "7bfb8edbe265fe23ce647c2345f751ca26fe5e3463d5edbaf06090d7ab129f0a",
+      "events": [
+        {
+          "time": 0.5333333611488342,
+          "functionName": "hitRay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 0.5833333134651184,
+          "functionName": "hitRay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets21.assets:109",
+      "name": "laserUnactive",
+      "sha256": "a20284a3f7780c099d2bddf26e167e0e78804c292090f4fdbf4d8b3683cb7b19",
+      "events": []
+    },
+    {
+      "id": "sharedassets21.assets:110",
+      "name": "orbAnim",
+      "sha256": "2e02c255cda444c914f80ab1bf954b13f15e57ab92a3248147222a0325c02cb2",
+      "events": []
+    },
+    {
+      "id": "sharedassets21.assets:111",
+      "name": "screenInactive",
+      "sha256": "a8990bd06bfe1e25d7dd29ff6948a770de1d84a4a336a3958dd6e6f52537800f",
+      "events": []
+    },
+    {
+      "id": "sharedassets21.assets:112",
+      "name": "screenVictory",
+      "sha256": "b63ff590adc63e0c13eb9ddd479a110a0c74ae6b4eff7e380da2a3186a8d1e7f",
+      "events": []
+    },
+    {
+      "id": "sharedassets21.assets:113",
+      "name": "sub67__kick",
+      "sha256": "6f945190be8ebb7f7f1c9857b952b1ca431e838a34dc305c82d4dfd8f3ca9d9f",
+      "events": []
+    },
+    {
+      "id": "sharedassets21.assets:114",
+      "name": "sub67_dash",
+      "sha256": "2a6165107b60284e854c76bfc24ba436bf6c3817541e752cbed34129687d0936",
+      "events": []
+    },
+    {
+      "id": "sharedassets21.assets:115",
+      "name": "sub67_idle_S",
+      "sha256": "d6b748ea2f7b986b248e60618b98dae0387ccf92c4cc0c150a7f0bcbb534b78f",
+      "events": []
+    },
+    {
+      "id": "sharedassets23.assets:14",
+      "name": "cog1_idle",
+      "sha256": "dade8153c211ff8acf45f79d8e2063bd9ebd90b6e72db499ca0a5d1beccb8c10",
+      "events": []
+    },
+    {
+      "id": "sharedassets23.assets:15",
+      "name": "cog1_off",
+      "sha256": "e4eb07e7dcedc214f34901c4a821f9f5a2dfc58824d73b0bda6f946124d2384a",
+      "events": []
+    },
+    {
+      "id": "sharedassets23.assets:16",
+      "name": "cog3_idle",
+      "sha256": "0e79e25f7e002a0430190e08ac0458c90746de687b4b48ccbc4cc6ff3e6e2397",
+      "events": []
+    },
+    {
+      "id": "sharedassets23.assets:17",
+      "name": "cog3_off",
+      "sha256": "a3ccb73f0d5050b18bf90be75555b4cd3c9fc5e55242ccb7b841214738fde974",
+      "events": []
+    },
+    {
+      "id": "sharedassets24.assets:11",
+      "name": "cog2_idle",
+      "sha256": "ce3308d13b334a9a04e0847c1d27439f2b68ec443fd038c9096798b8d9ec09f5",
+      "events": []
+    },
+    {
+      "id": "sharedassets24.assets:12",
+      "name": "cog2_off",
+      "sha256": "e82d4cfd3cc8b4a27de1b92bd3b07e170f39ccfd0c546722d581a9ac32b931d0",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:130",
+      "name": "bombardAnim",
+      "sha256": "2ad2d58685716771c98d76c9839b4906c3a896f7b4a227884828e465ea6f26be",
+      "events": [
+        {
+          "time": 0.75,
+          "functionName": "Impact",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets27.assets:131",
+      "name": "groundWave",
+      "sha256": "5f77e06c940b70c9cecc4f0ed082a4d8fa9b02516612dd7fbdf5476aacb29bde",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:132",
+      "name": "groundWaveStart",
+      "sha256": "74f11dc26df021195304b809d59717a58d7439e480f1e28eedee4e1a167ed54c",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:133",
+      "name": "spikeIgniterActive",
+      "sha256": "74d855346a8940b71019312fce84416ade71163c8c4bc77b905a315451ed46cb",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:134",
+      "name": "spikeIgniterIdle",
+      "sha256": "ccbea011e7dba079261903548831c99bf0db9caf5ee4ef31f35c40a2406ae317",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:135",
+      "name": "nAMD_danceLoop",
+      "sha256": "41203ecf7a50eeea30541911517e1f8b94db858372b86addc99a788357ab3abb",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:136",
+      "name": "nAMD_danceStart",
+      "sha256": "afebf9b3b50ed1976f64f8f805ec0deba146f0c0433b026a27a2f3dd1e2d3a7d",
+      "events": [
+        {
+          "time": 0.0833333358168602,
+          "functionName": "Laugh",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets27.assets:137",
+      "name": "nAMD_dead",
+      "sha256": "3c060c63135c09cc818247703ff6b8efbc5ce701b27d7a7e3759efcb406e4d82",
+      "events": [
+        {
+          "time": 0.0,
+          "functionName": "Death",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 0.0,
+          "functionName": "EraserShake",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 3.25,
+          "functionName": "ScreenSparkSplash",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets27.assets:138",
+      "name": "nAMD_dmg",
+      "sha256": "19087f5af0c46f9312f064fbb7bea80ad2a8cbf8f4197f0042588756e19a1539",
+      "events": [
+        {
+          "time": 0.0833333358168602,
+          "functionName": "SparkSplash",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets27.assets:139",
+      "name": "nAMD_doubleHit",
+      "sha256": "67148fbb15f5efab8f1ba44a64e98d576fc2021bf55ce4987c7563b1f3792de2",
+      "events": [
+        {
+          "time": 0.0833333358168602,
+          "functionName": "HandSound",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 0.3333333432674408,
+          "functionName": "ShakeSpawn",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets27.assets:140",
+      "name": "nAMD_eraserGun",
+      "sha256": "0da8735e7f092bea2aee667c296070e72949f5350e5557ddf651bc6d2a5bec9c",
+      "events": [
+        {
+          "time": 1.1333333253860474,
+          "functionName": "EraserShake",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets27.assets:141",
+      "name": "nAMD_eraserGunEnd",
+      "sha256": "fdaaf8dba9b68c98c3212036b609249482e5cdd18497219bf2e4715d70e56162",
+      "events": [
+        {
+          "time": 0.7833333611488342,
+          "functionName": "WeakSpot",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets27.assets:142",
+      "name": "nAMD_eraserGunEndFAKE",
+      "sha256": "1b13951d30a2700374c7a3c1b5bca939345224948b4794eabf7d9778aaa7f072",
+      "events": [
+        {
+          "time": 0.06666667014360428,
+          "functionName": "Overdrive",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets27.assets:143",
+      "name": "nAMD_eraserGunLoop",
+      "sha256": "85b67db021b2b0139eacdcbb1bd3b2a560d311827f41d31d5a19a1607016513c",
+      "events": [
+        {
+          "time": 0.0,
+          "functionName": "EraserShake",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets27.assets:144",
+      "name": "nAMD_eraserGunLoopHARD",
+      "sha256": "40e70833886aabb6474484e5d23d7fee18e88b89b4127761c0ecd9f72bb2566c",
+      "events": [
+        {
+          "time": 0.0,
+          "functionName": "EraserShakeHARD",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.20000000298023224,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets27.assets:145",
+      "name": "nAMD_kill",
+      "sha256": "e16589915b413bf0aef4f950a3a090998d957eb5bbb4c4b44fc91b6739f4b344",
+      "events": [
+        {
+          "time": 0.0833333358168602,
+          "functionName": "SparkSplash",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 1,
+          "messageOptions": 0
+        },
+        {
+          "time": 1.5,
+          "functionName": "End",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets27.assets:146",
+      "name": "nAMD_laserStart",
+      "sha256": "eb1f05b97f30ff28b246210547ad26386f3ed1c7eae6e8a281055eb20103bb70",
+      "events": [
+        {
+          "time": 0.0,
+          "functionName": "EraserGunSounder",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets27.assets:147",
+      "name": "nAMD_laserStartFull",
+      "sha256": "8f4a80f9024c9aae7170e47b081042221a7f1e9cc366e02a32b4b40b2cb42d9a",
+      "events": [
+        {
+          "time": 0.25,
+          "functionName": "EraserGunSounder",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets27.assets:148",
+      "name": "nAMD_leftHit",
+      "sha256": "16d46815dd592533e3224449ee4d253460858d3ea950efdb69282ff3076c5a7f",
+      "events": [
+        {
+          "time": 0.5833333134651184,
+          "functionName": "Raise",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 1.0,
+          "functionName": "ShakeSpawn",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets27.assets:149",
+      "name": "nAMD_off",
+      "sha256": "65f2784f4d499b565a9201473c4c5c83baedac0e52a248b200ca801dd0221420",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:150",
+      "name": "nAMD_raise",
+      "sha256": "635dcbf4210be7545d0f7140a439caefc2aa4b400cc356d1c540f7d87c38094e",
+      "events": [
+        {
+          "time": 0.0833333358168602,
+          "functionName": "UltimateHandSound",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 0.5,
+          "functionName": "Raise",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets27.assets:151",
+      "name": "nAMD_raisePrime",
+      "sha256": "ae05a01c5244cb4916a51ab8bd36bbf944594980ba03da0a73fd1875566fee08",
+      "events": [
+        {
+          "time": 1.5,
+          "functionName": "Raise",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets27.assets:152",
+      "name": "nAMD_rightHit",
+      "sha256": "c10f2ec91b0205580efb717fb814acf879d46b73bea762717571869334f3d42e",
+      "events": [
+        {
+          "time": 0.5833333134651184,
+          "functionName": "Raise",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 1.0,
+          "functionName": "ShakeSpawn",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets27.assets:153",
+      "name": "bombDustAnim1",
+      "sha256": "1a9f3a9739c4ecd495c47a9d32f82701344c16e86bfa7329281c4d925f122ffc",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:154",
+      "name": "bombDustAnim2",
+      "sha256": "8a4d3c51571e30d32e023a7a8f85ff80ab66f64cc54aa1b1429f38b007ec0b11",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:155",
+      "name": "bombDustAnim3",
+      "sha256": "887ffb9700440110dc8d43fe2cb9f8559c06b0d97bcc520f1f529347583e90e1",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:156",
+      "name": "cannonBombard",
+      "sha256": "24bc11237747fb1d803f12ecb18e71ff6da63ca81c96e22e768d96da887f910d",
+      "events": [
+        {
+          "time": 0.1666666716337204,
+          "functionName": "Salvo",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets27.assets:157",
+      "name": "cannonEmerge",
+      "sha256": "f3e76fc486f4eb43eadb390e5d08d49b1b8ac8ce70de348414129a204402f1c3",
+      "events": [
+        {
+          "time": 0.13333334028720856,
+          "functionName": "Emerge",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets27.assets:158",
+      "name": "cannonEmergeFast",
+      "sha256": "0b0ff2c4f1081bba786c260fe23b70618313e2790dd998e601776be8ebd068b7",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:159",
+      "name": "cannonOff",
+      "sha256": "4d3fdfbbeeffdd245848ce186f00728b8dbf51159f55101f19d5eab7fa788b3e",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:160",
+      "name": "loop0",
+      "sha256": "ac7d0b4544d5432aeba32910f775933fe2865a85ab08a108dd7d6b94c9879a95",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:161",
+      "name": "loop1",
+      "sha256": "931024b06fca726b8861e8557d7e21bf656e93aedef31835e7ca11407a6765aa",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:162",
+      "name": "loop2",
+      "sha256": "c3e4350d75d6830d9ac44ba5bdcf9268eea201fd787632cdb37d2d196c0ea6f1",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:163",
+      "name": "loop3",
+      "sha256": "03b686ee558d79f425b30ab20ac96b35d5e0516ecd81121ca7a712fbd42601b7",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:164",
+      "name": "loopDeath",
+      "sha256": "55d1e00b5250a7bdc92aa5a51208870c372d443120b8c6fbebc1141c2ff511e5",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:165",
+      "name": "loopSkip",
+      "sha256": "a2f027012fe812200df462abe323edccff0050fc5c2dbe137e58d48502b4c8eb",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:166",
+      "name": "pompActive",
+      "sha256": "504e4841972695bb663fdfdf2dbc3a199a1b60d8138f2261ea99b6e2f0459de3",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:167",
+      "name": "pompDestroy",
+      "sha256": "828c6e02c4dcbe655686706dfe0f5cad8d67b20d6a425fac917a266facbf61c1",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:168",
+      "name": "pompHyperActive",
+      "sha256": "c2eef5cd2ae6a5ecae440557b31e7ea13718d95f69828cf4e20b743ac6b1117f",
+      "events": []
+    },
+    {
+      "id": "sharedassets27.assets:169",
+      "name": "pompIdle",
+      "sha256": "ed55583047dad508ebaee24718c9be5fc26d3121bfae05b5a55dfcf9cfdcdaa8",
+      "events": []
+    },
+    {
+      "id": "sharedassets3.assets:30",
+      "name": "skullAnim",
+      "sha256": "8ea796875603d144a6520c9df194b0b35cfffc0c2436b949364c6353df34091e",
+      "events": []
+    },
+    {
+      "id": "sharedassets3.assets:31",
+      "name": "keyAnim",
+      "sha256": "e991307d2f08fb392a70729c9f5de441da13ff06ecf76a4e71aa25e0dddb7798",
+      "events": []
+    },
+    {
+      "id": "sharedassets3.assets:32",
+      "name": "demon_cerb",
+      "sha256": "8151f3beff676bb4b23ed5ad42391c1a331827cc8f05809c2c6bc037a33d935d",
+      "events": []
+    },
+    {
+      "id": "sharedassets4.assets:22",
+      "name": "puzzleAnim",
+      "sha256": "83ed697c8863e37d06ce684f176768c2e2da5d5056abce3740703c83f9e3e226",
+      "events": []
+    },
+    {
+      "id": "sharedassets4.assets:23",
+      "name": "demon_mali",
+      "sha256": "9882c8d2510636ef9877bf83d6a797438742b83457d1036cfa1524e1bda89fe8",
+      "events": []
+    },
+    {
+      "id": "sharedassets5.assets:19",
+      "name": "demon_zdra",
+      "sha256": "8c15ace313449b83d684f7f5c3e2aceca15ad81b0543ec284c9efaf5b91b183d",
+      "events": []
+    },
+    {
+      "id": "sharedassets6.assets:20",
+      "name": "demon_azaz",
+      "sha256": "487247ba1fe2204e0e5a8948953cf36f766d934bdd4e3b28597981c7725eb84a",
+      "events": []
+    },
+    {
+      "id": "sharedassets7.assets:17",
+      "name": "demon_just",
+      "sha256": "a76373c32b50b3b9c8e5d4ade66ba1fa4135c4959e35e69045c7876806ffe241",
+      "events": []
+    },
+    {
+      "id": "sharedassets8.assets:29",
+      "name": "CEO_enter",
+      "sha256": "79f5eaf58fdb025db7ad02b8982013f8b26f872301a43e46eebd27f6d1f3fa32",
+      "events": [
+        {
+          "time": 0.8999999761581421,
+          "functionName": "singlePlay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        },
+        {
+          "time": 3.1666667461395264,
+          "functionName": "singlePlay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 2,
+          "messageOptions": 0
+        },
+        {
+          "time": 5.5333333015441895,
+          "functionName": "singlePlay",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 3,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "id": "sharedassets8.assets:30",
+      "name": "demon_luc",
+      "sha256": "fb4ba732ab20a5185f20fea153cbfdb64a8bb8a63533adb584e0535514028945",
+      "events": []
+    },
+    {
+      "id": "sharedassets9.assets:4",
+      "name": "sinChain_appear",
+      "sha256": "1f8372abff340a49cf2ac3220226b6f4a9e3812776bdb372a679e6f68a460f24",
+      "events": []
+    }
+  ],
+  "unresolvedExternalReferences": [],
+  "boundary": "All decoded custom PPtr fields and all native AnimationClip events; excludes dynamic references and UnityEvents in other native/framework components. No global reachability claim.",
+  "gameWrites": false
+}

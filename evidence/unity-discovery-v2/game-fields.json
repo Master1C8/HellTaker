@@ -1,0 +1,4176 @@
+[
+  {
+    "name": "\u003CModule\u003E",
+    "ns": "",
+    "baseType": null,
+    "fields": []
+  },
+  {
+    "name": "SteamManager",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "s_instance",
+        "type": "SteamManager",
+        "attributes": "Family, Static",
+        "customAttributes": []
+      },
+      {
+        "name": "s_EverInitialized",
+        "type": "Boolean",
+        "attributes": "Family, Static",
+        "customAttributes": []
+      },
+      {
+        "name": "m_bInitialized",
+        "type": "Boolean",
+        "attributes": "Family",
+        "customAttributes": []
+      },
+      {
+        "name": "m_SteamAPIWarningMessageHook",
+        "type": "Steamworks.SteamAPIWarningMessageHook_t",
+        "attributes": "Family",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "Achiever",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "achievement",
+        "type": "String",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "AnimDestroy",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": []
+  },
+  {
+    "name": "AnimSound",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "singleClip",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "singleClip2",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "singleClip3",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "fourClip1",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "fourClip2",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "fourClip3",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "fourClip4",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "twoClips1",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "twoClips2",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "operational",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "Asset",
+    "ns": "",
+    "baseType": "Moving",
+    "fields": [
+      {
+        "name": "boneSplash",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "bossHP",
+        "type": "bossHp",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "shake",
+        "type": "Single",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "basePosition",
+        "type": "UnityEngine.Vector3",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "shakePosition",
+        "type": "UnityEngine.Vector3",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "voidSpace",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "breakPoints",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "kickedSound1",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "kickedSound2",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "kickedSound3",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "boneSound1",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "boneSound2",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "boneSound3",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "labScript",
+        "type": "LabScript",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "pillarAnimator",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "archMecha",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "bloodSplash",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "ps",
+        "type": "UnityEngine.ParticleSystem",
+        "attributes": "Private",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "BoneScatter",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "spark",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "BoneScatterDestroy",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": []
+  },
+  {
+    "name": "bossHp",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "title",
+        "type": "UnityEngine.UI.Text",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "currentLevel",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "multiplayer",
+        "type": "Single",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "bar",
+        "type": "UnityEngine.RectTransform",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "dialogue",
+        "type": "GoalSprite",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "loop",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "def",
+        "type": "Single",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "CameraShake",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "camTransform",
+        "type": "UnityEngine.Transform",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "shakeDuration",
+        "type": "Single",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "shakeDurationInitial",
+        "type": "Single",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "shakeAmount",
+        "type": "Single",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "originalPos",
+        "type": "UnityEngine.Vector3",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "levelTrack",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "currentShake",
+        "type": "UnityEngine.Coroutine",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "target",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "mainMenu",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "AMD",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "chainLoop",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "summons",
+        "type": "Single[]",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "chainLoopSummon",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "chn",
+        "type": "chainLoop[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "chainVer",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "chainHor",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "reverse",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "allSummons",
+        "type": "Single[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "delay",
+        "type": "Single",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "Credits",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "creditsText",
+        "type": "UnityEngine.UI.Text",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "txtNumber",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "dlc",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "D_charaScript",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "charaSprite",
+        "type": "UnityEngine.SpriteRenderer",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "slave",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "maid",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "DeathFade",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "sprite",
+        "type": "UnityEngine.SpriteRenderer",
+        "attributes": "Private",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "Demon",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "sign",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "lovePlosion",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "softGlow",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "heartPlosion",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "starPlosion",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "starBuildup",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "animator",
+        "type": "UnityEngine.Animator",
+        "attributes": "Private",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "dialogueElement",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "talkText",
+        "type": "Int32[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "success",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "name",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "newChara",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "newSprite",
+        "type": "UnityEngine.Sprite",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "animationTime",
+        "type": "Single",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "achiev",
+        "type": "String",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "oneliner",
+        "type": "Int32[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "outcome",
+        "type": "Int32[]",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "fireIgniter",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "torch0",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "torch1",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "GearsAI",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "currentSpin",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "spinner",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "GoalSprite",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "backgroundSprite",
+        "type": "UnityEngine.Sprite",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "background",
+        "type": "UnityEngine.SpriteRenderer",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "widget",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "chapterNumber",
+        "type": "String",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "maxIndex",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "playerScript",
+        "type": "Player",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "waitingForInput",
+        "type": "Boolean",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "waitingForChoice",
+        "type": "Boolean",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "nextPart",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "currentTalker",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "keyDown",
+        "type": "Boolean",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "submitBlock",
+        "type": "Boolean",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "firstDialogue",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "widgetExit",
+        "type": "Boolean",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "nameText",
+        "type": "UnityEngine.UI.Text",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "dialogueText",
+        "type": "UnityEngine.UI.Text",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "booper",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "bgMask",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "blackoutMask",
+        "type": "UnityEngine.SpriteRenderer",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "textAnimator",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "success",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "statue01",
+        "type": "UnityEngine.UI.Image",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "statue02",
+        "type": "UnityEngine.UI.Image",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "willText",
+        "type": "UnityEngine.UI.Text",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "chapterText",
+        "type": "UnityEngine.UI.Text",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "UIanimator",
+        "type": "UnityEngine.Animator",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "buttonAnimatorArray",
+        "type": "UnityEngine.Animator[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "buttonTextArray",
+        "type": "UnityEngine.UI.Text[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "buttonEffectArray",
+        "type": "Int32[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "dialogueIndex",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "tempIndex",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "demons",
+        "type": "Demon[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "demonAlpha",
+        "type": "UnityEngine.SpriteRenderer",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "demonLanding",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "dialogueArray",
+        "type": "dialogueElement[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "txt",
+        "type": "String[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "txtDir",
+        "type": "String",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "triggered",
+        "type": "Boolean",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "pickSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "confirmSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "successSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "startSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "boopSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "heartbreakSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "abbysTrack",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "confirmSoundneeded",
+        "type": "Boolean",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "nextDialogue",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "epilogueNumber",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "ritualNumber",
+        "type": "String",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "songBegins",
+        "type": "Boolean",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "achiev",
+        "type": "Boolean",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "started",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "cheatproof",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "MainMenuStart",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "transitionDoor",
+        "type": "UnityEngine.UI.Image",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "menuDialogue",
+        "type": "GoalSprite",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "Manager",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "vfxSource",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "efxSourceArray",
+        "type": "UnityEngine.AudioSource[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "currentSource",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "efxSource",
+        "type": "UnityEngine.AudioSource",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "musicSource",
+        "type": "UnityEngine.AudioSource",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "sinLoopSource",
+        "type": "UnityEngine.AudioSource",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "sinSource",
+        "type": "UnityEngine.AudioSource",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "amdSource",
+        "type": "UnityEngine.AudioSource",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "instance",
+        "type": "Manager",
+        "attributes": "Public, Static",
+        "customAttributes": []
+      },
+      {
+        "name": "lowPitchRange",
+        "type": "Single",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "highPitchRange",
+        "type": "Single",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "playerTurn",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "directory",
+        "type": "String",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "menuTxt",
+        "type": "String[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "dlcTxt",
+        "type": "String[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "deadSound",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "mute",
+        "type": "Single",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "doorsClosing",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "machineStatus",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "first",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "AMDphase",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "dlcTransition",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "amdStatus",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "amdLoopTrack",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "sinLoopTrack",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "steam",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "Moving",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "blockingLayer",
+        "type": "UnityEngine.LayerMask",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "lastMove",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "animator",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "cam",
+        "type": "CameraShake",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "hitVfx",
+        "type": "UnityEngine.GameObject[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "smallHitVfx",
+        "type": "UnityEngine.GameObject[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "dustVfx",
+        "type": "UnityEngine.GameObject[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "movemntSound1",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "movemntSound2",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "movemntSound3",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "moveTime",
+        "type": "Single",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "boxCollider",
+        "type": "UnityEngine.BoxCollider2D",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "rb2D",
+        "type": "UnityEngine.Rigidbody2D",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "inverseMoveTime",
+        "type": "Single",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "facing",
+        "type": "face",
+        "attributes": "Family",
+        "customAttributes": []
+      },
+      {
+        "name": "inMovement",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "pauseMenu",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "player",
+        "type": "Player",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "playerObj",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "menu",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "black",
+        "type": "UnityEngine.UI.Image",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "hint",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "goal",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "goalScript",
+        "type": "GoalSprite",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "timescale",
+        "type": "Single",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "keyDown",
+        "type": "Boolean",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "keyDown2",
+        "type": "Boolean",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "keyDown3",
+        "type": "Boolean",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "bracketL",
+        "type": "UnityEngine.UI.Image[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "bracketR",
+        "type": "UnityEngine.UI.Image[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "buttonText",
+        "type": "UnityEngine.UI.Text[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "tempIndex",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "maxIndex",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "currentIndex",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "greyText",
+        "type": "UnityEngine.Color32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "greyBracket",
+        "type": "UnityEngine.Color32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "redBracket",
+        "type": "UnityEngine.Color32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "volumeText",
+        "type": "UnityEngine.UI.Text[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "vol",
+        "type": "Int32[]",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "restart",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "advice",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "restartText",
+        "type": "UnityEngine.UI.Text",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "adviceText",
+        "type": "UnityEngine.UI.Text",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "start",
+        "type": "Boolean",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "adviceable",
+        "type": "Boolean",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "code01",
+        "type": "UnityEngine.UI.Image",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "code02",
+        "type": "UnityEngine.UI.Image",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "code03",
+        "type": "UnityEngine.UI.Image",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "doneCode01",
+        "type": "UnityEngine.Sprite",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "doneCode02",
+        "type": "UnityEngine.Sprite",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "doneCode03",
+        "type": "UnityEngine.Sprite",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "emptyCode",
+        "type": "UnityEngine.Sprite",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "pickSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "confirmSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "DLC",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "pillars",
+        "type": "Asset[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "bossHPscript",
+        "type": "LabScript",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "DLCChapter",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "Player",
+    "ns": "",
+    "baseType": "Moving",
+    "fields": [
+      {
+        "name": "sinAnimator",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "keyMaster",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "defaultLayer",
+        "type": "UnityEngine.LayerMask",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "restartLevelDelay",
+        "type": "Single",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "willText",
+        "type": "UnityEngine.UI.Text",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "bloodSound1",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "bloodSound2",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "deathSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "keySound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "lockSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "winSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "sinchainSound1",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "sinchainSound2",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "sinchainSound3",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "spikeParent",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "bloodSplash",
+        "type": "UnityEngine.GameObject[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "unlockVfx",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "deathAnim",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "perishableUI",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "door",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "will",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "spikes",
+        "type": "Spikes[]",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "playerSprite",
+        "type": "UnityEngine.SpriteRenderer",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "textScale",
+        "type": "Single",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "frozen",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "unMenuable",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "inMenu",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "cutscene",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "locker",
+        "type": "UnityEngine.Coroutine",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "hearts",
+        "type": "UnityEngine.GameObject[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "protection",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "nextHeart",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "restartable",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "cheater",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "loveAura",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "labScreen",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "armorSprite",
+        "type": "UnityEngine.SpriteRenderer",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "armored",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "breakVfx",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "breakSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "portalEnter",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "playerScript",
+        "type": "Player",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "blackoutMask",
+        "type": "UnityEngine.SpriteRenderer",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "pusherScript",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "player",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "ritualScript",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "next",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "parent",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "secret_IV",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "player",
+        "type": "Player",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "inscription",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "flames",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "active",
+        "type": "Boolean",
+        "attributes": "Private",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "secret_V",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "player",
+        "type": "Player",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "willTxt",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "chapterTxt",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "frames",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "menu",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "statue1",
+        "type": "UnityEngine.UI.Image",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "statue2",
+        "type": "UnityEngine.UI.Image",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "blackout",
+        "type": "UnityEngine.SpriteRenderer",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "threat1",
+        "type": "UnityEngine.UI.Text",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "threat2",
+        "type": "UnityEngine.UI.Text",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "shadow",
+        "type": "UnityEngine.Color",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "textAlph",
+        "type": "UnityEngine.Color",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "active",
+        "type": "Boolean",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "txt",
+        "type": "String[]",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "secret_VI",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "player",
+        "type": "Player",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "playerTransf",
+        "type": "UnityEngine.Transform",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "willTxt",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "chapterTxt",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "frames",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "menu",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "statue1",
+        "type": "UnityEngine.UI.Image",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "statue2",
+        "type": "UnityEngine.UI.Image",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "blackout",
+        "type": "UnityEngine.SpriteRenderer",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "shadow",
+        "type": "UnityEngine.Color",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "textAlph",
+        "type": "UnityEngine.Color",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "txt",
+        "type": "String[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "finisher",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "finisherMove",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "sinChainScript",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "chainCollider",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "chainTransform",
+        "type": "UnityEngine.Transform",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "isHorizontal",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "real",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "sinChainSummon",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "summons",
+        "type": "Single[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "chainVer",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "chainHor",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "summoned",
+        "type": "Boolean",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "reverse",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "allSummons",
+        "type": "Single[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "gigachains",
+        "type": "UnityEngine.Transform[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "giganimators",
+        "type": "UnityEngine.Animator[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "chainRoot",
+        "type": "UnityEngine.Vector3[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "final",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "bossHP",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "looping",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "chn",
+        "type": "chainLoop[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "delay",
+        "type": "Single",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "delayInit",
+        "type": "Single",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "dialogue",
+        "type": "GoalSprite",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "nextLoop",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "chainblinkSound1",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "chainblinkSound2",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "chainblinkSound3",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "chainblinkSound4",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "gigachainSound1",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "gigachainSound2",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "sinShaker",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "cam",
+        "type": "CameraShake",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "operational",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "sound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "sinSpikeScript",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "spikeCollider",
+        "type": "UnityEngine.GameObject[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "spikeTransform",
+        "type": "UnityEngine.Transform[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "spikeAnimator",
+        "type": "UnityEngine.Animator[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "killer",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "opener",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "closer",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "Spikes",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "animator",
+        "type": "UnityEngine.Animator",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "trigger",
+        "type": "UnityEngine.BoxCollider2D",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "victim",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "spikeUp",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "spikeStatic",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "TESTERdir",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "testers",
+        "type": "UnityEngine.UI.Text[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "testerBase",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "keyDown",
+        "type": "Boolean",
+        "attributes": "Private",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "transitionScript",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "sprite",
+        "type": "UnityEngine.UI.Image",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "openingSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "closingSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "dlcDoor",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "openingSoundALT",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "closingSoundALT",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "dlcFirstLevel",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "mainMenu",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "widgetScript",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "goalScript",
+        "type": "GoalSprite",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "submitBlock",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "keyDown",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "currentIndex",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "tempIndex",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "chapterTitle",
+        "type": "UnityEngine.UI.Text",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "chapterAnimator",
+        "type": "UnityEngine.Animator[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "chapterTxt",
+        "type": "String[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "pickSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "confirmSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "widgetScript_ch2",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "goalScript",
+        "type": "GoalSprite",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "submitBlock",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "keyDown",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "currentIndex",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "score",
+        "type": "UnityEngine.UI.Text",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "pickSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "confirmSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "dlc",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "dlcProgress",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "roman",
+        "type": "String[]",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "AMDBody",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "cam",
+        "type": "CameraShake",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "igniterAnim",
+        "type": "UnityEngine.Animator[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "igniterNumber",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "hitSound1",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "hitSound2",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "hitSound3",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "hitSound4",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "hitSoundMAX",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "hitSoundULTIMATE",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "laughSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "explosionSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "heart",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "loopAnimator",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "sparks",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "spikers",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "pomp1",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "pomp2",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "bossStart",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "bossDeath",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "bossFullDeath",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "bossHit",
+        "type": "UnityEngine.AudioClip[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "erasergunSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "erasergunSoundGreat",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "audibleHands",
+        "type": "Boolean",
+        "attributes": "Private",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "AMDLoop",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "type",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "activation",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "laserScripts",
+        "type": "LaserBeam[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "laserShots",
+        "type": "Int32[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "attack",
+        "type": "String",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "amdAnimator",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "amdTransform",
+        "type": "UnityEngine.Transform",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "AMDBodyScript",
+        "type": "AMDBody",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "bombs",
+        "type": "Int32[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "bombard",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "bombSound",
+        "type": "UnityEngine.AudioClip[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "rightTurret",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "leftTurret",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "pomps",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "rightPomp",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "leftPomp",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "goalSprite",
+        "type": "GoalSprite",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "hpBar1",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "hpBar2",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "hpBar3",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "hpLeft",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "fullHpBar",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "BombardParticles",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "dust",
+        "type": "UnityEngine.GameObject[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "randomIndex",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "cannonSoundScript",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "audible",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "emerge",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "cannonSalvo",
+        "type": "UnityEngine.AudioClip[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "cannonOrder",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "LabScript",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "pillarCount",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "dialogue",
+        "type": "GoalSprite",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "holoPro",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "laserParent",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "skullParent",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "lasers",
+        "type": "LaserBeam[]",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "skulls",
+        "type": "SkullScript[]",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "secs",
+        "type": "UnityEngine.UI.Text",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "msecs",
+        "type": "UnityEngine.UI.Text",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "timeLimit",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "playerScript",
+        "type": "Player",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "cogitators",
+        "type": "UnityEngine.Animator[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "aparatus",
+        "type": "UnityEngine.Animator[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "bossMusic",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "holoSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "genSfx",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "AMDloopAnimator",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "AMDcoreScript",
+        "type": "Asset",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "LaserBeam",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "mode",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "animator",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "spriteTransform",
+        "type": "UnityEngine.Transform",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "orbTransform",
+        "type": "UnityEngine.Transform",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "lineRender",
+        "type": "UnityEngine.LineRenderer",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "lineRenderB",
+        "type": "UnityEngine.LineRenderer",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "lineRenderA",
+        "type": "UnityEngine.LineRenderer",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "layerMask",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "layerMask2",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "playerScript",
+        "type": "Player",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "orb",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "orbB",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "laserLoop",
+        "type": "Boolean[]",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "laserSound1",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "laserSound2",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "laserSound3",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "laserSound4",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "audible",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "boss",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "MoveDetector",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "count",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "talkSprite1",
+        "type": "UnityEngine.Transform",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "talkSprite2",
+        "type": "UnityEngine.Transform",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "playerSprite",
+        "type": "UnityEngine.Transform",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "healthBar",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "SkullScript",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "skullSound",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "breakVfx",
+        "type": "UnityEngine.GameObject",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "labScript",
+        "type": "LabScript",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "WaveSpike",
+    "ns": "",
+    "baseType": "UnityEngine.MonoBehaviour",
+    "fields": [
+      {
+        "name": "harm",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "danger",
+        "type": "Boolean",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "boxCollider2D",
+        "type": "UnityEngine.BoxCollider2D",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "animator",
+        "type": "UnityEngine.Animator",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "playerScript",
+        "type": "Player",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CShake\u003Ed__14",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "CameraShake",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CLoop\u003Ed__7",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "chainLoopSummon",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003Ca\u003E5__2",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CSmoothShowup\u003Ed__4",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "D_charaScript",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003Cgoal\u003E5__2",
+        "type": "UnityEngine.Vector3",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003CgoalAlpha\u003E5__3",
+        "type": "UnityEngine.Color",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003CsqrRemainingDistance\u003E5__4",
+        "type": "Single",
+        "attributes": "Private",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CSlaveSummon\u003Ed__5",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "D_charaScript",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CGetVfx\u003Ed__8",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "Demon",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003COpenMask\u003Ed__57",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "GoalSprite",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "end",
+        "type": "Single",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003Cgoal\u003E5__2",
+        "type": "UnityEngine.Vector3",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003CgoalAlpha\u003E5__3",
+        "type": "UnityEngine.Color",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003CsqrRemainingDistance\u003E5__4",
+        "type": "Single",
+        "attributes": "Private",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CDialogue\u003Ed__58",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "GoalSprite",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "a",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CBrokenChains\u003Ed__61",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "i",
+        "type": "Single",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "GoalSprite",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CBrokenPillars\u003Ed__63",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "GoalSprite",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "i",
+        "type": "Single",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CBrokenAMD\u003Ed__65",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "GoalSprite",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CSongChanger\u003Ed__33",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "Manager",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "track",
+        "type": "UnityEngine.AudioClip",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003CtempVol\u003E5__2",
+        "type": "Single",
+        "attributes": "Private",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CSinChanger\u003Ed__35",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "Manager",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "face",
+    "ns": "",
+    "baseType": "System.Enum",
+    "fields": [
+      {
+        "name": "value__",
+        "type": "Int32",
+        "attributes": "Public, SpecialName, RTSpecialName",
+        "customAttributes": []
+      },
+      {
+        "name": "left",
+        "type": "face",
+        "attributes": "Public, Static, Literal, HasDefault",
+        "customAttributes": []
+      },
+      {
+        "name": "right",
+        "type": "face",
+        "attributes": "Public, Static, Literal, HasDefault",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CSmoothMovement\u003Ed__19",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "Moving",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "end",
+        "type": "UnityEngine.Vector3",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003CsqrRemainingDistance\u003E5__2",
+        "type": "Single",
+        "attributes": "Private",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CStarter\u003Ed__41",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "Player",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CGameOver\u003Ed__43",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "Player",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "i",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CWaiter\u003Ed__46",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "Player",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CChainHurt\u003Ed__50",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "Player",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CLocker\u003Ed__52",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "other",
+        "type": "UnityEngine.Collider2D",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CWin\u003Ed__53",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "Player",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CArmorBreak\u003Ed__60",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "Player",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CNextLvl\u003Ed__3",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CEnding\u003Ed__17",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "secret_V",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CEnding\u003Ed__17",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "secret_VI",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CSpike\u003Ed__5",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "sinChainScript",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CLoop\u003Ed__24",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "sinChainSummon",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003Ca\u003E5__2",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CChainBlink\u003Ed__25",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "sinChainSummon",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CSpikeChange\u003Ed__8",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "sinSpikeScript",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CHurt\u003Ed__7",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "Spikes",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CShowup\u003Ed__11",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "transitionScript",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CBombSound\u003Ed__23",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "AMDLoop",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CHoloSound\u003Ed__23",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "LabScript",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CPuzzle\u003Ed__21",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "LaserBeam",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CActive\u003Ed__22",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "LaserBeam",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003Ci\u003E5__2",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      }
+    ]
+  },
+  {
+    "name": "\u003CCountdown\u003Ed__6",
+    "ns": "",
+    "baseType": "System.Object",
+    "fields": [
+      {
+        "name": "\u003C\u003E1__state",
+        "type": "Int32",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E2__current",
+        "type": "Object",
+        "attributes": "Private",
+        "customAttributes": []
+      },
+      {
+        "name": "\u003C\u003E4__this",
+        "type": "MoveDetector",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "number",
+        "type": "Int32",
+        "attributes": "Public",
+        "customAttributes": []
+      },
+      {
+        "name": "talkSprite",
+        "type": "UnityEngine.Transform",
+        "attributes": "Public",
+        "customAttributes": []
+      }
+    ]
+  }
+]

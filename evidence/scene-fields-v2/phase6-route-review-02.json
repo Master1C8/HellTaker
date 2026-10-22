@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "status": "bounded-static-dormant: all eleven phase-six invalid references lie outside reviewed routes",
+  "inputs": {
+    "evidence/scene-fields-v2/objects.json": "820dde366944785b34a7ba5eaca0349e882afa40c33a3b883e08106224380f9c",
+    "evidence/scene-fields-v2/entrypoints-v2.json": "f9c3fc919967f96cce874eaf24790b6ddef0e7a5295f562065b424c316b42ca9",
+    "evidence/unity-discovery-v2/objects.json": "4b1c997af819e9a2260c2226c5dfc50a16d3218aea3569b620f4535723ef3b4f",
+    "evidence/unity-discovery-v2/source-files.json": "5e6fbe473234e9185e41a6cb497c6536be799525121742d984bc8e37ae0c9863",
+    "evidence/scene-fields-v2/scene-contract-v4.json": "853536ce367acd4361cbd8023f9245f7645274f5e2459c241577e9cae60a696d",
+    "evidence/scene-fields-v2/activation-sources-01.json": "04945998bd506ada12868a0de03a77ab85eb1dcbd9e06fcd6af036f8f3c4f8e7",
+    "resources/source.json": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
+    "evidence/scene-fields-v2/all-game-qualified-v2.il.txt": "69a1cedd8c67db38ffd22be3934b4f6be63433a64aad274b693615319aba5e2e"
+  },
+  "recipeSha256": "ce4009a02bdbccc29fdaecf7b20276d1114d45b4d1edc53e5dd5872b96dc0e13",
+  "gameWrites": false,
+  "originalNativeFilesVerified": 258,
+  "componentSha256": "89e62429329a50980d7fe0c49250281d7dc5dfe0d6d54ec8446acf7a7fd561e1",
+  "phase6TableSha256": "164d34e13ee907e8486a66551c2dd64db43ad94cf296472f18f5dda0fbde81e9",
+  "tablePhysicalLines": 11,
+  "initialEntry": 0,
+  "conservativeEntries": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    8
+  ],
+  "reachableNodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "terminalControls": [
+    104
+  ],
+  "reachableTableIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "name": 0,
+      "talkText": [
+        2
+      ],
+      "outcome": [
+        1
+      ],
+      "reachable": true
+    },
+    {
+      "index": 1,
+      "name": -1,
+      "talkText": [
+        3
+      ],
+      "outcome": [
+        2
+      ],
+      "reachable": true
+    },
+    {
+      "index": 2,
+      "name": -1,
+      "talkText": [
+        4
+      ],
+      "outcome": [
+        3
+      ],
+      "reachable": true
+    },
+    {
+      "index": 3,
+      "name": 1,
+      "talkText": [
+        5
+      ],
+      "outcome": [
+        4
+      ],
+      "reachable": true
+    },
+    {
+      "index": 4,
+      "name": 0,
+      "talkText": [
+        6
+      ],
+      "outcome": [
+        5
+      ],
+      "reachable": true
+    },
+    {
+      "index": 5,
+      "name": 0,
+      "talkText": [
+        7
+      ],
+      "outcome": [
+        6
+      ],
+      "reachable": true
+    },
+    {
+      "index": 6,
+      "name": -1,
+      "talkText": [
+        8
+      ],
+      "outcome": [
+        7
+      ],
+      "reachable": true
+    },
+    {
+      "index": 7,
+      "name": -1,
+      "talkText": [
+        9
+      ],
+      "outcome": [
+        8
+      ],
+      "reachable": true
+    },
+    {
+      "index": 8,
+      "name": 0,
+      "talkText": [
+        10
+      ],
+      "outcome": [
+        104
+      ],
+      "reachable": true
+    },
+    {
+      "index": 9,
+      "name": -1,
+      "talkText": [
+        12
+      ],
+      "outcome": [
+        10
+      ],
+      "reachable": false
+    },
+    {
+      "index": 10,
+      "name": -1,
+      "talkText": [
+        13
+      ],
+      "outcome": [
+        11
+      ],
+      "reachable": false
+    },
+    {
+      "index": 11,
+      "name": -1,
+      "talkText": [
+        14
+      ],
+      "outcome": [
+        104
+      ],
+      "reachable": false
+    },
+    {
+      "index": 12,
+      "name": -1,
+      "talkText": [
+        15
+      ],
+      "outcome": [
+        13
+      ],
+      "reachable": false
+    },
+    {
+      "index": 13,
+      "name": -1,
+      "talkText": [
+        16
+      ],
+      "outcome": [
+        14
+      ],
+      "reachable": false
+    },
+    {
+      "index": 14,
+      "name": -1,
+      "talkText": [
+        17
+      ],
+      "outcome": [
+        19
+      ],
+      "reachable": false
+    },
+    {
+      "index": 15,
+      "name": -1,
+      "talkText": [
+        19
+      ],
+      "outcome": [
+        16
+      ],
+      "reachable": false
+    },
+    {
+      "index": 16,
+      "name": 1,
+      "talkText": [
+        20
+      ],
+      "outcome": [
+        17
+      ],
+      "reachable": false
+    },
+    {
+      "index": 17,
+      "name": -1,
+      "talkText": [
+        21
+      ],
+      "outcome": [
+        18
+      ],
+      "reachable": false
+    },
+    {
+      "index": 18,
+      "name": 0,
+      "talkText": [
+        22
+      ],
+      "outcome": [
+        104
+      ],
+      "reachable": false
+    },
+    {
+      "index": 19,
+      "name": -1,
+      "talkText": [
+        18
+      ],
+      "outcome": [
+        15
+      ],
+      "reachable": false
+    }
+  ],
+  "findingIds": [
+    "level26:1699:dialogueArray[9].talkText[0]",
+    "level26:1699:dialogueArray[10].talkText[0]",
+    "level26:1699:dialogueArray[11].talkText[0]",
+    "level26:1699:dialogueArray[12].talkText[0]",
+    "level26:1699:dialogueArray[13].talkText[0]",
+    "level26:1699:dialogueArray[14].talkText[0]",
+    "level26:1699:dialogueArray[15].talkText[0]",
+    "level26:1699:dialogueArray[16].talkText[0]",
+    "level26:1699:dialogueArray[17].talkText[0]",
+    "level26:1699:dialogueArray[18].talkText[0]",
+    "level26:1699:dialogueArray[19].talkText[0]"
+  ],
+  "incomingReferences": [
+    {
+      "id": "level26:1647",
+      "class": "LabScript",
+      "field": "dialogue",
+      "target": "level26:1699"
+    }
+  ],
+  "callsites": {
+    "GoalSprite::Update": [
+      "0076 call GoalSprite::Dialogue",
+      "00a4 call GoalSprite::Dialogue",
+      "024f call GoalSprite::Dialogue"
+    ],
+    "GoalSprite::OnTriggerEnter2D": [
+      "00c5 call GoalSprite::Dialogue",
+      "00e7 call GoalSprite::Dialogue",
+      "0115 call GoalSprite::Dialogue",
+      "0124 call GoalSprite::Dialogue"
+    ],
+    "GoalSprite::BackFromWidget": [
+      "000a call GoalSprite::Dialogue"
+    ],
+    "widgetScript::Update": [
+      "0013 callvirt GoalSprite::BackFromWidget",
+      "006e callvirt GoalSprite::BackFromWidget"
+    ],
+    "widgetScript_ch2::Update": [
+      "007b callvirt GoalSprite::BackFromWidget",
+      "0093 callvirt GoalSprite::BackFromWidget",
+      "00a1 callvirt GoalSprite::BackFromWidget"
+    ]
+  },
+  "widgetEntryConstants": [
+    1,
+    2,
+    3,
+    5,
+    6
+  ],
+  "chapterNumberWriteMethods": [
+    "MainMenuStart::Awake"
+  ],
+  "chapterNumberMutationScope": {
+    "component": "level0:403",
+    "target": "level0:414",
+    "value": "xxx",
+    "phase6Targeted": false
+  },
+  "animationEventNames": [
+    "CamShaker",
+    "Closing",
+    "Death",
+    "DoorSwap",
+    "Emerge",
+    "End",
+    "EraserGunSounder",
+    "EraserShake",
+    "EraserShakeHARD",
+    "HandSound",
+    "Impact",
+    "Laugh",
+    "Opening",
+    "Overdrive",
+    "Raise",
+    "Salvo",
+    "ScreenSparkSplash",
+    "ShakeSpawn",
+    "SoundPlay",
+    "SparkSplash",
+    "SpinCounter",
+    "UltimateHandSound",
+    "WeakSpot",
+    "fourPlay",
+    "hitRay",
+    "sinMachineOff",
+    "sinMachineOn",
+    "singlePlay",
+    "twoPlay"
+  ],
+  "frameworkComponents": {
+    "UnityEngine.EventSystems.EventSystem": 30,
+    "UnityEngine.UI.Text": 728,
+    "UnityEngine.UI.Image": 1107,
+    "UnityEngine.EventSystems.StandaloneInputModule": 30,
+    "UnityEngine.UI.GraphicRaycaster": 37,
+    "UnityEngine.UI.CanvasScaler": 37
+  },
+  "disposition": "Preserve dormant original data; do not invent missing lines or translate phantom source entries.",
+  "limits": [
+    "Static bound for the inspected original game code and serialized scene; not arbitrary external code.",
+    "Full phase-six gameplay remains untested.",
+    "Activation/Graphic event review is a separately hashed input; this tool does not rerun its full scan."
+  ]
+}

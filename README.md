@@ -394,12 +394,14 @@ python3 tools/assemble_source_inventory.py \
 
 The command checks all 47 installed source tables and 258 native files, source
 object bindings, managed assembly/IL identity, stable-ID disjointness and texture
-coverage. It makes no game writes. Source handoff remains `needs-review`: the
-original scene data has 16 out-of-range table references, one missing table
-(`localHM/hm_7a.json`) and one Windows-style path. No missing English text is
-invented, no reference is silently removed, and no global unreachability is
-claimed. Resolving these findings and the special-scene gate remains separate
-from successful mechanical inventory assembly.
+coverage. It makes no game writes. Source handoff remains `needs-review`, while
+all 18 enumerated original findings now have bounded technical dispositions in
+`resources/original-findings-review.json`: five initially inactive references,
+eleven dormant phase-six references, and two references neutralized by the
+reviewed phase-one repair. The original missing table and invalid indices stay
+visible in the inventory. No missing English text is invented and no global
+unreachability is claimed. Explicit native repair composition, final source
+handoff and full gameplay acceptance remain separate gates.
 
 ## Original repair candidates and guarded runtime continuation
 
@@ -433,3 +435,10 @@ directories and restore preview assets after the run. The two fault-injection
 options exercise failures between native repair writes and after both writes;
 they do not launch the game. This is a reversible QA mechanism, not a release
 installer or automatic acceptance of untranslated/source-missing content.
+
+Reproduce the bounded phase-six review using `tools/review_phase6_routes.py`
+with `--game-root` pointing to the original installation and a fresh `--output`.
+It includes all known widget-entry constants conservatively, verifies the actual
+main-menu-only chapterNumber mutation, and distinguishes control outcomes from
+dialogue node indices. Discovery recipes and their six verified input artifacts
+are retained in Git; the source-input recheck reproduced each byte-for-byte.
