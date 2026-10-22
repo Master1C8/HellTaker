@@ -177,7 +177,7 @@
       "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
     }
   },
-  "activeWork": "Shared embedded-source review: all success frames and six phase labels visually checked; remaining encoded clues, sprite consumers and source findings pending.",
+  "activeWork": "Source/UI consumer classification: initial text mapped across all scenes; remaining inactive placeholder activation, source anomalies and texture consumers require closure before Russian acceptance.",
   "glossaryLocaleStatus": {
     "status": "passed",
     "source": "en",
@@ -646,6 +646,20 @@
       "report": "evidence/encoded-clue-review-01/contract-all-menus.json",
       "visual": "evidence/encoded-clue-review-01/visual-review.json",
       "status": "Three tablets match three menu strips and 12 movement deltas; all 30 menu sprite bindings checked; preserve all seven encoded textures; runtime pending"
+    }
+  },
+  "initialTextConsumers": {
+    "report": "evidence/initial-text-consumers-01.json",
+    "recipe": "tools/map_initial_text_consumers.py",
+    "inspectorRegression": "evidence/inspector-generic-resolution.json",
+    "status": "735 native text fields mapped; 30 indirect menu-title consumers resolved; 90 inactive High placeholders remain unresolved, not excluded",
+    "counts": {
+      "bound-display": 493,
+      "external-menu-title": 30,
+      "unresolved-initial": 90,
+      "chapter-marker": 91,
+      "numeric-display": 24,
+      "numeric-initial": 7
     }
   }
 }

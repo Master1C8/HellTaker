@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "assemblySha256": "19da36048bcae55786e097ad2901ed4cab1937a9268628095218bfb9733819f7",
+  "inspectorSourceSha256": "9652ae2f79a00fc4726bbbfb882d409a9066aef173a84f0dc5f8dcc7d6eed3b6",
+  "previousIlSha256": "071fc81c0a5b26ffbf7d9597b1dc32cafc6a3d2de66b6466cfda5b5943f4b8d6",
+  "currentIlSha256": "69a1cedd8c67db38ffd22be3934b4f6be63433a64aad274b693615319aba5e2e",
+  "methods": 439,
+  "changedOperands": [
+    {
+      "before": "0017 call MethodSpecification",
+      "after": "0017 call GameObject::AddComponent<SteamManager>"
+    },
+    {
+      "before": "0007 call MethodSpecification",
+      "after": "0007 call Component::GetComponent<UnityEngine.Animator>"
+    },
+    {
+      "before": "0071 call MethodSpecification",
+      "after": "0071 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0002 call MethodSpecification",
+      "after": "0002 call Component::GetComponent<UnityEngine.ParticleSystem>"
+    },
+    {
+      "before": "0009 call MethodSpecification",
+      "after": "0009 call Component::GetComponent<UnityEngine.Rigidbody2D>"
+    },
+    {
+      "before": "0037 call MethodSpecification",
+      "after": "0037 call Component::GetComponent<UnityEngine.Rigidbody2D>"
+    },
+    {
+      "before": "0048 call MethodSpecification",
+      "after": "0048 call Component::GetComponent<UnityEngine.Rigidbody2D>"
+    },
+    {
+      "before": "0013 call MethodSpecification",
+      "after": "0013 call Component::GetComponent<UnityEngine.Transform>"
+    },
+    {
+      "before": "0040 call MethodSpecification",
+      "after": "0040 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0090 call MethodSpecification",
+      "after": "0090 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0002 call MethodSpecification",
+      "after": "0002 call Component::GetComponent<UnityEngine.SpriteRenderer>"
+    },
+    {
+      "before": "0084 call MethodSpecification",
+      "after": "0084 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0002 call MethodSpecification",
+      "after": "0002 call Component::GetComponent<UnityEngine.SpriteRenderer>"
+    },
+    {
+      "before": "0062 call MethodSpecification",
+      "after": "0062 call Component::GetComponent<UnityEngine.SpriteRenderer>"
+    },
+    {
+      "before": "0079 callvirt MethodSpecification",
+      "after": "0079 callvirt GameObject::GetComponent<UnityEngine.Animator>"
+    },
+    {
+      "before": "0066 call MethodSpecification",
+      "after": "0066 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0002 call MethodSpecification",
+      "after": "0002 call Component::GetComponent<UnityEngine.Animator>"
+    },
+    {
+      "before": "000e call MethodSpecification",
+      "after": "000e call Component::GetComponent<UnityEngine.BoxCollider2D>"
+    },
+    {
+      "before": "001a call MethodSpecification",
+      "after": "001a call Component::GetComponent<UnityEngine.Rigidbody2D>"
+    },
+    {
+      "before": "0027 callvirt MethodSpecification",
+      "after": "0027 callvirt Component::GetComponent<Asset>"
+    },
+    {
+      "before": "0018 callvirt MethodSpecification",
+      "after": "0018 callvirt GameObject::GetComponent<Spikes>"
+    },
+    {
+      "before": "002a callvirt MethodSpecification",
+      "after": "002a callvirt GameObject::GetComponent<GoalSprite>"
+    },
+    {
+      "before": "0066 callvirt MethodSpecification",
+      "after": "0066 callvirt GameObject::GetComponent<UnityEngine.UI.Text>"
+    },
+    {
+      "before": "000d call MethodSpecification",
+      "after": "000d call Component::GetComponent<UnityEngine.SpriteRenderer>"
+    },
+    {
+      "before": "001e callvirt MethodSpecification",
+      "after": "001e callvirt GameObject::GetComponentsInChildren<Spikes>"
+    },
+    {
+      "before": "0102 call MethodSpecification",
+      "after": "0102 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0175 call MethodSpecification",
+      "after": "0175 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0031 call MethodSpecification",
+      "after": "0031 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0040 call MethodSpecification",
+      "after": "0040 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0090 call MethodSpecification",
+      "after": "0090 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0002 call MethodSpecification",
+      "after": "0002 call Component::GetComponent<UnityEngine.BoxCollider2D>"
+    },
+    {
+      "before": "000e call MethodSpecification",
+      "after": "000e call Component::GetComponent<UnityEngine.Animator>"
+    },
+    {
+      "before": "0002 call MethodSpecification",
+      "after": "0002 call Component::GetComponent<UnityEngine.UI.Image>"
+    },
+    {
+      "before": "002a call MethodSpecification",
+      "after": "002a call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "005a call MethodSpecification",
+      "after": "005a call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "002a call MethodSpecification",
+      "after": "002a call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "005a call MethodSpecification",
+      "after": "005a call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "004a call MethodSpecification",
+      "after": "004a call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "007a call MethodSpecification",
+      "after": "007a call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "021c call MethodSpecification",
+      "after": "021c call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "025e call MethodSpecification",
+      "after": "025e call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0295 call MethodSpecification",
+      "after": "0295 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0089 call MethodSpecification",
+      "after": "0089 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0007 callvirt MethodSpecification",
+      "after": "0007 callvirt GameObject::GetComponentsInChildren<LaserBeam>"
+    },
+    {
+      "before": "0026 call MethodSpecification",
+      "after": "0026 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0002 call MethodSpecification",
+      "after": "0002 call Component::GetComponent<UnityEngine.Animator>"
+    },
+    {
+      "before": "008f call MethodSpecification",
+      "after": "008f call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "00f7 call MethodSpecification",
+      "after": "00f7 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "011e call MethodSpecification",
+      "after": "011e call Component::GetComponent<UnityEngine.Animator>"
+    },
+    {
+      "before": "0075 call MethodSpecification",
+      "after": "0075 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "00c7 call MethodSpecification",
+      "after": "00c7 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0103 call MethodSpecification",
+      "after": "0103 call Component::GetComponent<UnityEngine.Animator>"
+    },
+    {
+      "before": "01b1 call MethodSpecification",
+      "after": "01b1 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0203 call MethodSpecification",
+      "after": "0203 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0255 call MethodSpecification",
+      "after": "0255 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0269 call MethodSpecification",
+      "after": "0269 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0279 callvirt MethodSpecification",
+      "after": "0279 callvirt GameObject::GetComponent<UnityEngine.SpriteRenderer>"
+    },
+    {
+      "before": "0345 callvirt MethodSpecification",
+      "after": "0345 callvirt GameObject::GetComponent<UnityEngine.SpriteRenderer>"
+    },
+    {
+      "before": "0416 callvirt MethodSpecification",
+      "after": "0416 callvirt GameObject::GetComponent<UnityEngine.Animator>"
+    },
+    {
+      "before": "009d call MethodSpecification",
+      "after": "009d call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0097 call MethodSpecification",
+      "after": "0097 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "0085 call MethodSpecification",
+      "after": "0085 call Object::Instantiate<UnityEngine.GameObject>"
+    },
+    {
+      "before": "007b callvirt MethodSpecification",
+      "after": "007b callvirt GameObject::GetComponent<Asset>"
+    },
+    {
+      "before": "00a4 callvirt MethodSpecification",
+      "after": "00a4 callvirt GameObject::GetComponent<Player>"
+    }
+  ],
+  "validation": "After stripping legacy trailing whitespace, all lines outside the 64 previously unresolved generic operands are identical; instruction offsets and method order preserved.",
+  "build": "dotnet build tools/engine-inspector.csproj -o build/engine-inspector-v5 --nologo: passed, zero warnings/errors",
+  "launcher": "Native apphost could not find libhostfxr; running the same DLL through installed dotnet succeeded. No runtime installation or system configuration change.",
+  "run": "dotnet build/engine-inspector-v5/engine-inspector.dll build/ru-runtime/helltaker_osx.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll \"\"",
+  "boundary": "Metadata inspection of original assembly; no game code modification or execution.",
+  "regressions": "41 adapter, route, prompt guard and CLI tests passed; these do not establish game runtime or translation acceptance."
+}
