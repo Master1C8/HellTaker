@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "status": "expected injected failure; restoration passed",
+  "expectedFailure": "Injected failure between original-repair writes",
+  "gameLaunched": false,
+  "tableRestored": true,
+  "fontRestored": true,
+  "repairsRestored": true,
+  "limits": "Each write is atomic; the set is not a transaction. Finally restores caught failures. Abrupt process death requires explicit recovery from retained backups."
+}

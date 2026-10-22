@@ -405,11 +405,13 @@ from successful mechanical inventory assembly.
 
 The owner requested investigation and repair of original defects before further
 translation. Candidate scene/assembly payloads remain outside the game under
-`build/phase1-hint-repair-02` and `build/secret-path-repair-01`; neither has runtime
-acceptance. See `evidence/scene-fields-v2/original-repair-status.md` for their exact
+`build/phase1-hint-repair-02` and `build/secret-path-repair-01`. Paired Unity
+runs verify phase-one startup and its first move, and reproduce/remove the
+secret_VI startup file-loading exception. Full gameplay remains unaccepted. See `evidence/scene-fields-v2/original-repair-status.md` for their exact
 bounds. The shipped Mono probe reproduces the backslash-path failure with
 MONO_IOMAP unset and uses MONO_IOMAP=all as a positive compatibility control.
-It does not substitute for Unity startup or secret-scene gameplay.
+The paired Unity evidence is separate from this probe; later secret interaction
+and complete puzzle progression remain untested.
 
 Native input helpers must advance the main run loop after activation: AppKit
 caches NSRunningApplication's time-varying properties until the loop runs.
@@ -421,3 +423,13 @@ checking it; an actual different foreground PID must still prevent input.
 Run 08 completed nine guarded actions with matching foreground PIDs and verified
 the remaining Russian chapter VII title. All eleven chapter-selection titles
 now have visual evidence across runs 05–08; this is not gameplay acceptance.
+
+The guarded runner supports `--enter-selected-chapter`,
+`--examtaker-intro-steps 2`, and `--phase1-first-move`. Every added action follows
+an inspected reference and verifies the next captured state separately. Native
+input helpers are compiled once per run to preserve their execution version.
+`--phase1-repair` and `--secret-path-repair` accept the verified candidate build
+directories and restore preview assets after the run. The two fault-injection
+options exercise failures between native repair writes and after both writes;
+they do not launch the game. This is a reversible QA mechanism, not a release
+installer or automatic acceptance of untranslated/source-missing content.

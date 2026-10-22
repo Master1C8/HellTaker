@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "steamNativeFiles": 258,
+  "steamExternalTables": 47,
+  "previewNativeFiles": 258,
+  "previewRussianTables": 47,
+  "allRuntimeProcessesEnded": true,
+  "saves": "Runner denies all game writes except the run log and blocks cfprefsd lookup; normal save state is not used.",
+  "faultInjection": "Both between-repair-write and after-repairs failures restored every prepared target."
+}

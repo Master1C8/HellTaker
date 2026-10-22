@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed capture passed",
+  "frame": "examtaker-after-1.png",
+  "frameSha256": "c2d91c4734988f8c84db9f449d4e71356648188a07174ade09d82f583807f800",
+  "dimensions": [
+    1280,
+    776
+  ],
+  "observedText": [
+    "Но это лихорадочный кошмар.",
+    "Ни тело, ни разум ему больше не принадлежат."
+  ],
+  "scope": "Second intro page only; phase one not loaded",
+  "visualResult": "Expected scene, legible complete text, no notification overlay. Original artwork remains unchanged.",
+  "managedExceptions": false,
+  "restoration": "passed",
+  "fontRestoration": "passed",
+  "repairRestoration": "passed",
+  "newTranslation": false
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed capture passed",
+  "frame": "examtaker-after-2.png",
+  "frameSha256": "99f4cbcc7f6726b1120144e444a2e1f8fab53dec71f5fbaf10ecf241b8b3ef8c",
+  "dimensions": [
+    1280,
+    776
+  ],
+  "observedText": [
+    "21",
+    "PHASE I",
+    "ЗАНОВО [R or RB]"
+  ],
+  "scope": "Phase-one startup with candidate; no move in this run",
+  "visualResult": "Expected scene, legible complete text, no notification overlay. Original artwork remains unchanged.",
+  "managedExceptions": false,
+  "restoration": "passed",
+  "fontRestoration": "passed",
+  "repairRestoration": "passed",
+  "newTranslation": false
+}

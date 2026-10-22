@@ -1,0 +1,77 @@
+{
+  "status": "capture-pending-review",
+  "beforeSha256": "493499f7af63166f080cb0a778485bd8bb2498ed80973f1a2e5846cdb5dbab36",
+  "probeSha256": "493499f7af63166f080cb0a778485bd8bb2498ed80973f1a2e5846cdb5dbab36",
+  "probePack": "/Users/antonkrutov/Desktop/HellTaker/evidence/cyrillic-font-ru-text-probe/pack",
+  "target": "/Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/local/m1.json",
+  "backup": "/Users/antonkrutov/Desktop/HellTaker/evidence/original-repair-runtime-06-phase1-baseline/original-m1.bin",
+  "restoration": "passed",
+  "arguments": [
+    "--output",
+    "evidence/original-repair-runtime-06-phase1-baseline",
+    "--capture-backend",
+    "native-window",
+    "--probe-pack",
+    "evidence/cyrillic-font-ru-text-probe/pack",
+    "--font-patch",
+    "evidence/cyrillic-font-ru-text-probe",
+    "--start-from-configuration",
+    "--advance-once",
+    "--opening-reference-locale",
+    "ru",
+    "--advance-to-main-menu",
+    "--open-chapter-selection",
+    "--review-chapter-titles",
+    "--chapter-title-direction",
+    "left",
+    "--chapter-title-steps",
+    "1",
+    "--enter-selected-chapter",
+    "--examtaker-intro-steps",
+    "2",
+    "--phase1-first-move"
+  ],
+  "recipes": {
+    "run_guarded_renderer_probe.py": "07e9d80e02ab2238c0dfd42cf7545f8a3cf3a2f79a554ea63500704b334eb190",
+    "probe_advance_opening.swift": "e8b1c9af90421c4e56283da1894fd4a3ac9e5937e72947643fb5148e0c331247",
+    "probe_start_configuration.swift": "cd3b2d8966fdb83667accd7f6ae97101eca257fbd42d1a5333e160bc9b0ce9ff",
+    "probe_window_inventory.swift": "4103594d72326e6bcd764f23fa6e1e7b9f470fbcc9d3e3a4e2397653c022b586",
+    "probe_opening_guard.py": "b7b1d2f3846df376bbe38af16c07b9fd220e0036a97dfee9951e9d491200ae0f",
+    "probe_menu_guard.py": "c6c033130929c1d9ac434625df2845fd39a540e6595179c5f57ac95ff7c542d7",
+    "probe_chapter_guard.py": "041dce0257ff1ec045f0c8d77119e97978d3fbc4d945bff175361041e159d588",
+    "probe_examtaker_intro_guard.py": "68d43c306ffee8134fd6bc2a928bb31c4a8b13d952a639e35b8112624fecaedb",
+    "probe_phase1_guard.py": "9ab2d7f6d645d67aa3ea873cd0be089424a1486440b6f28daef0424cb94112b8"
+  },
+  "fontPatch": {
+    "sourceSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+    "patchSha256": "b38e5d1313fb5b1f2b5bf63148aae665f94b4304d51e91c49af6e7c107a3c658",
+    "restoration": "passed"
+  },
+  "originalRepairs": [],
+  "inputHelper": {
+    "sourceSha256": "e8b1c9af90421c4e56283da1894fd4a3ac9e5937e72947643fb5148e0c331247",
+    "executableSha256": "4ee68b6223095456ac14f2ac0144730ff6d9c259c59dd5ed97bbe9b2b70882ab",
+    "mode": "one immutable compiled helper per run"
+  },
+  "pid": 31293,
+  "captureBackend": "native-window",
+  "captureExitCode": 0,
+  "progression": "next-state capture pending visual review",
+  "menuProgression": "menu capture pending visual review",
+  "chapterSelection": "capture pending visual review",
+  "chapterTitles": {
+    "captures": 2,
+    "direction": "left",
+    "status": "pending visual review; title captures do not establish chapter entry"
+  },
+  "chapterEntry": {
+    "selection": 10,
+    "status": "capture pending semantic and visual review"
+  },
+  "examtakerIntro": {
+    "steps": 2,
+    "status": "capture pending semantic and visual review"
+  },
+  "phase1Move": "capture pending semantic and visual review",
+  "processExitCode": -15
+}

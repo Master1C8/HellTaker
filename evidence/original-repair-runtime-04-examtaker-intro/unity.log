@@ -1,0 +1,24 @@
+Mono path[0] = '/Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/helltaker_osx.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/helltaker_osx.app/Contents/MonoBleedingEdge/etc'
+Initialize engine version: 2019.2.9f1 (ebce4d76e6e8)
+[XR] Discovering subsystems at path /Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/helltaker_osx.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1
+Initializing Metal device caps: Apple M1
+Begin MonoManager ReloadAssembly
+- Completed reload, in  0.223 seconds
+UnloadTime: 3.352625 ms
+[Steamworks.NET] SteamAPI_Init() failed. Refer to Valve's documentation or the comment above this line for more information.
+ 
+(Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Curl error 7: Failed to connect to config.uca.cloud.unity3d.com port 443: Connection refused
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused
+Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 20.172083 ms
+
+Unloading 31 unused Assets to reduce memory usage. Loaded Objects now: 1731.
+Total: 1.171833 ms (FindLiveObjects: 0.247958 ms CreateObjectMapping: 0.030500 ms MarkObjects: 0.807791 ms  DeleteObjects: 0.078125 ms)
+
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused

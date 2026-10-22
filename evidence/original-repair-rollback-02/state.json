@@ -1,0 +1,32 @@
+{
+  "status": "failed",
+  "beforeSha256": "493499f7af63166f080cb0a778485bd8bb2498ed80973f1a2e5846cdb5dbab36",
+  "probeSha256": "493499f7af63166f080cb0a778485bd8bb2498ed80973f1a2e5846cdb5dbab36",
+  "probePack": "/Users/antonkrutov/Desktop/HellTaker/evidence/cyrillic-font-ru-text-probe/pack",
+  "target": "/Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/local/m1.json",
+  "backup": "/Users/antonkrutov/Desktop/HellTaker/evidence/original-repair-rollback-02/original-m1.bin",
+  "restoration": "passed",
+  "fontPatch": {
+    "sourceSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+    "patchSha256": "b38e5d1313fb5b1f2b5bf63148aae665f94b4304d51e91c49af6e7c107a3c658",
+    "restoration": "passed"
+  },
+  "originalRepairs": [
+    {
+      "asset": "level21",
+      "beforeSha256": "977d477dce57a84cc6e79e4340115a7bc6c4afcbb07d919c5ac570c531e0de40",
+      "candidateSha256": "41373b13d1432bcbb8a2a51b0c1fdaf94c2fbfbe4864657d09ec8ae57ced8789",
+      "reportSha256": "b3576c918ffa0224e1ba2f421170580c53c88c9781caa051032dcfa3c456cf2e",
+      "restoration": "passed"
+    },
+    {
+      "asset": "Managed/Assembly-CSharp.dll",
+      "beforeSha256": "19da36048bcae55786e097ad2901ed4cab1937a9268628095218bfb9733819f7",
+      "candidateSha256": "d35d7cbb374d920ddfd44df2f797185311025278fd82d3d3a6e9f74faa264364",
+      "reportSha256": "d23f85579eb7dfd7b60bd21b65123fb7b03c90129e2a1928aa7336eb289a262a",
+      "restoration": "passed"
+    }
+  ],
+  "error": "Injected failure between original-repair writes",
+  "processExitCode": null
+}

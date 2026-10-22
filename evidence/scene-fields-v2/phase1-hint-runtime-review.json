@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "status": "phase-one startup and one ordinary move passed with and without the hint repair",
+  "baseline": "evidence/original-repair-runtime-06-phase1-baseline",
+  "patched": "evidence/original-repair-runtime-07-phase1-fixed",
+  "recipes": {
+    "run_guarded_renderer_probe.py": "07e9d80e02ab2238c0dfd42cf7545f8a3cf3a2f79a554ea63500704b334eb190",
+    "probe_advance_opening.swift": "e8b1c9af90421c4e56283da1894fd4a3ac9e5937e72947643fb5148e0c331247",
+    "probe_start_configuration.swift": "cd3b2d8966fdb83667accd7f6ae97101eca257fbd42d1a5333e160bc9b0ce9ff",
+    "probe_window_inventory.swift": "4103594d72326e6bcd764f23fa6e1e7b9f470fbcc9d3e3a4e2397653c022b586",
+    "probe_opening_guard.py": "b7b1d2f3846df376bbe38af16c07b9fd220e0036a97dfee9951e9d491200ae0f",
+    "probe_menu_guard.py": "c6c033130929c1d9ac434625df2845fd39a540e6595179c5f57ac95ff7c542d7",
+    "probe_chapter_guard.py": "041dce0257ff1ec045f0c8d77119e97978d3fbc4d945bff175361041e159d588",
+    "probe_examtaker_intro_guard.py": "68d43c306ffee8134fd6bc2a928bb31c4a8b13d952a639e35b8112624fecaedb",
+    "probe_phase1_guard.py": "9ab2d7f6d645d67aa3ea873cd0be089424a1486440b6f28daef0424cb94112b8"
+  },
+  "candidate": {
+    "asset": "level21",
+    "beforeSha256": "977d477dce57a84cc6e79e4340115a7bc6c4afcbb07d919c5ac570c531e0de40",
+    "candidateSha256": "41373b13d1432bcbb8a2a51b0c1fdaf94c2fbfbe4864657d09ec8ae57ced8789",
+    "reportSha256": "b3576c918ffa0224e1ba2f421170580c53c88c9781caa051032dcfa3c456cf2e",
+    "restoration": "passed"
+  },
+  "controlledInputs": {
+    "tableProbeSha256": "493499f7af63166f080cb0a778485bd8bb2498ed80973f1a2e5846cdb5dbab36",
+    "fontPatchSha256": "b38e5d1313fb5b1f2b5bf63148aae665f94b4304d51e91c49af6e7c107a3c658",
+    "sameNativeInputHelper": true
+  },
+  "frameSha256": {
+    "evidence/original-repair-runtime-06-phase1-baseline/examtaker-after-2.png": "3d6376136b243b2ed4ab5a6f59e9b67b9ae7db8fbcf3bc6e40a947f8b4f3e0c5",
+    "evidence/original-repair-runtime-06-phase1-baseline/phase1-after-move.png": "efadc5e94145878362531cf8db8921079d75d0298504d77c89922e95e4cb88c2",
+    "evidence/original-repair-runtime-06-phase1-baseline/unity.log": "364c16dcbeb0096e1a0dc3bcaa0abcb670c281b4e783f0b8dbcfd07c3e3c2014",
+    "evidence/original-repair-runtime-07-phase1-fixed/examtaker-after-2.png": "ca756c869b5582065e0fc11431259f2b16d6e74c96536e20c4de050bb3a0f7e2",
+    "evidence/original-repair-runtime-07-phase1-fixed/phase1-after-move.png": "7c0abef88bd8ad1caa4f8b2b1f24858399a243b6bcec335cb1b55f27fb09328c",
+    "evidence/original-repair-runtime-07-phase1-fixed/unity.log": "5523bb5fb3622e795acafaf0e0a8e902610be91127f33ee3379a7dc9d30bde5a"
+  },
+  "visualReview": {
+    "status": "pass for startup and first-move comparison",
+    "dimensions": [
+      1280,
+      776
+    ],
+    "observed": "Both initial boards show PHASE I, 21 moves and the player at lower left. After one guarded right key, both show 20 moves and the player one cell right. Restart label is complete; no overlay or clipping. Laser pulse animation differs between captures.",
+    "uiMeanPixelDifference": {
+      "examtaker-after-2.png": {
+        "counter": 0.0,
+        "phase": 0.0,
+        "restart": 0.0
+      },
+      "phase1-after-move.png": {
+        "counter": 0.0,
+        "phase": 0.0,
+        "restart": 0.0
+      }
+    }
+  },
+  "runtimeExceptions": false,
+  "restoration": "passed",
+  "limits": [
+    "No complete puzzle or later phase gameplay acceptance.",
+    "The invalid off-board hint is not intentionally triggered; its removal is verified by the native object patch and bounded movement analysis.",
+    "No Windows runtime check."
+  ],
+  "newTranslation": false,
+  "texturesChanged": false
+}

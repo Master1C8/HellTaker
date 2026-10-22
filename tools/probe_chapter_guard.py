@@ -29,7 +29,7 @@ if __name__ == '__main__':
     parser.add_argument('frame')
     parser.add_argument('--pid', type=int, required=True)
     parser.add_argument('--selection', type=int, required=True)
-    parser.add_argument('--direction', choices=['right', 'left'], default='right')
+    parser.add_argument('--direction', choices=['right', 'left', 'enter'], default='right')
     args = parser.parse_args()
     with Image.open(args.frame) as frame:
         metrics = compare_chapters(frame, args.selection)

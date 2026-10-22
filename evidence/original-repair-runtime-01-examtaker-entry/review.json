@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "status": "Examtaker introduction entered and visually reviewed; phase one not yet loaded",
+  "frame": "chapter-entered.png",
+  "frameSha256": "7ec7b3eef233de4945859dacdabdc7b8f3146a18dffedcac04e2a62a23902acb",
+  "dimensions": [
+    1280,
+    776
+  ],
+  "observedText": [
+    "Всё начинается, как в большинстве историй.",
+    "Однажды главный герой просыпается с мечтой."
+  ],
+  "visualResult": "pass: Cyrillic complete, both lines readable and unclipped, no notification overlay",
+  "originalRepairCoverage": "level21 candidate present in test app, but this frame is level20 and does not validate it",
+  "restoration": "passed",
+  "fontRestoration": "passed",
+  "repairRestoration": "passed",
+  "newTranslation": false
+}

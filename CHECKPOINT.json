@@ -763,5 +763,21 @@
     "sourceRepairStatus": "evidence/scene-fields-v2/original-repair-status.md",
     "textures": "unchanged; excluded by owner",
     "next": "Guarded Examtaker and secret-scene runtime verification with isolated candidate repairs; phase-six stale reference review remains pending."
+  },
+  "originalRepairUnityVerification": {
+    "status": "Secret startup path defect reproduced and repaired in Unity; phase-one startup and first move match with/without disabled hint. Translation remains on hold pending phase-six source review.",
+    "secretEvidence": "evidence/scene-fields-v2/secret-path-runtime-review.json",
+    "phase1Evidence": "evidence/scene-fields-v2/phase1-hint-runtime-review.json",
+    "preservation": "evidence/scene-fields-v2/original-repair-preservation-01.json",
+    "guardTests": 13,
+    "runtimeRuns": 7,
+    "faultInjectionCases": 2,
+    "limits": [
+      "No full puzzle/secret interaction acceptance",
+      "Phase-six stale references remain pending",
+      "No Windows runtime acceptance"
+    ],
+    "textures": "unchanged by owner instruction",
+    "next": "Resolve phase-six unused dialogue references and consolidate the shared source handoff before further translation."
   }
 }
