@@ -1,0 +1,1004 @@
+{
+  "schemaVersion": 1,
+  "consumerIlSha256": "071fc81c0a5b26ffbf7d9597b1dc32cafc6a3d2de66b6466cfda5b5943f4b8d6",
+  "consumerMethod": "0000 ldarg.1 \n0001 callvirt Component::get_tag\n0006 ldstr \"player\"\n000b call String::op_Equality\n0010 brfalse.s 24\n0012 ldarg.0 \n0013 ldfld next\n0018 ldc.i4.1 \n0019 callvirt GameObject::SetActive\n001e ldarg.0 \n001f ldfld parent\n0024 ldc.i4.0 \n0025 callvirt GameObject::SetActive\n002a ret \n",
+  "boundary": "Static serialized references, initial flags and transformed collider centers. No runtime puzzle completion or clue decoding claimed.",
+  "sourceSha256": "d674d94c72d48dfbce81100468881e76127f5a4ffb8145057f2d525c652ca010",
+  "decodedObjectsSha256": "820dde366944785b34a7ba5eaca0349e882afa40c33a3b883e08106224380f9c",
+  "recipeSha256": "c59786c5293e2ffa49b661032353b4be03d266622a0792486f1e15b58b5bf58f",
+  "UnityPy": "1.25.4",
+  "edges": [
+    {
+      "component": "level16:1708",
+      "rawSha256": "15b1f713756612cc95c86e3e1e7ecc586af95857401e5dc19d0787a96477d97d",
+      "gameObject": 151,
+      "name": "failCollider",
+      "enabled": 1,
+      "selfActive": false,
+      "parent": 197,
+      "next": 0,
+      "parentName": "ritualStep",
+      "nextName": null,
+      "colliders": []
+    },
+    {
+      "component": "level16:1740",
+      "rawSha256": "a6c54e7396b3bd004bc55d91c859c89ea49d117e500129d29fa263efce1af1bc",
+      "gameObject": 182,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 410,
+      "next": 403,
+      "parentName": "ritualStep (1)",
+      "nextName": "ritualStep (2)",
+      "colliders": [
+        {
+          "id": 1201,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            3.0,
+            3.0
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1741",
+      "rawSha256": "537214369e3c448a87392a2dc33c0ab167e648a59815514da34849743378abb7",
+      "gameObject": 181,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 409,
+      "next": 402,
+      "parentName": "ritualStep (5)",
+      "nextName": "ritualStep (6)",
+      "colliders": [
+        {
+          "id": 1200,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            2.9999998656411435,
+            4.9999998656411435
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1742",
+      "rawSha256": "5bd15497942347ec1845a0105d6118e16aa595ab2d74afb3b40767a6eebbab61",
+      "gameObject": 183,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 411,
+      "next": 407,
+      "parentName": "ritualStep (3)",
+      "nextName": "ritualStep (4)",
+      "colliders": [
+        {
+          "id": 1202,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            4.0000001343588565,
+            3.9999998656411435
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1743",
+      "rawSha256": "470eafef9d6f63878d177d77d727cc76787789115a2159f49976c259705a5932",
+      "gameObject": 180,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 408,
+      "next": 12,
+      "parentName": "ritualStep (12)",
+      "nextName": "abyssPortal",
+      "colliders": [
+        {
+          "id": 1199,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            3.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1744",
+      "rawSha256": "aea479f00b270b03654319a74271f2d58eba8c67eb128cea55641e30bda45daa",
+      "gameObject": 177,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 405,
+      "next": 408,
+      "parentName": "ritualStep (11)",
+      "nextName": "ritualStep (12)",
+      "colliders": [
+        {
+          "id": 1195,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            3.0000001343588565,
+            2.9999998656411435
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1745",
+      "rawSha256": "4c03e0e200858112c64477777c8144fa7a8776af557c81a66899409cce3a1e9a",
+      "gameObject": 176,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 404,
+      "next": 400,
+      "parentName": "ritualStep (8)",
+      "nextName": "ritualStep (9)",
+      "colliders": [
+        {
+          "id": 1196,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            1.9999998656411435,
+            2.9999998656411435
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1746",
+      "rawSha256": "7cafd4726c83c7c618572886e697307cfa8039d9a56b330914e145d632f36f6d",
+      "gameObject": 179,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 407,
+      "next": 409,
+      "parentName": "ritualStep (4)",
+      "nextName": "ritualStep (5)",
+      "colliders": [
+        {
+          "id": 1198,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            4.0,
+            5.0
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1747",
+      "rawSha256": "aab7852babc4c13afacbd8adad997c91352fc49b3e988790ad26dc49255ab4a8",
+      "gameObject": 178,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 406,
+      "next": 405,
+      "parentName": "ritualStep (10)",
+      "nextName": "ritualStep (11)",
+      "colliders": [
+        {
+          "id": 1197,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            2.0,
+            3.0
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1748",
+      "rawSha256": "65533a6c678a88f5c03ece44bee8317ac5a24c0af0c2bcd961d42bad6656304a",
+      "gameObject": 172,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 400,
+      "next": 406,
+      "parentName": "ritualStep (9)",
+      "nextName": "ritualStep (10)",
+      "colliders": [
+        {
+          "id": 1192,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            2.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1749",
+      "rawSha256": "4afc0f8476816007cbc5a6a2dd83b12bb89eabc5da4e5c6dd30d263ebcdf1e20",
+      "gameObject": 173,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 401,
+      "next": 404,
+      "parentName": "ritualStep (7)",
+      "nextName": "ritualStep (8)",
+      "colliders": [
+        {
+          "id": 1191,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            3.0,
+            3.0
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1750",
+      "rawSha256": "f0aacad8fdf2c17074fb42568690bc6592b57ed8943824ce4cf1d9302154073c",
+      "gameObject": 174,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 403,
+      "next": 411,
+      "parentName": "ritualStep (2)",
+      "nextName": "ritualStep (3)",
+      "colliders": [
+        {
+          "id": 1193,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            3.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1751",
+      "rawSha256": "b4b0ba192024db65b0130ec6262934c2e2017ec8b2b2dfeb5a8d6647da5964e1",
+      "gameObject": 175,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 402,
+      "next": 401,
+      "parentName": "ritualStep (6)",
+      "nextName": "ritualStep (7)",
+      "colliders": [
+        {
+          "id": 1194,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            3.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1759",
+      "rawSha256": "bdefc56dc27994a2ee48c5550f085782f9a2a3b588c1b247f8cc08dcc3ed1a3c",
+      "gameObject": 412,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 197,
+      "next": 410,
+      "parentName": "ritualStep",
+      "nextName": "ritualStep (1)",
+      "colliders": [
+        {
+          "id": 1203,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            3.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1764",
+      "rawSha256": "76ec945b7db0cfcc432f738c7b61b430abd500544f4061ce8f54bb601d82eadf",
+      "gameObject": 415,
+      "name": "failCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 400,
+      "next": 197,
+      "parentName": "ritualStep (9)",
+      "nextName": "ritualStep",
+      "colliders": []
+    },
+    {
+      "component": "level16:1765",
+      "rawSha256": "32f65463669d733e807038298229dc2fa9ef25bfca5d44b1e8492268178bf087",
+      "gameObject": 414,
+      "name": "failCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 401,
+      "next": 197,
+      "parentName": "ritualStep (7)",
+      "nextName": "ritualStep",
+      "colliders": []
+    },
+    {
+      "component": "level16:1766",
+      "rawSha256": "39c6d7c51632860f7651a89b169bbd986d7d96e21377c840075bac7a0b79ac71",
+      "gameObject": 417,
+      "name": "failCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 403,
+      "next": 197,
+      "parentName": "ritualStep (2)",
+      "nextName": "ritualStep",
+      "colliders": []
+    },
+    {
+      "component": "level16:1767",
+      "rawSha256": "93c1cbb26477b32bd222d6b622eb4c086fafec947fada8b1fad827dfa1aace9b",
+      "gameObject": 416,
+      "name": "failCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 402,
+      "next": 197,
+      "parentName": "ritualStep (6)",
+      "nextName": "ritualStep",
+      "colliders": []
+    },
+    {
+      "component": "level16:1768",
+      "rawSha256": "5292ad27e5c48e1b93652c9330a12a643fee85d5a016b63ea6b951b3058b3457",
+      "gameObject": 419,
+      "name": "failCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 405,
+      "next": 197,
+      "parentName": "ritualStep (11)",
+      "nextName": "ritualStep",
+      "colliders": []
+    },
+    {
+      "component": "level16:1769",
+      "rawSha256": "f24ff4bea90424101e040d067b753c1aaaab161dd6f3465f12913aa80736de0f",
+      "gameObject": 418,
+      "name": "failCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 404,
+      "next": 197,
+      "parentName": "ritualStep (8)",
+      "nextName": "ritualStep",
+      "colliders": []
+    },
+    {
+      "component": "level16:1770",
+      "rawSha256": "99553208c3cf8eb1a2027f004dc6fa047d326e8cd2c6251b10b7307d44b903bb",
+      "gameObject": 420,
+      "name": "failCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 406,
+      "next": 197,
+      "parentName": "ritualStep (10)",
+      "nextName": "ritualStep",
+      "colliders": []
+    },
+    {
+      "component": "level16:1771",
+      "rawSha256": "18966cdaed6339df495f398bbe8a8850d3b79faf83d108be2e8d815dad4cda17",
+      "gameObject": 421,
+      "name": "failCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 407,
+      "next": 197,
+      "parentName": "ritualStep (4)",
+      "nextName": "ritualStep",
+      "colliders": []
+    },
+    {
+      "component": "level16:1772",
+      "rawSha256": "1d073bc4ca48e8d87f76e6dfad1ed1a40d4f149e924dc57334a282ba4c9a4552",
+      "gameObject": 422,
+      "name": "failCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 408,
+      "next": 197,
+      "parentName": "ritualStep (12)",
+      "nextName": "ritualStep",
+      "colliders": []
+    },
+    {
+      "component": "level16:1773",
+      "rawSha256": "262bae442d4d953f447e494dc35f185a798407532450d1af742fb55bcdf09dcc",
+      "gameObject": 423,
+      "name": "failCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 409,
+      "next": 197,
+      "parentName": "ritualStep (5)",
+      "nextName": "ritualStep",
+      "colliders": []
+    },
+    {
+      "component": "level16:1774",
+      "rawSha256": "11e274b39c56cbd19ff213d5b9889e21f03343402c2cabe7d01a69f32468a385",
+      "gameObject": 424,
+      "name": "failCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 410,
+      "next": 197,
+      "parentName": "ritualStep (1)",
+      "nextName": "ritualStep",
+      "colliders": []
+    },
+    {
+      "component": "level16:1775",
+      "rawSha256": "0bb8219590653a00a80730a8dc93893d3735e6fb3ae7783b888e80602f6068dc",
+      "gameObject": 425,
+      "name": "failCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 411,
+      "next": 197,
+      "parentName": "ritualStep (3)",
+      "nextName": "ritualStep",
+      "colliders": []
+    }
+  ],
+  "forwardChain": [
+    {
+      "component": "level16:1759",
+      "rawSha256": "bdefc56dc27994a2ee48c5550f085782f9a2a3b588c1b247f8cc08dcc3ed1a3c",
+      "gameObject": 412,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 197,
+      "next": 410,
+      "parentName": "ritualStep",
+      "nextName": "ritualStep (1)",
+      "colliders": [
+        {
+          "id": 1203,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            3.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1740",
+      "rawSha256": "a6c54e7396b3bd004bc55d91c859c89ea49d117e500129d29fa263efce1af1bc",
+      "gameObject": 182,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 410,
+      "next": 403,
+      "parentName": "ritualStep (1)",
+      "nextName": "ritualStep (2)",
+      "colliders": [
+        {
+          "id": 1201,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            3.0,
+            3.0
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1750",
+      "rawSha256": "f0aacad8fdf2c17074fb42568690bc6592b57ed8943824ce4cf1d9302154073c",
+      "gameObject": 174,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 403,
+      "next": 411,
+      "parentName": "ritualStep (2)",
+      "nextName": "ritualStep (3)",
+      "colliders": [
+        {
+          "id": 1193,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            3.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1742",
+      "rawSha256": "5bd15497942347ec1845a0105d6118e16aa595ab2d74afb3b40767a6eebbab61",
+      "gameObject": 183,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 411,
+      "next": 407,
+      "parentName": "ritualStep (3)",
+      "nextName": "ritualStep (4)",
+      "colliders": [
+        {
+          "id": 1202,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            4.0000001343588565,
+            3.9999998656411435
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1746",
+      "rawSha256": "7cafd4726c83c7c618572886e697307cfa8039d9a56b330914e145d632f36f6d",
+      "gameObject": 179,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 407,
+      "next": 409,
+      "parentName": "ritualStep (4)",
+      "nextName": "ritualStep (5)",
+      "colliders": [
+        {
+          "id": 1198,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            4.0,
+            5.0
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1741",
+      "rawSha256": "537214369e3c448a87392a2dc33c0ab167e648a59815514da34849743378abb7",
+      "gameObject": 181,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 409,
+      "next": 402,
+      "parentName": "ritualStep (5)",
+      "nextName": "ritualStep (6)",
+      "colliders": [
+        {
+          "id": 1200,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            2.9999998656411435,
+            4.9999998656411435
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1751",
+      "rawSha256": "b4b0ba192024db65b0130ec6262934c2e2017ec8b2b2dfeb5a8d6647da5964e1",
+      "gameObject": 175,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 402,
+      "next": 401,
+      "parentName": "ritualStep (6)",
+      "nextName": "ritualStep (7)",
+      "colliders": [
+        {
+          "id": 1194,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            3.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1749",
+      "rawSha256": "4afc0f8476816007cbc5a6a2dd83b12bb89eabc5da4e5c6dd30d263ebcdf1e20",
+      "gameObject": 173,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 401,
+      "next": 404,
+      "parentName": "ritualStep (7)",
+      "nextName": "ritualStep (8)",
+      "colliders": [
+        {
+          "id": 1191,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            3.0,
+            3.0
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1745",
+      "rawSha256": "4c03e0e200858112c64477777c8144fa7a8776af557c81a66899409cce3a1e9a",
+      "gameObject": 176,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 404,
+      "next": 400,
+      "parentName": "ritualStep (8)",
+      "nextName": "ritualStep (9)",
+      "colliders": [
+        {
+          "id": 1196,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            1.9999998656411435,
+            2.9999998656411435
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1748",
+      "rawSha256": "65533a6c678a88f5c03ece44bee8317ac5a24c0af0c2bcd961d42bad6656304a",
+      "gameObject": 172,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 400,
+      "next": 406,
+      "parentName": "ritualStep (9)",
+      "nextName": "ritualStep (10)",
+      "colliders": [
+        {
+          "id": 1192,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            2.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1747",
+      "rawSha256": "aab7852babc4c13afacbd8adad997c91352fc49b3e988790ad26dc49255ab4a8",
+      "gameObject": 178,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 406,
+      "next": 405,
+      "parentName": "ritualStep (10)",
+      "nextName": "ritualStep (11)",
+      "colliders": [
+        {
+          "id": 1197,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            2.0,
+            3.0
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1744",
+      "rawSha256": "aea479f00b270b03654319a74271f2d58eba8c67eb128cea55641e30bda45daa",
+      "gameObject": 177,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 405,
+      "next": 408,
+      "parentName": "ritualStep (11)",
+      "nextName": "ritualStep (12)",
+      "colliders": [
+        {
+          "id": 1195,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            3.0000001343588565,
+            2.9999998656411435
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level16:1743",
+      "rawSha256": "470eafef9d6f63878d177d77d727cc76787789115a2159f49976c259705a5932",
+      "gameObject": 180,
+      "name": "winCollider",
+      "enabled": 1,
+      "selfActive": true,
+      "parent": 408,
+      "next": 12,
+      "parentName": "ritualStep (12)",
+      "nextName": "abyssPortal",
+      "colliders": [
+        {
+          "id": 1199,
+          "enabled": 1,
+          "isTrigger": false,
+          "offset": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "size": {
+            "x": 0.10000000149011612,
+            "y": 0.10000000149011612
+          },
+          "worldCenter": [
+            3.0,
+            4.0
+          ]
+        }
+      ]
+    }
+  ],
+  "entry": {
+    "id": 197,
+    "initiallyActive": true
+  },
+  "terminal": {
+    "id": 12,
+    "name": "abyssPortal",
+    "initiallyActive": false
+  },
+  "remaining": [
+    "Map encoded clue sprites to these collider transitions.",
+    "Verify runtime activation and successful portal entry without altering saved progress."
+  ],
+  "preservation": "Keep encoded clue pixels, stage references, player tag and collider geometry unchanged in every locale.",
+  "gameWrites": false
+}
