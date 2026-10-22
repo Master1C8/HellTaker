@@ -1,0 +1,83 @@
+{
+  "status": "diagnostic-recipe-numeric-order-limitation-confirmed",
+  "sourceAssetSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+  "donorFontSha256": "f3615b08cc3d78409474c28ed7c9e0fb5cc42435e12080a385e1a4163ab46708",
+  "recipeSha256": "07d461eeb4d8e7409b452054e47c0a1a307e803a9769ec20d66c2f2e19607d93",
+  "uharfbuzzVersion": "0.51.7",
+  "cases": [
+    {
+      "logical": "١٢٣",
+      "expectedLeftToRightGlyphs": [
+        "uni0661",
+        "uni0662",
+        "uni0663"
+      ],
+      "originalGuess": {
+        "direction": "rtl",
+        "clusters": [
+          2,
+          1,
+          0
+        ],
+        "glyphs": [
+          "uni0663",
+          "uni0662",
+          "uni0661"
+        ]
+      },
+      "explicitLtrControl": {
+        "direction": "ltr",
+        "clusters": [
+          0,
+          1,
+          2
+        ],
+        "glyphs": [
+          "uni0661",
+          "uni0662",
+          "uni0663"
+        ]
+      }
+    },
+    {
+      "logical": "۱۲۳",
+      "expectedLeftToRightGlyphs": [
+        "uni06F1",
+        "uni06F2",
+        "uni06F3"
+      ],
+      "originalGuess": {
+        "direction": "rtl",
+        "clusters": [
+          2,
+          1,
+          0
+        ],
+        "glyphs": [
+          "uni06F3",
+          "uni06F2",
+          "uni06F1"
+        ]
+      },
+      "explicitLtrControl": {
+        "direction": "ltr",
+        "clusters": [
+          0,
+          1,
+          2
+        ],
+        "glyphs": [
+          "uni06F1",
+          "uni06F2",
+          "uni06F3"
+        ]
+      }
+    }
+  ],
+  "scope": "Original script guesses RTL for each Arabic-range span, including pure digit runs; its four-word accepted sample contains no digits.",
+  "limits": [
+    "Static HarfBuzz output only; no new game launch or font mutation.",
+    "Explicit LTR is a positive control for pure digits, not a fix for complete mixed paragraphs.",
+    "No implication that the previously reviewed four Arabic words failed."
+  ]
+}

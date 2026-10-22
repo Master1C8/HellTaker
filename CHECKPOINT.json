@@ -918,5 +918,20 @@
     ],
     "boundary": "Exact diagnostic samples advance into original English menu; no full corpus or release acceptance. Vietnamese NFC remains probe-only.",
     "next": "Complete remaining writing-system feasibility and production rendering mechanisms before new game translation; preserve owner texture exclusion."
+  },
+  "complexScriptDecision": {
+    "status": "owner-decision-pending-before-substantial-compiler-extension",
+    "plan": "docs/COMPLEX_SCRIPT_RENDERING_PLAN.md",
+    "numericBoundary": "evidence/arabic-number-boundary-01.json",
+    "failedBaselineLocales": [
+      "ar",
+      "fa",
+      "he",
+      "hi"
+    ],
+    "additionalUnverifiedMechanism": "Thai mark placement and line breaking",
+    "independentWorkAvailable": "Other locale coverage and layout checks; no removal of target locales or global goal suspension.",
+    "newTranslation": false,
+    "textureChanges": false
   }
 }

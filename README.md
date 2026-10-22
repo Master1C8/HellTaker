@@ -709,3 +709,21 @@ match 258 native files and 47 tables; all six task processes ended.
 The earlier alphabet/CJK reports' pending continuation limitation is superseded
 only for these exact seven samples. This does not establish production NFC,
 full-corpus typography, dense wrapping, small UI or release acceptance.
+
+## Complex-script production boundary
+
+`python -m tools.audit_arabic_probe_numbers` reproduces a limitation of the
+four-word Arabic diagnostic recipe using the original embedded Amiri font:
+Arabic/Persian digit runs are guessed RTL and their glyph order is reversed.
+Explicit LTR passes a pure-digit positive control, but is not a complete mixed
+paragraph fix. The artifact-bound result is retained in
+`evidence/arabic-number-boundary-01.json`; no font or game files are written.
+
+`docs/COMPLEX_SCRIPT_RENDERING_PLAN.md` defines the proposed build-time compiler
+and required runtime evidence. Its substantial expansion beyond the diagnostic
+recipe awaits the owner's decision under the early-feasibility workflow. The
+existing failed Persian/Hebrew/Hindi baseline reviews are now linked directly
+from the shared matrix; they were previously misleadingly labeled not-run.
+The seven accepted sample continuation entries now also update their primary
+progression and next-action fields. No failed mechanism is accepted by this
+record reconciliation, and no target locale is removed.

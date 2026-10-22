@@ -39,9 +39,9 @@
       "staticEncodingAndReadback": "passed",
       "fontGlyphCoverage": "15 regional CJK sample additions per font; original glyphs/metrics preserved; full corpus not covered.",
       "shapingBidiLayout": "Precomposed regional sample and mixed Latin punctuation visually reviewed in both roles; dense wrapping/line-breaking unverified.",
-      "runtimeAndProgression": "Original English opening advanced into synthetic sample; continuation out of sample not run.",
+      "runtimeAndProgression": "Original English opening advanced into the registered synthetic sample, then into the original English menu; exact sample only.",
       "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
-      "nextAction": "Verify sample continuation, dense wrapping and small UI; choose final style/weight and cover final target corpus.",
+      "nextAction": "Verify dense wrapping and small UI; choose final style/weight and cover final target corpus. Sample continuation is recorded separately.",
       "initialSerializationProbe": {
         "packFingerprint": "c06669a72106d6cb7da62ad03fa04b8eaca40159c5b046c45b83dea2a2e27686",
         "sampleIds": [
@@ -156,9 +156,9 @@
       "staticEncodingAndReadback": "passed",
       "fontGlyphCoverage": "22 regional CJK sample additions per font; original glyphs/metrics preserved; full corpus not covered.",
       "shapingBidiLayout": "Precomposed regional sample and mixed Latin punctuation visually reviewed in both roles; dense wrapping/line-breaking unverified.",
-      "runtimeAndProgression": "Original English opening advanced into synthetic sample; continuation out of sample not run.",
+      "runtimeAndProgression": "Original English opening advanced into the registered synthetic sample, then into the original English menu; exact sample only.",
       "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
-      "nextAction": "Verify sample continuation, dense wrapping and small UI; choose final style/weight and cover final target corpus.",
+      "nextAction": "Verify dense wrapping and small UI; choose final style/weight and cover final target corpus. Sample continuation is recorded separately.",
       "initialSerializationProbe": {
         "packFingerprint": "fd64472a336ac0cb88f679e978af9f78effb8c2e66720b61dcf5192635dc671d",
         "sampleIds": [
@@ -213,9 +213,9 @@
       "staticEncodingAndReadback": "passed",
       "fontGlyphCoverage": "12 regional CJK sample additions per font; original glyphs/metrics preserved; full corpus not covered.",
       "shapingBidiLayout": "Precomposed regional sample and mixed Latin punctuation visually reviewed in both roles; dense wrapping/line-breaking unverified.",
-      "runtimeAndProgression": "Original English opening advanced into synthetic sample; continuation out of sample not run.",
+      "runtimeAndProgression": "Original English opening advanced into the registered synthetic sample, then into the original English menu; exact sample only.",
       "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
-      "nextAction": "Verify sample continuation, dense wrapping and small UI; choose final style/weight and cover final target corpus.",
+      "nextAction": "Verify dense wrapping and small UI; choose final style/weight and cover final target corpus. Sample continuation is recorded separately.",
       "initialSerializationProbe": {
         "packFingerprint": "483b405cfb31d58cf52c06bfda03198b70aeb21a6e14c24256174bd89dca167d",
         "sampleIds": [
@@ -307,9 +307,9 @@
       "staticEncodingAndReadback": "passed",
       "fontGlyphCoverage": "15 regional CJK sample additions per font; original glyphs/metrics preserved; full corpus not covered.",
       "shapingBidiLayout": "Precomposed regional sample and mixed Latin punctuation visually reviewed in both roles; dense wrapping/line-breaking unverified.",
-      "runtimeAndProgression": "Original English opening advanced into synthetic sample; continuation out of sample not run.",
+      "runtimeAndProgression": "Original English opening advanced into the registered synthetic sample, then into the original English menu; exact sample only.",
       "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
-      "nextAction": "Verify sample continuation, dense wrapping and small UI; choose final style/weight and cover final target corpus.",
+      "nextAction": "Verify dense wrapping and small UI; choose final style/weight and cover final target corpus. Sample continuation is recorded separately.",
       "initialSerializationProbe": {
         "packFingerprint": "4182a4052051752a467ef10ef6227e779f76e1766b547114db0ee0de088e742e",
         "sampleIds": [
@@ -383,9 +383,9 @@
       "staticEncodingAndReadback": "passed",
       "fontGlyphCoverage": "53 additions in body and 74 in header font; original glyphs preserved; bounded Latin/Greek sample corpus.",
       "shapingBidiLayout": "NFC diagnostic sample visually reviewed in both roles; raw Vietnamese decomposed marks fail placement.",
-      "runtimeAndProgression": "Original opening advanced into the synthetic sample; continuation out of sample not run.",
+      "runtimeAndProgression": "Original English opening advanced into the registered synthetic sample, then into the original English menu; exact sample only.",
       "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
-      "nextAction": "Verify sample continuation, dense/narrow UI and full corpus; integrate tested NFC policy into final serialization only with explicit source/target bindings.",
+      "nextAction": "Verify dense/narrow UI and full corpus; preserve logical text separately from any normalized display payload. Sample continuation is recorded separately. Integrate the tested NFC policy into production serialization with exact source/target bindings.",
       "initialSerializationProbe": {
         "packFingerprint": "c646ba663eeb3f103edcb1e69683edc72db65a51e03b4cf20c3576e5da9aef6c",
         "sampleIds": [
@@ -473,11 +473,16 @@
       "shapingBidiLayout": "Limited shaped opening prototype observed; complete bidi, mixed text and wrapping remain unverified.",
       "runtimeAndProgression": "Shaped synthetic opening advanced to Beelzebub dialogue.",
       "feasibility": "limited-prototype-pass; full locale feasibility unverified",
-      "nextAction": "Establish bounded complete shaping/bidi/wrapping mechanism before dependent translation; do not extrapolate prototype.",
+      "nextAction": "Owner decision on scoped production shaping/layout compiler; four-word acceptance does not cover numeric runs, mixed paragraphs or wrapping.",
       "runtimeEvidence": {
         "path": "evidence/renderer-probe-10/review.json",
         "sha256": "b43484a46ac5b138505f6600e6a17316047bd57febe45a5eb79ad39de82a4fba",
         "state": "evidence/renderer-probe-10/state.json"
+      },
+      "numericBoundary": {
+        "status": "diagnostic-recipe-failed-for-digit-runs",
+        "evidence": "evidence/arabic-number-boundary-01.json",
+        "sha256": "2edea6beca1d943a114c216d2657f1dd7c6e64024ba635d65db99bf4514bffa6"
       }
     },
     {
@@ -547,10 +552,17 @@
       "textSurface": "legacy UnityEngine.UI.Text; one menu label and one dialogue line",
       "staticEncodingAndReadback": "passed",
       "fontGlyphCoverage": "not-run",
-      "shapingBidiLayout": "not-run",
-      "runtimeAndProgression": "not-run",
-      "feasibility": "unverified",
-      "nextAction": "Test this exact probe on the actual game renderer, including wrapping and progression; inspect its font assets."
+      "shapingBidiLayout": "Original-font opening baseline: disconnected letters and wrong reading order; ZWNJ handling not accepted.",
+      "runtimeAndProgression": "Original-font opening baseline failed direction/shaping requirements; progression not accepted.",
+      "feasibility": "baseline-failed; replacement mechanism not yet established",
+      "nextAction": "Owner decision on the scoped build-time shaping/layout compiler in docs/COMPLEX_SCRIPT_RENDERING_PLAN.md; do not continue dependent translation.",
+      "baselineRuntimeEvidence": {
+        "run": "evidence/script-runtime-01-fa",
+        "status": "failed",
+        "review": "evidence/script-runtime-01-fa/review.json",
+        "reviewSha256": "53fa8ee7644ac4d203831e921c04ae5209db1802e8391f0411b4c15916d80352",
+        "tableSha256": "7ccac5e5ea88a9d8f095e413903be00be5276757e6a8936b4bd98a6533aa6e02"
+      }
     },
     {
       "locale": "ro",
@@ -567,9 +579,9 @@
       "staticEncodingAndReadback": "passed",
       "fontGlyphCoverage": "53 additions in body and 74 in header font; original glyphs preserved; bounded Latin/Greek sample corpus.",
       "shapingBidiLayout": "Reviewed selected precomposed diacritics and letter pairs in header/body; full layout pending.",
-      "runtimeAndProgression": "Original opening advanced into the synthetic sample; continuation out of sample not run.",
+      "runtimeAndProgression": "Original English opening advanced into the registered synthetic sample, then into the original English menu; exact sample only.",
       "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
-      "nextAction": "Verify sample continuation, dense/narrow UI and full corpus; integrate tested NFC policy into final serialization only with explicit source/target bindings.",
+      "nextAction": "Verify dense/narrow UI and full corpus; preserve logical text separately from any normalized display payload. Sample continuation is recorded separately.",
       "initialSerializationProbe": {
         "packFingerprint": "c85052a36f955075acd630db793c156d375aece1715ff201016708569014ff8c",
         "sampleIds": [
@@ -604,10 +616,17 @@
       "textSurface": "legacy UnityEngine.UI.Text; one menu label and one dialogue line",
       "staticEncodingAndReadback": "passed",
       "fontGlyphCoverage": "not-run",
-      "shapingBidiLayout": "not-run",
-      "runtimeAndProgression": "not-run",
-      "feasibility": "unverified",
-      "nextAction": "Test this exact probe on the actual game renderer, including wrapping and progression; inspect its font assets."
+      "shapingBidiLayout": "Original-font opening baseline: pre-base vowels and conjuncts not composed correctly.",
+      "runtimeAndProgression": "Original-font opening baseline failed direction/shaping requirements; progression not accepted.",
+      "feasibility": "baseline-failed; replacement mechanism not yet established",
+      "nextAction": "Owner decision on the scoped build-time shaping/layout compiler in docs/COMPLEX_SCRIPT_RENDERING_PLAN.md; do not continue dependent translation.",
+      "baselineRuntimeEvidence": {
+        "run": "evidence/script-runtime-01-hi",
+        "status": "failed",
+        "review": "evidence/script-runtime-01-hi/review.json",
+        "reviewSha256": "4e7e432b9dc8d5e315d953334b51d07c4423f775e21b2393fa723472cbfae586",
+        "tableSha256": "804f568eb566c96131fc0540aeb168aa0945d849105c097469cee22d5b2dd92f"
+      }
     },
     {
       "locale": "fil",
@@ -642,9 +661,9 @@
       "staticEncodingAndReadback": "passed",
       "fontGlyphCoverage": "53 additions in body and 74 in header font; original glyphs preserved; bounded Latin/Greek sample corpus.",
       "shapingBidiLayout": "Reviewed selected precomposed diacritics and letter pairs in header/body; full layout pending.",
-      "runtimeAndProgression": "Original opening advanced into the synthetic sample; continuation out of sample not run.",
+      "runtimeAndProgression": "Original English opening advanced into the registered synthetic sample, then into the original English menu; exact sample only.",
       "feasibility": "limited-role-sample-pass; full locale feasibility unverified",
-      "nextAction": "Verify sample continuation, dense/narrow UI and full corpus; integrate tested NFC policy into final serialization only with explicit source/target bindings.",
+      "nextAction": "Verify dense/narrow UI and full corpus; preserve logical text separately from any normalized display payload. Sample continuation is recorded separately.",
       "initialSerializationProbe": {
         "packFingerprint": "854c553ce987c4e985b4f203b00f8fb1847fe5fd647e28a07d18c83a02ff80a5",
         "sampleIds": [
@@ -761,10 +780,17 @@
       "textSurface": "legacy UnityEngine.UI.Text; one menu label and one dialogue line",
       "staticEncodingAndReadback": "passed",
       "fontGlyphCoverage": "not-run",
-      "shapingBidiLayout": "not-run",
-      "runtimeAndProgression": "not-run",
-      "feasibility": "unverified",
-      "nextAction": "Test this exact probe on the actual game renderer, including wrapping and progression; inspect its font assets."
+      "shapingBidiLayout": "Original-font opening baseline: incorrect LTR visual order and displaced marks.",
+      "runtimeAndProgression": "Original-font opening baseline failed direction/shaping requirements; progression not accepted.",
+      "feasibility": "baseline-failed; replacement mechanism not yet established",
+      "nextAction": "Owner decision on the scoped build-time shaping/layout compiler in docs/COMPLEX_SCRIPT_RENDERING_PLAN.md; do not continue dependent translation.",
+      "baselineRuntimeEvidence": {
+        "run": "evidence/script-runtime-01-he",
+        "status": "failed",
+        "review": "evidence/script-runtime-01-he/review.json",
+        "reviewSha256": "a74cc12d4bc3360589e04c7a96150910473d81985d2bac3f87c2269ea709ccbe",
+        "tableSha256": "afeed47238dd10ba73641efac6d4dc7d5343402ec7b2228be6716b98336e8a31"
+      }
     }
   ]
 }
