@@ -743,5 +743,17 @@
     },
     "verification": "Two builds of consolidated inventory matched exactly; all installed source hashes and cross-surface IDs checked.",
     "remaining": "Resolve original reference availability/reachability and special-scene acceptance before source handoff."
+  },
+  "inactiveHintSourceReview": {
+    "evidence": "evidence/scene-fields-v2/inactive-hints-review.json",
+    "nativeScan": "evidence/scene-fields-v2/activation-sources-01.json",
+    "status": "Five original findings classified as inactive hint references within inspected static scope; 13 other findings remain unresolved.",
+    "coverage": {
+      "animationClips": 162,
+      "gameObjectAnimationBindings": 55,
+      "graphicComponents": 1835,
+      "nonemptyGraphicEvents": 0
+    },
+    "limits": "Not a global runtime reachability proof or completed source handoff."
   }
 }

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "status": "bounded-static-inactive-classification; full source acceptance remains pending",
+  "inputs": {
+    "evidence/scene-fields-v2/activation-sources-01.json": "04945998bd506ada12868a0de03a77ab85eb1dcbd9e06fcd6af036f8f3c4f8e7",
+    "evidence/scene-fields-v2/all-game-qualified-v2.il.txt": "69a1cedd8c67db38ffd22be3934b4f6be63433a64aad274b693615319aba5e2e",
+    "evidence/scene-fields-v2/scene-contract-v4.json": "853536ce367acd4361cbd8023f9245f7645274f5e2459c241577e9cae60a696d"
+  },
+  "findingIds": [
+    "level27:2886",
+    "level8:1020",
+    "level8:1020:dialogueArray[3].talkText[0]",
+    "level8:1020:dialogueArray[3].talkText[1]",
+    "level8:1020:dialogueArray[4].talkText[0]"
+  ],
+  "findingsPreserved": true,
+  "disposition": "Initially inactive hint objects with no activation route found in the inspected native hierarchy, custom references and game assembly. Keep source values exact; do not fabricate missing source text.",
+  "evidence": [
+    "Both hintSprite GameObjects are inactive under active assets roots, with no Animator on either object or any ancestor.",
+    "Each object and its ancestors have exactly one incoming decoded custom reference: pauseMenu.hint.",
+    "The sole hint field read in all 439 inspected methods is pauseMenu.Update 0145; it only sets transform.position and never enables the GameObject. DLC additionally bypasses this path for level27.",
+    "The only Transform.set_parent call in the inspected assembly parents a freshly instantiated Demon softGlow effect to that Demon, not either hint.",
+    "All 1835 UI.Text/UI.Image Graphic cull-event persistent call lists are empty. All 162 animation clips were inspected; 55 GameObject bindings exist elsewhere and were not assumed absent."
+  ],
+  "assemblyScan": "No Find, SendMessage, BroadcastMessage, Invoke or Reflection name appears in inspected game IL. This is a bounded scan, not proof about arbitrary external code.",
+  "limits": [
+    "No Unity runtime reachability claim or arbitrary external-code exclusion.",
+    "Other framework behavior is outside this bounded classification.",
+    "The other 13 original findings remain unresolved; full source handoff is not passed."
+  ],
+  "gameWrites": false
+}
