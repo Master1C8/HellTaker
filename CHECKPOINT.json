@@ -800,7 +800,7 @@
   "specialSceneSourceRegistry": {
     "plan": "resources/special-scene-plan.json",
     "registry": "resources/special-scenes.json",
-    "fingerprint": "c7c8238132a5ca15f5b81578098572a77c1d390e2a01621d26540c9abf4fca8d",
+    "fingerprint": "3008aba31d02300c55a51182c26a38d85800e33598b5363c318706edee8513d5",
     "recipe": "tools/build_special_scene_registry.py",
     "status": "source groups and exact bindings reviewed; shared source handoff and locale decisions remain needs-review",
     "cases": 15,
@@ -808,10 +808,24 @@
     "initialDisplayOccurrencesAccountedFor": 404,
     "tests": "Three tests passed: current source/closure bindings, swapped branch outcomes rejected despite fresh fingerprint, omitted initial display rejected.",
     "pending": [
-      "AudioClip content and timing semantics have not been established by this source-text review.",
       "Full runtime reachability and secret ritual pickup/reveal/reset/portal execution remain unverified.",
-      "Actual reviewed target groups and independent editorial acceptance for each locale."
+      "Per-case consumer/adaptation review and actual reviewed target groups with independent editorial acceptance."
     ],
-    "ownerScope": "No texture changes; no new translation authored. Original-error dispositions retained."
+    "ownerScope": "No texture changes; no new translation authored. Original-error dispositions retained.",
+    "audioContract": "evidence/audio-source-contract-01.json"
+  },
+  "audioSourceContract": {
+    "report": "evidence/audio-source-contract-01.json",
+    "recipe": "tools/inspect_audio_contract.py",
+    "clips": 119,
+    "audioSources": 270,
+    "customClipReferences": 3544,
+    "videoObjects": 0,
+    "status": "source bindings and bounded dialogue timing reviewed; original audio preserved",
+    "testsPassed": 4,
+    "limits": [
+      "No listening/lyric/voice-content acceptance claimed.",
+      "No runtime audibility, synchronized subtitles or dubbing acceptance."
+    ]
   }
 }

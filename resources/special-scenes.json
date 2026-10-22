@@ -15,22 +15,36 @@
     "evidence/encoded-clue-review-01/contract-all-menus.json": "60304f41b2f0c3acf68bd60ab5763ee02b5dbf505a6878390272f713042384b4",
     "evidence/encoded-clue-review-01/visual-review.json": "349db464d1d5381846d1b1ad6682837c8abf25c982093cadb271d3ae7bcc4341",
     "evidence/ritual-contract-02.json": "63c8e3df22319f03867c627ef2f33b3d5ccd857c53e2d37cbd0040f71bbd7675",
-    "resources/embedded-text-policy.json": "9223a09461d4eaceba2dcc84c4dc9f5818754fa0bbfec729e658e7010c1d0f5a"
+    "resources/embedded-text-policy.json": "9223a09461d4eaceba2dcc84c4dc9f5818754fa0bbfec729e658e7010c1d0f5a",
+    "evidence/audio-source-contract-01.json": "bd098738f3cf97acfeabc15b9ca19edebf221f7af96cf30f640aa6d01afb882e"
   },
-  "planSha256": "02abc88dfbe0e88cd03d81c23a2805a9c5ef61c777c37f72eb347a36c94652a1",
-  "recipeSha256": "3e04a11d46e3d77d63a9c54859f5615b27c36c2b337b10b2de11bcab0b959cb3",
+  "planSha256": "8dbf902732c3e1af54ef2e79da832ce350a3fe9f90de4409b3da07779a74f969",
+  "recipeSha256": "eff5a1634d5ad06ffc9cfe15767858eb30a3720b7bfaabbb567f86a8ff2a21bf",
   "discoveryCoverage": {
     "method": "Complete external source read in three consecutive file-order batches; all unique native initial values reviewed with occurrence multiplicity. Prior Russian case registry reused as discovery evidence only.",
     "externalFiles": 47,
     "externalPhysicalIds": 586,
     "externalVisibleIds": 565,
     "initialDisplayOccurrences": 404,
-    "reviewType": "source semantic discovery; not target editorial acceptance"
+    "reviewType": "source semantic discovery; not target editorial acceptance",
+    "audio": "All 119 AudioClip metadata/stream ranges, 270 AudioSource bindings and 3544 custom clip references checked against original native files. Dialogue coroutine timing inspected; source audio is preserved. Listening review was not performed and no absence-of-voice claim is made."
   },
   "pendingFamilies": [
-    "AudioClip content and timing semantics have not been established by this source-text review.",
     "Full runtime reachability and secret ritual pickup/reveal/reset/portal execution remain unverified."
   ],
+  "audioContract": {
+    "path": "evidence/audio-source-contract-01.json",
+    "clips": 119,
+    "audioSources": 270,
+    "customClipReferences": 3544,
+    "videoObjects": 0,
+    "policy": "Preserve original audio objects, streamed bytes, references and timing fields. No dubbing or audio replacement is introduced.",
+    "limits": [
+      "Clip names are metadata, not proof of absence of speech or lyrics.",
+      "Runtime audibility and listening review not performed; no synchronized subtitle/dubbing claim.",
+      "No additional media outside the supported native source manifest is certified by this report."
+    ]
+  },
   "excludedScope": [
     "All texture modification excluded by owner instruction; original encoded art and baked wording remain exact."
   ],
@@ -15714,5 +15728,5 @@
     "Invalid original references remain in the linked findings ledger; missing words are not invented.",
     "No target wording, game data or texture is changed; case membership does not establish target editorial acceptance."
   ],
-  "fingerprint": "c7c8238132a5ca15f5b81578098572a77c1d390e2a01621d26540c9abf4fca8d"
+  "fingerprint": "3008aba31d02300c55a51182c26a38d85800e33598b5363c318706edee8513d5"
 }

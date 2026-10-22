@@ -17,6 +17,7 @@ DEPENDENCIES = [
     'evidence/encoded-clue-review-01/contract-all-menus.json',
     'evidence/encoded-clue-review-01/visual-review.json','evidence/ritual-contract-02.json',
     'resources/embedded-text-policy.json',
+    'evidence/audio-source-contract-01.json',
 ]
 
 
@@ -29,6 +30,10 @@ def build():
     plan_path=core.PROJECT/'resources/special-scene-plan.json'
     plan=core.read_json(plan_path)
     inputs={p:core.read_json(core.PROJECT/p) for p in DEPENDENCIES}
+    audio=inputs['evidence/audio-source-contract-01.json']
+    core.require(audio['gameWrites'] is False,'Audio discovery changed the game')
+    for path,digest in audio['inputSha256'].items():
+        core.require(core.sha((core.PROJECT/path).read_bytes())==digest,'Audio evidence input changed: '+path)
     source=core.validate_source(inputs['resources/source.json'])
     inventory=inputs['resources/localization-inventory.json']
     initial=inputs['resources/initial-text-classification.json']
@@ -87,6 +92,9 @@ def build():
                 inputSha256={p:core.sha((core.PROJECT/p).read_bytes()) for p in DEPENDENCIES},
                 planSha256=core.sha(plan_path.read_bytes()),recipeSha256=core.sha(Path(__file__).read_bytes()),
                 discoveryCoverage=plan['sourceReview'],pendingFamilies=plan['pendingFamilies'],
+                audioContract=dict(path='evidence/audio-source-contract-01.json',clips=len(audio['clips']),
+                                   audioSources=len(audio['audioSources']),customClipReferences=len(audio['customClipReferences']),
+                                   videoObjects=len(audio['videoObjects']),policy=audio['policy'],limits=audio['limits']),
                 excludedScope=plan['excludedScope'],cases=cases,routineGroups=routine,
                 uncoveredExternalIds=sorted(set(records)-covered),
                 uncoveredInitialDisplayIds=sorted({r['id'] for r in initial['records'] if r['role']=='localize-display'}-covered),

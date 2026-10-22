@@ -9,7 +9,8 @@
     "externalPhysicalIds": 586,
     "externalVisibleIds": 565,
     "initialDisplayOccurrences": 404,
-    "reviewType": "source semantic discovery; not target editorial acceptance"
+    "reviewType": "source semantic discovery; not target editorial acceptance",
+    "audio": "All 119 AudioClip metadata/stream ranges, 270 AudioSource bindings and 3544 custom clip references checked against original native files. Dialogue coroutine timing inspected; source audio is preserved. Listening review was not performed and no absence-of-voice claim is made."
   },
   "cases": [
     {
@@ -454,7 +455,6 @@
     }
   ],
   "pendingFamilies": [
-    "AudioClip content and timing semantics have not been established by this source-text review.",
     "Full runtime reachability and secret ritual pickup/reveal/reset/portal execution remain unverified."
   ],
   "excludedScope": [

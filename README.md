@@ -536,9 +536,27 @@ verify the canonical artifact with `--verify resources/special-scenes.json`.
 swapped choice outcome even with a recomputed fingerprint, or an omitted initial
 display field. These checks establish binding integrity, not semantic acceptance.
 
-Source handoff remains `needs-review`: audio content/timing dependencies and full
-runtime reachability are not established by this text review. The registry retains
+Source handoff remains `needs-review`: exact closure bindings alone do not finish
+the per-case consumer and adaptation review. The registry retains
 all dormant component nodes and original source findings; it does not infer global
 reachability or invent missing source words. Locale decisions must bind actual
 reviewed target groups before new ordinary translation. No target wording, game
 data, audio or texture was modified while preparing this registry.
+
+`evidence/audio-source-contract-01.json` now binds all 119 AudioClips (including
+streamed byte ranges and hashes), 270 AudioSources and 3544 custom clip references
+to the original 258-file native manifest. No VideoClip/MovieTexture objects occur
+in that manifest. `tools/inspect_audio_contract.py` reproduces this read-only
+inspection. Clip names are metadata; no listening review or absence-of-speech claim
+is made. Original audio, timing fields and references remain preserved.
+
+The complete `GoalSprite` dialogue coroutine uses fixed UI delays or serialized
+animationTime before enabling input/choice. No AudioClip duration or AudioSource
+playback cursor is read anywhere in the inspected game assembly. Its only
+isPlaying consumer is Manager.SinMuter, which pauses/unpauses machine effects.
+Seven shared GoalSprite audio fields select event effects or background tracks;
+they are not translated row keys. This establishes the bounded text/audio coupling
+contract, not audible playback or full scene runtime acceptance. Four focused tests
+accept the current contract and reject introduced duration, completion-state and
+missing-input-transition dependencies. The shared special-scene registry now
+includes the audio report and verifies its source dependencies.
