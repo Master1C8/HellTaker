@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/antonkrutov/Desktop/HellTaker/tools/run_guarded_renderer_probe.py", line 60, in <module>
+    from tools.composed_bundle_runtime import prepare
+  File "/Users/antonkrutov/Desktop/HellTaker/tools/composed_bundle_runtime.py", line 4, in <module>
+    from tools.compose_native_bundle import verify_bundle, DATA
+  File "/Users/antonkrutov/Desktop/HellTaker/tools/compose_native_bundle.py", line 16, in <module>
+    import UnityPy
+ModuleNotFoundError: No module named 'UnityPy'

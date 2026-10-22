@@ -845,5 +845,18 @@
     "tests": "Three consumer-route tests and two receipt-binding tests passed; actual original installation verified.",
     "scope": "Pinned macOS Steam build 6791993 with original-findings dispositions and two reviewed repair exceptions; original textures/audio preserved.",
     "runtime": "Separate, partial evidence retained; no full-game or all-locale acceptance."
+  },
+  "composedSecretStartup": {
+    "evidence": "evidence/composed-runtime-review-02/review.json",
+    "sha256": "f330f0eb00af3dcd88df1c09c6433c65ec5277a822d6c2c7c0c7416877eb4779",
+    "status": "passed-bounded-chapter-IX-startup",
+    "acceptedRun": "evidence/composed-runtime-16-secret",
+    "framesReviewed": 9,
+    "bundleFingerprint": "26adb29fab28863ab6177e02558add95712b5592411632ce793c63420c8dda93",
+    "scope": "Combined original repairs, existing Russian tables and Cyrillic fonts enter chapter IX with 33 moves and no secret_VI startup file exception. No later secret interaction or full puzzle acceptance.",
+    "restoration": "All three launched attempts restored 50 files; original and preview 258 native files plus 47 tables verified; task PIDs absent.",
+    "remainingRuntimeIssue": "Intermittent early AppKit registration failure remains unresolved; diagnostics retained. AppKit/AX agreement now polled with a fixed deadline before input.",
+    "newTranslation": false,
+    "textureChanges": false
   }
 }

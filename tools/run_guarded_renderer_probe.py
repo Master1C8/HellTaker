@@ -134,8 +134,10 @@ try:
         time.sleep(5)
         if proc.poll() is not None:raise RuntimeError('Game exited before capture: '+str(proc.returncode))
         if args.start_from_configuration:
-            action=subprocess.check_output(['/usr/bin/swift',str(ROOT/'tools/probe_start_configuration.swift'),str(proc.pid)],text=True,timeout=45)
-            (run/'configuration-action.txt').write_text(action)
+            # Keep the failing helper's stderr too: its AX observation is the
+            # evidence needed to distinguish startup, activation and UI failures.
+            with (run/'configuration-action.txt').open('w') as output, (run/'configuration-stderr.txt').open('w') as errors:
+                subprocess.run(['/usr/bin/swift',str(ROOT/'tools/probe_start_configuration.swift'),str(proc.pid)],stdout=output,stderr=errors,check=True,timeout=45)
             time.sleep(10)
             if proc.poll() is not None:raise RuntimeError('Game exited after configuration: '+str(proc.returncode))
         state['captureBackend']=args.capture_backend
@@ -239,6 +241,20 @@ try:
         state['status']='capture-pending-review' if state['captureExitCode']==0 and (run/'capture.json').exists() else 'capture-failed'
 except Exception as error:
     state['status']='failed';state['error']=str(error)
+    # Observe only this live child before cleanup, without sending more input.
+    # Diagnostic failures must never prevent restoration of the preview.
+    if proc is not None and proc.poll() is None:
+        state['failureDiagnostics']={}
+        for name,command,timeout in [
+            ('failure-windows',['/usr/bin/swift',str(ROOT/'tools/probe_window_inventory.swift'),str(proc.pid)],45),
+            ('failure-sample',['/usr/bin/sample',str(proc.pid),'1','1','-file',str(run/'failure-stack.txt')],45),
+        ]:
+            try:
+                with (run/(name+'.txt')).open('w') as output:
+                    result=subprocess.run(command,stdout=output,stderr=subprocess.STDOUT,timeout=timeout)
+                state['failureDiagnostics'][name]={'returncode':result.returncode}
+            except Exception as diagnostic_error:
+                state['failureDiagnostics'][name]={'error':str(diagnostic_error)}
 finally:
     if proc is not None and proc.poll() is None:
         proc.terminate()

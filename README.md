@@ -419,7 +419,10 @@ Native input helpers must advance the main run loop after activation: AppKit
 caches NSRunningApplication's time-varying properties until the loop runs.
 Sleeping and then checking isActive can reject a successfully activated window.
 Keep the bounded wait, active-state check and independent AX foreground PID
-check before posting input to the verified game PID. Regression: a game starts
+check before posting input to the verified game PID. Wait for AppKit and AX
+to agree after one activation; neither observation alone permits input. Do not
+reactivate repeatedly while waiting, and reject a different foreground PID at
+the deadline. Regression: a game starts
 inactive, activation succeeds, and the helper refreshes cached state before
 checking it; an actual different foreground PID must still prevent input.
 Run 08 completed nine guarded actions with matching foreground PIDs and verified
@@ -504,13 +507,22 @@ player crops match the reviewed repair-only run exactly. All ten run-10 frames
 were visually inspected. The original installation and restored preview each
 retain all 258 native files and 47 expected tables.
 
-Combined secret-scene verification remains pending: run 11 lost capture before
-chapter entry, and run 12 did not expose the configuration window. Capture now
-discovers the current task-owned window ID before each frame instead of retaining
-one ID across transitions; that final revision has not yet reached live capture.
-Do not count these failed attempts as gameplay acceptance or repeat an unchanged
-launch without new evidence. Original repair-only secret-scene evidence remains
-valid for its earlier, narrower payload.
+`evidence/composed-runtime-review-02/review.json` adds attempts 13–16. Run 16
+verifies the combined draft through chapter IX startup, with 33 moves and no
+secret_VI file-loading exception. All nine frames were visually inspected;
+counter, chapter numeral and controls match the repair-only run 03 crops exactly.
+Fresh task-owned window-ID discovery now has live acceptance on this route.
+Later secret/ritual interaction and full puzzle progression remain unverified.
+
+Attempt 13 stopped before launch because the system Python lacked UnityPy;
+use the existing localization environment. Attempt 14 had no AppKit registration
+or CG window; this intermittent early-startup failure remains unresolved. Attempt
+15 reached the menu but correctly withheld input when AX and AppKit disagreed.
+Run 16 passed with bounded agreement polling. A successful subsequent launch does
+not establish the cause of an earlier startup failure. Preserve helper stderr,
+task-PID window observations and a bounded process sample before restoration on
+failure. Sampling failure must not prevent cleanup. All launched attempts restored
+the 50-file payload, and original/preview native trees and tables were rechecked.
 
 ## Shared special-scene source registry
 

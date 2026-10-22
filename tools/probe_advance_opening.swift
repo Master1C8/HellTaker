@@ -44,13 +44,25 @@ repeat {
     FileHandle.standardError.write(Data("Expected one Helltaker window; AX status \(windowResult.rawValue), titles \(observedTitles)\n".utf8))
     exit(2)
 }
-var focusedApplication: CFTypeRef?
-guard AXUIElementCopyAttributeValue(AXUIElementCreateSystemWide(), kAXFocusedApplicationAttribute as CFString,
-                                   &focusedApplication) == .success,
-      let focusedApplication else { fatalError("Cannot verify foreground application") }
 var focusedPid: pid_t = 0
-guard AXUIElementGetPid(focusedApplication as! AXUIElement, &focusedPid) == .success,
-      focusedPid == pid else { fatalError("Foreground application is not the task-owned game") }
+var focusResult = AXError.failure
+let focusDeadline = Date().addingTimeInterval(1.5)
+// NSRunningApplication and the AX server can observe activation at different
+// times. Wait for their agreement without reactivating or sending any input.
+repeat {
+    var focusedApplication: CFTypeRef?
+    focusResult = AXUIElementCopyAttributeValue(AXUIElementCreateSystemWide(), kAXFocusedApplicationAttribute as CFString, &focusedApplication)
+    focusedPid = 0
+    if focusResult == .success, let focusedApplication {
+        focusResult = AXUIElementGetPid(focusedApplication as! AXUIElement, &focusedPid)
+    }
+    if running.isActive && focusResult == .success && focusedPid == pid { break }
+    _ = RunLoop.main.run(mode: .default, before: Date().addingTimeInterval(0.05))
+} while Date() < focusDeadline
+guard running.isActive, focusResult == .success, focusedPid == pid else {
+    FileHandle.standardError.write(Data("Foreground guard rejected input: expected PID \(pid), AX PID \(focusedPid), AX status \(focusResult.rawValue), AppKit active \(running.isActive)\n".utf8))
+    exit(2)
+}
 guard let down = CGEvent(keyboardEventSource: nil, virtualKey: keyCode, keyDown: true),
       let up = CGEvent(keyboardEventSource: nil, virtualKey: keyCode, keyDown: false) else {
     fatalError("Could not create Return event")

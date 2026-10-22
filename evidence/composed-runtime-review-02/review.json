@@ -1,0 +1,178 @@
+{
+  "status": "passed-bounded-chapter-IX-startup",
+  "bundleFingerprint": "26adb29fab28863ab6177e02558add95712b5592411632ce793c63420c8dda93",
+  "acceptedRun": "composed-runtime-16-secret",
+  "attempts": [
+    {
+      "run": "composed-runtime-14-secret",
+      "stateSha256": "d7fa73eb53f82451335f25e352812e5136e378277536c4d3b9bdda7c9476e642",
+      "status": "failed",
+      "error": "Command '['/usr/bin/swift', '/Users/antonkrutov/Desktop/HellTaker/tools/probe_start_configuration.swift', '56584']' returned non-zero exit status 2.",
+      "restoredFiles": 50,
+      "processExitCode": -15
+    },
+    {
+      "run": "composed-runtime-15-secret",
+      "stateSha256": "8010ea621e6abc35140d100c20dac72ddf0dfa685ece58c924eb1633d223e772",
+      "status": "failed",
+      "error": "Command '['/Users/antonkrutov/Desktop/HellTaker/evidence/composed-runtime-15-secret/advance-helper', '57428', '/Users/antonkrutov/Desktop/HellTaker/evidence/composed-runtime-15-secret/menu-guard-1.json']' died with <Signals.SIGTRAP: 5>.",
+      "restoredFiles": 50,
+      "processExitCode": -15
+    },
+    {
+      "run": "composed-runtime-16-secret",
+      "stateSha256": "818b495dae6c3ddf859e0e918a1c883db7e3bfd33249223b48a710f174a9600b",
+      "status": "capture-pending-review",
+      "error": null,
+      "restoredFiles": 50,
+      "processExitCode": -15
+    }
+  ],
+  "preflightAttempt13": {
+    "status": "failed-before-game-launch",
+    "reason": "System Python lacked UnityPy; corrected by using existing localization environment",
+    "evidence": "attempt-13-preflight.txt",
+    "gameWrites": false
+  },
+  "frames": {
+    "after-advance.png": {
+      "sha256": "624edd392de24c14fe0491c49463014b1997dd40009071d95c3b64f6c11d73cf",
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": "passed: readable glyphs and layout; no non-game notification overlays"
+    },
+    "chapter-entered.png": {
+      "sha256": "862bbc3e23744910fe39982546cd78baca387db0a3ba9b98200e0d11761c410b",
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": "passed: readable glyphs and layout; no non-game notification overlays"
+    },
+    "chapter-selection.png": {
+      "sha256": "4aaa163bc5376fa724b8443ae50f3e643bbfd5b52232cdab19f07c7a8ab11940",
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": "passed: readable glyphs and layout; no non-game notification overlays"
+    },
+    "chapter-title-08.png": {
+      "sha256": "69ea09b072ffeb0cb7c5a6deccc7b513bc514515ac46c5684fbb14eccf5595ba",
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": "passed: readable glyphs and layout; no non-game notification overlays"
+    },
+    "chapter-title-09.png": {
+      "sha256": "da0d72e467d5c18800b61a48a46b1342fb6b0d80cf4773dd52fb6f0995d96ffa",
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": "passed: readable glyphs and layout; no non-game notification overlays"
+    },
+    "chapter-title-10.png": {
+      "sha256": "ab806766b35081b9c1718427714c9f11935474d65b44e14d156870069180f26f",
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": "passed: readable glyphs and layout; no non-game notification overlays"
+    },
+    "chapters-highlighted.png": {
+      "sha256": "0744a157ec283a4dea863af8a79d2c2c66658468f56bec84536a318dbecd9e3c",
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": "passed: readable glyphs and layout; no non-game notification overlays"
+    },
+    "main-menu.png": {
+      "sha256": "5709c06023f45160bca9f73269c80380c2e2d989ef43e116f62883c946de71d6",
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": "passed: readable glyphs and layout; no non-game notification overlays"
+    },
+    "native-window.png": {
+      "sha256": "93b122e72af05b25de301c570fd4590836ef7ff21d365d685ab9a147902f7e46",
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": "passed: readable glyphs and layout; no non-game notification overlays"
+    }
+  },
+  "comparisonWithRepairOnlyRun03": {
+    "counter": {
+      "crop": [
+        80,
+        575,
+        200,
+        650
+      ],
+      "meanChannelDifference": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "chapter": {
+      "crop": [
+        1090,
+        575,
+        1200,
+        650
+      ],
+      "meanChannelDifference": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "controls": {
+      "crop": [
+        310,
+        726,
+        910,
+        765
+      ],
+      "meanChannelDifference": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "coverage": [
+    "Existing Russian opening and introduction advance to main menu; chapter selection wraps left through EX and X to IX; chapter IX starts with 33 moves.",
+    "Both original repairs and Cyrillic fonts are installed together with the current 47-table Russian draft.",
+    "No managed exceptions or secret_VI.Start FileNotFoundException in the accepted Unity log.",
+    "Fresh PID-owned window-ID capture used for every reviewed frame."
+  ],
+  "diagnosis": [
+    "Attempt 14: game PID existed but NSRunningApplication registration absent; no CG windows. Stack capture timed out during symbol processing; startup cause remains unresolved.",
+    "Attempt 15: game and menu ran; input rejected when AppKit active state and AX foreground PID disagreed. No key was sent for the rejected chapter-open action. Stack showed the live Unity/AppKit loop, not proof about attempt 14.",
+    "Input helper now waits at most 1.5 seconds for AppKit and AX to agree after one activation, without further activation or input. Attempt 16 passed all guarded transitions. This is bounded live acceptance, not proof that every startup/focus race is fixed."
+  ],
+  "restoration": {
+    "originalNativeFilesVerified": 258,
+    "originalTablesVerified": 47,
+    "previewNativeFilesVerified": 258,
+    "previewTablesVerified": 47,
+    "allLaunchedProcessesAbsent": true,
+    "saveProtection": "Existing deny-write sandbox with only per-run Unity log allowed and cfprefsd blocked"
+  },
+  "limits": [
+    "Chapter IX startup exercises secret_VI.Start, not later ritual or secret-ending interaction.",
+    "No full puzzle walkthrough, actual initial-field translation, all-language renderer acceptance, independent text editorial or Windows runtime acceptance.",
+    "Early AppKit registration failure remains intermittent and unresolved; retain diagnostics on future occurrences.",
+    "No new translation authored; original textures and audio preserved."
+  ],
+  "regression": "A helper error must persist stderr and collect task-PID-only observations before cleanup. Even if AppKit reports active, do not send input until AX also reports the exact task PID; stop after the bounded wait otherwise."
+}
