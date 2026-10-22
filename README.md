@@ -782,3 +782,18 @@ The launcher now checks the resulting game window after one Play action without
 repeating input. Opening/sample/menu guards handle the two observed native title
 bar heights without rescaling content. Twelve guard tests pass. Chapter/phase
 guards retain their earlier size restrictions; foreground checks remain mandatory.
+
+The subsequent cluster prototype is recorded in
+`evidence/shaped-clusters-review-01/review.json`: five actual opening captures
+exercise Arabic mixed digits/Latin, Arabic marks and Persian ZWNJ. Smaller
+positioned clusters remove the observed atlas failure. A paired Arabic mark run
+also fixes crowding by synchronizing the serialized Unity font ascent, descent and
+line spacing with the embedded font; font bytes and text are identical in that
+pair. Twelve shaping/layout/baking tests pass, including serialized cluster geometry
+and PUA-collision checks. The current Arabic recipe reproduces the tested native
+asset. Only font object 358 changes; textures and engine remain untouched.
+
+This is a bounded prototype, not a completed localization compiler. Combined
+shaped dialogue, continuation, header/small UI, final corpus and Hebrew/Hindi/Thai
+remain unverified. The original and restored preview each match 258 native files
+and 47 tables; all five probe processes are absent. New translation remains on hold.

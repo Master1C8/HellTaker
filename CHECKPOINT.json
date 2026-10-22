@@ -935,7 +935,7 @@
     "textureChanges": false,
     "ownerReply": "Да, разработать обработчик по плану",
     "implementationEvidence": "evidence/display-shaping-foundation-01/report.json",
-    "remaining": "Whole-line native baking rejected by actual atlas failure. Implement smaller shaped clusters, then verify native metrics, continuation and remaining scripts.",
+    "remaining": "Verify combined native dialogue and continuation with metric-bound guards, then extend script itemization/font binding to Hebrew, Hindi and Thai.",
     "layoutEvidence": "evidence/display-layout-foundation-01/report.json",
     "layoutStatus": "Static Arabic/Persian paragraph-aware layout and whole-block budget checks passed; native renderer unverified."
   },
@@ -952,6 +952,27 @@
     "sha256": "d27f22a05715012c498cdd76cc73fbc7b462b0c9a2405fe3f670f11577169203",
     "runtime": "First whole-line PUA absent; original English prompt visible; Unity reports dynamic font atlas allocation failure (maximum 4096).",
     "next": "Bake smaller shaped clusters and verify actual renderer before dependent translation.",
+    "preservation": {
+      "original": {
+        "nativeFiles": 258,
+        "tables": 47
+      },
+      "preview": {
+        "nativeFiles": 258,
+        "tables": 47
+      }
+    },
+    "newTranslation": false,
+    "textureChanges": false,
+    "followUp": "evidence/shaped-clusters-review-01/review.json"
+  },
+  "nativeClusterProbe": {
+    "status": "limited-native-cluster-samples-pass; full compiler remains incomplete",
+    "review": "evidence/shaped-clusters-review-01/review.json",
+    "sha256": "bdac169c244a2d3408c86987596d30701ef7291838960305b67270bbfd9b05f7",
+    "coverage": "Five native captures: Arabic mixed digits/Latin, Arabic marks, Persian ZWNJ; body font only. Serialized font metrics corrected in paired runs.",
+    "testsPassed": 12,
+    "next": "Verify combined native dialogue and continuation with metric-bound guards, then extend script itemization/font binding to Hebrew, Hindi and Thai.",
     "preservation": {
       "original": {
         "nativeFiles": 258,

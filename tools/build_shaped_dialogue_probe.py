@@ -30,7 +30,7 @@ def outlines(font):
     return result
 
 
-def build(locale, output):
+def build(locale, output, clusters=False):
     core.require(locale in SAMPLES, 'Explicit supported shaping probe locale required')
     output = Path(output)
     core.require(not output.exists(), 'Output already exists')
@@ -69,7 +69,15 @@ def build(locale, output):
     donor_set, donor_order = donor.getGlyphSet(), donor.getGlyphOrder()
     scale = target['head'].unitsPerEm / donor['head'].unitsPerEm
     spans = []
+    baked = []
     for index, line in enumerate(provisional['lines']):
+        if clusters:
+            from helltaker_localization.display_baking import bake_clusters
+            parts = bake_clusters(target, donor, line, 0xE100 + len(baked), field['fontSize'])
+            baked.extend(parts)
+            spans.append({'sourceId': line['sourceId'], 'logical': line['logical'],
+                          'encoded': ''.join(chr(p['codepoint']) for p in parts), 'clusters': parts})
+            continue
         cp = 0xE100 + index
         core.require(cp not in target.getBestCmap(), 'PUA collision')
         name = 'vnBidiLine' + str(index)
@@ -103,10 +111,19 @@ def build(locale, output):
         target['OS/2'].usWinDescent = max(target['OS/2'].usWinDescent, -glyph.yMin)
         spans.append({'sourceId': line['sourceId'], 'logical': line['logical'], 'codepoint': cp,
                       'glyph': name, 'advance': advance, 'bounds': [glyph.xMin, glyph.yMin, glyph.xMax, glyph.yMax]})
+    if clusters:
+        for part in baked:
+            low, high = part['bounds'][1], part['bounds'][3]
+            target['hhea'].ascent = max(target['hhea'].ascent, high)
+            target['hhea'].descent = min(target['hhea'].descent, low)
+            target['OS/2'].sTypoAscender = max(target['OS/2'].sTypoAscender, high)
+            target['OS/2'].sTypoDescender = min(target['OS/2'].sTypoDescender, low)
+            target['OS/2'].usWinAscent = max(target['OS/2'].usWinAscent, high)
+            target['OS/2'].usWinDescent = max(target['OS/2'].usWinDescent, -low)
     native_line_height = (target['hhea'].ascent - target['hhea'].descent + target['hhea'].lineGap) / target['head'].unitsPerEm * field['fontSize'] * spacing
     final_layout = layout_block(records, donor_bytes, locale, LayoutBudget(width, height, native_line_height, field['fontSize']))
     core.require([line['logical'] for line in final_layout['lines']] == [span['logical'] for span in spans], 'Final metrics changed the provisional line plan')
-    family = 'VN Revival Shaped Dialogue Probe ' + locale.upper()
+    family = 'VN Revival Shaped ' + ('Cluster' if clusters else 'Dialogue') + ' Probe ' + locale.upper()
     copyright_text = target['name'].getDebugName(0) + '\n' + donor['name'].getDebugName(0)
     for record in target['name'].names:
         values = {1: family, 4: family, 6: family.replace(' ', ''), 16: family,
@@ -127,12 +144,21 @@ def build(locale, output):
     core.require(all(after_outlines[name] == value for name, value in original_outlines.items()), 'Original outline changed')
     core.require(all(reread['hmtx'][name] == value for name, value in original_metrics.items()), 'Original advance changed')
     core.require(all(reread.getBestCmap()[cp] == name for cp, name in original_cmap.items()), 'Original cmap changed')
-    for span in spans:
+    for span in (baked if clusters else spans):
         core.require(reread.getBestCmap()[span['codepoint']] == span['glyph'] and reread['hmtx'][span['glyph']][0] == span['advance'], 'Baked line read-back mismatch')
         glyph = reread['glyf'][span['glyph']]
+        if glyph.numberOfContours == 0:
+            continue
         core.require(reread['head'].xMin <= glyph.xMin <= glyph.xMax <= reread['head'].xMax and
                      reread['head'].yMin <= glyph.yMin <= glyph.yMax <= reread['head'].yMax and
                      reread['hhea'].advanceWidthMax >= span['advance'], 'Font-level bounds do not contain baked line')
+    native_metrics_before = {key: tree[key] for key in ('m_FontSize', 'm_Ascent', 'm_Descent', 'm_LineSpacing')}
+    if clusters:
+        metric_scale = tree['m_FontSize'] / reread['head'].unitsPerEm
+        core.require(metric_scale > 0, 'Invalid native font metric scale')
+        tree['m_Ascent'] = reread['hhea'].ascent * metric_scale
+        tree['m_Descent'] = reread['hhea'].descent * metric_scale
+        tree['m_LineSpacing'] = (reread['hhea'].ascent - reread['hhea'].descent + reread['hhea'].lineGap) * metric_scale
     tree['m_FontData'], tree['m_Name'], tree['m_FontNames'] = list(payload), family.replace(' ', ''), [family]
     asset.objects[358].save_typetree(tree)
     rebuilt = asset.save()
@@ -141,22 +167,24 @@ def build(locale, output):
     core.require([pid for pid, obj in after.objects.items() if core.sha(obj.get_raw_data()) != before[pid]] == [358], 'Unexpected native object mutation')
     source = core.validate_source(core.read_json(core.SOURCE))
     authored = {'locale': locale, 'sourceFingerprint': source['fingerprint'],
-                'translations': {span['sourceId']: {'sourceSha256': source['records'][span['sourceId']]['sourceSha256'], 'text': chr(span['codepoint'])} for span in spans}}
+                'translations': {span['sourceId']: {'sourceSha256': source['records'][span['sourceId']]['sourceSha256'], 'text': span['encoded'] if clusters else chr(span['codepoint'])} for span in spans}}
     output.mkdir(parents=True)
     core.build_pack(source, locale, output / 'pack', authored, 'probe')
     core.verify_pack(output / 'pack')
     (output / 'sharedassets0.assets').write_bytes(rebuilt)
     (output / 'probe-font.ttf').write_bytes(payload)
     report = {'status': 'static-native-line-probe-passed; actual renderer pending', 'locale': locale,
-              'asset': 'sharedassets0.assets',
+              'asset': 'sharedassets0.assets', 'bakingMode': 'clusters' if clusters else 'whole-line',
               'sourceSha256': core.sha(blobs['sharedassets0.assets']), 'patchSha256': core.sha(rebuilt),
               'fontSha256': core.sha(payload), 'donorSha256': core.sha(donor_bytes), 'spans': spans,
               'nativeField': field, 'rectangle': rectangle, 'sceneSha256': core.sha(blobs['level0']),
               'sourceTextObjectSha256': core.sha(raw), 'originalHhea': original_vertical,
               'expandedHhea': {name: getattr(reread['hhea'], name) for name in original_vertical},
               'nativeLineHeightHypothesis': native_line_height, 'layout': final_layout,
+              'nativeFontMetricsBefore': native_metrics_before,
+              'nativeFontMetricsAfter': {key: after.objects[358].read_typetree()[key] for key in native_metrics_before},
               'changedObjects': [358], 'verifiedNativeObjects': len(before),
-              'recipes': {p: core.sha((core.PROJECT / p).read_bytes()) for p in ['tools/build_shaped_dialogue_probe.py', 'helltaker_localization/display_shaping.py', 'helltaker_localization/display_layout.py']},
+              'recipes': {p: core.sha((core.PROJECT / p).read_bytes()) for p in ['tools/build_shaped_dialogue_probe.py', 'helltaker_localization/display_shaping.py', 'helltaker_localization/display_layout.py', 'helltaker_localization/display_baking.py']},
               'limits': ['Two synthetic lines only; no new translation or texture changes.',
                          'Hhea-derived line height is a runtime hypothesis, not yet established Unity behavior.',
                          'Baked Latin glyphs use donor Amiri styling in this diagnostic; original mapped Latin glyphs remain unchanged.',
@@ -165,28 +193,30 @@ def build(locale, output):
     return {'locale': locale, 'lineHeight': native_line_height, 'output': str(output)}
 
 
-def opening_from_dialogue(locale, base, output):
-    """Exercise the first baked line without needing an opening Return action."""
+def opening_from_dialogue(locale, base, output, line_index=0):
+    """Exercise one baked line without needing an opening Return action."""
     core.require(locale in SAMPLES, 'Explicit supported shaping probe locale required')
     base, output = Path(base), Path(output)
     core.require(not output.exists(), 'Output already exists')
     report = core.read_json(base / 'patch.json')
     core.require(report['locale'] == locale and report['asset'] == 'sharedassets0.assets', 'Wrong base diagnostic')
+    core.require(line_index in (0, 1), 'Explicit diagnostic line index required')
+    selected = report['spans'][line_index]
     payload = (base / report['asset']).read_bytes()
     core.require(core.sha(payload) == report['patchSha256'], 'Base font changed')
     source = core.validate_source(core.read_json(core.SOURCE))
     key = 'local/m1.json:L0020'
     authored = {'locale': locale, 'sourceFingerprint': source['fingerprint'], 'translations': {
-        key: {'sourceSha256': source['records'][key]['sourceSha256'], 'text': chr(report['spans'][0]['codepoint'])}}}
+        key: {'sourceSha256': source['records'][key]['sourceSha256'], 'text': selected.get('encoded') or chr(selected['codepoint'])}}}
     output.mkdir(parents=True)
     core.build_pack(source, locale, output / 'pack', authored, 'probe')
     core.verify_pack(output / 'pack')
     (output / report['asset']).write_bytes(payload)
     report['originalDialogueReportSha256'] = core.sha((base / 'patch.json').read_bytes())
-    report['probeMode'] = 'opening-first-baked-line-only; original English continuation prompt retained'
-    report['runtimeBindings'] = {key: report['spans'][0]}
+    report['probeMode'] = f'opening-baked-line-{line_index}-only; original English continuation prompt retained'
+    report['runtimeBindings'] = {key: selected}
     report['openingRecipeSha256'] = core.sha(Path(__file__).read_bytes())
-    report['limits'].append('Only first baked line exercised on opening; second baked line and dialogue continuation are untested by this route.')
+    report['limits'].append('Opening capture only; dialogue continuation is untested by this route.')
     (output / 'patch.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
     return {'locale': locale, 'output': str(output), 'mode': report['probeMode']}
 
@@ -196,6 +226,8 @@ if __name__ == '__main__':
     parser.add_argument('--locale', choices=sorted(SAMPLES), required=True)
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--opening-from', type=Path, help='Reuse this exact dialogue font for a capture-only opening probe')
+    parser.add_argument('--clusters', action='store_true', help='Bake positioned clusters instead of whole-line glyphs')
+    parser.add_argument('--opening-line', type=int, choices=(0, 1), default=0)
     args = parser.parse_args()
-    result = opening_from_dialogue(args.locale, args.opening_from, args.output) if args.opening_from else build(args.locale, args.output)
+    result = opening_from_dialogue(args.locale, args.opening_from, args.output, args.opening_line) if args.opening_from else build(args.locale, args.output, args.clusters)
     print(json.dumps(result))

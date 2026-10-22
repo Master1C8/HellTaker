@@ -1,0 +1,170 @@
+{
+  "status": "limited-native-cluster-samples-pass; full compiler remains incomplete",
+  "runs": [
+    {
+      "path": "evidence/shaped-clusters-runtime-01-ar",
+      "pid": 74755,
+      "processAbsent": true,
+      "review": "Mixed Arabic/Latin and Arabic-Indic digits visible in resolved order; atlas error absent. Original native line metrics retained in this first candidate.",
+      "files": {
+        "native-window-windows.json": "99aa78f8aa0c6972824a1f6db1c2ddb4c7041d65f1017abee5f696eed704d999",
+        "state.json": "1fb12295bccda7858454ce57006384ff286c6d17368679e4509f0e3add4fed09",
+        "configuration-action.txt": "f1957eaee7dcf73779e3f90d5b3df3760d70799a96c1f117aafbb39787931abd",
+        "readonly.sb": "78503d6cf1f9ca82f85e43e9b7778c7b20e9512957c1f554d23468b67acd27c0",
+        "capture.json": "08a5c4788b66f3b29609a6e91fdeabf0c6db3db348b5db54f3b0a6ced97fe696",
+        "windows.json": "99aa78f8aa0c6972824a1f6db1c2ddb4c7041d65f1017abee5f696eed704d999",
+        "configuration-stderr.txt": "522463d217d2d9fc6c50a47a32b34290feecf90bda65070d75055111395319e5",
+        "unity.log": "563d181acfbd48139fd23ec2a9a0a83799a6abbb7e576869e9747c8b011d2148",
+        "launcher.log": "f8f4bbcfa7a419af7f9d1c206bda2408ebb56a021bc4195643b9c56ee4c0605d",
+        "native-window.png": "e332b8cf9a6da2872a01943b86cbfcb16f7ea5c44eaca826055cba3b23988f8d"
+      },
+      "artifactEvidence": "evidence/shaped-clusters-review-01/shaped-clusters-runtime-01-ar",
+      "fontSha256": "bdb450b65e2f1941512c8f532e3ca4cf95f5f8e15bec2f207af0cd4d48ff5ae5",
+      "patchSha256": "1e1081387f42a5918a63a3d60b32d4ec19e01cd90428d3e81850e120ceda6cef"
+    },
+    {
+      "path": "evidence/shaped-clusters-runtime-02-ar-marks",
+      "pid": 74800,
+      "processAbsent": true,
+      "review": "Arabic diacritics visible but lower marks crowd the English prompt; rejected for spacing.",
+      "files": {
+        "native-window-windows.json": "ab3cc2a91ae14ef55032bca1fd8a14be61f32b99ea3d83037b53409e14d502ca",
+        "state.json": "d81d06506dd5bd4b0d3252009a93f90efcd176a6afb4c0fc827f6e1620e5f3c9",
+        "configuration-action.txt": "93b4d725e3179c77a6ec93e86c4cf786e5669a30e9f8aa4f9e2020e7ff82409c",
+        "readonly.sb": "39ec01e5fe7482c4fc98e205f975027d04a895f70790f28f92c9c712760b2515",
+        "capture.json": "0e41326a58ded49a89054b70db71895df0841dd4bab3e22018f494512678be15",
+        "windows.json": "ab3cc2a91ae14ef55032bca1fd8a14be61f32b99ea3d83037b53409e14d502ca",
+        "configuration-stderr.txt": "674a740e30dfd862f2565ad6bd665d054c67b72d3b46aafe89493e9eb1ed32cb",
+        "unity.log": "ee433b5a1a95ca32d540cf58fe35b65b1680dbfa73f2953aa07c234b1b31fd0f",
+        "launcher.log": "0475f8821ae2b3eab2e261d7e11494bb7414eabae948863c258d0d400dbc2cb7",
+        "native-window.png": "00ac118e778460a277d8cfd764d225bbfec8405e9017c042c1a5cae9c7e9d102"
+      },
+      "artifactEvidence": "evidence/shaped-clusters-review-01/shaped-clusters-runtime-02-ar-marks",
+      "fontSha256": "bdb450b65e2f1941512c8f532e3ca4cf95f5f8e15bec2f207af0cd4d48ff5ae5",
+      "patchSha256": "1e1081387f42a5918a63a3d60b32d4ec19e01cd90428d3e81850e120ceda6cef"
+    },
+    {
+      "path": "evidence/shaped-clusters-runtime-03-fa",
+      "pid": 74846,
+      "processAbsent": true,
+      "review": "Persian ZWNJ sample and digits visible; original native line metrics still retained.",
+      "files": {
+        "native-window-windows.json": "8ac900a5fa601bf48ca8233a13eda0c7871cbcad5092f688a1269cf1f33310ba",
+        "state.json": "5789f92728dfdfb6663eae29f796ab9116d56cd05e6525a918efa55855e91fca",
+        "configuration-action.txt": "97c04b15b7c967b57dcf6e98be958c844d0c67be31e2f12dbfcca0d6be1bf11d",
+        "readonly.sb": "ac40166d34cffa1818c36f891ecdb8004579cb0cde297f20fd733767f1e708e2",
+        "capture.json": "f22f2dd6871b91905cbee12382f2d900d4e88e72df09399de013bdd3daff672e",
+        "windows.json": "8ac900a5fa601bf48ca8233a13eda0c7871cbcad5092f688a1269cf1f33310ba",
+        "configuration-stderr.txt": "2cf0aaef1c4a034707b9983d2b803ffb1aa65e97f205c70b1ceb38937d7d00a6",
+        "unity.log": "9d648bdc3067b4348f0af1d02aea1af45773c4386f4dad80f53ff71313f1b8fe",
+        "launcher.log": "15db433f723de11435fa2b23fcc90f372a254ec5684d5320efea42bfc35ef3f5",
+        "native-window.png": "3d54f3d5cc2b2a879707b479449cc8b64089fb6b2a59414624d28480cd4e432f"
+      },
+      "artifactEvidence": "evidence/shaped-clusters-review-01/shaped-clusters-runtime-03-fa",
+      "fontSha256": "8e1273197fd26c8d613e363005a935fff065d8cadb511d2c4c5720fb275dc493",
+      "patchSha256": "bf64d4fdd81180f762f0307d4877a51bb7736d0604955e405cdd5682a4a89334"
+    },
+    {
+      "path": "evidence/shaped-clusters-runtime-04-ar-metrics",
+      "pid": 74896,
+      "processAbsent": true,
+      "review": "Same Arabic mark text and identical embedded font bytes as run 02; only serialized font metrics changed. Separate English prompt visible without previous crowding.",
+      "files": {
+        "native-window-windows.json": "c7eb60afe4d81e565349b2f88e6e47766bf955679e0798fe16708fa614233346",
+        "state.json": "f272834a79bd4a03b20a3ba26814564ddc5905ceca2dfbf174bb8e3a2c38fc8d",
+        "configuration-action.txt": "eb455a25e70c2973b945f90abc6ddf00cde260340daddf84486e241def1c2ea0",
+        "readonly.sb": "a195d1f810181759f8c88002a2f4dcd5c5f026df6d1e7f44a882000d118c30e6",
+        "capture.json": "9a0170fd0d56cf7f590283a628d880e95e9c6ee30baf0997342272134b6e9e4f",
+        "windows.json": "c7eb60afe4d81e565349b2f88e6e47766bf955679e0798fe16708fa614233346",
+        "configuration-stderr.txt": "da459426df1ae0ee247d9f3aed7ba5af9b152ab8d827d681d474c417e9a5d2f2",
+        "unity.log": "9f4b9a042dcffabc423bb4aebafa6f1839b1a68b3451ac7ec3d8f09946573f8a",
+        "launcher.log": "9158598b7775df5ec05b2ecbcaf429a6e20bfb508f5bca7eab920180da1ebe97",
+        "native-window.png": "fc4642cacd8f389e5a5790fd4d8937eab3d3b3d6c5e9c93f945af1168ef31f5c"
+      },
+      "artifactEvidence": "evidence/shaped-clusters-review-01/shaped-clusters-runtime-04-ar-metrics",
+      "fontSha256": "bdb450b65e2f1941512c8f532e3ca4cf95f5f8e15bec2f207af0cd4d48ff5ae5",
+      "patchSha256": "69313c415efb219033ed8f96bcea6139e3da3a7574c2ff92b06b9bfb570e3b2d"
+    },
+    {
+      "path": "evidence/shaped-clusters-runtime-05-fa-metrics",
+      "pid": 74964,
+      "processAbsent": true,
+      "review": "Persian ZWNJ sample visible with updated native font metrics and separated English prompt.",
+      "files": {
+        "native-window-windows.json": "251f7dce947feb96db01ddb4ca0054b03df639d819ba0201219eee3ccd78c9d6",
+        "state.json": "e4422bf9e780a105a7d2ac9012606b61abb67743a250e755a0ef154139af8405",
+        "configuration-action.txt": "69f8428349af80c53ee69cfb0f8ba8f75210f0c54ef2a0fb1e2a97431a4d9600",
+        "readonly.sb": "0409371fcef8158f8499393e9ff018b35e6695f7314df947f7cbaa08b780ac65",
+        "capture.json": "0602acb8480e941a3cdca1c7630c8b3b21857b3f18adf5b491166e8d096c6fd7",
+        "windows.json": "251f7dce947feb96db01ddb4ca0054b03df639d819ba0201219eee3ccd78c9d6",
+        "configuration-stderr.txt": "1c4a2e9a244293a488119196d3c2abc14cae6cc1ba77c594a8a179c538c454e5",
+        "unity.log": "f40d8d8c88a45b94be2d499ad06a91f73dc21f350c819459c162269299ae4711",
+        "launcher.log": "71cbbbc207cad0f05226a42cfa59622af158a7c1da97dad82e8714930dbf9b75",
+        "native-window.png": "3700446ec705bbee2285d17d8a94594bbbf3ec3850594766fbbc689ffa9a024c"
+      },
+      "artifactEvidence": "evidence/shaped-clusters-review-01/shaped-clusters-runtime-05-fa-metrics",
+      "fontSha256": "8e1273197fd26c8d613e363005a935fff065d8cadb511d2c4c5720fb275dc493",
+      "patchSha256": "6924065ef2631e929df16fca82acacaa54f79a8ecee3ee76e546ffbb0c5515cc"
+    }
+  ],
+  "metricPair": {
+    "runs": [
+      "evidence/shaped-clusters-runtime-02-ar-marks",
+      "evidence/shaped-clusters-runtime-04-ar-metrics"
+    ],
+    "changedFontFields": [
+      "m_LineSpacing",
+      "m_Ascent",
+      "m_Descent"
+    ],
+    "fontBytesIdentical": true,
+    "tableBytesIdentical": true,
+    "before": {
+      "m_LineSpacing": 17.78125,
+      "m_Ascent": 14.34375,
+      "m_Descent": -3.4375
+    },
+    "after": {
+      "m_LineSpacing": 25.6875,
+      "m_Ascent": 16.59375,
+      "m_Descent": -9.09375
+    }
+  },
+  "tests": {
+    "passed": 12,
+    "modules": [
+      "tests.test_display_baking",
+      "tests.test_display_shaping",
+      "tests.test_display_layout"
+    ],
+    "boundary": "Two new tests compare saved single-line reference outline geometry against separately serialized clusters within one font unit, preserve source glyph sequence and reject PUA reuse. Ten prior actual ICU/HarfBuzz layout tests pass. None alone establishes native rendering."
+  },
+  "reproducibility": "Final Arabic recipe reproduces ar-02 native asset byte-for-byte as ar-03. Five actual native screenshots reviewed.",
+  "rejectedPreparation": {
+    "path": "build/shaped-clusters-opening-ar-04",
+    "outcome": "Controls, URLs or numbers changed: attempted replacement of protected English control prompt rejected during pack validation, before game launch. Optional two-line opening route removed; protection unchanged."
+  },
+  "restoration": {
+    "original": {
+      "nativeFiles": 258,
+      "tables": 47
+    },
+    "preview": {
+      "nativeFiles": 258,
+      "tables": 47
+    }
+  },
+  "recipes": {
+    "tools/build_shaped_dialogue_probe.py": "341c51ffdbf2d37c6e8182a039a87bbfe8efa99c3b15a7678d06782cee048232",
+    "helltaker_localization/display_baking.py": "d602707ccb3f11d169f824c71b174c83d631c74bff7d131b1c945573b16433cc",
+    "tests/test_display_baking.py": "938981023a0363f719b9d56e9bd0a6a405583965e4b12ee0ec31f02fda2736e7"
+  },
+  "limits": [
+    "Synthetic Arabic/Persian body-font samples only; no new game translation.",
+    "No native acceptance of both shaped records together, dialogue continuation, header font, narrow UI, full target corpus, Hebrew, Hindi or Thai.",
+    "First three runs retain stale serialized metrics; current candidate corrects them. Persian second diagnostic line not exercised.",
+    "Baked Latin uses donor Amiri styling; final font/style decisions pending.",
+    "Original texture objects and engine unchanged; all five task processes absent."
+  ],
+  "next": "Verify combined native dialogue and continuation with metric-bound guards, then extend script itemization/font binding to Hebrew, Hindi and Thai."
+}

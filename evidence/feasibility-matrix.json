@@ -531,7 +531,7 @@
       "shapingBidiLayout": "Limited shaped opening prototype observed; complete bidi, mixed text and wrapping remain unverified.",
       "runtimeAndProgression": "Shaped synthetic opening advanced to Beelzebub dialogue.",
       "feasibility": "limited-prototype-pass; full locale feasibility unverified",
-      "nextAction": "Implement the owner-approved build-time shaping/layout compiler; static bidi foundation does not grant native-renderer acceptance.",
+      "nextAction": "Verify combined native dialogue and continuation with metric-bound guards, then extend script itemization/font binding to Hebrew, Hindi and Thai.",
       "runtimeEvidence": {
         "path": "evidence/renderer-probe-10/review.json",
         "sha256": "b43484a46ac5b138505f6600e6a17316047bd57febe45a5eb79ad39de82a4fba",
@@ -560,6 +560,26 @@
         "sha256": "d27f22a05715012c498cdd76cc73fbc7b462b0c9a2405fe3f670f11577169203",
         "runtime": "First whole-line PUA absent; original English prompt visible; Unity reports dynamic font atlas allocation failure (maximum 4096).",
         "next": "Bake smaller shaped clusters and verify actual renderer before dependent translation.",
+        "preservation": {
+          "original": {
+            "nativeFiles": 258,
+            "tables": 47
+          },
+          "preview": {
+            "nativeFiles": 258,
+            "tables": 47
+          }
+        },
+        "newTranslation": false,
+        "textureChanges": false
+      },
+      "nativeClusterProbe": {
+        "status": "limited-native-cluster-samples-pass; full compiler remains incomplete",
+        "review": "evidence/shaped-clusters-review-01/review.json",
+        "sha256": "bdac169c244a2d3408c86987596d30701ef7291838960305b67270bbfd9b05f7",
+        "coverage": "Five native captures: Arabic mixed digits/Latin, Arabic marks, Persian ZWNJ; body font only. Serialized font metrics corrected in paired runs.",
+        "testsPassed": 12,
+        "next": "Verify combined native dialogue and continuation with metric-bound guards, then extend script itemization/font binding to Hebrew, Hindi and Thai.",
         "preservation": {
           "original": {
             "nativeFiles": 258,
@@ -662,7 +682,7 @@
       "shapingBidiLayout": "Original-font opening baseline: disconnected letters and wrong reading order; ZWNJ handling not accepted.",
       "runtimeAndProgression": "Original-font opening baseline failed direction/shaping requirements; progression not accepted.",
       "feasibility": "baseline-failed; replacement mechanism not yet established",
-      "nextAction": "Implement the owner-approved build-time shaping/layout compiler; static bidi foundation does not grant native-renderer acceptance.",
+      "nextAction": "Verify combined native dialogue and continuation with metric-bound guards, then extend script itemization/font binding to Hebrew, Hindi and Thai.",
       "baselineRuntimeEvidence": {
         "run": "evidence/script-runtime-01-fa",
         "status": "failed",
@@ -686,6 +706,26 @@
         "status": "static-only; native run not attempted after Arabic candidate failed",
         "review": "evidence/shaped-native-review-01/review.json",
         "fullLocaleAccepted": false
+      },
+      "nativeClusterProbe": {
+        "status": "limited-native-cluster-samples-pass; full compiler remains incomplete",
+        "review": "evidence/shaped-clusters-review-01/review.json",
+        "sha256": "bdac169c244a2d3408c86987596d30701ef7291838960305b67270bbfd9b05f7",
+        "coverage": "Five native captures: Arabic mixed digits/Latin, Arabic marks, Persian ZWNJ; body font only. Serialized font metrics corrected in paired runs.",
+        "testsPassed": 12,
+        "next": "Verify combined native dialogue and continuation with metric-bound guards, then extend script itemization/font binding to Hebrew, Hindi and Thai.",
+        "preservation": {
+          "original": {
+            "nativeFiles": 258,
+            "tables": 47
+          },
+          "preview": {
+            "nativeFiles": 258,
+            "tables": 47
+          }
+        },
+        "newTranslation": false,
+        "textureChanges": false
       }
     },
     {

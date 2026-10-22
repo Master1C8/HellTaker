@@ -70,11 +70,26 @@ atlas allocation error at its 4096 limit. See
 `evidence/shaped-native-review-01/review.json` for all five attempts, static repairs,
 exact artifacts and restoration. The line-glyph path is not a usable compiler.
 
-Next, retain the paragraph layout and bake smaller shaped clusters instead of
-whole lines, preserving their resolved positions and advances. Do not enlarge the
-atlas or change engine/texture assets. Repeat actual rendering before any dependent
-translation. The failure establishes this candidate's rejection, not a universal
-glyph-width threshold or a proof that cluster baking cannot work.
+The smaller-cluster follow-up now passes bounded native samples; see
+`evidence/shaped-clusters-review-01/review.json`. `display_baking.py` preserves
+HarfBuzz cluster outlines, offsets and cumulative advances in visual order.
+Arabic mixed digits/Latin, Arabic marks and a Persian ZWNJ sample are visible
+without the atlas failure. The first mark sample exposed stale serialized font
+metrics: updating embedded hhea alone left Unity's `m_Ascent`, `m_Descent` and
+`m_LineSpacing` unchanged. A paired run changes only those three fields and
+separates the marked line from the unchanged English prompt. Rebuilds now synchronize
+these font fields with the embedded font at its stored native font size.
+
+Regression: retain identical font bytes and table text when comparing the stale
+and synchronized metrics. Cluster outline reconstruction must match the earlier
+whole-line geometry within one font unit without adding padding between joined
+letters. Never increase atlas limits or change texture/engine assets.
+
+Next verify the combined dialogue block and continuation, including guards bound
+to the changed line metrics, then complete the remaining scripts. Attempting to
+replace the protected opening control prompt with a second sample was rejected
+by pack validation before launch; that optional route was removed. The existing
+control protection remains in force. New translation remains on hold.
 
 `evidence/latin-layout-review-01/review.json` establishes a layout regression:
 extending the first body record to wrap onto two lines hides the unchanged next
