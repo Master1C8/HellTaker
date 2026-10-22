@@ -1,0 +1,698 @@
+{
+  "schemaVersion": 1,
+  "game": "helltaker",
+  "steamBuildId": "6791993",
+  "scope": "Shared embedded-resource findings for all 30 target locales; not accepted source completeness.",
+  "groups": [
+    {
+      "id": "success",
+      "title": "Success animation",
+      "sourceWording": [
+        "SUCCESS"
+      ],
+      "sourceOccurrences": [
+        {
+          "id": "sharedassets0.assets:29",
+          "name": "success0004",
+          "pngSha256": "1a7cb17198777ac81fa3473fef9821accbf0377ab9ee288051d4aa0a8de75f4e",
+          "width": 1100,
+          "height": 200
+        },
+        {
+          "id": "sharedassets0.assets:75",
+          "name": "success0006",
+          "pngSha256": "001f8b920c877e7354a78021922adaca74c79d14d1c957d05ded6f29fced0aa5",
+          "width": 1100,
+          "height": 200
+        },
+        {
+          "id": "sharedassets0.assets:134",
+          "name": "success0003",
+          "pngSha256": "e5ad56c194e836d9fa4822c4baa3faea2d1132500238bafff9b8ad8a4ac3ffe5",
+          "width": 1100,
+          "height": 200
+        },
+        {
+          "id": "sharedassets0.assets:139",
+          "name": "success0001",
+          "pngSha256": "e877756debd825e5df6753029d698664eccfc51bda8cc510f26df76d3a6b405e",
+          "width": 1100,
+          "height": 200
+        },
+        {
+          "id": "sharedassets0.assets:148",
+          "name": "success0008",
+          "pngSha256": "9f49ce8b4636eef8d3a5ef2b4e4d2aa49de8f9f080ff52ed2bed29915d272efd",
+          "width": 1100,
+          "height": 200
+        },
+        {
+          "id": "sharedassets0.assets:185",
+          "name": "success0002",
+          "pngSha256": "6b12f962bfbe35410665b80b4eb7ca25a13eadbc8a64c44b32506dccf2bc3b26",
+          "width": 1100,
+          "height": 200
+        },
+        {
+          "id": "sharedassets0.assets:250",
+          "name": "success0005",
+          "pngSha256": "1b854411e7def20577c723efdc9f431f80a26981ed7b630351eed35c50e8d45d",
+          "width": 1100,
+          "height": 200
+        },
+        {
+          "id": "sharedassets0.assets:262",
+          "name": "success0007",
+          "pngSha256": "28b4641066bab839fa99a9f7a66f547208409e60d296516c62481013406e626c",
+          "width": 1100,
+          "height": 200
+        }
+      ],
+      "route": "Translate wording; preserve animation, native dimensions and alpha.",
+      "status": "source finding; locale decisions/resources pending"
+    },
+    {
+      "id": "glorious-success",
+      "title": "Glorious success animation",
+      "sourceWording": [
+        "GLORIOUS SUCCESS"
+      ],
+      "sourceOccurrences": [
+        {
+          "id": "sharedassets14.assets:3",
+          "name": "success0010",
+          "pngSha256": "7f816fa327d77975cfa64f2ef03d5535c19ab2a878b3d20129a6dc58a672c4fc",
+          "width": 1100,
+          "height": 200
+        },
+        {
+          "id": "sharedassets14.assets:11",
+          "name": "success0013",
+          "pngSha256": "b39dd767839915dbce0dd16afc34a255f826e21081bd7eb131307b42761d7b51",
+          "width": 1100,
+          "height": 200
+        },
+        {
+          "id": "sharedassets14.assets:16",
+          "name": "success0012",
+          "pngSha256": "e8c0e19447026b85adc464f2ea4e42607ba471000e7c70c43ae851556939d65e",
+          "width": 1100,
+          "height": 200
+        },
+        {
+          "id": "sharedassets14.assets:18",
+          "name": "success0011",
+          "pngSha256": "35512306932e4dbc8e3fc5f83c9d76e759ba931ebe4d9faef1490ea424a0253e",
+          "width": 1100,
+          "height": 200
+        },
+        {
+          "id": "sharedassets14.assets:22",
+          "name": "success0016",
+          "pngSha256": "d185b72670c8fd34de5e364557a2d85e3bf4f66f42060879844f751b360897a5",
+          "width": 1100,
+          "height": 200
+        },
+        {
+          "id": "sharedassets14.assets:23",
+          "name": "success0015",
+          "pngSha256": "6b08ffc875d2ea12ec3ac411b424021a335aac0e547c621fb6b63b0cae0c68c0",
+          "width": 1100,
+          "height": 200
+        },
+        {
+          "id": "sharedassets14.assets:32",
+          "name": "success0009",
+          "pngSha256": "6ee4b44df5736a4145acb6394ab809f1638b6af7427d61978755de2e5ff2af1d",
+          "width": 1100,
+          "height": 200
+        },
+        {
+          "id": "sharedassets14.assets:33",
+          "name": "success0014",
+          "pngSha256": "d01fcd007d1b3d91e2ee6a82c06310bd46c4e07031b8c32850236917a43528cb",
+          "width": 1100,
+          "height": 200
+        }
+      ],
+      "route": "Keep distinction from ordinary success; translate all 8 frames together.",
+      "status": "source finding; locale decisions/resources pending"
+    },
+    {
+      "id": "bad-end",
+      "title": "Bad ending animation",
+      "sourceWording": [
+        "BAD END"
+      ],
+      "sourceOccurrences": [
+        {
+          "id": "sharedassets1.assets:10",
+          "name": "dialogueDeathExport0001",
+          "pngSha256": "e99b136d5c4cb1dd77dc4f15292e36493347a92f4090762a45ca48dc0b0c3cb4",
+          "width": 1568,
+          "height": 480
+        },
+        {
+          "id": "sharedassets1.assets:27",
+          "name": "dialogueDeathExport0007",
+          "pngSha256": "459437c64b3c4a1b192f1989a48e144f70694aae911dd5e1e16165857ea6afd7",
+          "width": 1568,
+          "height": 480
+        },
+        {
+          "id": "sharedassets1.assets:32",
+          "name": "dialogueDeathExport0003",
+          "pngSha256": "69e40e5052029506a5afc098609208ec9561dc7ac1aa41291abb52b0cb730aa1",
+          "width": 1568,
+          "height": 480
+        },
+        {
+          "id": "sharedassets1.assets:41",
+          "name": "dialogueDeathExport0004",
+          "pngSha256": "f1f3fc967aa54384f3ce41a9b0cb650bffd97c0ed36b772447ea4691b5b709b2",
+          "width": 1568,
+          "height": 480
+        },
+        {
+          "id": "sharedassets1.assets:45",
+          "name": "dialogueDeathExport0008",
+          "pngSha256": "2c0982d76c6389e2450cd79ae65f7cba28066668a2d4132e05f1aa5e426a205c",
+          "width": 1568,
+          "height": 480
+        },
+        {
+          "id": "sharedassets1.assets:46",
+          "name": "dialogueDeathExport0002",
+          "pngSha256": "8ec34cb502b2bb80db4089141eb31820da46963f6d286f764fee6da0ee4beed6",
+          "width": 1568,
+          "height": 480
+        },
+        {
+          "id": "sharedassets1.assets:47",
+          "name": "dialogueDeathExport0005",
+          "pngSha256": "99c3d46cacf2a917a0b3f096fc2468289f5de70132e123ec0453e84bc83cdfab",
+          "width": 1568,
+          "height": 480
+        },
+        {
+          "id": "sharedassets1.assets:58",
+          "name": "dialogueDeathExport0006",
+          "pngSha256": "0f761770eefae80ec43ff314487ddbaaaf0644f0d35bbe3eec4f58d8fd7d9d76",
+          "width": 1568,
+          "height": 480
+        },
+        {
+          "id": "sharedassets1.assets:61",
+          "name": "dialogueDeathExport0009",
+          "pngSha256": "2eb7d4939a5d7d9a70032bc95abeb65759fca1789cd97a38648350d1ffd5cffc",
+          "width": 1568,
+          "height": 480
+        }
+      ],
+      "route": "Translate visible wording while preserving textless start frames and animation.",
+      "status": "source finding; locale decisions/resources pending"
+    },
+    {
+      "id": "phase-markers",
+      "title": "Examtaker phase markers",
+      "sourceWording": [
+        "PHASE · 1",
+        "PHASE · 2",
+        "PHASE · 3",
+        "PHASE · 4",
+        "PHASE · 5",
+        "PHASE · 6"
+      ],
+      "sourceOccurrences": [
+        {
+          "id": "sharedassets21.assets:52",
+          "name": "sector0001",
+          "pngSha256": "83ced1dfa7996a4860da1712f3699755709379ebb4e6b703f7f740935ce2d341",
+          "width": 280,
+          "height": 20
+        },
+        {
+          "id": "sharedassets22.assets:6",
+          "name": "sector0002",
+          "pngSha256": "6680ec2038f2a9c7c4d01b77db02f8b8f82e92d70bcc5cb06bc191ba06941a04",
+          "width": 280,
+          "height": 20
+        },
+        {
+          "id": "sharedassets23.assets:10",
+          "name": "sector0003",
+          "pngSha256": "e29922f1f8e597ac93ed9e4f96c7c3d1c26c7529124c308469c467d7bcb36e1e",
+          "width": 280,
+          "height": 20
+        },
+        {
+          "id": "sharedassets24.assets:8",
+          "name": "sector0004",
+          "pngSha256": "d1c0379df9cc93aa57b4fd6d9bce951ea713f6d0bc884947f90bcfd73f3e361d",
+          "width": 280,
+          "height": 20
+        },
+        {
+          "id": "sharedassets25.assets:3",
+          "name": "sector0005",
+          "pngSha256": "4213399d7bc110bcfa5c43791c863629c158667d6032afe5dc9652a900f20250",
+          "width": 280,
+          "height": 20
+        },
+        {
+          "id": "sharedassets26.assets:3",
+          "name": "sector0006",
+          "pngSha256": "2f8cde6ab63876eea85afaad18ed2f7633c71e18dcfec8644d1cc1f22a86ef92",
+          "width": 280,
+          "height": 20
+        }
+      ],
+      "route": "Translate PHASE; preserve phase number, order and native image geometry.",
+      "status": "source finding; locale decisions/resources pending"
+    },
+    {
+      "id": "modeus-book",
+      "title": "Modeus book cover",
+      "sourceWording": [
+        "SPIDER SEASON"
+      ],
+      "sourceOccurrences": [
+        {
+          "id": "sharedassets16.assets:52",
+          "name": "mod_book",
+          "pngSha256": "d624252a1e26d2278ea5a42e0862614775e0002935d0c84f33cde809df36db7b",
+          "width": 500,
+          "height": 748
+        }
+      ],
+      "route": "Translate as a cover/title with its visual/scene context; include in special-scene review.",
+      "status": "source finding; locale decisions/resources pending"
+    },
+    {
+      "id": "apron-labels",
+      "title": "Apron wording",
+      "sourceWording": [
+        "SATAN"
+      ],
+      "sourceOccurrences": [
+        {
+          "id": "sharedassets16.assets:29",
+          "name": "LW_yum",
+          "pngSha256": "9dd98435d775d573ea9a2c4344b692238a38cf485addd09ba95c45589f02370f",
+          "width": 572,
+          "height": 748
+        },
+        {
+          "id": "sharedassets16.assets:33",
+          "name": "LW_unsure",
+          "pngSha256": "aa81caf6015c00638a15117be776d6af615d0648fb3a30ebd00df7d27921c086",
+          "width": 572,
+          "height": 748
+        },
+        {
+          "id": "sharedassets16.assets:59",
+          "name": "man_pc",
+          "pngSha256": "39675016372531e2793231544b3cc733b7007e2e0a891aa1205f60dbd441304a",
+          "width": 752,
+          "height": 748
+        },
+        {
+          "id": "sharedassets16.assets:61",
+          "name": "LW_talk",
+          "pngSha256": "3601cd5fbd58a531586620ef25cb2562f39ef0d9498602755e2cb61ada87d654",
+          "width": 572,
+          "height": 748
+        },
+        {
+          "id": "sharedassets16.assets:81",
+          "name": "LW_pc",
+          "pngSha256": "2cb26013d8c627cbb9ca2f3fcc0ab392a2029284c1e36cb71f0dc2b5f7aaeac8",
+          "width": 572,
+          "height": 748
+        },
+        {
+          "id": "sharedassets16.assets:82",
+          "name": "man_pc2",
+          "pngSha256": "2c687d2c66469830b24270b931d3d736da77e9895840ae48a2319a402affdac9",
+          "width": 752,
+          "height": 748
+        }
+      ],
+      "route": "Review wording/joke as a shared label across all portraits; preserve illustration and occlusion.",
+      "status": "source finding; locale decisions/resources pending"
+    },
+    {
+      "id": "police-labels",
+      "title": "Police uniforms and car",
+      "sourceWording": [
+        "POLICE"
+      ],
+      "sourceOccurrences": [
+        {
+          "id": "sharedassets16.assets:76",
+          "name": "police_2",
+          "pngSha256": "5478db385ad9eb444f636e8781f8e8a5f9313efaee479082e8530c4fd344bd1a",
+          "width": 828,
+          "height": 748
+        },
+        {
+          "id": "sharedassets16.assets:77",
+          "name": "police_1",
+          "pngSha256": "bef247a3d469ed765f0ef57cc4cb1f8ef40cce42b8ac8b42a54c390dfd184c5f",
+          "width": 828,
+          "height": 748
+        },
+        {
+          "id": "sharedassets16.assets:86",
+          "name": "policeCar",
+          "pngSha256": "b0f2e9853b70839f968406d21f17ba13fca13ae5e0844d31a9ce7e2d634ca545",
+          "width": 268,
+          "height": 160
+        }
+      ],
+      "route": "Localize label consistently where visible; preserve badge/ID details and illustration.",
+      "status": "source finding; locale decisions/resources pending"
+    },
+    {
+      "id": "title-letter-sprites",
+      "title": "Individual title letters",
+      "sourceWording": [
+        "H",
+        "E",
+        "K",
+        "R",
+        "A",
+        "L",
+        "T"
+      ],
+      "sourceOccurrences": [
+        {
+          "id": "sharedassets18.assets:2",
+          "name": "hellLetter_0000_Layer-2-copy",
+          "pngSha256": "64e9981dab0fc1dff5bd56f949638b3cd5dc67e5b009f2b63b2ff5ffa6fe5096",
+          "width": 68,
+          "height": 80
+        },
+        {
+          "id": "sharedassets18.assets:3",
+          "name": "hellLetter_0001_Layer-2-copy-2",
+          "pngSha256": "7b3cca12442762e6079d4aea46686301897d91442fa00c9062b2e285ddafd2f9",
+          "width": 68,
+          "height": 80
+        },
+        {
+          "id": "sharedassets18.assets:4",
+          "name": "hellLetter_0005_Layer-2-copy-6",
+          "pngSha256": "ba3794b6d3e0ccc92862bb68ff4183d75201034edb255051f35d81e0a4e2f28b",
+          "width": 68,
+          "height": 80
+        },
+        {
+          "id": "sharedassets18.assets:5",
+          "name": "hellLetter_0006_Layer-2-copy-7",
+          "pngSha256": "93ca33e5005efb2167221a8bbdd62bcbdba2d6c2a1f8c7d0cea9f4392acde997",
+          "width": 68,
+          "height": 80
+        },
+        {
+          "id": "sharedassets18.assets:6",
+          "name": "hellLetter_0004_Layer-2-copy-5",
+          "pngSha256": "b5a37d93594a6f8f9709d1de6b9231d62150afe900c17b8a85ef5e673132e0b9",
+          "width": 68,
+          "height": 80
+        },
+        {
+          "id": "sharedassets18.assets:7",
+          "name": "hellLetter_0002_Layer-2-copy-3",
+          "pngSha256": "115e07082a2449dcdf4d52efd1647174b3e4c2b296cb1b6c26c3f244fef70eec",
+          "width": 68,
+          "height": 80
+        },
+        {
+          "id": "sharedassets18.assets:8",
+          "name": "hellLetter_0003_Layer-2-copy-4",
+          "pngSha256": "8523ff8fa04f6962fbbe2248fac808d368fe4a6abbe624dcf07b227e09ec7419",
+          "width": 68,
+          "height": 80
+        }
+      ],
+      "route": "Retain official HELLTAKER branding and letter-to-animation mapping; verify composed output.",
+      "status": "source finding; locale decisions/resources pending"
+    },
+    {
+      "id": "ritual-symbols",
+      "title": "Ritual clues and assembled code",
+      "sourceWording": [],
+      "sourceOccurrences": [
+        {
+          "id": "sharedassets0.assets:79",
+          "name": "ritCode0002",
+          "pngSha256": "cf0b433ad2ebb98c8b81be3ac70b7ddab08cfeeb3871d97f45d71c3eb36f7745",
+          "width": 200,
+          "height": 50
+        },
+        {
+          "id": "sharedassets0.assets:107",
+          "name": "ritCode0004",
+          "pngSha256": "fae60c5a993c68c6ec745a48f3f7c790d230d06eaa8348eb6a476432dd0cc864",
+          "width": 200,
+          "height": 50
+        },
+        {
+          "id": "sharedassets0.assets:127",
+          "name": "ritCode0001",
+          "pngSha256": "8b73d5fa376b83302c22f7efd3b94a5d166ff7367bfcac3da8cac16bd24c810a",
+          "width": 200,
+          "height": 50
+        },
+        {
+          "id": "sharedassets0.assets:147",
+          "name": "ritCode0003",
+          "pngSha256": "e1a8f684fbf097a65512ffe834e393010999c04589ea117273c176e5461aca49",
+          "width": 200,
+          "height": 50
+        },
+        {
+          "id": "sharedassets4.assets:13",
+          "name": "penta1",
+          "pngSha256": "83504b92ec1e31cc4de623ebba67d060e7f3be37795a6bef83e47f28d8e8765e",
+          "width": 644,
+          "height": 748
+        },
+        {
+          "id": "sharedassets5.assets:16",
+          "name": "penta2",
+          "pngSha256": "4f4f46752102208545c33ff1a3a13a199f14bcf36296818e1a5bdb3e9bcf6d2a",
+          "width": 644,
+          "height": 748
+        },
+        {
+          "id": "sharedassets6.assets:10",
+          "name": "penta3",
+          "pngSha256": "8e49d53175ca8663bd32809d58fed5c71698e5724d757731a3ef453e1a00273a",
+          "width": 644,
+          "height": 748
+        }
+      ],
+      "route": "Preserve encoded symbols until the full clue/solution dependency contract is verified.",
+      "status": "source finding; locale decisions/resources pending"
+    },
+    {
+      "id": "lab-signage",
+      "title": "Stylized laboratory lettering",
+      "sourceWording": [],
+      "sourceOccurrences": [
+        {
+          "id": "sharedassets23.assets:2",
+          "name": "labCogitators0010",
+          "pngSha256": "3dd08fd49ea3ceedb0ca8b16bc168e62fa06f12d5314e2ea0b3b54b79d899f19",
+          "width": 140,
+          "height": 300
+        },
+        {
+          "id": "sharedassets23.assets:3",
+          "name": "labCogitators0011",
+          "pngSha256": "5f34d25d88f0d19977c4f82a792bd630652ba6444947ded2a20af19eeb86d90e",
+          "width": 140,
+          "height": 300
+        },
+        {
+          "id": "sharedassets23.assets:4",
+          "name": "labCogitators0004",
+          "pngSha256": "5b713ebb86f551e6e0deacf971037972eb015813b96eb4f3e6d0f0e57d35bd60",
+          "width": 140,
+          "height": 300
+        },
+        {
+          "id": "sharedassets23.assets:5",
+          "name": "labCogitators0001",
+          "pngSha256": "83781b3a426823cdd9ecd4b8259b3a17ba536f7668f4d4e6c21305e1727b959d",
+          "width": 140,
+          "height": 300
+        },
+        {
+          "id": "sharedassets23.assets:7",
+          "name": "labCogitators0003",
+          "pngSha256": "30caeb9c05c373553b072e2d2e53715f4b0acd78728dbf65c46d206e959a2dd0",
+          "width": 140,
+          "height": 300
+        },
+        {
+          "id": "sharedassets23.assets:8",
+          "name": "labCogitators0012",
+          "pngSha256": "0afd876f1f261a650f9ef2c03320bbb73c61ec5218ac2c0e422d9f97100c0abe",
+          "width": 140,
+          "height": 300
+        },
+        {
+          "id": "sharedassets23.assets:11",
+          "name": "labCogitators0002",
+          "pngSha256": "d12f1fe669f804fbabcd8dddc48fb03247857abe830efe61c938487417f9e6d2",
+          "width": 140,
+          "height": 300
+        },
+        {
+          "id": "sharedassets24.assets:3",
+          "name": "labCogitators0007",
+          "pngSha256": "91b67b383fbf0dc2b5cb09064bdd4bb2cb7429c667fc9abe6302a4ee80f750d4",
+          "width": 140,
+          "height": 300
+        },
+        {
+          "id": "sharedassets24.assets:4",
+          "name": "labCogitators0009",
+          "pngSha256": "4f4f43342004fe9cade462a6c6a9af661d7107673d0b5dcf5b7046febf4b18d5",
+          "width": 140,
+          "height": 300
+        },
+        {
+          "id": "sharedassets24.assets:5",
+          "name": "labCogitators0008",
+          "pngSha256": "88fbb63a6ca66f106e546fe0c7b1cb84ff3df3941169bd4e590396dff29e58ce",
+          "width": 140,
+          "height": 300
+        },
+        {
+          "id": "sharedassets24.assets:6",
+          "name": "labCogitators0006",
+          "pngSha256": "fa4f4c6603f60a633fef5110c14e078480b31aed20c1ad08ea92285291bc964b",
+          "width": 140,
+          "height": 300
+        },
+        {
+          "id": "sharedassets24.assets:9",
+          "name": "labCogitators0005",
+          "pngSha256": "9dba627111ca97796fbbc2a7e76d41b1d3780d5df129f8e3698c786dea45fb6b",
+          "width": 140,
+          "height": 300
+        }
+      ],
+      "route": "Needs native-size sign review; do not invent plaintext or translate by visual resemblance.",
+      "status": "source finding; locale decisions/resources pending"
+    }
+  ],
+  "overviewReview": {
+    "sheets": [
+      {
+        "path": "evidence/texture-discovery-v1/sheets/01.png",
+        "sha256": "205dbdd34744323c04642f0d50391d3f706d6b957da080f83e754b48de895147"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/02.png",
+        "sha256": "101f33f76ee20afc1e9d01eaf49bf08e9703160dfd3b798df2908a528b992d12"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/03.png",
+        "sha256": "56d925e0ae4b29dc26a14e9f4f49a37ce56fa5f7860ee04fd368e2b082728972"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/04.png",
+        "sha256": "8ccaba29f68e30d8a69944e2134c76286daf093903be22ae29e1430de601be58"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/05.png",
+        "sha256": "9e02e9cd6528eae66501516aa2c3c368298f23e09c09a59be1371e722abb89ea"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/06.png",
+        "sha256": "6bbe155a4c6b0a77017c409528baac59e6f35375a6d82379299e2b3643a1d890"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/07.png",
+        "sha256": "51ff1e1a69ebac899f2190f5ac85e630da863d1fe453a93da23b7b7761ce8ad1"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/08.png",
+        "sha256": "cfee9300a167012de11ce46e17bab68b9c9191dcdbbb849a7658630d3dd38db6"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/09.png",
+        "sha256": "2bb5f47236863df7f201779eb203441d7230c2c9754876722fcb2db3d01cf6d5"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/10.png",
+        "sha256": "77e3428371d1122148ca5e84225a9dc05e3ceebce6cec338e5230707a4d44d8e"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/11.png",
+        "sha256": "4ea5b11eaacdd18405fbf505efd0fdf04d7881dadfac23c4fc29fba7f3f93913"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/12.png",
+        "sha256": "7f67042ad16157fb1938522b5b8102092ad0cea27d8605099bf6a630f7858dde"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/13.png",
+        "sha256": "b8c781cd74ab2af1ae0fe263f5789d4488598972a285e520c74eee29cac6f222"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/14.png",
+        "sha256": "e1c7d3a093b275e05f66f6a042659bc8e66ca4a95e1699f723d75b7f339f411c"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/15.png",
+        "sha256": "9e7c7b3885afcd4ff9e930c2d6f77f94156218e8784492e7bb64bc9ac53bdd44"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/16.png",
+        "sha256": "c55d77e5d1c399501a6276a77d568e21b3bbe965b7585d7ec1fa82513491c181"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/17.png",
+        "sha256": "0d12c5ec6e39eafe4945701ea8aa088fa9e4d4374fd41edd20840094ad12ea85"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/18.png",
+        "sha256": "dc950b0c724fc4b79309dd893beaa6b81eb8b035f5a72d7b55c348c5f05e379e"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/19.png",
+        "sha256": "ffc35fc835aba08622cac53d879b6bc21726e4206daff15b8fa532e46b1eb271"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/20.png",
+        "sha256": "cac1596523dd3ae06be56ef071e00e70ae1859cffa5e46e6f8c1498623d6c1c3"
+      },
+      {
+        "path": "evidence/texture-discovery-v1/sheets/21.png",
+        "sha256": "d34872c1abbc4de3572dfab85eb751a3c36ec815e0c891ba94a4c27dbe88efc2"
+      }
+    ],
+    "texturesShown": 997,
+    "boundary": "All overview sheets inspected. Small lettering, portrait/cutscene detail and encoded signage still require native-size/consumer review."
+  },
+  "ocr": {
+    "rows": 997,
+    "result": "failed",
+    "error": "nilError for every Vision request",
+    "evidence": "evidence/texture-discovery-v1/ocr-results.jsonl",
+    "acceptanceUse": "none"
+  },
+  "pending": [
+    "Review remaining small/encoded markings at native size; do not equate OCR/thumbnail absence with source completeness.",
+    "Trace all relevant sprite/animation and secret-mechanic dependencies.",
+    "Reconcile shared findings with review/special-scenes-ru-draft.json and all future locale decision gates.",
+    "Author target wording after source/glossary gates; finish required text and fonts before localized texture rendering."
+  ],
+  "publication": "not-authorized"
+}

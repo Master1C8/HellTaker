@@ -1,0 +1,1274 @@
+{
+  "schemaVersion": 1,
+  "sourceFindingsSha256": "0c87ed52772e8bbaafb72d0e10f0853ed3e47376dd340da14b08cf7ce52b063c",
+  "sourceManifestSha256": "5e6fbe473234e9185e41a6cb497c6536be799525121742d984bc8e37ae0c9863",
+  "labControllers": [
+    {
+      "component": "level23:1028",
+      "rawSha256": "b24eb6d6c76560e1ec125d0c1620e5e0ac52e9010625e0891d3d935ab1ab4198",
+      "bindings": [
+        {
+          "animator": "level23:727",
+          "gameObject": "level23:79",
+          "controller": "sharedassets23.assets:18",
+          "controllerName": "labCogitators1",
+          "controllerRawSha256": "b3024112e60ff0f1bc7a557f956b4e48e104569e2b2139053f9a5faa1207bfad",
+          "controllerStrings": [
+            [
+              1654775894,
+              "Base Layer.cog1_off"
+            ],
+            [
+              3776361840,
+              "Base Layer.cog1_idle -> Base Layer.cog1_off"
+            ],
+            [
+              4009717802,
+              "cog1_idle -> cog1_off"
+            ],
+            [
+              1278775208,
+              "cog1_idle"
+            ],
+            [
+              2105523844,
+              "GravityWeight"
+            ],
+            [
+              733764931,
+              "off"
+            ],
+            [
+              756556552,
+              "Base Layer"
+            ],
+            [
+              0,
+              ""
+            ],
+            [
+              2981121091,
+              "Base Layer.cog1_idle"
+            ],
+            [
+              2291888460,
+              "cog1_off"
+            ]
+          ],
+          "clips": [
+            "sharedassets23.assets:14",
+            "sharedassets23.assets:15"
+          ]
+        },
+        {
+          "animator": "level23:729",
+          "gameObject": "level23:159",
+          "controller": "sharedassets23.assets:19",
+          "controllerName": "labCogitators4",
+          "controllerRawSha256": "70157e79b39de91308efdb489af2b2957e989311d270aa90e0348d3596810a6c",
+          "controllerStrings": [
+            [
+              4066058796,
+              "cog3_off"
+            ],
+            [
+              2105523844,
+              "GravityWeight"
+            ],
+            [
+              733764931,
+              "off"
+            ],
+            [
+              1574523992,
+              "Base Layer.cog3_idle -> Base Layer.cog3_off"
+            ],
+            [
+              756556552,
+              "Base Layer"
+            ],
+            [
+              4235783496,
+              "Base Layer.cog3_idle"
+            ],
+            [
+              409056054,
+              "Base Layer.cog3_off"
+            ],
+            [
+              0,
+              ""
+            ],
+            [
+              2448115913,
+              "cog3_idle -> cog3_off"
+            ],
+            [
+              32517795,
+              "cog3_idle"
+            ]
+          ],
+          "clips": [
+            "sharedassets23.assets:16",
+            "sharedassets23.assets:17"
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level24:1237",
+      "rawSha256": "062358ccc013cc1086154a2c5022332db9a6d312a82df7aea55c332d7e0eba99",
+      "bindings": [
+        {
+          "animator": "level24:885",
+          "gameObject": "level24:24",
+          "controller": "sharedassets24.assets:13",
+          "controllerName": "labCogitators2",
+          "controllerRawSha256": "100e0a7ed2f6b066f2bc3840761e6fe883c6814c122e3224ffba24129f6d037c",
+          "controllerStrings": [
+            [
+              620862086,
+              "Base Layer.cog2_off"
+            ],
+            [
+              1138349976,
+              "cog2_idle -> cog2_off"
+            ],
+            [
+              925122285,
+              "Base Layer.cog2_idle"
+            ],
+            [
+              2105523844,
+              "GravityWeight"
+            ],
+            [
+              733764931,
+              "off"
+            ],
+            [
+              756556552,
+              "Base Layer"
+            ],
+            [
+              3476753308,
+              "cog2_off"
+            ],
+            [
+              0,
+              ""
+            ],
+            [
+              62825676,
+              "Base Layer.cog2_idle -> Base Layer.cog2_off"
+            ],
+            [
+              3400334598,
+              "cog2_idle"
+            ]
+          ],
+          "clips": [
+            "sharedassets24.assets:11",
+            "sharedassets24.assets:12"
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level25:1046",
+      "rawSha256": "22dc55819c135d540ff5fda43e98f7c68282920b43a7f02db4738b6aaae130e4",
+      "bindings": [
+        {
+          "animator": "level25:752",
+          "gameObject": "level25:216",
+          "controller": "sharedassets24.assets:13",
+          "controllerName": "labCogitators2",
+          "controllerRawSha256": "100e0a7ed2f6b066f2bc3840761e6fe883c6814c122e3224ffba24129f6d037c",
+          "controllerStrings": [
+            [
+              620862086,
+              "Base Layer.cog2_off"
+            ],
+            [
+              1138349976,
+              "cog2_idle -> cog2_off"
+            ],
+            [
+              925122285,
+              "Base Layer.cog2_idle"
+            ],
+            [
+              2105523844,
+              "GravityWeight"
+            ],
+            [
+              733764931,
+              "off"
+            ],
+            [
+              756556552,
+              "Base Layer"
+            ],
+            [
+              3476753308,
+              "cog2_off"
+            ],
+            [
+              0,
+              ""
+            ],
+            [
+              62825676,
+              "Base Layer.cog2_idle -> Base Layer.cog2_off"
+            ],
+            [
+              3400334598,
+              "cog2_idle"
+            ]
+          ],
+          "clips": [
+            "sharedassets24.assets:11",
+            "sharedassets24.assets:12"
+          ]
+        },
+        {
+          "animator": "level25:739",
+          "gameObject": "level25:79",
+          "controller": "sharedassets23.assets:18",
+          "controllerName": "labCogitators1",
+          "controllerRawSha256": "b3024112e60ff0f1bc7a557f956b4e48e104569e2b2139053f9a5faa1207bfad",
+          "controllerStrings": [
+            [
+              1654775894,
+              "Base Layer.cog1_off"
+            ],
+            [
+              3776361840,
+              "Base Layer.cog1_idle -> Base Layer.cog1_off"
+            ],
+            [
+              4009717802,
+              "cog1_idle -> cog1_off"
+            ],
+            [
+              1278775208,
+              "cog1_idle"
+            ],
+            [
+              2105523844,
+              "GravityWeight"
+            ],
+            [
+              733764931,
+              "off"
+            ],
+            [
+              756556552,
+              "Base Layer"
+            ],
+            [
+              0,
+              ""
+            ],
+            [
+              2981121091,
+              "Base Layer.cog1_idle"
+            ],
+            [
+              2291888460,
+              "cog1_off"
+            ]
+          ],
+          "clips": [
+            "sharedassets23.assets:14",
+            "sharedassets23.assets:15"
+          ]
+        }
+      ]
+    },
+    {
+      "component": "level26:1647",
+      "rawSha256": "0f81beee9d349ff5c01a99e13214a9df9c4952efb710a9d759449aae3095aa0d",
+      "bindings": [
+        {
+          "animator": "level26:1210",
+          "gameObject": "level26:252",
+          "controller": "sharedassets23.assets:19",
+          "controllerName": "labCogitators4",
+          "controllerRawSha256": "70157e79b39de91308efdb489af2b2957e989311d270aa90e0348d3596810a6c",
+          "controllerStrings": [
+            [
+              4066058796,
+              "cog3_off"
+            ],
+            [
+              2105523844,
+              "GravityWeight"
+            ],
+            [
+              733764931,
+              "off"
+            ],
+            [
+              1574523992,
+              "Base Layer.cog3_idle -> Base Layer.cog3_off"
+            ],
+            [
+              756556552,
+              "Base Layer"
+            ],
+            [
+              4235783496,
+              "Base Layer.cog3_idle"
+            ],
+            [
+              409056054,
+              "Base Layer.cog3_off"
+            ],
+            [
+              0,
+              ""
+            ],
+            [
+              2448115913,
+              "cog3_idle -> cog3_off"
+            ],
+            [
+              32517795,
+              "cog3_idle"
+            ]
+          ],
+          "clips": [
+            "sharedassets23.assets:16",
+            "sharedassets23.assets:17"
+          ]
+        },
+        {
+          "animator": "level26:1233",
+          "gameObject": "level26:349",
+          "controller": "sharedassets24.assets:13",
+          "controllerName": "labCogitators2",
+          "controllerRawSha256": "100e0a7ed2f6b066f2bc3840761e6fe883c6814c122e3224ffba24129f6d037c",
+          "controllerStrings": [
+            [
+              620862086,
+              "Base Layer.cog2_off"
+            ],
+            [
+              1138349976,
+              "cog2_idle -> cog2_off"
+            ],
+            [
+              925122285,
+              "Base Layer.cog2_idle"
+            ],
+            [
+              2105523844,
+              "GravityWeight"
+            ],
+            [
+              733764931,
+              "off"
+            ],
+            [
+              756556552,
+              "Base Layer"
+            ],
+            [
+              3476753308,
+              "cog2_off"
+            ],
+            [
+              0,
+              ""
+            ],
+            [
+              62825676,
+              "Base Layer.cog2_idle -> Base Layer.cog2_off"
+            ],
+            [
+              3400334598,
+              "cog2_idle"
+            ]
+          ],
+          "clips": [
+            "sharedassets24.assets:11",
+            "sharedassets24.assets:12"
+          ]
+        }
+      ]
+    }
+  ],
+  "decodedObjectsSha256": "820dde366944785b34a7ba5eaca0349e882afa40c33a3b883e08106224380f9c",
+  "consumerIlSha256": "69a1cedd8c67db38ffd22be3934b4f6be63433a64aad274b693615319aba5e2e",
+  "labConsumerMethod": "0000 ldarg.0\n0001 ldarg.0\n0002 ldfld pillarCount\n0007 ldc.i4.1\n0008 sub\n0009 stfld pillarCount\n000e ldsfld instance\n0013 ldarg.0\n0014 ldfld genSfx\n0019 callvirt Manager::PlayAMD\n001e ldarg.0\n001f ldfld pillarCount\n0024 brtrue 138\n0029 ldarg.0\n002a ldfld lasers\n002f stloc.0\n0030 ldc.i4.0\n0031 stloc.1\n0032 br.s 12\n0034 ldloc.0\n0035 ldloc.1\n0036 ldelem.ref\n0037 callvirt LaserBeam::Deactivate\n003c ldloc.1\n003d ldc.i4.1\n003e add\n003f stloc.1\n0040 ldloc.1\n0041 ldloc.0\n0042 ldlen\n0043 conv.i4\n0044 blt.s -18\n0046 ldarg.0\n0047 ldfld cogitators\n004c stloc.2\n004d ldc.i4.0\n004e stloc.1\n004f br.s 17\n0051 ldloc.2\n0052 ldloc.1\n0053 ldelem.ref\n0054 ldstr \"off\"\n0059 callvirt Animator::SetTrigger\n005e ldloc.1\n005f ldc.i4.1\n0060 add\n0061 stloc.1\n0062 ldloc.1\n0063 ldloc.2\n0064 ldlen\n0065 conv.i4\n0066 blt.s -23\n0068 ldarg.0\n0069 ldfld aparatus\n006e stloc.2\n006f ldc.i4.0\n0070 stloc.1\n0071 br.s 13\n0073 ldloc.2\n0074 ldloc.1\n0075 ldelem.ref\n0076 ldc.i4.0\n0077 callvirt Behaviour::set_enabled\n007c ldloc.1\n007d ldc.i4.1\n007e add\n007f stloc.1\n0080 ldloc.1\n0081 ldloc.2\n0082 ldlen\n0083 conv.i4\n0084 blt.s -19\n0086 ldarg.0\n0087 ldfld holoPro\n008c ldstr \"start\"\n0091 callvirt Animator::SetTrigger\n0096 ldarg.0\n0097 ldfld dialogue\n009c ldc.r4 2\n00a1 callvirt GoalSprite::AfterPillars\n00a6 ldarg.0\n00a7 ldarg.0\n00a8 call LabScript::HoloSound\n00ad call MonoBehaviour::StartCoroutine\n00b2 pop\n00b3 ret\n",
+  "recipeSha256": "d8ba10f12ab635540ba7049fdb13cf76cce964199e93c9073f22c7f6aff327ed",
+  "UnityPy": "1.25.4",
+  "verifiedSourceFiles": 258,
+  "scannedNativeTypes": {
+    "AnimationClip": 162,
+    "SpriteRenderer": 4905
+  },
+  "targetTextures": 67,
+  "sprites": [
+    {
+      "id": "sharedassets25.assets:7",
+      "name": "sector0005",
+      "texture": "sharedassets25.assets:3",
+      "group": "phase-markers",
+      "rawSha256": "42465912c7dc7e12f242e7ccc9bdfa150b5bb293e13186a862bc4c2b0b689fb0"
+    },
+    {
+      "id": "sharedassets1.assets:109",
+      "name": "dialogueDeathExport0001",
+      "texture": "sharedassets1.assets:10",
+      "group": "bad-end",
+      "rawSha256": "22161f67213a73ad3ceb95fd072717aa9406a97cb6fe112b41a35ba80c738eab"
+    },
+    {
+      "id": "sharedassets1.assets:126",
+      "name": "dialogueDeathExport0007",
+      "texture": "sharedassets1.assets:27",
+      "group": "bad-end",
+      "rawSha256": "7e4d4d98217ce1201e4179aaca6cd150ca5ebf1b6614d75bfcdf6201af0ecc5a"
+    },
+    {
+      "id": "sharedassets1.assets:131",
+      "name": "dialogueDeathExport0003",
+      "texture": "sharedassets1.assets:32",
+      "group": "bad-end",
+      "rawSha256": "5895440e204a2026910952e66720c9e87e89d2a9331006c89db377c1f0013219"
+    },
+    {
+      "id": "sharedassets1.assets:140",
+      "name": "dialogueDeathExport0004",
+      "texture": "sharedassets1.assets:41",
+      "group": "bad-end",
+      "rawSha256": "e1d7d24c21f2c357805e454cf866692312ebe43368c37af54748f8d8c9e88145"
+    },
+    {
+      "id": "sharedassets1.assets:144",
+      "name": "dialogueDeathExport0008",
+      "texture": "sharedassets1.assets:45",
+      "group": "bad-end",
+      "rawSha256": "35b014d41fa9c75a1946f871f6460f30540e478f82086991a28632ae8512176e"
+    },
+    {
+      "id": "sharedassets1.assets:145",
+      "name": "dialogueDeathExport0002",
+      "texture": "sharedassets1.assets:46",
+      "group": "bad-end",
+      "rawSha256": "7b146032407558a16bd695ba65c9ffce3cdac711bd5f554a19cba1059f2770c3"
+    },
+    {
+      "id": "sharedassets1.assets:146",
+      "name": "dialogueDeathExport0005",
+      "texture": "sharedassets1.assets:47",
+      "group": "bad-end",
+      "rawSha256": "f26e6796c3e0a48688a15de485fbc03de66ef61938acbf51bde4694f34866fc4"
+    },
+    {
+      "id": "sharedassets1.assets:157",
+      "name": "dialogueDeathExport0006",
+      "texture": "sharedassets1.assets:58",
+      "group": "bad-end",
+      "rawSha256": "f03bb44c2735d61ecc7f4015096d64e8e6affe2067d9919bd94821a4521721c1"
+    },
+    {
+      "id": "sharedassets1.assets:160",
+      "name": "dialogueDeathExport0009",
+      "texture": "sharedassets1.assets:61",
+      "group": "bad-end",
+      "rawSha256": "10ff26f7be9e975ae4e9344aee2314d2c3baec5dd429a41677dd6ffac8ca87d9"
+    },
+    {
+      "id": "sharedassets23.assets:20",
+      "name": "labCogitators0010",
+      "texture": "sharedassets23.assets:2",
+      "group": "lab-signage",
+      "rawSha256": "cad95ed8b5da5497853dc0a122cb95e3df1a2894e1d084a7d3033c05b0ef3972"
+    },
+    {
+      "id": "sharedassets23.assets:21",
+      "name": "labCogitators0011",
+      "texture": "sharedassets23.assets:3",
+      "group": "lab-signage",
+      "rawSha256": "44b584909cab143bdbb6bfa035785175937cce41be81d465dd9cc2b710498196"
+    },
+    {
+      "id": "sharedassets23.assets:22",
+      "name": "labCogitators0004",
+      "texture": "sharedassets23.assets:4",
+      "group": "lab-signage",
+      "rawSha256": "98657c24cf86353e8a15cf12e9a1799645f23dbeb43f54ca664288a3e7fd7db1"
+    },
+    {
+      "id": "sharedassets23.assets:23",
+      "name": "labCogitators0001",
+      "texture": "sharedassets23.assets:5",
+      "group": "lab-signage",
+      "rawSha256": "77c386ecd55a966e025413644232e273b2706ac02ef7b8aa53aca580e571e109"
+    },
+    {
+      "id": "sharedassets23.assets:25",
+      "name": "labCogitators0003",
+      "texture": "sharedassets23.assets:7",
+      "group": "lab-signage",
+      "rawSha256": "219ca03abc925a7490128f36f24c8d3d88b2b5010239e1a5940956d3b31f9acb"
+    },
+    {
+      "id": "sharedassets23.assets:26",
+      "name": "labCogitators0012",
+      "texture": "sharedassets23.assets:8",
+      "group": "lab-signage",
+      "rawSha256": "ad75206c0e3a80474ec8863bef5bbb23cb38a9d922e8a59111433deaa11edce5"
+    },
+    {
+      "id": "sharedassets23.assets:28",
+      "name": "sector0003",
+      "texture": "sharedassets23.assets:10",
+      "group": "phase-markers",
+      "rawSha256": "686a45210740ddf1ec44d1c5eb48a77bfe9804bd8c019da22c0d454a07e5c56e"
+    },
+    {
+      "id": "sharedassets23.assets:29",
+      "name": "labCogitators0002",
+      "texture": "sharedassets23.assets:11",
+      "group": "lab-signage",
+      "rawSha256": "1dd56a46eb4e4ed8cab3bb18b4cdba7e5e5117daf0955523e01f9c02786d5355"
+    },
+    {
+      "id": "sharedassets5.assets:35",
+      "name": "penta2",
+      "texture": "sharedassets5.assets:16",
+      "group": "ritual-symbols",
+      "rawSha256": "2a408bfadcbb046ac9700cfbd34f9d058d7075719fec2fadc872aef99081cbf7"
+    },
+    {
+      "id": "sharedassets21.assets:174",
+      "name": "sector0001",
+      "texture": "sharedassets21.assets:52",
+      "group": "phase-markers",
+      "rawSha256": "087c2fa8321db09ba311e193120be93057d7d478836dda333f12448163fce487"
+    },
+    {
+      "id": "sharedassets24.assets:15",
+      "name": "labCogitators0007",
+      "texture": "sharedassets24.assets:3",
+      "group": "lab-signage",
+      "rawSha256": "301e62b87bab9ecf8d69b3e4e88ee6423198a0c252ee8c087c4eaeb7ba940b32"
+    },
+    {
+      "id": "sharedassets24.assets:16",
+      "name": "labCogitators0009",
+      "texture": "sharedassets24.assets:4",
+      "group": "lab-signage",
+      "rawSha256": "5ed52201dbc1c54d40465a97a77e4e88f86fb1a9b9817a1e320c4627d02ffc42"
+    },
+    {
+      "id": "sharedassets24.assets:17",
+      "name": "labCogitators0008",
+      "texture": "sharedassets24.assets:5",
+      "group": "lab-signage",
+      "rawSha256": "7a7f8b17ba5e376cae02883c75530a10dd43020dc8b50fb26d12a124c192213e"
+    },
+    {
+      "id": "sharedassets24.assets:18",
+      "name": "labCogitators0006",
+      "texture": "sharedassets24.assets:6",
+      "group": "lab-signage",
+      "rawSha256": "ebe8eb5dab42988914ac9b9cbdf7e296ab938ddd53319baa939a6c65f9b1cdc3"
+    },
+    {
+      "id": "sharedassets24.assets:20",
+      "name": "sector0004",
+      "texture": "sharedassets24.assets:8",
+      "group": "phase-markers",
+      "rawSha256": "66f5650b31942a96cde91cf0fbfa26be05d82cd30b681cef1e1207c8e626d7aa"
+    },
+    {
+      "id": "sharedassets24.assets:21",
+      "name": "labCogitators0005",
+      "texture": "sharedassets24.assets:9",
+      "group": "lab-signage",
+      "rawSha256": "d75a5944f3bc39fac960f2b8b241be1ffee27bade6a23a798c54f94a4c5ed039"
+    },
+    {
+      "id": "sharedassets0.assets:382",
+      "name": "success0004",
+      "texture": "sharedassets0.assets:29",
+      "group": "success",
+      "rawSha256": "cf62c8be8a0f87e961cc7d4064ff09ec5c92a6c76d7b6a8b5dc13008e6f12fe3"
+    },
+    {
+      "id": "sharedassets0.assets:427",
+      "name": "success0006",
+      "texture": "sharedassets0.assets:75",
+      "group": "success",
+      "rawSha256": "3ea44b91b67239e2a5b0ee2d58375b4ade30658ec80f0acf1e7ef3aac62adc60"
+    },
+    {
+      "id": "sharedassets0.assets:431",
+      "name": "ritCode0002",
+      "texture": "sharedassets0.assets:79",
+      "group": "ritual-symbols",
+      "rawSha256": "386ee5bc2c040b48e19774b4fbf6570250a93ae4c2f518023a6c6ef36b931f0d"
+    },
+    {
+      "id": "sharedassets0.assets:459",
+      "name": "ritCode0004",
+      "texture": "sharedassets0.assets:107",
+      "group": "ritual-symbols",
+      "rawSha256": "5be779fe11eb7195d553aa2191fe61cb7a3b25d0327081c2185ed6cd7a0dcf66"
+    },
+    {
+      "id": "sharedassets0.assets:479",
+      "name": "ritCode0001",
+      "texture": "sharedassets0.assets:127",
+      "group": "ritual-symbols",
+      "rawSha256": "994f9d2334c528a5c541c5fbd101cdc6ea45f5e10e359f9d3b9141bd85a05724"
+    },
+    {
+      "id": "sharedassets0.assets:486",
+      "name": "success0003",
+      "texture": "sharedassets0.assets:134",
+      "group": "success",
+      "rawSha256": "0542647eeb3bf9d780d980ce3172be4438772112a3d3a94db75b7fdb14233aa3"
+    },
+    {
+      "id": "sharedassets0.assets:490",
+      "name": "success0001",
+      "texture": "sharedassets0.assets:139",
+      "group": "success",
+      "rawSha256": "40ef4870330f103d2eaeee4a2c9901251f7b67a9858559c805dd070f064781ae"
+    },
+    {
+      "id": "sharedassets0.assets:498",
+      "name": "ritCode0003",
+      "texture": "sharedassets0.assets:147",
+      "group": "ritual-symbols",
+      "rawSha256": "a514c8fed4e5c026f8b693d7de8824b63dd06df81ec14df4764604210f2b38ed"
+    },
+    {
+      "id": "sharedassets0.assets:499",
+      "name": "success0008",
+      "texture": "sharedassets0.assets:148",
+      "group": "success",
+      "rawSha256": "4402ab06d52886ba4d779a17c1ea524d77205b1412cdac9098397136f507293f"
+    },
+    {
+      "id": "sharedassets0.assets:536",
+      "name": "success0002",
+      "texture": "sharedassets0.assets:185",
+      "group": "success",
+      "rawSha256": "c5ae073a55f27dd7246e1b6eaf08e0a2ccc5a994a078c1fe65ea218dc519a428"
+    },
+    {
+      "id": "sharedassets0.assets:601",
+      "name": "success0005",
+      "texture": "sharedassets0.assets:250",
+      "group": "success",
+      "rawSha256": "fe7e67ea0e73e5e411c556f666359f5a53261fa7c46917d23d04b72e52bc1cf5"
+    },
+    {
+      "id": "sharedassets0.assets:613",
+      "name": "success0007",
+      "texture": "sharedassets0.assets:262",
+      "group": "success",
+      "rawSha256": "788f1364aa028a0df7eee3c81278f15807f023d919218db38d135d0ca28b1d7e"
+    },
+    {
+      "id": "sharedassets26.assets:10",
+      "name": "sector0006",
+      "texture": "sharedassets26.assets:3",
+      "group": "phase-markers",
+      "rawSha256": "4328ab0e14a3ff77a7ab849d53d5f2dd0ec3f200f368c5e09854f8ff126c1c16"
+    },
+    {
+      "id": "sharedassets4.assets:37",
+      "name": "penta1",
+      "texture": "sharedassets4.assets:13",
+      "group": "ritual-symbols",
+      "rawSha256": "0674b5a1ae78114b5f3a6053ec12e57e1cd21550b32bf97320a810ef8627a2c2"
+    },
+    {
+      "id": "sharedassets22.assets:13",
+      "name": "sector0002",
+      "texture": "sharedassets22.assets:6",
+      "group": "phase-markers",
+      "rawSha256": "8f31b5e7eb0b1ebdf217e631a542f8552f5654dcb5e5b15d3436ee8c3f05d0b8"
+    },
+    {
+      "id": "sharedassets18.assets:9",
+      "name": "hellLetter_0000_Layer-2-copy",
+      "texture": "sharedassets18.assets:2",
+      "group": "title-letter-sprites",
+      "rawSha256": "13f376fba368e3722db142be0487b704a4da9d710cda7441db5ab9287e64b7b6"
+    },
+    {
+      "id": "sharedassets18.assets:10",
+      "name": "hellLetter_0001_Layer-2-copy-2",
+      "texture": "sharedassets18.assets:3",
+      "group": "title-letter-sprites",
+      "rawSha256": "7cc5f5d749bb7949557eda534fec36eb3c1898cce06bbfe49bb064a45b360483"
+    },
+    {
+      "id": "sharedassets18.assets:11",
+      "name": "hellLetter_0005_Layer-2-copy-6",
+      "texture": "sharedassets18.assets:4",
+      "group": "title-letter-sprites",
+      "rawSha256": "4066c7a8762929a5091147197fa8f25f9052c10606e68526f5debbef6ba7a035"
+    },
+    {
+      "id": "sharedassets18.assets:12",
+      "name": "hellLetter_0006_Layer-2-copy-7",
+      "texture": "sharedassets18.assets:5",
+      "group": "title-letter-sprites",
+      "rawSha256": "8fe6910dafd147f1b08378378ebaa850f12803fc2610ac6b1ed23ea037d62ce8"
+    },
+    {
+      "id": "sharedassets18.assets:13",
+      "name": "hellLetter_0004_Layer-2-copy-5",
+      "texture": "sharedassets18.assets:6",
+      "group": "title-letter-sprites",
+      "rawSha256": "ab21ab24de80e6d0e812ac32314b1e14b769e02aa0961fb2dc803e8060a368d6"
+    },
+    {
+      "id": "sharedassets18.assets:14",
+      "name": "hellLetter_0002_Layer-2-copy-3",
+      "texture": "sharedassets18.assets:7",
+      "group": "title-letter-sprites",
+      "rawSha256": "22a9479b1e755d24d5afb9968e11ec5eecb02db52c652105ddc2550390a7da67"
+    },
+    {
+      "id": "sharedassets18.assets:15",
+      "name": "hellLetter_0003_Layer-2-copy-4",
+      "texture": "sharedassets18.assets:8",
+      "group": "title-letter-sprites",
+      "rawSha256": "d4ca4552bcfb8bc8d03b7623741a7d41092ba8fc173957ec31b350011652935c"
+    },
+    {
+      "id": "sharedassets14.assets:41",
+      "name": "success0010",
+      "texture": "sharedassets14.assets:3",
+      "group": "glorious-success",
+      "rawSha256": "426203fb0a9b9600aaa485881633e82751a586ad098a6850b289b76c418f6ffd"
+    },
+    {
+      "id": "sharedassets14.assets:49",
+      "name": "success0013",
+      "texture": "sharedassets14.assets:11",
+      "group": "glorious-success",
+      "rawSha256": "089adb83f0bd4a3f0a7b311cd4b3b536c6e475c24ee7b8efa440bc43f24c7791"
+    },
+    {
+      "id": "sharedassets14.assets:54",
+      "name": "success0012",
+      "texture": "sharedassets14.assets:16",
+      "group": "glorious-success",
+      "rawSha256": "d1c41301c134b570c714a64fae9dbb2d56f94e5df73b1f036699c20308dc5b96"
+    },
+    {
+      "id": "sharedassets14.assets:56",
+      "name": "success0011",
+      "texture": "sharedassets14.assets:18",
+      "group": "glorious-success",
+      "rawSha256": "2a4922f1fffdf52b182f6a8e0c99d215bdf28f451bc237fa2eb7537f54b00292"
+    },
+    {
+      "id": "sharedassets14.assets:60",
+      "name": "success0016",
+      "texture": "sharedassets14.assets:22",
+      "group": "glorious-success",
+      "rawSha256": "9baff2b2c3cf3ea381d1452a1a65675103c5d4b0df75bfb1d42b86c1e7210e15"
+    },
+    {
+      "id": "sharedassets14.assets:61",
+      "name": "success0015",
+      "texture": "sharedassets14.assets:23",
+      "group": "glorious-success",
+      "rawSha256": "2b4574cb620d1d9bb30bbfdf8d68c8d5cd7062045912f129051c6303e333f044"
+    },
+    {
+      "id": "sharedassets14.assets:70",
+      "name": "success0009",
+      "texture": "sharedassets14.assets:32",
+      "group": "glorious-success",
+      "rawSha256": "556aac2f8ad25980e16363419b72a5f9a4eb0fa57f4886123fd8b4f7978b382c"
+    },
+    {
+      "id": "sharedassets14.assets:71",
+      "name": "success0014",
+      "texture": "sharedassets14.assets:33",
+      "group": "glorious-success",
+      "rawSha256": "9cf5215a56302bc6343be6cb1b4ca4292d5912b866252e4596664a66c53bf793"
+    },
+    {
+      "id": "sharedassets16.assets:130",
+      "name": "LW_yum",
+      "texture": "sharedassets16.assets:29",
+      "group": "apron-labels",
+      "rawSha256": "0feaeee8a8cfb015d2aec9806a01fea180b2862ab5e68516555cbee17d588b88"
+    },
+    {
+      "id": "sharedassets16.assets:134",
+      "name": "LW_unsure",
+      "texture": "sharedassets16.assets:33",
+      "group": "apron-labels",
+      "rawSha256": "8e18ea31d901b669f126460d0a2a42239e819d5faef81f1dd12feeb0f264613f"
+    },
+    {
+      "id": "sharedassets16.assets:153",
+      "name": "mod_book",
+      "texture": "sharedassets16.assets:52",
+      "group": "modeus-book",
+      "rawSha256": "73b719eb24be6635668b6a5e19c44583cbffa4dfb1c68ccb7c1aeca5f27815f7"
+    },
+    {
+      "id": "sharedassets16.assets:160",
+      "name": "man_pc",
+      "texture": "sharedassets16.assets:59",
+      "group": "apron-labels",
+      "rawSha256": "ccbd79f9dec9638fafb55816a46a047e3e1776ec187f09da55993d2a68dd8159"
+    },
+    {
+      "id": "sharedassets16.assets:162",
+      "name": "LW_talk",
+      "texture": "sharedassets16.assets:61",
+      "group": "apron-labels",
+      "rawSha256": "6f389621405153185d08d758b2c9235b8b8f786cc5efb2b426e80b4c752d44e3"
+    },
+    {
+      "id": "sharedassets16.assets:177",
+      "name": "police_2",
+      "texture": "sharedassets16.assets:76",
+      "group": "police-labels",
+      "rawSha256": "c9c2228753500ed766b3043110903ee8dcb01f3451d4f7e67efe4d38d016dcc7"
+    },
+    {
+      "id": "sharedassets16.assets:178",
+      "name": "police_1",
+      "texture": "sharedassets16.assets:77",
+      "group": "police-labels",
+      "rawSha256": "5536a6a34ef6fc3f6c4336b5e1b2bb60c0fe0c1665aa77554c4311236eaea395"
+    },
+    {
+      "id": "sharedassets16.assets:182",
+      "name": "LW_pc",
+      "texture": "sharedassets16.assets:81",
+      "group": "apron-labels",
+      "rawSha256": "5ef368d926f1b576aa6ad62a0f588a5ab768d9ed1951df0c05178df0125a88ac"
+    },
+    {
+      "id": "sharedassets16.assets:183",
+      "name": "man_pc2",
+      "texture": "sharedassets16.assets:82",
+      "group": "apron-labels",
+      "rawSha256": "6dd6483c2902bd54cf0e1f32dcd068e332022802bcbca0bbdedb0018d5cf5af6"
+    },
+    {
+      "id": "sharedassets16.assets:187",
+      "name": "policeCar",
+      "texture": "sharedassets16.assets:86",
+      "group": "police-labels",
+      "rawSha256": "60bf1844cafc099bbda3affb3b6630e03ab88aeb480b614b3fcacab5fa344535"
+    },
+    {
+      "id": "sharedassets6.assets:30",
+      "name": "penta3",
+      "texture": "sharedassets6.assets:10",
+      "group": "ritual-symbols",
+      "rawSha256": "55a2618397436b06012a6fd83fde2e387393f754a0ba618b96037ae90c5cc462"
+    }
+  ],
+  "spriteRenderers": [
+    {
+      "id": "sharedassets1.assets:241",
+      "sprite": "sharedassets1.assets:109",
+      "gameObject": "sharedassets1.assets:170",
+      "gameObjectName": "D_death",
+      "activeSelf": true,
+      "enabled": true,
+      "rawSha256": "4a2f0a6df7951714d944f95812908a4def5b2a60d1ec30476cf7bbb806e0281d"
+    },
+    {
+      "id": "level24:959",
+      "sprite": "sharedassets24.assets:17",
+      "gameObject": "level24:24",
+      "gameObjectName": "labCogitators2",
+      "activeSelf": true,
+      "enabled": true,
+      "rawSha256": "0141079979181a642e0a49212fa9484132d0df3022da60c4df7c3aada0a7042f"
+    },
+    {
+      "id": "level24:1013",
+      "sprite": "sharedassets24.assets:20",
+      "gameObject": "level24:324",
+      "gameObjectName": "sector0001",
+      "activeSelf": true,
+      "enabled": true,
+      "rawSha256": "bcfe0737378b611e29ac58fc0dcf456fa1b098dc1f3ea688d2596b77d72eb6c2"
+    },
+    {
+      "id": "level24:1051",
+      "sprite": "sharedassets24.assets:16",
+      "gameObject": "level24:239",
+      "gameObjectName": "labCogitators4",
+      "activeSelf": true,
+      "enabled": true,
+      "rawSha256": "6e4fbee7e9768b29afceeda26c5a56d024e09e004dcf7747a66309e763715a9d"
+    },
+    {
+      "id": "level23:798",
+      "sprite": "sharedassets23.assets:22",
+      "gameObject": "level23:79",
+      "gameObjectName": "labCogitators1",
+      "activeSelf": true,
+      "enabled": true,
+      "rawSha256": "273f0fcab24827b65a8b64ce496951def46ae63c6f3ceb80230efc185b571281"
+    },
+    {
+      "id": "level23:817",
+      "sprite": "sharedassets23.assets:28",
+      "gameObject": "level23:269",
+      "gameObjectName": "sector0001",
+      "activeSelf": true,
+      "enabled": true,
+      "rawSha256": "bd1d75655abd24e5effb0342569c214bd7f8ed8f835dd0aba730e4bf1c38c08a"
+    },
+    {
+      "id": "level23:837",
+      "sprite": "sharedassets23.assets:26",
+      "gameObject": "level23:159",
+      "gameObjectName": "labCogitators3",
+      "activeSelf": true,
+      "enabled": true,
+      "rawSha256": "2f35702b530d83b17cb547f44c7a2812081257497daf60ff903b7ce90705329d"
+    },
+    {
+      "id": "level22:901",
+      "sprite": "sharedassets22.assets:13",
+      "gameObject": "level22:308",
+      "gameObjectName": "sector0001",
+      "activeSelf": true,
+      "enabled": true,
+      "rawSha256": "ba9a0cef318d84f2842dc8c66f0142b3453e5396153b20395cd5704f67951255"
+    },
+    {
+      "id": "level25:809",
+      "sprite": "sharedassets23.assets:22",
+      "gameObject": "level25:79",
+      "gameObjectName": "labCogitators1",
+      "activeSelf": true,
+      "enabled": true,
+      "rawSha256": "273f0fcab24827b65a8b64ce496951def46ae63c6f3ceb80230efc185b571281"
+    },
+    {
+      "id": "level25:826",
+      "sprite": "sharedassets25.assets:7",
+      "gameObject": "level25:274",
+      "gameObjectName": "sector0001",
+      "activeSelf": true,
+      "enabled": true,
+      "rawSha256": "9d2706efa53abd7cbc72db12c420b29d1e9bb2eb7232159c394dbe22c7cae0ed"
+    },
+    {
+      "id": "level25:855",
+      "sprite": "sharedassets24.assets:17",
+      "gameObject": "level25:216",
+      "gameObjectName": "labCogitators2",
+      "activeSelf": true,
+      "enabled": true,
+      "rawSha256": "11edb4f98f2f6814c76ab0038231964b572bf5a05ecd323ef896776d3972fcbe"
+    },
+    {
+      "id": "level27:2247",
+      "sprite": "sharedassets21.assets:174",
+      "gameObject": "level27:758",
+      "gameObjectName": "sector0001",
+      "activeSelf": true,
+      "enabled": true,
+      "rawSha256": "ddfc42271cbe16fa1b45383277a6d7e42d3bebc03e719802db51aa520ff93345"
+    },
+    {
+      "id": "level16:1314",
+      "sprite": "sharedassets16.assets:187",
+      "gameObject": "level16:14",
+      "gameObjectName": "policeCar",
+      "activeSelf": true,
+      "enabled": true,
+      "rawSha256": "1b0a9e1166e46660a96a8eea93f826d6a1acc45166fd799705570cb889b14bd1"
+    },
+    {
+      "id": "level26:1360",
+      "sprite": "sharedassets26.assets:10",
+      "gameObject": "level26:445",
+      "gameObjectName": "sector0001",
+      "activeSelf": true,
+      "enabled": true,
+      "rawSha256": "0aea9f08c5c6e1d18f6f03d76692d07069770e1262caf9a66cbc5bc31093a6f2"
+    },
+    {
+      "id": "level26:1391",
+      "sprite": "sharedassets23.assets:26",
+      "gameObject": "level26:252",
+      "gameObjectName": "labCogitators3",
+      "activeSelf": true,
+      "enabled": true,
+      "rawSha256": "ddf702d536396a20e81f09e5ee964a96b0bc55cae32bddb11d4abcd7009f2f50"
+    },
+    {
+      "id": "level26:1408",
+      "sprite": "sharedassets24.assets:17",
+      "gameObject": "level26:349",
+      "gameObjectName": "labCogitators2",
+      "activeSelf": true,
+      "enabled": true,
+      "rawSha256": "c831a1ddaffe1099437be35c0fe282a0e7c3915aca11a85fcc0ac48c162ca73a"
+    },
+    {
+      "id": "level21:684",
+      "sprite": "sharedassets21.assets:174",
+      "gameObject": "level21:232",
+      "gameObjectName": "sector0001",
+      "activeSelf": true,
+      "enabled": true,
+      "rawSha256": "63a4f007c958f418d96a5867ded17521a697a20d52859729499b8e53a500f3ec"
+    }
+  ],
+  "animationClips": [
+    {
+      "id": "sharedassets1.assets:70",
+      "name": "D_deathAnim",
+      "references": [
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[0]",
+          "sprite": "sharedassets1.assets:109"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[1]",
+          "sprite": "sharedassets1.assets:145"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[2]",
+          "sprite": "sharedassets1.assets:131"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[3]",
+          "sprite": "sharedassets1.assets:140"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[4]",
+          "sprite": "sharedassets1.assets:146"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[5]",
+          "sprite": "sharedassets1.assets:157"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[6]",
+          "sprite": "sharedassets1.assets:126"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[7]",
+          "sprite": "sharedassets1.assets:144"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[8]",
+          "sprite": "sharedassets1.assets:160"
+        }
+      ],
+      "rawSha256": "e81e1d766da7a308f57969145f53dfd3b10d87354278827ceff2ae6633d307df"
+    },
+    {
+      "id": "sharedassets23.assets:14",
+      "name": "cog1_idle",
+      "references": [
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[0]",
+          "sprite": "sharedassets23.assets:23"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[1]",
+          "sprite": "sharedassets23.assets:29"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[2]",
+          "sprite": "sharedassets23.assets:25"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[3]",
+          "sprite": "sharedassets23.assets:23"
+        }
+      ],
+      "rawSha256": "dade8153c211ff8acf45f79d8e2063bd9ebd90b6e72db499ca0a5d1beccb8c10"
+    },
+    {
+      "id": "sharedassets23.assets:15",
+      "name": "cog1_off",
+      "references": [
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[0]",
+          "sprite": "sharedassets23.assets:22"
+        }
+      ],
+      "rawSha256": "e4eb07e7dcedc214f34901c4a821f9f5a2dfc58824d73b0bda6f946124d2384a"
+    },
+    {
+      "id": "sharedassets23.assets:16",
+      "name": "cog3_idle",
+      "references": [
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[0]",
+          "sprite": "sharedassets23.assets:20"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[1]",
+          "sprite": "sharedassets23.assets:21"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[2]",
+          "sprite": "sharedassets23.assets:20"
+        }
+      ],
+      "rawSha256": "0e79e25f7e002a0430190e08ac0458c90746de687b4b48ccbc4cc6ff3e6e2397"
+    },
+    {
+      "id": "sharedassets23.assets:17",
+      "name": "cog3_off",
+      "references": [
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[0]",
+          "sprite": "sharedassets23.assets:26"
+        }
+      ],
+      "rawSha256": "a3ccb73f0d5050b18bf90be75555b4cd3c9fc5e55242ccb7b841214738fde974"
+    },
+    {
+      "id": "sharedassets24.assets:11",
+      "name": "cog2_idle",
+      "references": [
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[0]",
+          "sprite": "sharedassets24.assets:21"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[1]",
+          "sprite": "sharedassets24.assets:18"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[2]",
+          "sprite": "sharedassets24.assets:15"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[3]",
+          "sprite": "sharedassets24.assets:21"
+        }
+      ],
+      "rawSha256": "ce3308d13b334a9a04e0847c1d27439f2b68ec443fd038c9096798b8d9ec09f5"
+    },
+    {
+      "id": "sharedassets24.assets:12",
+      "name": "cog2_off",
+      "references": [
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[0]",
+          "sprite": "sharedassets24.assets:17"
+        }
+      ],
+      "rawSha256": "e82d4cfd3cc8b4a27de1b92bd3b07e170f39ccfd0c546722d581a9ac32b931d0"
+    },
+    {
+      "id": "sharedassets0.assets:284",
+      "name": "successAnim",
+      "references": [
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[0]",
+          "sprite": "sharedassets0.assets:490"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[1]",
+          "sprite": "sharedassets0.assets:536"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[2]",
+          "sprite": "sharedassets0.assets:486"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[3]",
+          "sprite": "sharedassets0.assets:382"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[4]",
+          "sprite": "sharedassets0.assets:601"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[5]",
+          "sprite": "sharedassets0.assets:427"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[6]",
+          "sprite": "sharedassets0.assets:613"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[7]",
+          "sprite": "sharedassets0.assets:499"
+        }
+      ],
+      "rawSha256": "21a9d45583f0af1933dc9100b07ca777072662e0dc9c664dda16c4289a99a0de"
+    },
+    {
+      "id": "sharedassets14.assets:36",
+      "name": "sucessGAnim",
+      "references": [
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[0]",
+          "sprite": "sharedassets14.assets:70"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[1]",
+          "sprite": "sharedassets14.assets:41"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[2]",
+          "sprite": "sharedassets14.assets:56"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[3]",
+          "sprite": "sharedassets14.assets:54"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[4]",
+          "sprite": "sharedassets14.assets:49"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[5]",
+          "sprite": "sharedassets14.assets:71"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[6]",
+          "sprite": "sharedassets14.assets:61"
+        },
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[7]",
+          "sprite": "sharedassets14.assets:60"
+        }
+      ],
+      "rawSha256": "8f69b94ae4b84c6219dc1bf903198ffa7d9c006a68b190744af27ea3f65a4691"
+    },
+    {
+      "id": "sharedassets14.assets:37",
+      "name": "sucessGIdle",
+      "references": [
+        {
+          "field": ".m_ClipBindingConstant.pptrCurveMapping[16]",
+          "sprite": "sharedassets14.assets:60"
+        }
+      ],
+      "rawSha256": "d351a9328238c3bb6c3b462b456f8a0b090779f64160bc6a8aae74929a612a81"
+    }
+  ],
+  "unmatchedTextures": [],
+  "boundary": "All native Sprite-to-texture, SpriteRenderer-to-sprite and AnimationClip PPtr references. UI.Image and custom component sprite consumers are not covered by this report. No dynamic activation or timeline order inferred.",
+  "gameWrites": false
+}

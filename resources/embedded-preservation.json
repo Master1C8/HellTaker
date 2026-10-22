@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "game": "helltaker",
+  "scope": "Exact preservation subset of the 67 known embedded findings; not an exhaustive artwork inventory.",
+  "sourceFindingsSha256": "0c87ed52772e8bbaafb72d0e10f0853ed3e47376dd340da14b08cf7ce52b063c",
+  "assets": [
+    {
+      "id": "sharedassets1.assets:10",
+      "pngSha256": "e99b136d5c4cb1dd77dc4f15292e36493347a92f4090762a45ca48dc0b0c3cb4",
+      "group": "bad-end",
+      "reason": "Textless opening illustration."
+    },
+    {
+      "id": "sharedassets18.assets:2",
+      "pngSha256": "64e9981dab0fc1dff5bd56f949638b3cd5dc67e5b009f2b63b2ff5ffa6fe5096",
+      "group": "title-letter-sprites",
+      "reason": "Preserve official HELLTAKER branding and letter identity."
+    },
+    {
+      "id": "sharedassets18.assets:3",
+      "pngSha256": "7b3cca12442762e6079d4aea46686301897d91442fa00c9062b2e285ddafd2f9",
+      "group": "title-letter-sprites",
+      "reason": "Preserve official HELLTAKER branding and letter identity."
+    },
+    {
+      "id": "sharedassets18.assets:4",
+      "pngSha256": "ba3794b6d3e0ccc92862bb68ff4183d75201034edb255051f35d81e0a4e2f28b",
+      "group": "title-letter-sprites",
+      "reason": "Preserve official HELLTAKER branding and letter identity."
+    },
+    {
+      "id": "sharedassets18.assets:5",
+      "pngSha256": "93ca33e5005efb2167221a8bbdd62bcbdba2d6c2a1f8c7d0cea9f4392acde997",
+      "group": "title-letter-sprites",
+      "reason": "Preserve official HELLTAKER branding and letter identity."
+    },
+    {
+      "id": "sharedassets18.assets:6",
+      "pngSha256": "b5a37d93594a6f8f9709d1de6b9231d62150afe900c17b8a85ef5e673132e0b9",
+      "group": "title-letter-sprites",
+      "reason": "Preserve official HELLTAKER branding and letter identity."
+    },
+    {
+      "id": "sharedassets18.assets:7",
+      "pngSha256": "115e07082a2449dcdf4d52efd1647174b3e4c2b296cb1b6c26c3f244fef70eec",
+      "group": "title-letter-sprites",
+      "reason": "Preserve official HELLTAKER branding and letter identity."
+    },
+    {
+      "id": "sharedassets18.assets:8",
+      "pngSha256": "8523ff8fa04f6962fbbe2248fac808d368fe4a6abbe624dcf07b227e09ec7419",
+      "group": "title-letter-sprites",
+      "reason": "Preserve official HELLTAKER branding and letter identity."
+    },
+    {
+      "id": "sharedassets0.assets:79",
+      "pngSha256": "cf0b433ad2ebb98c8b81be3ac70b7ddab08cfeeb3871d97f45d71c3eb36f7745",
+      "group": "ritual-symbols",
+      "reason": "Preserve encoded direction clue and placeholder."
+    },
+    {
+      "id": "sharedassets0.assets:107",
+      "pngSha256": "fae60c5a993c68c6ec745a48f3f7c790d230d06eaa8348eb6a476432dd0cc864",
+      "group": "ritual-symbols",
+      "reason": "Preserve encoded direction clue and placeholder."
+    },
+    {
+      "id": "sharedassets0.assets:127",
+      "pngSha256": "8b73d5fa376b83302c22f7efd3b94a5d166ff7367bfcac3da8cac16bd24c810a",
+      "group": "ritual-symbols",
+      "reason": "Preserve encoded direction clue and placeholder."
+    },
+    {
+      "id": "sharedassets0.assets:147",
+      "pngSha256": "e1a8f684fbf097a65512ffe834e393010999c04589ea117273c176e5461aca49",
+      "group": "ritual-symbols",
+      "reason": "Preserve encoded direction clue and placeholder."
+    },
+    {
+      "id": "sharedassets4.assets:13",
+      "pngSha256": "83504b92ec1e31cc4de623ebba67d060e7f3be37795a6bef83e47f28d8e8765e",
+      "group": "ritual-symbols",
+      "reason": "Preserve encoded direction clue and placeholder."
+    },
+    {
+      "id": "sharedassets5.assets:16",
+      "pngSha256": "4f4f46752102208545c33ff1a3a13a199f14bcf36296818e1a5bdb3e9bcf6d2a",
+      "group": "ritual-symbols",
+      "reason": "Preserve encoded direction clue and placeholder."
+    },
+    {
+      "id": "sharedassets6.assets:10",
+      "pngSha256": "8e49d53175ca8663bd32809d58fed5c71698e5724d757731a3ef453e1a00273a",
+      "group": "ritual-symbols",
+      "reason": "Preserve encoded direction clue and placeholder."
+    },
+    {
+      "id": "sharedassets23.assets:2",
+      "pngSha256": "3dd08fd49ea3ceedb0ca8b16bc168e62fa06f12d5314e2ea0b3b54b79d899f19",
+      "group": "lab-signage",
+      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+    },
+    {
+      "id": "sharedassets23.assets:3",
+      "pngSha256": "5f34d25d88f0d19977c4f82a792bd630652ba6444947ded2a20af19eeb86d90e",
+      "group": "lab-signage",
+      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+    },
+    {
+      "id": "sharedassets23.assets:4",
+      "pngSha256": "5b713ebb86f551e6e0deacf971037972eb015813b96eb4f3e6d0f0e57d35bd60",
+      "group": "lab-signage",
+      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+    },
+    {
+      "id": "sharedassets23.assets:5",
+      "pngSha256": "83781b3a426823cdd9ecd4b8259b3a17ba536f7668f4d4e6c21305e1727b959d",
+      "group": "lab-signage",
+      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+    },
+    {
+      "id": "sharedassets23.assets:7",
+      "pngSha256": "30caeb9c05c373553b072e2d2e53715f4b0acd78728dbf65c46d206e959a2dd0",
+      "group": "lab-signage",
+      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+    },
+    {
+      "id": "sharedassets23.assets:8",
+      "pngSha256": "0afd876f1f261a650f9ef2c03320bbb73c61ec5218ac2c0e422d9f97100c0abe",
+      "group": "lab-signage",
+      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+    },
+    {
+      "id": "sharedassets23.assets:11",
+      "pngSha256": "d12f1fe669f804fbabcd8dddc48fb03247857abe830efe61c938487417f9e6d2",
+      "group": "lab-signage",
+      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+    },
+    {
+      "id": "sharedassets24.assets:3",
+      "pngSha256": "91b67b383fbf0dc2b5cb09064bdd4bb2cb7429c667fc9abe6302a4ee80f750d4",
+      "group": "lab-signage",
+      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+    },
+    {
+      "id": "sharedassets24.assets:4",
+      "pngSha256": "4f4f43342004fe9cade462a6c6a9af661d7107673d0b5dcf5b7046febf4b18d5",
+      "group": "lab-signage",
+      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+    },
+    {
+      "id": "sharedassets24.assets:5",
+      "pngSha256": "88fbb63a6ca66f106e546fe0c7b1cb84ff3df3941169bd4e590396dff29e58ce",
+      "group": "lab-signage",
+      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+    },
+    {
+      "id": "sharedassets24.assets:6",
+      "pngSha256": "fa4f4c6603f60a633fef5110c14e078480b31aed20c1ad08ea92285291bc964b",
+      "group": "lab-signage",
+      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+    },
+    {
+      "id": "sharedassets24.assets:9",
+      "pngSha256": "9dba627111ca97796fbbc2a7e76d41b1d3780d5df129f8e3698c786dea45fb6b",
+      "group": "lab-signage",
+      "reason": "Preserve stylized instrument display and state variants; no invented plaintext."
+    }
+  ],
+  "count": 27,
+  "checks": [
+    "Verify exact decoded source image content for every protected ID after native rebuild.",
+    "Verify no translated texture patch targets this protection set."
+  ],
+  "runtime": "pending"
+}

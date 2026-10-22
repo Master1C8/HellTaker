@@ -636,7 +636,10 @@
   "embeddedNativeReview": {
     "report": "evidence/embedded-native-review-01.json",
     "reviewedAssets": 23,
-    "status": "23 exact PNG hashes verified; source wording and animation constraints recorded; full embedded inventory pending"
+    "status": "Known success/phase/death/laboratory and encoded/title groups have native review evidence. All 67 target textures map to sprites; 27 artwork IDs explicitly preserved. Full export completeness and runtime acceptance remain pending.",
+    "additionalReview": "evidence/embedded-native-review-02/visual-review.json",
+    "consumerGraph": "evidence/embedded-native-review-02/sprite-and-lab-consumers.json",
+    "preservation": "resources/embedded-preservation.json"
   },
   "ritualContract": {
     "report": "evidence/ritual-contract-02.json",

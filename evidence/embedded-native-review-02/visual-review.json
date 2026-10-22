@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "scope": "Eight remaining death frames and all twelve laboratory frames inspected at native size. Earlier final death frame is covered in embedded-native-review-01.",
+  "assets": [
+    {
+      "id": "sharedassets1.assets:10",
+      "name": "dialogueDeathExport0001",
+      "path": "evidence/texture-discovery-v1/images/sharedassets1.assets-10.png",
+      "sha256": "e99b136d5c4cb1dd77dc4f15292e36493347a92f4090762a45ca48dc0b0c3cb4",
+      "observation": "Textless opening: skull only. Preserve this frame unchanged."
+    },
+    {
+      "id": "sharedassets1.assets:27",
+      "name": "dialogueDeathExport0007",
+      "path": "evidence/texture-discovery-v1/images/sharedassets1.assets-27.png",
+      "sha256": "459437c64b3c4a1b192f1989a48e144f70694aae911dd5e1e16165857ea6afd7",
+      "observation": "BAD END visible; retain skull, spear, fragments and frame-specific pose during future text adaptation."
+    },
+    {
+      "id": "sharedassets1.assets:32",
+      "name": "dialogueDeathExport0003",
+      "path": "evidence/texture-discovery-v1/images/sharedassets1.assets-32.png",
+      "sha256": "69e40e5052029506a5afc098609208ec9561dc7ac1aa41291abb52b0cb730aa1",
+      "observation": "BAD END visible; retain skull, spear, fragments and frame-specific pose during future text adaptation."
+    },
+    {
+      "id": "sharedassets1.assets:41",
+      "name": "dialogueDeathExport0004",
+      "path": "evidence/texture-discovery-v1/images/sharedassets1.assets-41.png",
+      "sha256": "f1f3fc967aa54384f3ce41a9b0cb650bffd97c0ed36b772447ea4691b5b709b2",
+      "observation": "BAD END visible; retain skull, spear, fragments and frame-specific pose during future text adaptation."
+    },
+    {
+      "id": "sharedassets1.assets:45",
+      "name": "dialogueDeathExport0008",
+      "path": "evidence/texture-discovery-v1/images/sharedassets1.assets-45.png",
+      "sha256": "2c0982d76c6389e2450cd79ae65f7cba28066668a2d4132e05f1aa5e426a205c",
+      "observation": "BAD END visible; retain skull, spear, fragments and frame-specific pose during future text adaptation."
+    },
+    {
+      "id": "sharedassets1.assets:46",
+      "name": "dialogueDeathExport0002",
+      "path": "evidence/texture-discovery-v1/images/sharedassets1.assets-46.png",
+      "sha256": "8ec34cb502b2bb80db4089141eb31820da46963f6d286f764fee6da0ee4beed6",
+      "observation": "BAD END visible; retain skull, spear, fragments and frame-specific pose during future text adaptation."
+    },
+    {
+      "id": "sharedassets1.assets:47",
+      "name": "dialogueDeathExport0005",
+      "path": "evidence/texture-discovery-v1/images/sharedassets1.assets-47.png",
+      "sha256": "99c3d46cacf2a917a0b3f096fc2468289f5de70132e123ec0453e84bc83cdfab",
+      "observation": "BAD END visible; retain skull, spear, fragments and frame-specific pose during future text adaptation."
+    },
+    {
+      "id": "sharedassets1.assets:58",
+      "name": "dialogueDeathExport0006",
+      "path": "evidence/texture-discovery-v1/images/sharedassets1.assets-58.png",
+      "sha256": "0f761770eefae80ec43ff314487ddbaaaf0644f0d35bbe3eec4f58d8fd7d9d76",
+      "observation": "BAD END visible; retain skull, spear, fragments and frame-specific pose during future text adaptation."
+    },
+    {
+      "id": "sharedassets23.assets:2",
+      "name": "labCogitators0010",
+      "path": "evidence/texture-discovery-v1/images/sharedassets23.assets-2.png",
+      "sha256": "3dd08fd49ea3ceedb0ca8b16bc168e62fa06f12d5314e2ea0b3b54b79d899f19",
+      "observation": "No lettering; blank/instrument panel."
+    },
+    {
+      "id": "sharedassets23.assets:3",
+      "name": "labCogitators0011",
+      "path": "evidence/texture-discovery-v1/images/sharedassets23.assets-3.png",
+      "sha256": "5f34d25d88f0d19977c4f82a792bd630652ba6444947ded2a20af19eeb86d90e",
+      "observation": "No lettering; blank/instrument panel."
+    },
+    {
+      "id": "sharedassets23.assets:4",
+      "name": "labCogitators0004",
+      "path": "evidence/texture-discovery-v1/images/sharedassets23.assets-4.png",
+      "sha256": "5b713ebb86f551e6e0deacf971037972eb015813b96eb4f3e6d0f0e57d35bd60",
+      "observation": "No lettering; blank/instrument panel."
+    },
+    {
+      "id": "sharedassets23.assets:5",
+      "name": "labCogitators0001",
+      "path": "evidence/texture-discovery-v1/images/sharedassets23.assets-5.png",
+      "sha256": "83781b3a426823cdd9ecd4b8259b3a17ba536f7668f4d4e6c21305e1727b959d",
+      "observation": "Stylized glyph display; no reliable plaintext transcription. Preserve original artwork and corresponding idle/off state."
+    },
+    {
+      "id": "sharedassets23.assets:7",
+      "name": "labCogitators0003",
+      "path": "evidence/texture-discovery-v1/images/sharedassets23.assets-7.png",
+      "sha256": "30caeb9c05c373553b072e2d2e53715f4b0acd78728dbf65c46d206e959a2dd0",
+      "observation": "Stylized glyph display; no reliable plaintext transcription. Preserve original artwork and corresponding idle/off state."
+    },
+    {
+      "id": "sharedassets23.assets:8",
+      "name": "labCogitators0012",
+      "path": "evidence/texture-discovery-v1/images/sharedassets23.assets-8.png",
+      "sha256": "0afd876f1f261a650f9ef2c03320bbb73c61ec5218ac2c0e422d9f97100c0abe",
+      "observation": "No lettering; blank/instrument panel."
+    },
+    {
+      "id": "sharedassets23.assets:11",
+      "name": "labCogitators0002",
+      "path": "evidence/texture-discovery-v1/images/sharedassets23.assets-11.png",
+      "sha256": "d12f1fe669f804fbabcd8dddc48fb03247857abe830efe61c938487417f9e6d2",
+      "observation": "Stylized glyph display; no reliable plaintext transcription. Preserve original artwork and corresponding idle/off state."
+    },
+    {
+      "id": "sharedassets24.assets:3",
+      "name": "labCogitators0007",
+      "path": "evidence/texture-discovery-v1/images/sharedassets24.assets-3.png",
+      "sha256": "91b67b383fbf0dc2b5cb09064bdd4bb2cb7429c667fc9abe6302a4ee80f750d4",
+      "observation": "Stylized glyph display; no reliable plaintext transcription. Preserve original artwork and corresponding idle/off state."
+    },
+    {
+      "id": "sharedassets24.assets:4",
+      "name": "labCogitators0009",
+      "path": "evidence/texture-discovery-v1/images/sharedassets24.assets-4.png",
+      "sha256": "4f4f43342004fe9cade462a6c6a9af661d7107673d0b5dcf5b7046febf4b18d5",
+      "observation": "No lettering; blank/instrument panel."
+    },
+    {
+      "id": "sharedassets24.assets:5",
+      "name": "labCogitators0008",
+      "path": "evidence/texture-discovery-v1/images/sharedassets24.assets-5.png",
+      "sha256": "88fbb63a6ca66f106e546fe0c7b1cb84ff3df3941169bd4e590396dff29e58ce",
+      "observation": "No lettering; blank/instrument panel."
+    },
+    {
+      "id": "sharedassets24.assets:6",
+      "name": "labCogitators0006",
+      "path": "evidence/texture-discovery-v1/images/sharedassets24.assets-6.png",
+      "sha256": "fa4f4c6603f60a633fef5110c14e078480b31aed20c1ad08ea92285291bc964b",
+      "observation": "Stylized glyph display; no reliable plaintext transcription. Preserve original artwork and corresponding idle/off state."
+    },
+    {
+      "id": "sharedassets24.assets:9",
+      "name": "labCogitators0005",
+      "path": "evidence/texture-discovery-v1/images/sharedassets24.assets-9.png",
+      "sha256": "9dba627111ca97796fbbc2a7e76d41b1d3780d5df129f8e3698c786dea45fb6b",
+      "observation": "Stylized glyph display; no reliable plaintext transcription. Preserve original artwork and corresponding idle/off state."
+    }
+  ],
+  "reviewedCount": 20,
+  "labSheet": {
+    "path": "evidence/embedded-native-review-02/laboratory-native-sheet.png",
+    "sha256": "11dfaba5e25714781b169f9c769b6e13ff64e75a639fc1955fcbb7be8cfe376a",
+    "rendering": "Native pixels alpha-composited on #303039; no rescaling or original file changes."
+  },
+  "consumerEvidence": "evidence/embedded-native-review-02/sprite-and-lab-consumers.json",
+  "decisions": [
+    "Death animation has one textless opening and eight BAD END frames. Preserve the textless frame and per-frame illustration.",
+    "Laboratory glyphs are part of idle instrument displays. LabScript.PillarBrk sends off after the final pillar; controller clips include the blank-panel state. Preserve all twelve laboratory texture images and controller identities for every locale.",
+    "No claimed plaintext meaning for laboratory glyphs; do not invent captions, replace them with ordinary alphabet letters, or change Roman numeral-like marks."
+  ],
+  "limits": [
+    "Static source and native-image review only; runtime transition timing not verified.",
+    "Sprite reference-map indices are not independently decoded keyframe timestamps.",
+    "This receipt covers known findings, not all 997 exported textures."
+  ]
+}
