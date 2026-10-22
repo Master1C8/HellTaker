@@ -1,0 +1,13 @@
+{
+  "status": "prepared; native capture pending",
+  "artifact": "build/separator-display-probe-01",
+  "verification": {
+    "packs": 2,
+    "tablesPerPack": 47,
+    "changedRecordsPerPack": 1,
+    "pairDifference": "Only row 20: U+0020 versus U+2028",
+    "followingPrompt": "Unchanged, including ENTER/A controls",
+    "nativeAssetsChanged": 0
+  },
+  "next": "Capture both exact packs in the existing isolated preview with native-window backend and without advance flags; inspect line baselines and following prompt. No production separator policy change."
+}

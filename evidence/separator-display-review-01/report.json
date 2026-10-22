@@ -1,0 +1,46 @@
+{
+  "status": "paired probe built; native rendering untested",
+  "variants": {
+    "space": {
+      "pack": "space",
+      "fingerprint": "9b5fd612a5d3e167bc890e0d49898d8f1a696ffddd2b8191e456a7354e7f3366",
+      "text": "UPPER LOWER",
+      "changedSourceIds": [
+        "local/m1.json:L0020"
+      ]
+    },
+    "line-separator": {
+      "pack": "line-separator",
+      "fingerprint": "dab98646b2aeb868c33b00fbf8129027e552ee90660c7c079f60dc24b31a91ae",
+      "text": "UPPER\u2028LOWER",
+      "changedSourceIds": [
+        "local/m1.json:L0020"
+      ]
+    }
+  },
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "consumer": {
+    "renderer": "level0:458",
+    "font": "sharedassets0.assets:358",
+    "serializedFontStyle": 0,
+    "serializedFontSize": 36,
+    "origin": "level0:414:dialogueArray[8]",
+    "role": "dialogue-body",
+    "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+  },
+  "bindingSha256": "3d9b1dc125fbf66c642d2b9eebd5c39d2d94ebfbf6d2c9402093b3275ab35ba6",
+  "recipeSha256": "bf5f42bd5c4f3631bc8f869f8fece57a1a518b5805ebafdbcf1cd484fc92f2d7",
+  "coreSha256": "00dfa7208c56db146cc6c75ff4e296558c15fcf40a2952bfb1e292f9af057d83",
+  "reviewProtocol": [
+    "Capture each opening without advancing using the existing isolated runner.",
+    "Compare UPPER and LOWER baselines; only the separator differs between packs.",
+    "Review the unchanged following ENTER/A prompt for clipping or overlap.",
+    "A visible break does not certify full dialogue fit or continuation.",
+    "Do not advance using an opening guard trained on a different text sample."
+  ],
+  "limits": [
+    "English technical labels are not locale translations.",
+    "No font, texture, scene, engine or installed game writes.",
+    "This pair does not approve U+2028 for production wrapping."
+  ]
+}
