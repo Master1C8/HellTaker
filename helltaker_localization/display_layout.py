@@ -131,4 +131,4 @@ def layout_block(records, font_bytes, locale, budget):
             'usedHeightPx': len(lines) * budget.line_height_px,
             'limits': ['Explicit line-cell budget; actual native baseline/metrics must be bound separately.',
                        'Trailing spaces preserved and measured conservatively.',
-                       'No script itemization, native resource integration or runtime acceptance yet.']}
+                       'Caller must bind this layout to native consumers; this module grants no runtime acceptance.']}

@@ -1001,5 +1001,15 @@
     "next": "Native review of new candidates and combined Arabic/Persian dialogue when task-owned foreground can be verified. Complete font roles, layout consumers and corpus integration before new translation.",
     "newTranslation": false,
     "textureChanges": false
+  },
+  "clusterPool": {
+    "status": "static-pool-reuse-passed; native pooled encoding unverified",
+    "review": "evidence/cluster-pool-01/review.json",
+    "sha256": "9360799ef495885d83500e8cb108284a1d27b7d1c0915147bf4a337ecd11e194",
+    "testsPassed": 19,
+    "scope": "Optional per-font exact outline/advance reuse; five serialized sample geometries preserved. Full-corpus and native pooled encoding acceptance pending.",
+    "next": "Verify pooled encoding in the game when foreground input is available; integrate stable source IDs, font roles and actual consumer budgets into the full display compiler.",
+    "newTranslation": false,
+    "textureChanges": false
   }
 }

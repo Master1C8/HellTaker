@@ -109,6 +109,22 @@ not a renderer defect or a reason to bypass focus protection. Resume the preserv
 candidate only when task-owned foreground can be verified. Before additional runs,
 reconcile any live task process; do not treat a recorded receipt as proof of one.
 
+`evidence/cluster-pool-01/review.json` adds optional per-font cluster reuse. Identity
+includes the serialized outline, advance and bearing, so identical source letters
+with different shaped positions are not conflated. Allocation reserves all Unicode
+cmap subtables, keeps per-occurrence source mappings and rejects capacity exhaustion
+for unseen shapes. Existing shapes remain reusable after the pool fills. Deterministic
+caller record/line order determines new codepoint allocation. A failed in-memory
+compilation must be discarded; pool mutation is not transactional.
+
+Regression: 101 repeated Arabic lines consume the same slots as the first line;
+an unseen advance at full capacity rejects. A code reserved only in a secondary
+Unicode cmap must survive. Pooled read-back must preserve points, contour endpoints,
+flags and advances across all five script samples. These checks pass, and two final
+Arabic builds are byte-identical. This does not establish full-corpus or runtime
+atlas capacity. `--reuse-clusters` remains opt-in until actual native QA; existing
+reviewed unpooled candidates are preserved.
+
 `evidence/latin-layout-review-01/review.json` establishes a layout regression:
 extending the first body record to wrap onto two lines hides the unchanged next
 record. The compiler must validate assembled native dialogue blocks against both

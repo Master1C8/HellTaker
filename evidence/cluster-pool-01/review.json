@@ -1,0 +1,160 @@
+{
+  "status": "static-pool-reuse-passed; native pooled encoding unverified",
+  "rows": [
+    {
+      "locale": "ar",
+      "enabled": true,
+      "occurrences": 39,
+      "uniqueGlyphs": 32,
+      "patchSha256": "5a7b28ff263cd388875ac4dd303688c4ac9fb12a8792b91dc1915c2591bc3edb",
+      "fontSha256": "9167613bb9ef398898e07976aa769ac9bb1ad03f993d81bf0f94b426ccdce101",
+      "priorEvidence": "evidence/complex-itemization-01/ar",
+      "geometryComparison": "exact serialized points, contour endpoints, flags and total advances; occurrence source glyph mappings preserved",
+      "lines": [
+        {
+          "sourceId": "local/m1.json:L0002",
+          "geometrySha256": "c9683b665d57bf124f18a2b0093f2f9f00adf16c680e2356dac52479f8b095ac",
+          "pointCount": 963,
+          "advance": 9494
+        },
+        {
+          "sourceId": "local/m1.json:L0003",
+          "geometrySha256": "7aafec3e9fb9b3c78d91847f59759fa2250210b480e02c67d262943857285edd",
+          "pointCount": 596,
+          "advance": 7248
+        }
+      ],
+      "nativeMetricsUnchanged": true,
+      "runtime": "not-run for pooled encoding"
+    },
+    {
+      "locale": "fa",
+      "enabled": true,
+      "occurrences": 37,
+      "uniqueGlyphs": 31,
+      "patchSha256": "ae6c6b6e0b9bbe9269c740b492694b8344c9893b83fc4eae1ed2fa6ac479dcd1",
+      "fontSha256": "89c4c8f28b1573057b7bc26dcc52505fca50ce553c22f5fb10ece355ebde272b",
+      "priorEvidence": "evidence/complex-itemization-01/fa",
+      "geometryComparison": "exact serialized points, contour endpoints, flags and total advances; occurrence source glyph mappings preserved",
+      "lines": [
+        {
+          "sourceId": "local/m1.json:L0002",
+          "geometrySha256": "4935946d018323a997f01d605d4f1b44cedce54c1b2d0e66a503bdfdf78d0a87",
+          "pointCount": 918,
+          "advance": 9348
+        },
+        {
+          "sourceId": "local/m1.json:L0003",
+          "geometrySha256": "e3f09102fdd89e48e82e5758d2d277524e58b564faa4515412a50c0ddedcc80a",
+          "pointCount": 513,
+          "advance": 6521
+        }
+      ],
+      "nativeMetricsUnchanged": true,
+      "runtime": "not-run for pooled encoding"
+    },
+    {
+      "locale": "he",
+      "enabled": true,
+      "occurrences": 34,
+      "uniqueGlyphs": 32,
+      "patchSha256": "e65e627949c8cb31bcdc6dc56daea8ba501b5d3a1b1ea7b953b5a8fc5ddbda8e",
+      "fontSha256": "47b5c15981c9dec4c783b9082e7f22b130184c939787d5caf3bcc7d2bac4071f",
+      "priorEvidence": "evidence/complex-itemization-01/he",
+      "geometryComparison": "exact serialized points, contour endpoints, flags and total advances; occurrence source glyph mappings preserved",
+      "lines": [
+        {
+          "sourceId": "local/m1.json:L0002",
+          "geometrySha256": "d66488614543c400d1e6143ee4f8ac068f626ea012818cda4c0adc61683ea3c1",
+          "pointCount": 419,
+          "advance": 10384
+        },
+        {
+          "sourceId": "local/m1.json:L0003",
+          "geometrySha256": "b4f28bf4fcc0652e158a729ba356c85b3a8eb68f4c600476837ffff94a654648",
+          "pointCount": 274,
+          "advance": 7091
+        }
+      ],
+      "nativeMetricsUnchanged": true,
+      "runtime": "not-run for pooled encoding"
+    },
+    {
+      "locale": "hi",
+      "enabled": true,
+      "occurrences": 32,
+      "uniqueGlyphs": 26,
+      "patchSha256": "85c1488d2a5147df5d8834ebb1a94d35def22205350f9afa415bf2eb21f780b3",
+      "fontSha256": "b9fca61315a56275d00daf42d93e076cc2f64035f5ad0b726fa35b295cc8e1d4",
+      "priorEvidence": "evidence/complex-itemization-01/hi",
+      "geometryComparison": "exact serialized points, contour endpoints, flags and total advances; occurrence source glyph mappings preserved",
+      "lines": [
+        {
+          "sourceId": "local/m1.json:L0002",
+          "geometrySha256": "b238420b2d0f22166dded0ad1b614215cab0d64125637e2644d01150e876e1c5",
+          "pointCount": 689,
+          "advance": 11077
+        },
+        {
+          "sourceId": "local/m1.json:L0003",
+          "geometrySha256": "778db996ac6796d7ef199625c0c95229fe46d10e0a487f6bbc4048d6bd739037",
+          "pointCount": 344,
+          "advance": 6406
+        }
+      ],
+      "nativeMetricsUnchanged": true,
+      "runtime": "not-run for pooled encoding"
+    },
+    {
+      "locale": "th",
+      "enabled": true,
+      "occurrences": 37,
+      "uniqueGlyphs": 32,
+      "patchSha256": "3a9f95c524815f8327d6ce9f2963349a2532142a875e30f87bf51c0a4d3e4767",
+      "fontSha256": "c4072c3ff387314cb9f3ce119249b0b48d2c03cc3c78bc2aa7a206c469e5da9e",
+      "priorEvidence": "evidence/complex-itemization-01/th",
+      "geometryComparison": "exact serialized points, contour endpoints, flags and total advances; occurrence source glyph mappings preserved",
+      "lines": [
+        {
+          "sourceId": "local/m1.json:L0002",
+          "geometrySha256": "60b92d5e579367a8020f4cebca0eaa6c73072ed1d676b56824be3eea1cb38c92",
+          "pointCount": 654,
+          "advance": 12485
+        },
+        {
+          "sourceId": "local/m1.json:L0003",
+          "geometrySha256": "570da5139fde29e3d499be15650e3a6ca0fa6d741184a7231e8490651d8bebc2",
+          "pointCount": 359,
+          "advance": 6433
+        }
+      ],
+      "nativeMetricsUnchanged": true,
+      "runtime": "not-run for pooled encoding"
+    }
+  ],
+  "tests": {
+    "passed": 19,
+    "newPoolTests": 4,
+    "boundary": "Actual original Arabic fonts: 101 identical line occurrences reuse a full pool; unseen changed advance rejects capacity; reserved codepoints preserved, including a synthetic lower-priority Unicode cmap reservation; modified owned metrics reject; pooled and unpooled serialized full-line geometry identical. Existing five-script/layout/shaping tests retained."
+  },
+  "reproducibility": "Two Arabic runs with the final recipe produce byte-identical native asset, font, pack manifest, serialized table and patch report.",
+  "attemptAccounting": [
+    "Initial pooled builds 01 retained but not used for recipe evidence: layout-limit wording edited before all terminal handles were reconciled. Builds 02 regenerated after reconciliation.",
+    "Pool reservation changed from best cmap to all Unicode subtables; final builds 03 cover all five locales. Arabic build 04 verifies final recipe determinism.",
+    "The secondary-cmap regression initially assumed independent source cmap dictionaries and failed fixture setup. The corrected synthetic subtable now exercises the intended reservation boundary."
+  ],
+  "recipes": {
+    "helltaker_localization/display_baking.py": "0f1167ddf1b28f4da9a84c036284d6faceb0ec542e9be0064f4a2d28a9870e59",
+    "helltaker_localization/display_layout.py": "4380572dfbc745f8042db57832f49948cf95fece4dd66da30cc3595d0934f634",
+    "tools/build_shaped_dialogue_probe.py": "2397554cec2a9c8d205e373a09e5938303377f1e47f2083540461c7b48e8d6b9",
+    "tests/test_display_baking.py": "6e2ac1f831596c694d8364b395f6d7c0c6c68ecce2903750a9e6054a865a7afd"
+  },
+  "limits": [
+    "Optional --reuse-clusters only; accepted unpooled native candidates and guards are unchanged.",
+    "Synthetic samples establish neither full-corpus capacity nor dynamic-font atlas capacity.",
+    "On capacity failure the in-memory target may contain earlier allocations; discard the failed compilation. No transactional font mutation is claimed.",
+    "No game launch or input this turn: read-only initial foreground check still identified SC2 PID 73229, with no task game process.",
+    "No translation, original game, engine or texture changes."
+  ],
+  "next": "Verify pooled encoding in the game when foreground input is available; integrate stable source IDs, font roles and actual consumer budgets into the full display compiler."
+}

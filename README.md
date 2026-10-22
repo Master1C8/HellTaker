@@ -805,3 +805,12 @@ reviewed native bytes; the three new scripts have unlaunched diagnostic builds.
 A font/pack-bound opening guard passed, but the foreground safety check rejected
 Return while another application was active. No key was sent; original and preview
 files remain verified. Combined dialogue and continuation are still pending.
+
+`evidence/cluster-pool-01/review.json` records optional reuse of identical shaped
+clusters across occurrences. All five sample outputs preserve exact serialized
+geometry and metrics; repeated lines no longer allocate fresh PUA codes. Nineteen
+focused shaping/layout/baking tests pass, including exhausted-capacity rejection
+and preservation of secondary Unicode cmap reservations. Final Arabic builds are
+byte-identical. Pooled native rendering and full-corpus capacity remain unverified;
+the previously reviewed unpooled candidates are unchanged. No game was launched
+while the read-only foreground check still identified the owner's other game.

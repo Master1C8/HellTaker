@@ -33,8 +33,9 @@ def outlines(font):
     return result
 
 
-def build(locale, output, clusters=False):
+def build(locale, output, clusters=False, reuse_clusters=False):
     core.require(locale in SAMPLES, 'Explicit supported shaping probe locale required')
+    core.require(not reuse_clusters or clusters, 'Cluster reuse requires cluster baking')
     output = Path(output)
     core.require(not output.exists(), 'Output already exists')
     root = Path('/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data')
@@ -81,10 +82,12 @@ def build(locale, output, clusters=False):
     scale = target['head'].unitsPerEm / donor['head'].unitsPerEm
     spans = []
     baked = []
+    from helltaker_localization.display_baking import ClusterPool
+    pool = ClusterPool(target) if reuse_clusters else None
     for index, line in enumerate(provisional['lines']):
         if clusters:
             from helltaker_localization.display_baking import bake_clusters
-            parts = bake_clusters(target, donor, line, 0xE100 + len(baked), field['fontSize'])
+            parts = bake_clusters(target, donor, line, 0xE100 + len(baked), field['fontSize'], pool=pool)
             baked.extend(parts)
             spans.append({'sourceId': line['sourceId'], 'logical': line['logical'],
                           'encoded': ''.join(chr(p['codepoint']) for p in parts), 'clusters': parts})
@@ -186,6 +189,8 @@ def build(locale, output, clusters=False):
     (output / 'probe-font.ttf').write_bytes(payload)
     report = {'status': 'static-native-line-probe-passed; actual renderer pending', 'locale': locale,
               'asset': 'sharedassets0.assets', 'bakingMode': 'clusters' if clusters else 'whole-line',
+              'clusterReuse': {'enabled': reuse_clusters, 'occurrences': len(baked),
+                               'uniqueGlyphs': len({p['codepoint'] for p in baked})},
               'sourceSha256': core.sha(blobs['sharedassets0.assets']), 'patchSha256': core.sha(rebuilt),
               'fontSha256': core.sha(payload), 'donorSha256': core.sha(donor_bytes), 'spans': spans,
               'nativeField': field, 'rectangle': rectangle, 'sceneSha256': core.sha(blobs['level0']),
@@ -238,7 +243,8 @@ if __name__ == '__main__':
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--opening-from', type=Path, help='Reuse this exact dialogue font for a capture-only opening probe')
     parser.add_argument('--clusters', action='store_true', help='Bake positioned clusters instead of whole-line glyphs')
+    parser.add_argument('--reuse-clusters', action='store_true', help='Reuse exact serialized cluster outlines and metrics')
     parser.add_argument('--opening-line', type=int, choices=(0, 1), default=0)
     args = parser.parse_args()
-    result = opening_from_dialogue(args.locale, args.opening_from, args.output, args.opening_line) if args.opening_from else build(args.locale, args.output, args.clusters)
+    result = opening_from_dialogue(args.locale, args.opening_from, args.output, args.opening_line) if args.opening_from else build(args.locale, args.output, args.clusters, args.reuse_clusters)
     print(json.dumps(result))
