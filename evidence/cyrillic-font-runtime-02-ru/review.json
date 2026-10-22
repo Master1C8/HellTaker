@@ -1,0 +1,15 @@
+{
+  "status": "limited-opening-pass",
+  "observation": "Existing Russian draft opening and continuation prompt are both readable in the extended serif font, without visible clipping. This run did not send input.",
+  "images": {
+    "native-window.png": "0b9a7fe29f15e11b8e457dbcf65b9e6a00373cfc675ab929746c2a01f9003683"
+  },
+  "fontPatch": "evidence/cyrillic-font-patch-02",
+  "baseline": "evidence/script-runtime-01-ru/native-window.png",
+  "scope": "Opening dialogue font 358 only; font 359 has static coverage but no new role-specific runtime acceptance",
+  "limits": [
+    "Full corpus layout and Examtaker not verified",
+    "Editorial approval remains separate",
+    "Segment7 timer font unchanged"
+  ]
+}

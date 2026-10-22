@@ -1,0 +1,1527 @@
+{
+  "status": "static coverage passed; runtime role acceptance pending",
+  "asset": "sharedassets0.assets",
+  "sourceSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+  "patchSha256": "b38e5d1313fb5b1f2b5bf63148aae665f94b4304d51e91c49af6e7c107a3c658",
+  "corpusSha256": "4031615a02251231d61e0e0cf0e2d63c17ce88979bc444bcfb04648cda173cb3",
+  "glossarySha256": "771b5746765482d51d266ad1f3625539e636a000259d123b5f3641c444f50aed",
+  "requiredCharacters": " !\"()*,-./0123456789:;?ABEHIJKLMNPRSTVX[]abcdefghijklmnoprstuvwxyz{}«»ŁЁАБВГДЕЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдежзийклмнопрстуфхцчшщъыьэюяё—•",
+  "fonts": [
+    {
+      "family": "VN Revival Serif RU",
+      "weight": 500,
+      "donorScale": 0.8221288515406162,
+      "sourceSha256": "e9dcb2b502a53610381e2c55b2b5e334ba7ebb3a11da6210ab772f8ab814d21e",
+      "fontSha256": "1a76362826e32897e1b925292f7217ac7c0f0a1fcf22d5e26c5fa2e5ef87855c",
+      "added": [
+        {
+          "codepoint": 1025,
+          "glyph": "vnCyrl0401",
+          "advance": 522,
+          "bounds": [
+            30,
+            0,
+            487,
+            750
+          ]
+        },
+        {
+          "codepoint": 1040,
+          "glyph": "vnCyrl0410",
+          "advance": 589,
+          "bounds": [
+            0,
+            0,
+            589,
+            587
+          ]
+        },
+        {
+          "codepoint": 1041,
+          "glyph": "vnCyrl0411",
+          "advance": 520,
+          "bounds": [
+            30,
+            0,
+            483,
+            587
+          ]
+        },
+        {
+          "codepoint": 1042,
+          "glyph": "vnCyrl0412",
+          "advance": 547,
+          "bounds": [
+            31,
+            0,
+            500,
+            587
+          ]
+        },
+        {
+          "codepoint": 1043,
+          "glyph": "vnCyrl0413",
+          "advance": 471,
+          "bounds": [
+            31,
+            0,
+            451,
+            587
+          ]
+        },
+        {
+          "codepoint": 1044,
+          "glyph": "vnCyrl0414",
+          "advance": 612,
+          "bounds": [
+            11,
+            -155,
+            586,
+            587
+          ]
+        },
+        {
+          "codepoint": 1045,
+          "glyph": "vnCyrl0415",
+          "advance": 522,
+          "bounds": [
+            30,
+            0,
+            487,
+            587
+          ]
+        },
+        {
+          "codepoint": 1046,
+          "glyph": "vnCyrl0416",
+          "advance": 818,
+          "bounds": [
+            -6,
+            0,
+            824,
+            587
+          ]
+        },
+        {
+          "codepoint": 1047,
+          "glyph": "vnCyrl0417",
+          "advance": 495,
+          "bounds": [
+            34,
+            -8,
+            450,
+            595
+          ]
+        },
+        {
+          "codepoint": 1048,
+          "glyph": "vnCyrl0418",
+          "advance": 667,
+          "bounds": [
+            31,
+            0,
+            636,
+            587
+          ]
+        },
+        {
+          "codepoint": 1049,
+          "glyph": "vnCyrl0419",
+          "advance": 667,
+          "bounds": [
+            31,
+            0,
+            636,
+            756
+          ]
+        },
+        {
+          "codepoint": 1050,
+          "glyph": "vnCyrl041A",
+          "advance": 585,
+          "bounds": [
+            30,
+            0,
+            591,
+            587
+          ]
+        },
+        {
+          "codepoint": 1051,
+          "glyph": "vnCyrl041B",
+          "advance": 606,
+          "bounds": [
+            3,
+            -8,
+            576,
+            587
+          ]
+        },
+        {
+          "codepoint": 1052,
+          "glyph": "vnCyrl041C",
+          "advance": 788,
+          "bounds": [
+            30,
+            0,
+            758,
+            587
+          ]
+        },
+        {
+          "codepoint": 1053,
+          "glyph": "vnCyrl041D",
+          "advance": 659,
+          "bounds": [
+            31,
+            0,
+            628,
+            587
+          ]
+        },
+        {
+          "codepoint": 1054,
+          "glyph": "vnCyrl041E",
+          "advance": 616,
+          "bounds": [
+            43,
+            -8,
+            572,
+            595
+          ]
+        },
+        {
+          "codepoint": 1055,
+          "glyph": "vnCyrl041F",
+          "advance": 651,
+          "bounds": [
+            31,
+            0,
+            620,
+            587
+          ]
+        },
+        {
+          "codepoint": 1056,
+          "glyph": "vnCyrl0420",
+          "advance": 508,
+          "bounds": [
+            30,
+            0,
+            477,
+            587
+          ]
+        },
+        {
+          "codepoint": 1057,
+          "glyph": "vnCyrl0421",
+          "advance": 514,
+          "bounds": [
+            43,
+            -8,
+            484,
+            595
+          ]
+        },
+        {
+          "codepoint": 1058,
+          "glyph": "vnCyrl0422",
+          "advance": 524,
+          "bounds": [
+            20,
+            0,
+            503,
+            587
+          ]
+        },
+        {
+          "codepoint": 1059,
+          "glyph": "vnCyrl0423",
+          "advance": 546,
+          "bounds": [
+            0,
+            -8,
+            549,
+            587
+          ]
+        },
+        {
+          "codepoint": 1060,
+          "glyph": "vnCyrl0424",
+          "advance": 725,
+          "bounds": [
+            39,
+            -13,
+            687,
+            600
+          ]
+        },
+        {
+          "codepoint": 1061,
+          "glyph": "vnCyrl0425",
+          "advance": 562,
+          "bounds": [
+            8,
+            0,
+            553,
+            587
+          ]
+        },
+        {
+          "codepoint": 1062,
+          "glyph": "vnCyrl0426",
+          "advance": 651,
+          "bounds": [
+            31,
+            -155,
+            625,
+            587
+          ]
+        },
+        {
+          "codepoint": 1063,
+          "glyph": "vnCyrl0427",
+          "advance": 629,
+          "bounds": [
+            14,
+            0,
+            599,
+            587
+          ]
+        },
+        {
+          "codepoint": 1064,
+          "glyph": "vnCyrl0428",
+          "advance": 897,
+          "bounds": [
+            30,
+            0,
+            867,
+            587
+          ]
+        },
+        {
+          "codepoint": 1065,
+          "glyph": "vnCyrl0429",
+          "advance": 899,
+          "bounds": [
+            30,
+            -156,
+            871,
+            587
+          ]
+        },
+        {
+          "codepoint": 1066,
+          "glyph": "vnCyrl042A",
+          "advance": 595,
+          "bounds": [
+            18,
+            0,
+            564,
+            587
+          ]
+        },
+        {
+          "codepoint": 1067,
+          "glyph": "vnCyrl042B",
+          "advance": 768,
+          "bounds": [
+            30,
+            0,
+            737,
+            587
+          ]
+        },
+        {
+          "codepoint": 1068,
+          "glyph": "vnCyrl042C",
+          "advance": 514,
+          "bounds": [
+            30,
+            0,
+            483,
+            587
+          ]
+        },
+        {
+          "codepoint": 1069,
+          "glyph": "vnCyrl042D",
+          "advance": 522,
+          "bounds": [
+            35,
+            -8,
+            479,
+            595
+          ]
+        },
+        {
+          "codepoint": 1070,
+          "glyph": "vnCyrl042E",
+          "advance": 852,
+          "bounds": [
+            30,
+            -8,
+            809,
+            595
+          ]
+        },
+        {
+          "codepoint": 1071,
+          "glyph": "vnCyrl042F",
+          "advance": 551,
+          "bounds": [
+            -3,
+            0,
+            520,
+            587
+          ]
+        },
+        {
+          "codepoint": 1072,
+          "glyph": "vnCyrl0430",
+          "advance": 474,
+          "bounds": [
+            35,
+            -8,
+            436,
+            449
+          ]
+        },
+        {
+          "codepoint": 1073,
+          "glyph": "vnCyrl0431",
+          "advance": 484,
+          "bounds": [
+            39,
+            -8,
+            450,
+            633
+          ]
+        },
+        {
+          "codepoint": 1074,
+          "glyph": "vnCyrl0432",
+          "advance": 466,
+          "bounds": [
+            28,
+            0,
+            436,
+            441
+          ]
+        },
+        {
+          "codepoint": 1075,
+          "glyph": "vnCyrl0433",
+          "advance": 397,
+          "bounds": [
+            28,
+            0,
+            379,
+            441
+          ]
+        },
+        {
+          "codepoint": 1076,
+          "glyph": "vnCyrl0434",
+          "advance": 509,
+          "bounds": [
+            10,
+            -148,
+            484,
+            441
+          ]
+        },
+        {
+          "codepoint": 1077,
+          "glyph": "vnCyrl0435",
+          "advance": 446,
+          "bounds": [
+            35,
+            -8,
+            416,
+            449
+          ]
+        },
+        {
+          "codepoint": 1078,
+          "glyph": "vnCyrl0436",
+          "advance": 677,
+          "bounds": [
+            0,
+            0,
+            677,
+            441
+          ]
+        },
+        {
+          "codepoint": 1079,
+          "glyph": "vnCyrl0437",
+          "advance": 398,
+          "bounds": [
+            28,
+            -8,
+            367,
+            449
+          ]
+        },
+        {
+          "codepoint": 1080,
+          "glyph": "vnCyrl0438",
+          "advance": 556,
+          "bounds": [
+            28,
+            0,
+            528,
+            441
+          ]
+        },
+        {
+          "codepoint": 1081,
+          "glyph": "vnCyrl0439",
+          "advance": 556,
+          "bounds": [
+            28,
+            0,
+            528,
+            617
+          ]
+        },
+        {
+          "codepoint": 1082,
+          "glyph": "vnCyrl043A",
+          "advance": 493,
+          "bounds": [
+            28,
+            0,
+            493,
+            441
+          ]
+        },
+        {
+          "codepoint": 1083,
+          "glyph": "vnCyrl043B",
+          "advance": 506,
+          "bounds": [
+            3,
+            -8,
+            479,
+            441
+          ]
+        },
+        {
+          "codepoint": 1084,
+          "glyph": "vnCyrl043C",
+          "advance": 684,
+          "bounds": [
+            28,
+            0,
+            656,
+            441
+          ]
+        },
+        {
+          "codepoint": 1085,
+          "glyph": "vnCyrl043D",
+          "advance": 552,
+          "bounds": [
+            28,
+            0,
+            524,
+            441
+          ]
+        },
+        {
+          "codepoint": 1086,
+          "glyph": "vnCyrl043E",
+          "advance": 482,
+          "bounds": [
+            35,
+            -8,
+            446,
+            449
+          ]
+        },
+        {
+          "codepoint": 1087,
+          "glyph": "vnCyrl043F",
+          "advance": 543,
+          "bounds": [
+            28,
+            0,
+            516,
+            441
+          ]
+        },
+        {
+          "codepoint": 1088,
+          "glyph": "vnCyrl0440",
+          "advance": 525,
+          "bounds": [
+            24,
+            -197,
+            490,
+            449
+          ]
+        },
+        {
+          "codepoint": 1089,
+          "glyph": "vnCyrl0441",
+          "advance": 411,
+          "bounds": [
+            35,
+            -8,
+            387,
+            449
+          ]
+        },
+        {
+          "codepoint": 1090,
+          "glyph": "vnCyrl0442",
+          "advance": 441,
+          "bounds": [
+            18,
+            0,
+            423,
+            441
+          ]
+        },
+        {
+          "codepoint": 1091,
+          "glyph": "vnCyrl0443",
+          "advance": 477,
+          "bounds": [
+            3,
+            -206,
+            477,
+            441
+          ]
+        },
+        {
+          "codepoint": 1092,
+          "glyph": "vnCyrl0444",
+          "advance": 615,
+          "bounds": [
+            35,
+            -198,
+            580,
+            625
+          ]
+        },
+        {
+          "codepoint": 1093,
+          "glyph": "vnCyrl0445",
+          "advance": 491,
+          "bounds": [
+            5,
+            0,
+            486,
+            441
+          ]
+        },
+        {
+          "codepoint": 1094,
+          "glyph": "vnCyrl0446",
+          "advance": 544,
+          "bounds": [
+            28,
+            -148,
+            520,
+            441
+          ]
+        },
+        {
+          "codepoint": 1095,
+          "glyph": "vnCyrl0447",
+          "advance": 526,
+          "bounds": [
+            14,
+            0,
+            496,
+            441
+          ]
+        },
+        {
+          "codepoint": 1096,
+          "glyph": "vnCyrl0448",
+          "advance": 776,
+          "bounds": [
+            28,
+            0,
+            748,
+            441
+          ]
+        },
+        {
+          "codepoint": 1097,
+          "glyph": "vnCyrl0449",
+          "advance": 777,
+          "bounds": [
+            28,
+            -148,
+            752,
+            441
+          ]
+        },
+        {
+          "codepoint": 1098,
+          "glyph": "vnCyrl044A",
+          "advance": 520,
+          "bounds": [
+            18,
+            0,
+            500,
+            441
+          ]
+        },
+        {
+          "codepoint": 1099,
+          "glyph": "vnCyrl044B",
+          "advance": 686,
+          "bounds": [
+            28,
+            0,
+            659,
+            441
+          ]
+        },
+        {
+          "codepoint": 1100,
+          "glyph": "vnCyrl044C",
+          "advance": 449,
+          "bounds": [
+            28,
+            0,
+            430,
+            441
+          ]
+        },
+        {
+          "codepoint": 1101,
+          "glyph": "vnCyrl044D",
+          "advance": 414,
+          "bounds": [
+            28,
+            -8,
+            379,
+            449
+          ]
+        },
+        {
+          "codepoint": 1102,
+          "glyph": "vnCyrl044E",
+          "advance": 688,
+          "bounds": [
+            28,
+            -8,
+            653,
+            449
+          ]
+        },
+        {
+          "codepoint": 1103,
+          "glyph": "vnCyrl044F",
+          "advance": 478,
+          "bounds": [
+            3,
+            0,
+            450,
+            441
+          ]
+        },
+        {
+          "codepoint": 1105,
+          "glyph": "vnCyrl0451",
+          "advance": 446,
+          "bounds": [
+            35,
+            -8,
+            416,
+            614
+          ]
+        }
+      ],
+      "existingOutlinesAndMetrics": "exactly preserved",
+      "copyright": "Copyright 2018 The Crimson Pro Project Authors (https://github.com/Fonthausen/CrimsonPro)\nCopyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
+      "donorKerning": "not imported",
+      "pathId": 358
+    },
+    {
+      "family": "VN Revival Display RU",
+      "weight": 400,
+      "donorScale": 1.8683473389355743,
+      "sourceSha256": "f3615b08cc3d78409474c28ed7c9e0fb5cc42435e12080a385e1a4163ab46708",
+      "fontSha256": "c0796344268b9a522a350ec342cba5f97696d04135d97cf71c6ca820611b5fb7",
+      "added": [
+        {
+          "codepoint": 1025,
+          "glyph": "vnCyrl0401",
+          "advance": 1173,
+          "bounds": [
+            75,
+            0,
+            1089,
+            1698
+          ]
+        },
+        {
+          "codepoint": 1040,
+          "glyph": "vnCyrl0410",
+          "advance": 1317,
+          "bounds": [
+            0,
+            0,
+            1317,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1041,
+          "glyph": "vnCyrl0411",
+          "advance": 1177,
+          "bounds": [
+            75,
+            0,
+            1084,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1042,
+          "glyph": "vnCyrl0412",
+          "advance": 1224,
+          "bounds": [
+            75,
+            0,
+            1112,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1043,
+          "glyph": "vnCyrl0413",
+          "advance": 1054,
+          "bounds": [
+            75,
+            0,
+            1007,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1044,
+          "glyph": "vnCyrl0414",
+          "advance": 1386,
+          "bounds": [
+            28,
+            -355,
+            1321,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1045,
+          "glyph": "vnCyrl0415",
+          "advance": 1173,
+          "bounds": [
+            75,
+            0,
+            1089,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1046,
+          "glyph": "vnCyrl0416",
+          "advance": 1831,
+          "bounds": [
+            -19,
+            0,
+            1850,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1047,
+          "glyph": "vnCyrl0417",
+          "advance": 1112,
+          "bounds": [
+            84,
+            -19,
+            1000,
+            1353
+          ]
+        },
+        {
+          "codepoint": 1048,
+          "glyph": "vnCyrl0418",
+          "advance": 1508,
+          "bounds": [
+            75,
+            0,
+            1433,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1049,
+          "glyph": "vnCyrl0419",
+          "advance": 1508,
+          "bounds": [
+            75,
+            0,
+            1433,
+            1711
+          ]
+        },
+        {
+          "codepoint": 1050,
+          "glyph": "vnCyrl041A",
+          "advance": 1315,
+          "bounds": [
+            75,
+            0,
+            1334,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1051,
+          "glyph": "vnCyrl041B",
+          "advance": 1368,
+          "bounds": [
+            9,
+            -19,
+            1293,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1052,
+          "glyph": "vnCyrl041C",
+          "advance": 1784,
+          "bounds": [
+            75,
+            0,
+            1710,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1053,
+          "glyph": "vnCyrl041D",
+          "advance": 1489,
+          "bounds": [
+            75,
+            0,
+            1414,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1054,
+          "glyph": "vnCyrl041E",
+          "advance": 1383,
+          "bounds": [
+            103,
+            -19,
+            1280,
+            1353
+          ]
+        },
+        {
+          "codepoint": 1055,
+          "glyph": "vnCyrl041F",
+          "advance": 1470,
+          "bounds": [
+            75,
+            0,
+            1396,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1056,
+          "glyph": "vnCyrl0420",
+          "advance": 1140,
+          "bounds": [
+            75,
+            0,
+            1065,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1057,
+          "glyph": "vnCyrl0421",
+          "advance": 1145,
+          "bounds": [
+            103,
+            -19,
+            1080,
+            1353
+          ]
+        },
+        {
+          "codepoint": 1058,
+          "glyph": "vnCyrl0422",
+          "advance": 1164,
+          "bounds": [
+            47,
+            0,
+            1117,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1059,
+          "glyph": "vnCyrl0423",
+          "advance": 1214,
+          "bounds": [
+            0,
+            -19,
+            1224,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1060,
+          "glyph": "vnCyrl0424",
+          "advance": 1605,
+          "bounds": [
+            93,
+            -30,
+            1511,
+            1364
+          ]
+        },
+        {
+          "codepoint": 1061,
+          "glyph": "vnCyrl0425",
+          "advance": 1241,
+          "bounds": [
+            19,
+            0,
+            1222,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1062,
+          "glyph": "vnCyrl0426",
+          "advance": 1470,
+          "bounds": [
+            75,
+            -355,
+            1405,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1063,
+          "glyph": "vnCyrl0427",
+          "advance": 1414,
+          "bounds": [
+            37,
+            0,
+            1340,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1064,
+          "glyph": "vnCyrl0428",
+          "advance": 2005,
+          "bounds": [
+            75,
+            0,
+            1930,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1065,
+          "glyph": "vnCyrl0429",
+          "advance": 2005,
+          "bounds": [
+            75,
+            -355,
+            1939,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1066,
+          "glyph": "vnCyrl042A",
+          "advance": 1341,
+          "bounds": [
+            47,
+            0,
+            1267,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1067,
+          "glyph": "vnCyrl042B",
+          "advance": 1710,
+          "bounds": [
+            75,
+            0,
+            1635,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1068,
+          "glyph": "vnCyrl042C",
+          "advance": 1158,
+          "bounds": [
+            75,
+            0,
+            1084,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1069,
+          "glyph": "vnCyrl042D",
+          "advance": 1171,
+          "bounds": [
+            84,
+            -19,
+            1069,
+            1353
+          ]
+        },
+        {
+          "codepoint": 1070,
+          "glyph": "vnCyrl042E",
+          "advance": 1906,
+          "bounds": [
+            75,
+            -19,
+            1803,
+            1353
+          ]
+        },
+        {
+          "codepoint": 1071,
+          "glyph": "vnCyrl042F",
+          "advance": 1229,
+          "bounds": [
+            -9,
+            0,
+            1155,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1072,
+          "glyph": "vnCyrl0430",
+          "advance": 1065,
+          "bounds": [
+            84,
+            -19,
+            972,
+            1020
+          ]
+        },
+        {
+          "codepoint": 1073,
+          "glyph": "vnCyrl0431",
+          "advance": 1089,
+          "bounds": [
+            93,
+            -19,
+            1005,
+            1439
+          ]
+        },
+        {
+          "codepoint": 1074,
+          "glyph": "vnCyrl0432",
+          "advance": 1033,
+          "bounds": [
+            75,
+            0,
+            958,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1075,
+          "glyph": "vnCyrl0433",
+          "advance": 887,
+          "bounds": [
+            75,
+            0,
+            841,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1076,
+          "glyph": "vnCyrl0434",
+          "advance": 1153,
+          "bounds": [
+            28,
+            -336,
+            1087,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1077,
+          "glyph": "vnCyrl0435",
+          "advance": 1000,
+          "bounds": [
+            84,
+            -19,
+            925,
+            1020
+          ]
+        },
+        {
+          "codepoint": 1078,
+          "glyph": "vnCyrl0436",
+          "advance": 1495,
+          "bounds": [
+            0,
+            0,
+            1495,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1079,
+          "glyph": "vnCyrl0437",
+          "advance": 887,
+          "bounds": [
+            65,
+            -19,
+            813,
+            1020
+          ]
+        },
+        {
+          "codepoint": 1080,
+          "glyph": "vnCyrl0438",
+          "advance": 1261,
+          "bounds": [
+            75,
+            0,
+            1186,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1081,
+          "glyph": "vnCyrl0439",
+          "advance": 1261,
+          "bounds": [
+            75,
+            0,
+            1186,
+            1396
+          ]
+        },
+        {
+          "codepoint": 1082,
+          "glyph": "vnCyrl043A",
+          "advance": 1106,
+          "bounds": [
+            75,
+            0,
+            1106,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1083,
+          "glyph": "vnCyrl043B",
+          "advance": 1145,
+          "bounds": [
+            9,
+            -19,
+            1071,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1084,
+          "glyph": "vnCyrl043C",
+          "advance": 1541,
+          "bounds": [
+            75,
+            0,
+            1467,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1085,
+          "glyph": "vnCyrl043D",
+          "advance": 1252,
+          "bounds": [
+            75,
+            0,
+            1177,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1086,
+          "glyph": "vnCyrl043E",
+          "advance": 1080,
+          "bounds": [
+            84,
+            -19,
+            996,
+            1020
+          ]
+        },
+        {
+          "codepoint": 1087,
+          "glyph": "vnCyrl043F",
+          "advance": 1233,
+          "bounds": [
+            75,
+            0,
+            1158,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1088,
+          "glyph": "vnCyrl0440",
+          "advance": 1188,
+          "bounds": [
+            65,
+            -448,
+            1104,
+            1020
+          ]
+        },
+        {
+          "codepoint": 1089,
+          "glyph": "vnCyrl0441",
+          "advance": 919,
+          "bounds": [
+            84,
+            -19,
+            863,
+            1020
+          ]
+        },
+        {
+          "codepoint": 1090,
+          "glyph": "vnCyrl0442",
+          "advance": 990,
+          "bounds": [
+            47,
+            0,
+            944,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1091,
+          "glyph": "vnCyrl0443",
+          "advance": 1065,
+          "bounds": [
+            9,
+            -467,
+            1065,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1092,
+          "glyph": "vnCyrl0444",
+          "advance": 1353,
+          "bounds": [
+            84,
+            -450,
+            1269,
+            1420
+          ]
+        },
+        {
+          "codepoint": 1093,
+          "glyph": "vnCyrl0445",
+          "advance": 1080,
+          "bounds": [
+            9,
+            0,
+            1071,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1094,
+          "glyph": "vnCyrl0446",
+          "advance": 1233,
+          "bounds": [
+            75,
+            -336,
+            1168,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1095,
+          "glyph": "vnCyrl0447",
+          "advance": 1181,
+          "bounds": [
+            37,
+            0,
+            1106,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1096,
+          "glyph": "vnCyrl0448",
+          "advance": 1760,
+          "bounds": [
+            75,
+            0,
+            1685,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1097,
+          "glyph": "vnCyrl0449",
+          "advance": 1760,
+          "bounds": [
+            75,
+            -336,
+            1695,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1098,
+          "glyph": "vnCyrl044A",
+          "advance": 1158,
+          "bounds": [
+            47,
+            0,
+            1112,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1099,
+          "glyph": "vnCyrl044B",
+          "advance": 1532,
+          "bounds": [
+            75,
+            0,
+            1457,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1100,
+          "glyph": "vnCyrl044C",
+          "advance": 1003,
+          "bounds": [
+            75,
+            0,
+            957,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1101,
+          "glyph": "vnCyrl044D",
+          "advance": 925,
+          "bounds": [
+            65,
+            -19,
+            841,
+            1020
+          ]
+        },
+        {
+          "codepoint": 1102,
+          "glyph": "vnCyrl044E",
+          "advance": 1545,
+          "bounds": [
+            75,
+            -19,
+            1461,
+            1020
+          ]
+        },
+        {
+          "codepoint": 1103,
+          "glyph": "vnCyrl044F",
+          "advance": 1065,
+          "bounds": [
+            9,
+            0,
+            990,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1105,
+          "glyph": "vnCyrl0451",
+          "advance": 1000,
+          "bounds": [
+            84,
+            -19,
+            925,
+            1390
+          ]
+        }
+      ],
+      "existingOutlinesAndMetrics": "exactly preserved",
+      "copyright": "Copyright (c) 2010-2016, Khaled Hosny <khaledhosny@eglug.org>.\nPortions copyright (c) 2010, Sebastian Kosch <sebastian@aldusleaf.org>.\nCopyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
+      "donorKerning": "not imported",
+      "pathId": 359
+    }
+  ],
+  "changedObjects": [
+    358,
+    359
+  ],
+  "donorProvenance": {
+    "repository": "https://github.com/google/fonts",
+    "revision": "8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+    "files": {
+      "METADATA.pb": {
+        "url": "https://raw.githubusercontent.com/google/fonts/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/notoserif/METADATA.pb",
+        "sha256": "659cf6a2475eabfa3e3bbb92e3ed15c604e6fb035b3b1057d469cc88e67357bb",
+        "bytes": 29397
+      },
+      "OFL.txt": {
+        "url": "https://raw.githubusercontent.com/google/fonts/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/notoserif/OFL.txt",
+        "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+        "bytes": 4396
+      },
+      "NotoSerif-variable.ttf": {
+        "url": "https://raw.githubusercontent.com/google/fonts/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/notoserif/NotoSerif%5Bwdth,wght%5D.ttf",
+        "sha256": "4d8e6761424656867019081a1a01336f3cb086982682698714054fc33f782713",
+        "bytes": 1887192
+      }
+    }
+  },
+  "builderSha256": "825906c17ea004d229b90e3ca7e7f4ff61fb10a8c29979e8579607d8cc2c4858",
+  "limits": [
+    "Embedded text inventory remains incomplete",
+    "No native role/layout acceptance",
+    "Segment7 numeric display is unchanged",
+    "No imported Cyrillic kerning"
+  ],
+  "probeVariant": {
+    "scope": "Existing Russian draft m1 rows; no wording changes",
+    "translationSha256": "4031615a02251231d61e0e0cf0e2d63c17ce88979bc444bcfb04648cda173cb3",
+    "reusedFontPatch": "evidence/cyrillic-font-patch-02",
+    "originalPatchReportSha256": "feb60af1be8177588706531622fd22d1f399646d7d7241dce1915e5ea9c62286"
+  }
+}

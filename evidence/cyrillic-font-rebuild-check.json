@@ -1,0 +1,9 @@
+{
+  "result": "passed",
+  "runs": [
+    "evidence/cyrillic-font-patch-02",
+    "evidence/cyrillic-font-patch-03"
+  ],
+  "identicalFiles": 52,
+  "scope": "All generated font, native asset, pack and report bytes identical"
+}

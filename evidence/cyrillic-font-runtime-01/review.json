@@ -1,0 +1,16 @@
+{
+  "status": "limited-sample-and-progression-pass",
+  "observation": "Cyrillic now renders in the added serif style instead of the previous sans-serif fallback. Ё/Й and mixed Latin remain readable. Guarded advance reaches Beelzebub; retained English text is intact.",
+  "images": {
+    "after-advance.png": "b7daacc58f8196e5cd77f9ad243e5117081bafed3d67e82491d3f76f519b87c1",
+    "native-window.png": "db7d92006658760eba9972e03a9309e5a8d2edbc6dbe6f691c1edf185ea97a5b"
+  },
+  "fontPatch": "evidence/cyrillic-font-patch-02",
+  "baseline": "evidence/script-runtime-01-ru/native-window.png",
+  "scope": "Opening dialogue font 358 only; font 359 has static coverage but no new role-specific runtime acceptance",
+  "limits": [
+    "Full corpus layout and Examtaker not verified",
+    "Editorial approval remains separate",
+    "Segment7 timer font unchanged"
+  ]
+}

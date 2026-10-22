@@ -339,3 +339,31 @@ The translation CLI selects targets by excluding the source locale's code,
 not by catalog position. Regression: the catalog starts with `zh`, then `en`;
 Chinese and Russian must be accepted and English rejected. Direct invocation
 from outside the project must still resolve the project's local package.
+
+### Russian serif font candidate
+
+`tools/build_cyrillic_font_patch.py` extends only the two text-font objects in
+`sharedassets0.assets`. It imports missing Cyrillic outlines from a pinned Noto
+Serif source, instantiates the original font's weight, and uses a shared baseline
+and cap-height scale. The entire Russian alphabet and current draft/glossary
+characters are checked. Existing outlines, advances, cmaps, space and vertical
+metrics are preserved and verified after saving. Segment7 remains unchanged.
+
+The donor, revision, hashes and full OFL licenses are retained under
+`resources/fonts/`. Derived fonts have new family/PostScript names and retain
+both copyright notices. Any final package must include those licenses and
+notices. The builder does not install fonts globally or write into game files.
+
+Regression: Amiri's original `uni06F6` has stored bounds that ordinary fontTools
+bbox recalculation changes, shifting its drawn outline by 134 font units. Keep
+existing glyph bounds, calculate new glyph bounds explicitly, update maxp/hhea
+limits, and compare every original outline after saving. Pin the source font
+modified timestamp so rebuilding identical inputs is byte-deterministic.
+
+`evidence/cyrillic-font-patch-02` is the candidate; `-03` independently reproduces
+all 52 output files byte-for-byte. Runtime 01 shows serif Cyrillic in the same
+synthetic sample used for the fallback baseline and advances to Beelzebub.
+Runtime 02 shows the existing Russian draft opening with both lines visible.
+These prove the opening dialogue role only; the second text font, all smaller
+UI roles, long lines and Examtaker remain unaccepted. Corpus changes require a
+fresh coverage build. The builder does not import donor kerning.

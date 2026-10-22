@@ -1,0 +1,24 @@
+{
+  "pid": 10073,
+  "window": {
+    "kCGWindowAlpha": 1,
+    "kCGWindowBounds": {
+      "Height": 388,
+      "Width": 640,
+      "X": 400,
+      "Y": 50
+    },
+    "kCGWindowIsOnscreen": true,
+    "kCGWindowLayer": 0,
+    "kCGWindowMemoryUsage": 2432,
+    "kCGWindowName": "Helltaker",
+    "kCGWindowNumber": 431,
+    "kCGWindowOwnerName": "Helltaker",
+    "kCGWindowOwnerPID": 10073,
+    "kCGWindowSharingState": 1,
+    "kCGWindowStoreType": 1
+  },
+  "visualReview": "pending",
+  "inputActions": "guarded AXPress Play! in configuration",
+  "method": "native window-ID capture; Oculix cursor startup incompatible"
+}

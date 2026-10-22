@@ -177,7 +177,7 @@
       "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
     }
   },
-  "activeWork": "11 original-font script samples and a Vietnamese NFC comparison captured/reviewed. Hindi/Hebrew/Persian shaping and Japanese/Korean second-line failures are confirmed. Russian and NFC Vietnamese advancement verified. Final font faces, full wrapping and corpus acceptance remain open.",
+  "activeWork": "Russian font candidate adds 66 Cyrillic glyphs to each of two text fonts, preserving existing outlines and horizontal/vertical metrics. Rebuilds are byte-identical; opening sample, progression and existing Russian opening captured. Other roles and full layout remain open.",
   "glossaryLocaleStatus": {
     "status": "passed",
     "source": "en",
@@ -621,5 +621,16 @@
     "status": "verified",
     "change": "Exclude source locale by code rather than first catalog position; resolve local imports for direct CLI invocation.",
     "regressions": "Two CLI tests pass: zh/ru accepted, en rejected, invoked from /tmp."
+  },
+  "russianFontCandidate": {
+    "status": "static coverage and opening verified; full role/layout acceptance pending",
+    "recipe": "tools/build_cyrillic_font_patch.py",
+    "artifact": "evidence/cyrillic-font-patch-02",
+    "rebuildEvidence": "evidence/cyrillic-font-rebuild-check.json",
+    "runtime": [
+      "evidence/cyrillic-font-runtime-01/review.json",
+      "evidence/cyrillic-font-runtime-02-ru/review.json"
+    ],
+    "restoration": "47 installed original tables and 258 installed/preview native files unchanged; no live preview process"
   }
 }

@@ -1,0 +1,18 @@
+{
+  "status": "capture-pending-review",
+  "beforeSha256": "493499f7af63166f080cb0a778485bd8bb2498ed80973f1a2e5846cdb5dbab36",
+  "probeSha256": "493499f7af63166f080cb0a778485bd8bb2498ed80973f1a2e5846cdb5dbab36",
+  "probePack": "/Users/antonkrutov/Desktop/HellTaker/evidence/cyrillic-font-ru-text-probe/pack",
+  "target": "/Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/local/m1.json",
+  "backup": "/Users/antonkrutov/Desktop/HellTaker/evidence/cyrillic-font-runtime-02-ru/original-m1.bin",
+  "restoration": "passed",
+  "fontPatch": {
+    "sourceSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+    "patchSha256": "b38e5d1313fb5b1f2b5bf63148aae665f94b4304d51e91c49af6e7c107a3c658",
+    "restoration": "passed"
+  },
+  "pid": 10073,
+  "captureBackend": "native-window",
+  "captureExitCode": 0,
+  "processExitCode": -15
+}

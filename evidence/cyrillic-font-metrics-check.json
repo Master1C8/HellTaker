@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "fonts": [
+    {
+      "fontPathId": 358,
+      "unchangedUnityFields": "all except name, family names and font bytes",
+      "verticalMetrics": {
+        "hhea": {
+          "ascent": 918,
+          "descent": -220,
+          "lineGap": 0
+        },
+        "OS/2": {
+          "sTypoAscender": 918,
+          "sTypoDescender": -220,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1006,
+          "usWinDescent": 295,
+          "sCapHeight": 587,
+          "sxHeight": 425
+        },
+        "head": {
+          "unitsPerEm": 1024
+        }
+      }
+    },
+    {
+      "fontPathId": 359,
+      "unchangedUnityFields": "all except name, family names and font bytes",
+      "verticalMetrics": {
+        "hhea": {
+          "ascent": 2300,
+          "descent": -1300,
+          "lineGap": 0
+        },
+        "OS/2": {
+          "sTypoAscender": 2300,
+          "sTypoDescender": -1300,
+          "sTypoLineGap": 0,
+          "usWinAscent": 5217,
+          "usWinDescent": 3343,
+          "sCapHeight": 1334,
+          "sxHeight": 873
+        },
+        "head": {
+          "unitsPerEm": 2048
+        }
+      }
+    }
+  ]
+}
