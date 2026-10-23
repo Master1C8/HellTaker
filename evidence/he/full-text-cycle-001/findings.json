@@ -1,0 +1,19 @@
+{
+  "reviewedRowsSha256": "7d0db9fba1c1c2dcd235eae71ba99726db9a9e8dc97a85b349b6405ec06492a2",
+  "findings": [],
+  "conceptContextIds": [],
+  "priorReviewBindings": [
+    {
+      "closureManifest": "evidence/he/cycle-001/closure-v2/manifest.json",
+      "closureManifestSha256": "19b261f5686ddb994ad6951ee90b89d58dc71375c6ebbb5427a2bb4a916aacf5",
+      "semanticReview": "evidence/he/cycle-001/semantic-review.json",
+      "semanticReviewSha256": "643167b48c73a7c636dd49a6eca5148ea17121f9c4fee5b8b2186306e555842e",
+      "translationSnapshot": "evidence/he/full-text-cycle-001/previous-translation.json",
+      "translationSnapshotSha256": "ae341552a27570bb2e81b8e9e87d0e8acd61c0eed63a352370934fc72143387d",
+      "reviewedRows": "evidence/he/cycle-001/before-review-rows.json",
+      "reviewFindings": "evidence/he/cycle-001/findings.json",
+      "wordingSnapshot": "evidence/he/full-text-cycle-001/previous-wording.json",
+      "wordingSnapshotSha256": "f5759db2512d88c1a3c433483e841bb54cab960dd6923c3fa9350e98c37d65dd"
+    }
+  ]
+}

@@ -72,5 +72,48 @@ class FullTextAuditClosureTests(unittest.TestCase):
             build(self.cycle, 'es', self.root / 'negative')
         self.assertFalse((self.root / 'negative').exists())
 
+    def test_legacy_review_proves_complete_delta_and_keeps_pending_ids(self):
+        cycle = core.PROJECT / 'evidence/he/full-text-cycle-001'
+        result = build(cycle, 'he', self.root / 'closure')
+        self.assertEqual(969, result['coverage'])
+        self.assertEqual(809, result['closure'])
+        prior = core.read_json(core.PROJECT / 'evidence/he/cycle-001/closure-v2/closure-ids.json')
+        components = core.read_json(self.root / 'closure/components.json')
+        self.assertEqual(356, len(prior))
+        self.assertEqual(set(prior), set(components['pendingPriorReview']))
+
+    def _legacy_review_copy(self):
+        cycle = core.PROJECT / 'evidence/he/full-text-cycle-001'
+        build(cycle, 'he', self.root / 'positive')
+        for name in ('before-review-rows.json', 'findings.json'):
+            shutil.copyfile(cycle / name, self.cycle / name)
+        findings = core.read_json(self.cycle / 'findings.json')
+        binding = findings['priorReviewBindings'][0]
+        review = core.read_json(core.PROJECT / binding['semanticReview'])
+        return findings, binding, review
+
+    def _write_legacy_review(self, findings, binding, review):
+        path = self.root / 'semantic-review.json'
+        core.atomic_write(path, core.json_bytes(review))
+        binding['semanticReview'] = str(path.relative_to(core.PROJECT))
+        binding['semanticReviewSha256'] = core.sha(path.read_bytes())
+        core.atomic_write(self.cycle / 'findings.json', core.json_bytes(findings))
+
+    def test_legacy_final_artifact_mismatch_rejected_after_resealing_report(self):
+        findings, binding, review = self._legacy_review_copy()
+        review['finalInputs']['translations/he/translation.json'] = '0' * 64
+        self._write_legacy_review(findings, binding, review)
+        with self.assertRaisesRegex(ValueError, 'Prior reviewed artifact mismatch'):
+            build(self.cycle, 'he', self.root / 'negative')
+        self.assertFalse((self.root / 'negative').exists())
+
+    def test_legacy_incomplete_delta_rejected_after_resealing_report(self):
+        findings, binding, review = self._legacy_review_copy()
+        review['correctedCount'] -= 1
+        self._write_legacy_review(findings, binding, review)
+        with self.assertRaisesRegex(ValueError, 'Legacy correction coverage differs'):
+            build(self.cycle, 'he', self.root / 'negative')
+        self.assertFalse((self.root / 'negative').exists())
+
 
 if __name__ == '__main__': unittest.main()

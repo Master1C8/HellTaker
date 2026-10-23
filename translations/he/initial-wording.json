@@ -1,0 +1,37 @@
+{
+  "locale": "he",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "ebf8059a49599bacdf6e1600ad8b3e0ff60af48e534d9cb5458bfb1f496182ca",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "פרק II - השדה הרעבה לאהבה",
+    "•  paus  •": "•  השהיה  •",
+    "High": "גבוה",
+    "res": "המשך",
+    "•  REST4RT [R or RB]  •": "•  התחל מחדש [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  עצה לחיים [L or LB]  •",
+    "rest": "דלג",
+    "ext": "תפריט",
+    "mus": "מוז.",
+    "snd": "צליל",
+    "XX. Chains of X": "XX. שרשראות X"
+  },
+  "decisions": {
+    "initialTitle": "הרעבה לאהבה preserves deprivation of affection, distinct from runtime התאוותנית.",
+    "placeholders": "Consumer-bound res=resume, rest=skip puzzle, ext=main menu. Include all 150 High duplicates.",
+    "leet": "The Latin A/4 and E/3 word jokes have no corresponding letters in these natural Hebrew labels. Both classified initial labels have explicit target-bound adaptations, with exact input controls.",
+    "protected": "All 331 protected fields and XX/X markers exact. Logical Hebrew/Latin order only; bidi shaping and final resource composition remain pending."
+  },
+  "editorial": "Author wording reviewed; independent/native acceptance pending.",
+  "leetAdaptations": {
+    "•  REST4RT [R or RB]  •": {
+      "status": "author-reviewed",
+      "target": "•  התחל מחדש [R or RB]  •",
+      "reason": "The Latin A-to-4 letter joke has no counterpart in natural Hebrew התחל מחדש. Use a reviewed logical Hebrew label; preserve exact controls and every actual numeric quantity."
+    },
+    "•  LIF3 ADVICE [L or LB]  •": {
+      "status": "author-reviewed",
+      "target": "•  עצה לחיים [L or LB]  •",
+      "reason": "The Latin E-to-3 joke has no counterpart in the approved Hebrew עצה לחיים. Use a reviewed natural label with exact controls; this is not a puzzle code or quantity."
+    }
+  }
+}

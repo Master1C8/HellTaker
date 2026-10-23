@@ -69,10 +69,58 @@ def build(cycle, locale, output):
         core.require(prior['locale'] == review['locale'] == snapshot['locale'] == locale and
                      prior['sourceFingerprint'] == snapshot['sourceFingerprint'] == source['fingerprint'],
                      'Prior review locale/source mismatch')
-        core.require(review['finalTranslationSha256'] == snapshot_hash and
+        legacy = 'finalTranslationSha256' not in review
+        final_hash = (review.get('finalInputs', {}).get(f'translations/{locale}/translation.json')
+                      if legacy else review['finalTranslationSha256'])
+        core.require(final_hash == snapshot_hash and
                      snapshot['glossarySha256'] == target['glossarySha256'], 'Prior reviewed artifact mismatch')
         prior_ids = set(snapshot['translations'])
-        core.require(prior_ids == set(scope['included']) == set(review['reviewedIds']) and
+        if legacy:
+            # Older complete reviews bind the full pre-correction rows and exact
+            # final inputs instead of repeating every reviewed ID in the report.
+            # Prove that chain, including the complete correction delta.
+            rows_path = core.checked_path(core.PROJECT, binding['reviewedRows'])
+            findings_path = core.checked_path(core.PROJECT, binding['reviewFindings'])
+            wording_path = core.checked_path(core.PROJECT, binding['wordingSnapshot'])
+            core.require(core.sha(rows_path.read_bytes()) == review['reviewedRowsSha256'] ==
+                         prior['inputs'].get(binding['reviewedRows']) and
+                         core.sha(findings_path.read_bytes()) == review['findingsSha256'] ==
+                         prior['inputs'].get(binding['reviewFindings']), 'Legacy semantic evidence changed')
+            prior_rows, prior_findings = read(rows_path), read(findings_path)
+            reviewed = {row['id']: row for row in prior_rows}
+            core.require(len(reviewed) == len(prior_rows) and set(reviewed) == prior_ids,
+                         'Legacy semantic coverage incomplete')
+            core.require(all(row['source'] == source['records'][key]['text'] and
+                             row['sourceSha256'] == source['records'][key]['sourceSha256']
+                             for key, row in reviewed.items()), 'Legacy reviewed source differs')
+            edits = prior_findings['findings']
+            changed_prior = {key for key in prior_ids if reviewed[key]['target'] != snapshot['translations'][key]['text']}
+            core.require(changed_prior == {row['id'] for row in edits} and
+                         len(edits) == len(changed_prior) == review['correctedCount'] == prior['changedCount'] and
+                         prior_findings['reviewedCount'] == len(prior_ids) and
+                         prior_findings['reviewedRowsSha256'] == review['reviewedRowsSha256'],
+                         'Legacy correction coverage differs')
+            core.require(all(row['before'] == reviewed[row['id']]['target'] and
+                             row['after'] == snapshot['translations'][row['id']]['text'] and
+                             row['source'] == source['records'][row['id']]['text'] and
+                             bool(row['reason'].strip()) for row in edits), 'Legacy correction delta differs')
+            core.require(review['closure'] == binding['closureManifest'] and
+                         review['closureCount'] == prior['closureCount'], 'Legacy closure version differs')
+            core.require(core.sha(wording_path.read_bytes()) == binding['wordingSnapshotSha256'] ==
+                         review['finalInputs'][f'translations/{locale}/wording.json'],
+                         'Legacy reviewed wording snapshot changed')
+            read(wording_path)
+            for name, digest in review['finalInputs'].items():
+                if name in (f'translations/{locale}/translation.json', f'translations/{locale}/wording.json'):
+                    continue
+                path = core.checked_path(core.PROJECT, name)
+                core.require(core.sha(path.read_bytes()) == digest, 'Legacy final dependency changed: ' + name)
+                paths[name] = digest
+            reviewed_ids = set(reviewed)
+        else:
+            reviewed_ids = set(review['reviewedIds'])
+            core.require(len(review['reviewedIds']) == len(reviewed_ids), 'Duplicate prior semantic ID')
+        core.require(prior_ids == set(scope['included']) == reviewed_ids and
                      review['reviewedCount'] == len(prior_ids), 'Prior dialogue semantic coverage incomplete')
         for key, row in snapshot['translations'].items():
             core.require(row['sourceSha256'] == source['records'][key]['sourceSha256'] and

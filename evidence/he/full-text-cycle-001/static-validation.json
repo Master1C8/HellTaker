@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "tablePack": {
+    "path": "build/he-full-text-draft-001",
+    "verification": "python3 -m helltaker_localization verify build/he-full-text-draft-001",
+    "files": 47,
+    "status": "passed",
+    "manifestPath": "build/he-full-text-draft-001/pack.json",
+    "manifestSha256": "6ee396b666c76070bca220ef35af7698391b7a52d6f665f3e135f2e197147d71"
+  },
+  "nativeReceipt": "evidence/he/initial-ui-draft-001.json",
+  "closure": {
+    "coverage": 969,
+    "changed": 0,
+    "pending": 809,
+    "inheritedPending": 356,
+    "manifestSha256": "a7918fd4dda03daf0a814328bfa33efd30f3c3e5e89cb79905645d7dd32a62da"
+  },
+  "boundaries": [
+    "Recompile complete authored targets against source and glossary",
+    "Build and verify all 47 UTF-16 tables, retaining protected rows and line endings",
+    "Native roundtrip: 404 display changes, 331 protected fields exact, all unselected objects byte-exact",
+    "Archive prior 516 target and bind complete prior author review; retain all independent pending IDs"
+  ],
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false,
+  "closureTests": {
+    "command": "python3 -m unittest tests.test_full_text_audit_closure -v",
+    "passed": 7,
+    "log": "evidence/he/full-text-cycle-001/closure-tests.log",
+    "logSha256": "377afb101ad45decbd583d51887951e036e456f0a94a18434948414a2e682225",
+    "inputs": {
+      "tools/build_full_text_audit_closure.py": "cf8d726987396b5cbad71b9c30e6bfe22738fd7e893127205fe4c389f6ffebb1",
+      "tests/test_full_text_audit_closure.py": "e71886e83ca7e3953ca16530769cf56bffa5b9de2e7868c17af086389771757c"
+    },
+    "boundaries": [
+      "Complete new-format and legacy-format review reuse",
+      "All 356 prior Hebrew pending IDs retained",
+      "Resealed wrong final artifact rejected",
+      "Resealed incomplete correction count rejected",
+      "Changed baseline and reviewed source rejected before output creation"
+    ]
+  }
+}

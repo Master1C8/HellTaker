@@ -6,10 +6,10 @@ Draft translation and static builds are authorized with native acceptance pendin
 do not launch or activate the game. Earlier dialogue-only evidence below applies
 only to its pinned subset, not to the newly included interface surfaces.
 
-Current authoring coverage is 14,145 of 29,070 required text occurrences,
-bound in `evidence/all-locales-static-inventory-2026-10-24-006.json`.
+Current authoring coverage is 14,598 of 29,070 required text occurrences,
+bound in `evidence/all-locales-static-inventory-2026-10-24-007.json`.
 Complete 969-occurrence author drafts exist for `ru`, `id`, `zh`, `es`,
-`es-419`, `pt-BR`, `it`, `nl`, `pl`, `cs`, `ro`, `hu` and `tr`.
+`es-419`, `pt-BR`, `it`, `nl`, `pl`, `cs`, `ro`, `hu`, `tr` and `he`.
 Independent review, full resource
 composition and native acceptance remain separate pending gates.
 
@@ -73,6 +73,20 @@ and 819 rows. Hungarian chapter labels use `I. fejezet` numbering; Turkish
 labels preserve local dotted/dotless I spelling and the original Roman markers.
 All three native UI drafts pass field readback and exact unselected-object
 comparison; this does not establish final font/layout composition or runtime fit.
+
+The Hebrew full-text draft has the same 969-occurrence coverage, with separate
+`build/he-full-text-draft-001` and `build/he-initial-ui-draft-001` components.
+Its expanded author review reuses the exact prior 516-row artifact and reviews
+453 new UI occurrences. The 809-row independent closure preserves all 356
+previously pending IDs from `closure-v2`. Logical Hebrew serialization is not
+bidi shaping, font/layout composition or native acceptance.
+
+Older semantic reports can bind `finalInputs` and the full pre-correction rows
+instead of repeating every reviewed ID. Reuse requires their exact final target,
+an archived wording snapshot, complete source coverage, every recorded correction
+and the identified closure version. The generator rejects resealed reports with
+a different final artifact or an incomplete correction count. Preserve the old
+reports and closures; do not relabel their author reviews as independent.
 
 Protected quantities and Roman chapter markers may adjoin CJK prose without
 invented spaces (`实验体67`, `第II章`). They retain exact values and order; input
