@@ -36,13 +36,20 @@ def prepare(candidate, runtime, backup):
         rebuilt = Path(directory) / 'verification'
         verified = build(plans[0], rebuilt)
         core.require((verified['scene'], verified['table']) == (scene, table), 'Candidate scope changed')
-        for name in (scene, table):
+        names = [scene, table]
+        if verified.get('fontAsset'):
+            core.require(verified['fontAsset']['asset'] == 'sharedassets0.assets', 'Unexpected composed font asset')
+            names.append('sharedassets0.assets')
+        for name in names:
             core.require(core.checked_path(candidate, name).read_bytes() == core.checked_path(rebuilt, name).read_bytes(),
                          'Candidate differs from verified rebuild: ' + name)
     baseline = core.read_json(core.PROJECT / 'evidence/ru/launch-fixed.json')['payloadHashes']
     native = core.read_json(core.PROJECT / 'evidence/unity-discovery-v2/source-files.json')
     payload = {DATA + scene: (candidate / scene).read_bytes(), table: core.checked_path(candidate, table).read_bytes()}
     expected = {DATA + scene: native[scene]['sha256'], table: baseline[table]}
+    if verified.get('fontAsset'):
+        payload[DATA+'sharedassets0.assets'] = (candidate/'sharedassets0.assets').read_bytes()
+        expected[DATA+'sharedassets0.assets'] = native['sharedassets0.assets']['sha256']
     return PreparedSwap(runtime, backup, payload, expected), verified
 
 

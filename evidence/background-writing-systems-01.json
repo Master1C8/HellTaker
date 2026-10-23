@@ -1,0 +1,43 @@
+{
+  "status": "Background implementation milestone; writing-system acceptance incomplete",
+  "date": "2026-10-23",
+  "focusPolicy": "No native launch or activation without renewed explicit authorization. Ordinary renderer probe rejects before mutation.",
+  "locales": [
+    "ar",
+    "fa",
+    "he",
+    "hi",
+    "th"
+  ],
+  "implemented": [
+    "Shaped settings values in font359; dialogue font358 preserved",
+    "Font-bound shaped carrier with logical record preservation and final shared metric validation",
+    "Scene/table/font composition with rollback across all three write boundaries"
+  ],
+  "validation": {
+    "suite": "165 tests passed in 59.261 seconds",
+    "finalTargeted": "Shaped carrier artifact test passed after adding missing-font rejection; 1.897 seconds",
+    "fontBounds": "All five build/shaped-carrier-01 font files contain their glyph bounds",
+    "runtime": "No native launch during background verification"
+  },
+  "limitations": [
+    "Settings rendering and new shaped carrier progression not verified in native runtime",
+    "Synthetic samples are not complete translated game content",
+    "Three-file replacement restores on handled failures; not crash-atomic",
+    "Historical settings-entry attempts did not establish settings acceptance"
+  ],
+  "recipes": {
+    "AGENTS.md": "17a8cdd7f1171c327a534def9461b41729cbc96f2f50e1fa81831e11e46ab37c",
+    "helltaker_localization/dialogue_rows.py": "e36aa31795166bd07cef4690253ee1e2c5e6b786c1e82993578263d7a9020faa",
+    "helltaker_localization/display_compiler.py": "b119c24bb32386595dbf94dd3c301200291cc2585ac70aeff485c81b3233a561",
+    "tools/build_settings_probe.py": "6cf1e48f3b6b8d7130f6e7ce7e253e3f358709660ce6fcd5b161ae8c405cf665",
+    "tools/build_shaped_carrier_probe.py": "1384743917d62fee8fe0858dffdb0d87007ecc28562d6ecb23aab259309aece1",
+    "tools/build_dialogue_scene_plan.py": "643732b1491f2aa55a13877048d76a634003cc9a350e4825b7b8514b45978f6a",
+    "tools/dialogue_scene_runtime.py": "2982216d771b30cccba4f0f8005dda5502d242643d6fd756830f1817e9d8cbf3",
+    "tools/run_guarded_renderer_probe.py": "60fd8204e4bbc175e8858a65b8783db58eee0892d0008adf6ecb645ce9fb7b2f",
+    "tests/test_display_compiler.py": "edb9f8421558ca2a5b60a107b1f053c562aeef35570f36840985e39c23ba8561",
+    "tests/test_runtime_focus_policy.py": "bed26e3e8fbeb5d5d8b630f870a895a8df4cbfc9aee53d58764c4345c8b3818a",
+    "tests/test_settings_probe.py": "f772546e4f84e688fc910193cee1d4b91a43163ca0de655ca13654fa857109a3",
+    "tests/test_shaped_carrier_artifact.py": "17d90e35ba1f13358c3e64dfea2e74c3d4f596b11b484044a49972ad5bef948a"
+  }
+}

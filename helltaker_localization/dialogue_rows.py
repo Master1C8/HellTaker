@@ -7,7 +7,7 @@ remain intact; the caller must apply the returned node remapping transactionally
 from . import core
 
 
-def append_display_rows(table, expected_sha256, blocks):
+def append_display_rows(table, expected_sha256, blocks, *, encoded_lines=None, font_sha256=None):
     core.require(core.sha(table) == expected_sha256, 'Source table changed')
     original = core.split_table(table)
     core.require(original, 'Nonempty source table required')
@@ -16,10 +16,15 @@ def append_display_rows(table, expected_sha256, blocks):
     if terminator_added:
         carrier_prefix[-1] = (original[-1][0], '\r\n')
     core.require(blocks and len({b['nodeId'] for b in blocks}) == len(blocks), 'Unique nonempty node assignments required')
+    if encoded_lines is not None:
+        core.require(set(encoded_lines) == {b['nodeId'] for b in blocks}, 'Encoded node coverage differs')
+        core.require(isinstance(font_sha256, str) and len(font_sha256) == 64 and
+                     all(c in '0123456789abcdef' for c in font_sha256), 'Encoded carrier requires a font fingerprint')
     additions, remaps = [], []
     for block in blocks:
         indices, records, lines = block['indices'], block['records'], block['lines']
         size = block.get('displayFontSize')
+        core.require(encoded_lines is None or size is None, 'Baked scaling cannot be combined with size markup')
         core.require(size is None or (type(size) is int and 28 <= size <= 36),
                      'Diagnostic font size must be an integer from 28 through 36')
         core.require(1 <= len(indices) <= 2 and len(indices) == len(records), 'Expected one or two original speech slots')
@@ -51,12 +56,22 @@ def append_display_rows(table, expected_sha256, blocks):
             core.require(consumed > 0 and offset == len(raw) // 2, 'Incomplete logical record coverage')
         core.require(cursor == len(lines), 'Unexpected or reordered source record')
         new_indices = list(range(len(original) + len(additions), len(original) + len(additions) + len(lines)))
-        additions.extend(((f"<size={size}>" + line['logical'] + '</size>')
-                          if size is not None else line['logical'], '\r\n') for line in lines)
+        values = [(f"<size={size}>" + line['logical'] + '</size>')
+                  if size is not None else line['logical'] for line in lines]
+        if encoded_lines is not None:
+            values = encoded_lines[block['nodeId']]
+            core.require(len(values) == len(lines) and all(isinstance(v, str) and
+                         all(0xE000 <= ord(c) <= 0xF8FF for c in v) for v in values),
+                         'Encoded lines must contain only bound BMP PUA clusters')
+            core.require(all(bool(v) or not line['logical'] for v, line in zip(values, lines)),
+                         'Nonempty logical line lost its display glyphs')
+        additions.extend((value, '\r\n') for value in values)
         remaps.append({'nodeId': block['nodeId'], 'expectedIndices': indices, 'compiledIndices': new_indices,
                        'displayFontSize': size,
                        'sourceIds': [record['id'] for record in records], 'lines': [
                            {key: line[key] for key in ('sourceId', 'startUtf16', 'endUtf16', 'logical')} for line in lines]})
+        if encoded_lines is not None:
+            remaps[-1]['encodedLines'] = list(values)
     payload = core.join_table(carrier_prefix + additions)
     core.require(payload.startswith(table) and core.split_table(payload)[:len(original)] == carrier_prefix,
                  'Original table prefix changed')
@@ -64,6 +79,7 @@ def append_display_rows(table, expected_sha256, blocks):
                      'sourceSha256': expected_sha256, 'compiledSha256': core.sha(payload),
                      'originalRows': len(original), 'appendedRows': len(additions),
                      'finalSourceRowTerminatorAdded': terminator_added, 'remaps': remaps,
+                     **({'displayFontSha256': font_sha256} if encoded_lines is not None else {}),
                      'limits': ['Not a validated translation pack or an installation transaction.',
                                 'Caller must bind layout metrics, native object version and all consumers.',
                                 'More than two explicit lines requires another supported layout solution.']}

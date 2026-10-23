@@ -5,6 +5,7 @@ import argparse,hashlib,json,subprocess,time,os,sys
 ROOT=Path(__file__).resolve().parents[1]
 sha=lambda b:hashlib.sha256(b).hexdigest()
 ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--output',type=Path,required=True)
+ap.add_argument('--allow-foreground',action='store_true',help='Requires explicit current owner authorization; Unity launch can take focus')
 ap.add_argument('--capture-backend',choices=['oculix','native-window'],default='oculix')
 ap.add_argument('--probe-pack',type=Path,default=ROOT/'evidence/renderer-probe-01/pack')
 ap.add_argument('--font-patch',type=Path)
@@ -31,7 +32,17 @@ ap.add_argument('--secret-path-repair',type=Path,help='Isolated original-assembl
 ap.add_argument('--test-failure-after-repairs',action='store_true',help='Exercise restoration after candidate writes without launching')
 ap.add_argument('--test-failure-after-first-repair',action='store_true',help='Exercise failure between two original-repair writes')
 ap.add_argument('--test-failure-after-table',action='store_true',help='Exercise cleanup between temporary writes; never starts the game')
+ap.add_argument('--test-failure-after-font',action='store_true',help='Exercise cleanup before settings-table write; never starts the game')
 ap.add_argument('--start-from-configuration',action='store_true');args=ap.parse_args()
+prelaunch_failure=any((args.test_failure_after_table,args.test_failure_after_font,args.test_failure_after_repairs,
+    args.test_failure_after_first_repair,args.test_failure_after_dialogue_write,
+    args.test_failure_after_bundle_writes is not None))
+if not args.allow_foreground and not prelaunch_failure:
+    ap.error('Live preview launch can take desktop focus. Background work only unless the owner explicitly authorizes --allow-foreground.')
+if args.test_failure_after_first_repair and not (args.phase1_repair or args.secret_path_repair):
+    ap.error('First-repair failure injection requires a repair candidate')
+if args.test_failure_after_font and not args.font_patch:
+    ap.error('Font failure injection requires a font candidate')
 if args.composed_bundle and (args.font_patch or args.phase1_repair or args.secret_path_repair):
     raise ValueError('Composed bundle cannot be mixed with individual native layers')
 if args.dialogue_pair and (args.composed_bundle or args.font_patch or args.phase1_repair or args.secret_path_repair or args.advance_to_main_menu or args.advance_reviewed_sample or args.opening_reviewed_sample or args.capture_backend!='native-window' or args.initial_screen!='opening-prompt' or (args.advance_once and not args.dialogue_pair_guard)):
@@ -98,6 +109,7 @@ if pair_swap:
 if bundle_swap:
     state['recipes'].update({name:sha((ROOT/'tools'/name).read_bytes()) for name in ['composed_bundle_runtime.py','compose_native_bundle.py','verify_unity_roundtrip.py']})
 font_target=font_original=font_payload=None
+settings_swap=None
 if args.font_patch:
     patch=json.loads((args.font_patch/'patch.json').read_text())
     if patch['asset']!='sharedassets0.assets':raise RuntimeError('Unsupported probe asset')
@@ -107,6 +119,14 @@ if args.font_patch:
     if sha(font_original)!=patch['sourceSha256'] or sha(font_payload)!=patch['patchSha256']:raise RuntimeError('Font patch hash mismatch')
     (run/'original-sharedassets0.assets').write_bytes(font_original)
     state['fontPatch']={'sourceSha256':sha(font_original),'patchSha256':sha(font_payload),'restoration':'pending'}
+    if patch.get('additionalTables'):
+        core.require(patch['additionalTables']==['local/m.json'] and 'settingsProbe' in patch,
+                     'Only the explicit settings-table diagnostic is supported')
+        from tools.composed_bundle_runtime import PreparedSwap
+        settings_swap=PreparedSwap(runtime,run/'settings-backup',
+            {'local/m.json':(args.probe_pack/'files/local/m.json').read_bytes()},
+            {'local/m.json':reference['payloadHashes']['local/m.json']})
+        state['settingsTable']=settings_swap.receipt
 sample_binding=opening_binding=pair_binding=None
 if args.dialogue_pair_guard:
     from tools.probe_dialogue_pair_guard import binding as bind_pair, inspect as inspect_pair
@@ -172,11 +192,14 @@ try:
     else:core.atomic_write(target,probe)
     if args.test_failure_after_table:raise RuntimeError('Injected failure after table write before font write')
     if font_target is not None:core.atomic_write(font_target,font_payload)
+    if args.test_failure_after_font:raise RuntimeError('Injected failure after font write before settings table')
+    if settings_swap:settings_swap.apply()
     for repair_index,(repair_target,before,after,item) in enumerate(repairs):
         core.atomic_write(repair_target,after)
         if args.test_failure_after_first_repair and repair_index==0:
             raise RuntimeError('Injected failure between original-repair writes')
     if args.test_failure_after_repairs:raise RuntimeError('Injected failure after original-repair writes')
+    if not args.allow_foreground:raise RuntimeError('Foreground launch is not authorized')
     with (run/'launcher.log').open('wb') as launchlog:
         proc=subprocess.Popen(['/usr/bin/sandbox-exec','-p',profile,str(exe),'-show-screen-selector','0','-screen-fullscreen','0','-screen-width','1280','-screen-height','720','-logFile',str(run/'unity.log')],cwd=runtime,stdout=launchlog,stderr=subprocess.STDOUT)
         state['pid']=proc.pid;state['status']='running';record()
@@ -338,6 +361,8 @@ finally:
             core.atomic_write(font_target,font_original)
             state['fontPatch']['restoration']='passed' if font_target.read_bytes()==font_original else 'failed'
         else:state['fontPatch']['restoration']='blocked: font asset changed externally; backup retained'
+    if settings_swap:
+        state['settingsRestoration']='passed' if settings_swap.restore() else 'blocked: settings restoration incomplete'
     for repair_target,before,after,item in repairs:
         if repair_target.read_bytes() in (before,after):
             core.atomic_write(repair_target,before)
@@ -345,4 +370,4 @@ finally:
         else:item['restoration']='blocked: repair target changed externally; backup retained'
     record()
 print(json.dumps(state))
-raise SystemExit(0 if state['status']=='capture-pending-review' and state['restoration']=='passed' and state.get('fontPatch',{}).get('restoration','passed')=='passed' and all(r['restoration']=='passed' for r in state['originalRepairs']) else 1)
+raise SystemExit(0 if state['status']=='capture-pending-review' and state['restoration']=='passed' and state.get('settingsRestoration','passed')=='passed' and state.get('fontPatch',{}).get('restoration','passed')=='passed' and all(r['restoration']=='passed' for r in state['originalRepairs']) else 1)

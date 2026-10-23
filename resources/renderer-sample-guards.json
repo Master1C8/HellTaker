@@ -335,7 +335,9 @@
           646
         ]
       ],
-      "scope": "Complete three-group Hebrew mixed sample plus full END 678 tail; one guarded Return and next-state review."
+      "scope": "Complete three-group Hebrew mixed sample plus full END 678 tail; one guarded Return and next-state review.",
+      "menuReferenceFrame": "evidence/fitted-long-he-continuation-02/sample-menu.png",
+      "menuReferenceSha256": "2b9840aa072798aa5efe250d241a5ec4f01f6ba23f41e4f706cf55cd612511be"
     },
     "hi-fit-long-02": {
       "locale": "hi",
@@ -360,7 +362,9 @@
           646
         ]
       ],
-      "scope": "Complete three-group fitted sample and complete tail reviewed; one Return and menu review required."
+      "scope": "Complete three-group fitted sample and complete tail reviewed; one Return and menu review required.",
+      "menuReferenceFrame": "evidence/fitted-long-hi-continuation-03/sample-menu.png",
+      "menuReferenceSha256": "4acffb107a8dd411e52a4be64c93bb1929731503952628ad5cbb561d2e2aa37a"
     },
     "th-fit-long-02": {
       "locale": "th",
@@ -385,7 +389,9 @@
           646
         ]
       ],
-      "scope": "Complete three-group fitted sample and complete tail reviewed; one Return and menu review required."
+      "scope": "Complete three-group fitted sample and complete tail reviewed; one Return and menu review required.",
+      "menuReferenceFrame": "evidence/fitted-long-th-continuation-02/sample-menu.png",
+      "menuReferenceSha256": "33038b1438335f258c1fe3a9b43aa174ef0970a5b4b1005a6447b23151ff8755"
     },
     "ar-fit-long-03": {
       "locale": "ar",
@@ -410,7 +416,9 @@
           657
         ]
       ],
-      "scope": "Complete three-group mixed-direction sample and marked tail visually reviewed. One guarded Return; next-state visual review required."
+      "scope": "Complete three-group mixed-direction sample and marked tail visually reviewed. One guarded Return; next-state visual review required.",
+      "menuReferenceFrame": "evidence/fitted-long-ar-continuation-03/sample-menu.png",
+      "menuReferenceSha256": "0de6cbb08022a160be1f6b19a38af8b6e1a7356d729cf4cb7f4a2fc1940be6e8"
     },
     "fa-fit-long-02": {
       "locale": "fa",
@@ -435,7 +443,144 @@
           657
         ]
       ],
-      "scope": "Complete three-group mixed-direction sample and marked tail visually reviewed. One guarded Return; next-state visual review required."
+      "scope": "Complete three-group mixed-direction sample and marked tail visually reviewed. One guarded Return; next-state visual review required.",
+      "menuReferenceFrame": "evidence/fitted-long-fa-continuation-02/sample-menu.png",
+      "menuReferenceSha256": "79411183eca4b6ac236b093113d66933840b457c8f69c333a30907de637cf3f5"
+    },
+    "ar-settings-01": {
+      "locale": "ar",
+      "status": "visually-reviewed",
+      "stateKey": "sample-dialogue",
+      "packFingerprint": "f1ea512e5a7ccaa624d6fb9a4930bfd107af78a74ae504fb9115a20fab3d3682",
+      "fontPatchSha256": "df03b7e12243615a973e04b4ecd01f3673647da42b0d0c2af706b50860420bb8",
+      "m1Sha256": "1a54f66cc99661382a0b2ddb11d6d80b33b56161b8227a11db71be53e466c140",
+      "referenceFrame": "evidence/fitted-long-ar-dialogue-03/after-advance.png",
+      "referenceSha256": "77f8d7b1ba1d835effe6f9c516e61e8837977f9092f6ab5a52d9e121db080c98",
+      "crops": [
+        [
+          480,
+          545,
+          800,
+          580
+        ],
+        [
+          320,
+          585,
+          960,
+          657
+        ]
+      ],
+      "scope": "Retained body/menu reference: settings composition proves font 358 byte-identical to reviewed body candidate; only font 359 and settings table differ. Settings rendering is NOT accepted by this guard.",
+      "menuReferenceFrame": "evidence/fitted-long-ar-continuation-03/sample-menu.png",
+      "menuReferenceSha256": "0de6cbb08022a160be1f6b19a38af8b6e1a7356d729cf4cb7f4a2fc1940be6e8"
+    },
+    "fa-settings-01": {
+      "locale": "fa",
+      "status": "visually-reviewed",
+      "stateKey": "sample-dialogue",
+      "packFingerprint": "871c1dd530cdfdacbf69a96d414afabaa02c91d0da869949ea5c56e58c711f59",
+      "fontPatchSha256": "84f65f6eecc4f2afb0e2998d69f18ee0f02b603f9970e2edc77d9e9d31303980",
+      "m1Sha256": "9bb2b741933beec11c0f7b2ef4676ed572f7946a35e7b0de9481d0e0388b30ec",
+      "referenceFrame": "evidence/fitted-long-fa-dialogue-02/after-advance.png",
+      "referenceSha256": "e73af2759af0140b300de87d5d8d70938cabaccc1224b6d04c50fda8f5d866ee",
+      "crops": [
+        [
+          480,
+          545,
+          800,
+          580
+        ],
+        [
+          320,
+          585,
+          960,
+          657
+        ]
+      ],
+      "scope": "Retained body/menu reference: settings composition proves font 358 byte-identical to reviewed body candidate; only font 359 and settings table differ. Settings rendering is NOT accepted by this guard.",
+      "menuReferenceFrame": "evidence/fitted-long-fa-continuation-02/sample-menu.png",
+      "menuReferenceSha256": "79411183eca4b6ac236b093113d66933840b457c8f69c333a30907de637cf3f5"
+    },
+    "he-settings-01": {
+      "locale": "he",
+      "status": "visually-reviewed",
+      "stateKey": "sample-dialogue",
+      "packFingerprint": "5b32b69a90f959d5a92248ba473a736c0d6abae65b33ab0d36a669a8edba6a83",
+      "fontPatchSha256": "30e407c653a5ef966429a9e607748300be874505d376633ac2951d1e5da28399",
+      "m1Sha256": "6334d398a6d924fa8708a4f32cf54bd3382c8613d320d397de1a47e75e90b77e",
+      "referenceFrame": "evidence/fitted-long-he-dialogue-02/after-advance.png",
+      "referenceSha256": "d83918851cb859e8ade57e6f4e743d5c97f59af108f67fe2c4432e8912dc6bdd",
+      "crops": [
+        [
+          480,
+          545,
+          800,
+          580
+        ],
+        [
+          325,
+          585,
+          960,
+          646
+        ]
+      ],
+      "scope": "Retained body/menu reference: settings composition proves font 358 byte-identical to reviewed body candidate; only font 359 and settings table differ. Settings rendering is NOT accepted by this guard.",
+      "menuReferenceFrame": "evidence/fitted-long-he-continuation-02/sample-menu.png",
+      "menuReferenceSha256": "2b9840aa072798aa5efe250d241a5ec4f01f6ba23f41e4f706cf55cd612511be"
+    },
+    "hi-settings-01": {
+      "locale": "hi",
+      "status": "visually-reviewed",
+      "stateKey": "sample-dialogue",
+      "packFingerprint": "4450fcadfb06470994b07bc92d19bfe17806cd05c98badcc7c09286b984d29a1",
+      "fontPatchSha256": "abf206baa695bcab13235b5941b63bf1872259440ce5b5a508fbea81ec4eb073",
+      "m1Sha256": "5e5999e6bdddaa16cb68a5a75c8105775b0739bb5db3106700e8ab4779ccbf00",
+      "referenceFrame": "evidence/fitted-long-hi-dialogue-02/after-advance.png",
+      "referenceSha256": "e147309777557612b94a807b7eea99618dd1879248736e1acb2a242c982cafc7",
+      "crops": [
+        [
+          480,
+          545,
+          800,
+          580
+        ],
+        [
+          320,
+          585,
+          960,
+          646
+        ]
+      ],
+      "scope": "Retained body/menu reference: settings composition proves font 358 byte-identical to reviewed body candidate; only font 359 and settings table differ. Settings rendering is NOT accepted by this guard.",
+      "menuReferenceFrame": "evidence/fitted-long-hi-continuation-03/sample-menu.png",
+      "menuReferenceSha256": "4acffb107a8dd411e52a4be64c93bb1929731503952628ad5cbb561d2e2aa37a"
+    },
+    "th-settings-01": {
+      "locale": "th",
+      "status": "visually-reviewed",
+      "stateKey": "sample-dialogue",
+      "packFingerprint": "bd094ddc6dbb75218baa9a090cfb0f2d9b4c56bfaae82aa19eaf708219888bd4",
+      "fontPatchSha256": "44bce1973b56f466ed3f29f8e7ea230dc5171150b3aceb99fff9ab8ce7cd40d0",
+      "m1Sha256": "a0388d6758fad814dff59b08c5540910f9e61b4bb6c94252255378944bb7ac05",
+      "referenceFrame": "evidence/fitted-long-th-dialogue-02/after-advance.png",
+      "referenceSha256": "cf0fc81181b7168627ff36650fdd05c96bb161be9dca37b4cb81b9666b5d6d3d",
+      "crops": [
+        [
+          480,
+          545,
+          800,
+          580
+        ],
+        [
+          320,
+          585,
+          960,
+          646
+        ]
+      ],
+      "scope": "Retained body/menu reference: settings composition proves font 358 byte-identical to reviewed body candidate; only font 359 and settings table differ. Settings rendering is NOT accepted by this guard.",
+      "menuReferenceFrame": "evidence/fitted-long-th-continuation-02/sample-menu.png",
+      "menuReferenceSha256": "33038b1438335f258c1fe3a9b43aa174ef0970a5b4b1005a6447b23151ff8755"
     }
   },
   "openings": {
@@ -581,6 +726,44 @@
       "m1Sha256": "1a54f66cc99661382a0b2ddb11d6d80b33b56161b8227a11db71be53e466c140",
       "referenceFrame": "evidence/fitted-long-ar-opening-03/native-window.png",
       "referenceSha256": "3e12c8516c4ced771e31c1e4db154475189017133b524327daad414d2a5da0b2",
+      "crops": [
+        [
+          430,
+          585,
+          850,
+          650
+        ]
+      ],
+      "scope": "Reviewed complete English opening and protected continuation prompt; exact diagnostic font and pack binding."
+    },
+    "ar-settings-01": {
+      "locale": "ar",
+      "status": "visually-reviewed",
+      "stateKey": "opening-prompt",
+      "packFingerprint": "f1ea512e5a7ccaa624d6fb9a4930bfd107af78a74ae504fb9115a20fab3d3682",
+      "fontPatchSha256": "df03b7e12243615a973e04b4ecd01f3673647da42b0d0c2af706b50860420bb8",
+      "m1Sha256": "1a54f66cc99661382a0b2ddb11d6d80b33b56161b8227a11db71be53e466c140",
+      "referenceFrame": "evidence/fitted-long-ar-opening-03/native-window.png",
+      "referenceSha256": "3e12c8516c4ced771e31c1e4db154475189017133b524327daad414d2a5da0b2",
+      "crops": [
+        [
+          430,
+          585,
+          850,
+          650
+        ]
+      ],
+      "scope": "Reviewed complete English opening and protected continuation prompt; exact diagnostic font and pack binding."
+    },
+    "fa-settings-01": {
+      "locale": "fa",
+      "status": "visually-reviewed",
+      "stateKey": "opening-prompt",
+      "packFingerprint": "871c1dd530cdfdacbf69a96d414afabaa02c91d0da869949ea5c56e58c711f59",
+      "fontPatchSha256": "84f65f6eecc4f2afb0e2998d69f18ee0f02b603f9970e2edc77d9e9d31303980",
+      "m1Sha256": "9bb2b741933beec11c0f7b2ef4676ed572f7946a35e7b0de9481d0e0388b30ec",
+      "referenceFrame": "evidence/fitted-long-fa-opening-02/native-window.png",
+      "referenceSha256": "ef94ffc47a535a909aac0f9c31f17a12b4169ae1ddb27aad7cc25b27661d84ef",
       "crops": [
         [
           430,
