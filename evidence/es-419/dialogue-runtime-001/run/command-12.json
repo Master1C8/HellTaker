@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-11.png",
+  "sha256": "d03a9cbf922fafcec44ce7700bea5d37577cae96337cec116c2af158b80cd99e",
+  "crops": [
+    [
+      440,
+      249,
+      840,
+      289
+    ]
+  ],
+  "observedState": "Skip Puzzle selected in the pause menu; activate original built-in route to encounter dialogue.",
+  "verticalTolerance": 0
+}

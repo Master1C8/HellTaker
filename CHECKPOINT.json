@@ -1300,7 +1300,7 @@
       "address": "Latin American Spanish es-419; tú for informal singular, ustedes for plural, professional/narrator usted. Approved terms crepas, pays de manzana, púas, rompecabezas, la Demonio Increíble.",
       "editorial": "Full 515-record semantic pass, two corrections, saved special-scene gate, then ordinary thanks row. Immutable 205-record independent-review closure pending.",
       "resources": "402 body blocks fit: 400 at size 36, one at 34, one at 30. Original font retained; 232 inline consumers still need native visible-fit acceptance.",
-      "runtime": "not-run for final corpus",
+      "runtime": "Partial native acceptance: 21 source IDs in 12 reviewed frames; opening, size-30 quotation, first encounter, both choice labels and service-offer coffee/SUCCESS outcome passed. Remaining scenes/platforms pending.",
       "next": "Complete independent review and artifact-bound native dialogue/platform acceptance; continue remaining locale authoring.",
       "wording": "translations/es-419/wording.json",
       "compiledDraft": "translations/es-419/translation.json",
@@ -1311,7 +1311,8 @@
       "validation": "evidence/es-419/cycle-001/validation.json",
       "nativeCandidate": "build/es-419-dialogue-native-001",
       "resourceEvidence": "evidence/es-419/dialogue-native-001.json",
-      "installationEvidence": "evidence/es-419/dialogue-installation-001/report.json"
+      "installationEvidence": "evidence/es-419/dialogue-installation-001/report.json",
+      "runtimeEvidence": "evidence/es-419/dialogue-runtime-001/review.json"
     }
   }
 }

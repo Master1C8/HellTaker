@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "pid": 91278,
+  "stateKey": "review-return",
+  "referenceSha256": "83d68026cc6eb3b45be87b028f5f6b4392552de0c3aa59bf34fa9f05ad873b43",
+  "frameSha256": "dae0381377f8358278ef82679aa48b05675fc51cd7b48fb9329b163fa3dd8703",
+  "observedState": "Opening prompt fully rendered in Spanish, accents and mixed Latin controls intact; no clipping or notification.",
+  "verticalAlignment": 0,
+  "cropErrors": [
+    0.0
+  ]
+}

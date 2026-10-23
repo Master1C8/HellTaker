@@ -1,0 +1,213 @@
+{
+  "locale": "es-419",
+  "status": "partial native dialogue acceptance; full release pending",
+  "candidate": "build/es-419-dialogue-native-001",
+  "candidateSha256": "ea141f0703d088d11e6d4937c1eadc07c0c30f07bdeb5bce0daa78405f77bc14",
+  "pid": 91278,
+  "processExitCode": -15,
+  "shutdown": "Normal runner finish command, followed by task-owned SIGTERM in finally; runner exited 0.",
+  "automatedResult": "pass",
+  "visualReview": {
+    "status": "pass for listed frames only",
+    "frames": [
+      {
+        "file": "evidence/es-419/dialogue-runtime-001/run/native-window.png",
+        "sha256": "83d68026cc6eb3b45be87b028f5f6b4392552de0c3aa59bf34fa9f05ad873b43",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0020",
+          "local/m1.json:L0021"
+        ],
+        "visualReview": "pass: readable, no missing glyphs, clipping, literal size tags or non-game notifications"
+      },
+      {
+        "file": "evidence/es-419/dialogue-runtime-001/run/after-01.png",
+        "sha256": "dab98411d9d313a59a7849a271d1583054e885b0bdb08b184c6403b284b905f3",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0001",
+          "local/m1.json:L0002",
+          "local/m1.json:L0003"
+        ],
+        "visualReview": "pass: readable, no missing glyphs, clipping, literal size tags or non-game notifications"
+      },
+      {
+        "file": "evidence/es-419/dialogue-runtime-001/run/after-03.png",
+        "sha256": "dd54d419ef44f1b577abc5ce56f8e89486efded1cab00d645851447de1cb19d0",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0001",
+          "local/m1.json:L0009"
+        ],
+        "visualReview": "pass: readable, no missing glyphs, clipping, literal size tags or non-game notifications"
+      },
+      {
+        "file": "evidence/es-419/dialogue-runtime-001/run/after-04.png",
+        "sha256": "cadaf11b575f42fcfe650d466f5ea48379de7939710a9cd55a12eac2b3ec8386",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0010"
+        ],
+        "visualReview": "pass: readable, no missing glyphs, clipping, literal size tags or non-game notifications"
+      },
+      {
+        "file": "evidence/es-419/dialogue-runtime-001/run/after-05.png",
+        "sha256": "fe43429dd9b7c149db515f19fc1bd2684c66152cc710fb4cdf80ba0cb533edf8",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0011"
+        ],
+        "visualReview": "pass: readable, no missing glyphs, clipping, literal size tags or non-game notifications"
+      },
+      {
+        "file": "evidence/es-419/dialogue-runtime-001/run/after-06.png",
+        "sha256": "c216569241bced78e5fc65d3df7945ac2d773cfcb95ec20e14b68884d3096444",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0012",
+          "local/m1.json:L0013"
+        ],
+        "visualReview": "pass: readable, no missing glyphs, clipping, literal size tags or non-game notifications"
+      },
+      {
+        "file": "evidence/es-419/dialogue-runtime-001/run/after-07.png",
+        "sha256": "f08a78ee02713af1c3660df8c8c419f386a2de349d913de62823cf76fa282d36",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0014",
+          "local/m1.json:L0015"
+        ],
+        "visualReview": "pass: readable, no missing glyphs, clipping, literal size tags or non-game notifications"
+      },
+      {
+        "file": "evidence/es-419/dialogue-runtime-001/run/after-08.png",
+        "sha256": "0a92dc1b8d63c52733c48d0cd3d0550bf79577013f16020c343c4b52cfde5059",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0016",
+          "local/m1.json:L0017"
+        ],
+        "visualReview": "pass: readable, no missing glyphs, clipping, literal size tags or non-game notifications"
+      },
+      {
+        "file": "evidence/es-419/dialogue-runtime-001/run/after-12.png",
+        "sha256": "996a507c49b57196d755b709b6b5d4ebe65472c1bd73bccd387dd6a29ba69aa0",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/1.json:L0001",
+          "local/1.json:L0002",
+          "local/1.json:L0003"
+        ],
+        "visualReview": "pass: readable, no missing glyphs, clipping, literal size tags or non-game notifications"
+      },
+      {
+        "file": "evidence/es-419/dialogue-runtime-001/run/after-13.png",
+        "sha256": "332e7a8bd7249a6b100b00df97cb1677bd24da77216057eaa7f9aef3080bcbcd",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/1.json:L0004",
+          "local/1.json:L0005"
+        ],
+        "visualReview": "pass: readable, no missing glyphs, clipping, literal size tags or non-game notifications"
+      },
+      {
+        "file": "evidence/es-419/dialogue-runtime-001/run/after-14.png",
+        "sha256": "93b4a37e26a5f673ce12a0fef108eb31e076654823225b2095919c30ca748e97",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/1.json:L0004",
+          "local/1.json:L0005"
+        ],
+        "visualReview": "pass: readable, no missing glyphs, clipping, literal size tags or non-game notifications"
+      },
+      {
+        "file": "evidence/es-419/dialogue-runtime-001/run/after-15.png",
+        "sha256": "c2603eb888417f9d42a29ca5402bd7b13afe230ec0f65a2d96cb2d519217dc8d",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/1.json:L0001",
+          "local/1.json:L0008",
+          "local/1.json:L0009"
+        ],
+        "visualReview": "pass: readable, no missing glyphs, clipping, literal size tags or non-game notifications"
+      }
+    ],
+    "uniqueSourceIds": [
+      "local/1.json:L0001",
+      "local/1.json:L0002",
+      "local/1.json:L0003",
+      "local/1.json:L0004",
+      "local/1.json:L0005",
+      "local/1.json:L0008",
+      "local/1.json:L0009",
+      "local/m1.json:L0001",
+      "local/m1.json:L0002",
+      "local/m1.json:L0003",
+      "local/m1.json:L0009",
+      "local/m1.json:L0010",
+      "local/m1.json:L0011",
+      "local/m1.json:L0012",
+      "local/m1.json:L0013",
+      "local/m1.json:L0014",
+      "local/m1.json:L0015",
+      "local/m1.json:L0016",
+      "local/m1.json:L0017",
+      "local/m1.json:L0020",
+      "local/m1.json:L0021"
+    ],
+    "count": 21
+  },
+  "progression": "Opening, narrator intro, New Game narrative, size-30 quotation, Chapter I, built-in Skip Puzzle, Pandemonica, choices, second service-offer choice, coffee response and SUCCESS.",
+  "guardedKeyPairs": 15,
+  "configuration": "One exact-PID guarded native Play! click",
+  "restoration": {
+    "nativeFiles": 258,
+    "tables": 47,
+    "independentReadback": "passed",
+    "gameStopped": true,
+    "saveProtection": "Runner sandbox denies file writes except run-local Unity log."
+  },
+  "captureMethod": "Existing project native window-ID runner; Oculix cursor-startup incompatibility recorded in capture.json.",
+  "limits": [
+    "Menus used only for navigation, excluded from localization acceptance.",
+    "Puzzle solving bypassed using original Skip Puzzle.",
+    "Remaining scenes, Examtaker, endings, negative choice and other platforms unverified.",
+    "Independent diff review and final release packaging pending."
+  ]
+}

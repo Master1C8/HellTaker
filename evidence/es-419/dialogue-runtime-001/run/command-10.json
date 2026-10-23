@@ -1,0 +1,15 @@
+{
+  "action": "escape",
+  "reference": "after-09.png",
+  "sha256": "afa870492666c9cce238ee05f395ebd74b19156083bca5375553b9118caca510",
+  "crops": [
+    [
+      1100,
+      575,
+      1180,
+      650
+    ]
+  ],
+  "observedState": "Chapter I puzzle loaded, Roman I visible and move counter 23. Open pause to use the built-in dialogue route.",
+  "verticalTolerance": 0
+}

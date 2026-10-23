@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-08.png",
+  "sha256": "0a92dc1b8d63c52733c48d0cd3d0550bf79577013f16020c343c4b52cfde5059",
+  "crops": [
+    [
+      310,
+      585,
+      970,
+      640
+    ]
+  ],
+  "observedState": "Size-30 quotation and lowercase dijo continuation fully rendered on two lines; guillemets and comma correct, no literal size tag or clipping.",
+  "verticalTolerance": 0
+}

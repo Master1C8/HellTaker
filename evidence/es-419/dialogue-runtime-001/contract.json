@@ -1,0 +1,9 @@
+{
+  "locale": "es-419",
+  "candidate": "build/es-419-dialogue-native-001",
+  "candidateSha256": "ea141f0703d088d11e6d4937c1eadc07c0c30f07bdeb5bce0daa78405f77bc14",
+  "scope": "Native dialogue rendering and guarded progression; menus excluded. Opening, narrative quotation and recruitment choice route.",
+  "capture": "Existing project runner and native window-ID fallback; recorded Oculix cursor-startup incompatibility.",
+  "saveProtection": "Existing runner sandbox denies file writes except run-local Unity log.",
+  "foregroundAuthorization": "Owner explicitly authorized focus as needed in this thread."
+}

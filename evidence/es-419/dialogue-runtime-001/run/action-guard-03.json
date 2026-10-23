@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "pid": 91278,
+  "stateKey": "review-return",
+  "referenceSha256": "215a41aed72dc1ee15edd14c1359285310567ee3b53d2bb4f424c0169b752f5f",
+  "frameSha256": "a8efbffce474ae21fd75c5d16860d75bb896fecc05ce635e3fd8d9efb6d38f2f",
+  "observedState": "Main menu, NEW GAME selected; return starts the narrative. Menu is excluded from localization acceptance.",
+  "verticalAlignment": 0,
+  "cropErrors": [
+    0.0
+  ]
+}
