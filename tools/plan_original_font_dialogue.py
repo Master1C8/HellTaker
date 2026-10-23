@@ -9,7 +9,7 @@ from helltaker_localization.display_layout import LayoutBudget, LayoutOverflow, 
 from helltaker_localization.display_shaping import shape_runs
 from tools.build_dialogue_scope import load_scope, scope_translation
 
-SUPPORTED_LOCALES = ('fr', 'es', 'es-419', 'de', 'it', 'pt-BR', 'nl', 'pl', 'cs')
+SUPPORTED_LOCALES = ('fr', 'es', 'es-419', 'de', 'it', 'pt-BR', 'nl', 'pl', 'cs', 'ro')
 
 ROOT = Path('/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data')
 
