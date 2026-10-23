@@ -17,12 +17,27 @@ def verify(candidate):
         core.require(core.sha(path.read_bytes()) == digest, 'Candidate input changed: ' + name)
         if path.name == 'layout.json':
             plans.append(path.parent)
-    core.require(len(plans) == 1, 'Expected one complete layout plan')
+    shaped = report.get('locale') == 'he' and 'compilation' in report
+    if shaped:
+        from tools.build_shaped_dialogue_corpus import build as build_shaped
+        corpora = [core.checked_path(core.PROJECT, name) for name in report['inputs']
+                   if Path(name).name == 'dialogue-translation.json']
+        packs = [core.checked_path(core.PROJECT, name).parent for name in report['inputs']
+                 if Path(name).name == 'pack.json']
+        core.require(len(corpora) == len(packs) == 1 and not plans, 'Expected one shaped corpus and pack')
+    else:
+        core.require(len(plans) == 1, 'Expected one complete layout plan')
     with tempfile.TemporaryDirectory(dir=core.PROJECT / 'build') as directory:
         rebuilt = Path(directory) / 'verified'
-        build(plans[0], rebuilt)
+        if shaped:
+            build_shaped(corpora[0], packs[0], rebuilt)
+        else:
+            build(plans[0], rebuilt)
         expected = core.read_json(rebuilt / 'candidate.json')
         core.require(report == expected, 'Candidate report differs from verified rebuild')
+        if shaped:
+            core.require((candidate / 'font.ttf').read_bytes() == (rebuilt / 'font.ttf').read_bytes(),
+                         'Candidate review font differs from verified rebuild')
         actual_paths = {str(p.relative_to(candidate / 'files')) for p in (candidate / 'files').rglob('*') if p.is_file()}
         core.require(actual_paths == set(expected['files']), 'Candidate file inventory differs')
         for name in expected['files']:
@@ -54,7 +69,7 @@ def prepare(candidate, runtime, backup):
         payload[destination] = core.checked_path(candidate / 'files', name).read_bytes()
         expected[destination] = baseline[name] if name in baseline else native[name]['sha256']
     swap = PreparedSwap(runtime, backup, payload, expected)
-    verification = {'kind': 'draft', 'scope': 'complete Russian dialogue candidate',
+    verification = {'kind': 'draft', 'scope': 'complete '+report['locale']+' dialogue candidate',
                     'candidateSha256': core.sha((candidate / 'candidate.json').read_bytes()),
                     'verifiedPayloadFiles': len(payload), 'counts': report['counts'],
                     'verifierSha256': core.sha(Path(__file__).read_bytes()),

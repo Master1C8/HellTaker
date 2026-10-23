@@ -81,6 +81,17 @@ class DisplayCompilerTests(unittest.TestCase):
             compile_blocks(blocks,self.target,self.donor('he'),'he',changed,
                            native_sizes=sizes,line_limits=dict.fromkeys(sizes,1))
 
+    def test_protected_blank_retains_native_slot_before_visible_text(self):
+        table=core.join_table([('', '\r\n'),('source','\r\n')])
+        block={'nodeId':'node0','indices':[0,1],'expectedSourceRows':['','source'],
+               'records':[{'id':'blank','text':''},{'id':'visible','text':'תודה'}]}
+        payload,_,plan=compile_carrier(table,core.sha(table),[block],self.target,self.donor('he'),'he',
+                                      {'node0':[LayoutBudget(960,120,60,36)]})
+        self.assertEqual(plan['remaps'][0]['compiledIndices'],[2,3])
+        self.assertEqual(core.split_table(payload)[2],('', '\r\n'))
+        self.assertTrue(core.split_table(payload)[3][0])
+        self.assertEqual([r['logical'] for r in plan['remaps'][0]['lines']],['','תודה'])
+
     def test_unknown_markup_and_encoded_line_loss_rejected(self):
         table=core.join_table([('source','\r\n')]);block=self.block('<b>العربية</b>')
         with self.assertRaisesRegex(ValueError,'markup'):

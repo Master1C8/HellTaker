@@ -49,6 +49,8 @@ def compile_blocks(blocks, target_bytes, donor_bytes, locale, budgets,
         def raster_check(layout):
             trial=TTFont(BytesIO(target_bytes));trial_pool=ClusterPool(trial)
             for line in layout['lines']:
+                if not line['logical']:
+                    continue  # A protected blank consumes a native slot but has no outline.
                 parts=bake_clusters(trial,donor,line,0xE100,node_size,trial_pool,
                                     display_scale=layout['budget']['font_size_px']/node_size)
                 if raster_width_bound(parts,trial['head'].unitsPerEm,node_size)>layout['budget']['width_px']:
@@ -57,6 +59,9 @@ def compile_blocks(blocks, target_bytes, donor_bytes, locale, budgets,
         block['lines']=layout['lines'];prepared.append(block);layouts[node]=layout
         encoded[node]=[];parts_by_node[node]=[]
         for line in layout['lines']:
+            if not line['logical']:
+                encoded[node].append('');parts_by_node[node].append([])
+                continue
             parts=bake_clusters(target,donor,line,0xE100,node_size,pool,
                                 display_scale=layout['budget']['font_size_px']/node_size)
             encoded[node].append(''.join(chr(p['codepoint']) for p in parts));parts_by_node[node].append(parts)
