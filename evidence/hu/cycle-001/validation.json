@@ -1,0 +1,17 @@
+{
+  "locale": "hu",
+  "status": "passed static draft validation; not release acceptance",
+  "packFingerprint": "02d70d95ebbbae3844b0ff6ebebf10a820ecacb0ae1d589335d60f053517a961",
+  "files": 47,
+  "authoredRowsMatched": 516,
+  "excludedAndProtectedRowsUnchanged": 70,
+  "physicalLineEndingsUnchanged": 586,
+  "correctionBatch": "All five proposed target changes compile together; unchanged target rows preserved exactly.",
+  "pending": [
+    "Corpus layout and native resources",
+    "Independent review",
+    "Installation/restoration",
+    "Native dialogue/huatform acceptance",
+    "Final packaging"
+  ]
+}

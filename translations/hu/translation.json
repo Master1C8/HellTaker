@@ -4,7 +4,7 @@
   "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
   "glossarySha256": "bcca83abe588f2a09220a53a6ae2edb5779b1dc794b781fe19200e88e556e7fa",
   "status": "draft",
-  "scope": "Partial authoring batch; cannot build a complete translation pack.",
+  "scope": "All 516 dialogue-scope records; menus and settings excluded. Author semantic pass complete; independent review pending.",
   "translations": {
     "local/1.json:L0001": {
       "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
@@ -147,7 +147,7 @@
     },
     "local/10_ce.json:L0007": {
       "sourceSha256": "959b87d8859dfb1cf1380f52cf8865dca8209244e9f75a7fad2889c9590a4889",
-      "text": "Miért van rendőr az ajtóban?"
+      "text": "Miért van a rendőrség az ajtóban?"
     },
     "local/10_ed.json:L0001": {
       "sourceSha256": "d904cf7387b140fdd36223447fe71659a371375f4ce340e8ebfabe754b076c4d",
@@ -878,7 +878,7 @@
     },
     "local/3.json:L0002": {
       "sourceSha256": "7aed48cf66efc5d67ae8c13766b2278985195227c8877f987df007f6a2446764",
-      "text": "Ember vagy? Igazi ember? Kérlek, vigyél magaddal minket."
+      "text": "Ember vagy? Igazi ember? Kérünk, vigyél magaddal minket."
     },
     "local/3.json:L0003": {
       "sourceSha256": "5ff1974960888cb130a45000e54c9dd192a5c52d18694ffc040335f67d68b788",
@@ -978,7 +978,7 @@
     },
     "local/4h.json:L0007": {
       "sourceSha256": "763c0bc16067e0c52c3863f3102ed03348c753f3c5bd25732fb0ea3524e8989d",
-      "text": "Adja a nehezen kaphatót, de talán ki tudod ismerni."
+      "text": "Kéreti magát, de talán ki tudod ismerni."
     },
     "local/4h.json:L0008": {
       "sourceSha256": "739095b2aaef1b13edca964fbc9363d661ee6e3c8a8b0c58f575a5db380b5279",
@@ -1574,7 +1574,7 @@
     },
     "local/9h.json:L0008": {
       "sourceSha256": "c57aff131411ed1906eb7238ec01f4bf8cecdfaade0ba7d7a3e2d10a1483d780",
-      "text": "Egy pillanatra azt reméltem, hogy majd TÉGED hív rabszolgának."
+      "text": "Egy pillanatra azt reméltem, hogy TÉGED kér meg, hogy légy a rabszolgája."
     },
     "local/9h.json:L0009": {
       "sourceSha256": "4319ac5e6c90e15d59cc29c80ae564f3824dab8479b4ea0f7c4a5fce0af2c8d3",
@@ -1583,6 +1583,10 @@
     "local/9h.json:L0010": {
       "sourceSha256": "e12ab1e92070a4561b552b7bce76d33fdaeff7790f42daa1a8213fbb4c514b25",
       "text": "Ugyan már. Biztos élveznél egy kis cselédes szerepjátékot."
+    },
+    "local/m.json:L0031": {
+      "sourceSha256": "8837545315de75bb3be930f306efd46ada6b9d3fcf419e019794a704aa297237",
+      "text": "Köszönjük, hogy játszottál!"
     },
     "local/m.json:L0033": {
       "sourceSha256": "7c62ca8f7281455d8853c7a6a534906f26d31800023e09b0704f50a09a69e823",
@@ -1986,7 +1990,7 @@
     },
     "localHM/hm_7.json:L0014": {
       "sourceSha256": "f0eb6d07a4029d4ab8005bfcc04e65fe238508e8a1390489453c06fae6249cc1",
-      "text": "Emlegetett szamár. Justice ajándék, amely folyton újabb ajándékokat ad."
+      "text": "Emlegetett szamár. Justice valóságos áldás, folyton megajándékoz minket."
     },
     "localHM/hm_7.json:L0015": {
       "sourceSha256": "27552c96dd81d00badbe2505af8e772bc6f31ddf9dea1e4c0270b50f704bdb7b",

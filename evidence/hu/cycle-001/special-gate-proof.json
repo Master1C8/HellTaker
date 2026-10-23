@@ -1,0 +1,14 @@
+{
+  "locale": "hu",
+  "status": "passed-author-pretranslation-gate; not independent or runtime acceptance",
+  "records": 515,
+  "review": "All 515 source/target pairs read in two complete bounded batches (260 and 255). All 14 case decisions checked against target context. Five consolidated corrections restore collective Cerberus and police references, natural hard-to-get phrasing, the slavery-offer direction and natural praise of generosity. Original choice identities and outcome logic retained.",
+  "snapshotTargetSha256": "753f667db9e2533e32ecc2f5a93b8a3e3d0d6d165b71e0ac5e10555231f571e5",
+  "snapshotDecisionsSha256": "b8f7f5e9b97d1a84d017bbf5a8a97a6cc9337f679f7cae133ee13ff736b63d99",
+  "ordinaryRowAbsent": "local/m.json:L0031",
+  "correctionDelta": "evidence/hu/cycle-001/correction-delta.json",
+  "limits": [
+    "Original-font character coverage only; full layout and native acceptance pending.",
+    "Independent review pending."
+  ]
+}

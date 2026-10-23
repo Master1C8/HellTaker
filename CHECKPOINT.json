@@ -1521,6 +1521,27 @@
       "additionalRuntimeEvidence": [
         "evidence/ro/dialogue-runtime-002/review.json"
       ]
+    },
+    "hungarian": {
+      "locale": "hu",
+      "processBinding": "processBinding",
+      "stage": "translate-edit: author semantic pass complete; independent review pending",
+      "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+      "inventorySha256": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
+      "glossarySha256": "bcca83abe588f2a09220a53a6ae2edb5779b1dc794b781fe19200e88e556e7fa",
+      "requiredRecords": 516,
+      "authoredRecords": 516,
+      "address": "Familiar second-person singular for most dialogue and narrator listener. Professional Pandemonica and Lucy-to-Loremaster use polite third-person forms; domestic Pandemonica uses familiar forms. Hungarian grammatical gender remains neutral; preserve canonical identities and collective Cerberus.",
+      "editorial": "All 515 preparation pairs read; five consolidated corrections; 14 special-scene decisions accepted by author; ordinary thanks row authored afterward. Independent 329-record closure pending.",
+      "resources": "Original font covers all 84 preparation characters; corpus layout and native resources pending.",
+      "runtime": "not-run",
+      "next": "Build corpus-bound Hungarian layout/native resources, verify installation and in-game dialogue; obtain independent review before release.",
+      "wording": "translations/hu/wording.json",
+      "compiledDraft": "translations/hu/dialogue-translation.json",
+      "specialDecisions": "translations/hu/dialogue-decisions.json",
+      "evidence": "evidence/hu/cycle-001/semantic-review.json",
+      "draft": "build/hu-dialogue-draft-001",
+      "draftFingerprint": "02d70d95ebbbae3844b0ff6ebebf10a820ecacb0ae1d589335d60f053517a961"
     }
   }
 }

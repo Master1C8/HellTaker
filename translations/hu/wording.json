@@ -61,7 +61,7 @@
       "9": "Hű... Még sosem kaptam tízest..."
     },
     "local/3.json": {
-      "2": "Ember vagy? Igazi ember? Kérlek, vigyél magaddal minket.",
+      "2": "Ember vagy? Igazi ember? Kérünk, vigyél magaddal minket.",
       "3": "Áll az alku. Semmi kérdés.",
       "4": "Ez kezd túl könnyű lenni. Vannak kérdéseim.",
       "5": "Igen! Végre! Ideje megrontani a halandók világát!",
@@ -87,7 +87,7 @@
       "4": "Vagy csak beszélgetni szeretett volna?",
       "5": "Hé, érzed ezt? Narancs, erdei gyümölcsök és... vodka?",
       "6": "Kétség sem fér hozzá. Ez csak Malina lehet.",
-      "7": "Adja a nehezen kaphatót, de talán ki tudod ismerni.",
+      "7": "Kéreti magát, de talán ki tudod ismerni.",
       "8": "Aztán mind együtt lóghatunk, és az MÓKÁS lesz!"
     },
     "local/5.json": {
@@ -237,7 +237,7 @@
       "11": "...",
       "12": "Meg kell várnod, amíg a vezető almáspite-kutatónk újabbakat készít.",
       "13": "Kész az almás pite!",
-      "14": "Emlegetett szamár. Justice ajándék, amely folyton újabb ajándékokat ad.",
+      "14": "Emlegetett szamár. Justice valóságos áldás, folyton megajándékoz minket.",
       "15": "Szebben nem is mondhattam volna.",
       "16": "Jaj, ugyan már, lányok.",
       "17": "Remélem, megfulladtok tőlük, ti őrült boszorkányok!",
@@ -336,7 +336,7 @@
       "5": "Vajon te hogy jutottál ide egyáltalán?",
       "6": "Úgy tűnik, csodákra képes. Hiszen valahogy téged is kicsalt az irodádból.",
       "7": "Igaz. Ő az első, aki nem fogadta el, hogy rabszolga legyen.",
-      "8": "Egy pillanatra azt reméltem, hogy majd TÉGED hív rabszolgának.",
+      "8": "Egy pillanatra azt reméltem, hogy TÉGED kér meg, hogy légy a rabszolgája.",
       "9": "Justice... Ne adj az embereknek olyan ötleteket, amik miatt megölik őket.",
       "10": "Ugyan már. Biztos élveznél egy kis cselédes szerepjátékot."
     },
@@ -366,7 +366,7 @@
       "4": "Elrontottunk valamit.",
       "5": "Már megint a szomszédokat zaklatjátok? Mit csináltatok?",
       "6": "...",
-      "7": "Miért van rendőr az ajtóban?"
+      "7": "Miért van a rendőrség az ajtóban?"
     },
     "local/10_ed.json": {
       "3": "Rendőrség! Nyissa ki az ajtót.",
@@ -522,7 +522,8 @@
       "46": "VÉGE"
     },
     "local/m.json": {
-      "34": "Egy rituálé töredéke. Kétségtelenül tiltott tudás."
+      "34": "Egy rituálé töredéke. Kétségtelenül tiltott tudás.",
+      "31": "Köszönjük, hogy játszottál!"
     },
     "local/m1.json": {
       "2": "Üdvözöllek, kicsinyem. Kérlek, ne törődj velem.",
