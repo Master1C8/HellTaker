@@ -1,0 +1,17 @@
+test_native_trio_rebuild_and_all_write_boundaries_restore (test_shaped_carrier_artifact.ShapedCarrierArtifactTests) ... ok
+test_opening_alias_changes_real_trigger_node_and_preserves_introduction (test_shaped_carrier_artifact.ShapedCarrierArtifactTests) ... ok
+test_choice_sentinel_and_duplicate_assignment_rejected (test_dialogue_scene.DialogueSceneTests) ... ok
+test_native_container_roundtrip_changes_only_selected_object (test_dialogue_scene.DialogueSceneTests) ... ok
+test_paired_builder_and_changed_carrier_rejection (test_dialogue_scene.DialogueSceneTests) ... ok
+test_wrong_indices_and_out_of_range_destination_rejected (test_dialogue_scene.DialogueSceneTests) ... ok
+test_choice_control_is_not_ordinary_control (test_scene_routes.SceneRouteTests) ... ok
+test_invalid_target_is_not_silently_treated_as_terminal (test_scene_routes.SceneRouteTests) ... ok
+test_terminal_preserves_unvisited_tail (test_scene_routes.SceneRouteTests) ... ok
+test_trigger_variants (test_scene_routes.SceneRouteTests) ... ok
+test_default_launch_rejected_before_output_or_preview_changes (test_runtime_focus_policy.FocusPolicyTests) ... ok
+test_empty_failure_injection_cannot_bypass_launch_gate (test_runtime_focus_policy.FocusPolicyTests) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 7.860s
+
+OK

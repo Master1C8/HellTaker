@@ -1070,16 +1070,16 @@
   },
   "dialogueOnlyCloseout": {
     "date": "2026-10-23",
-    "ownerDecision": "Finish available background work using existing candidates; no new experiments. Dialogue only; menus/settings excluded. No foreground authorization.",
-    "status": "passed-static-dialogue-closeout; native composition acceptance pending",
-    "evidence": "evidence/dialogue-background-closeout-01/verification.json",
+    "ownerDecision": "Dialogue only; menus/settings excluded; no new font experiments. Owner confirmed the proposed bounded focus session on 2026-10-23; session ended on first mismatch as stated. Background repair completed.",
+    "status": "Static trigger-entry repair passed; live combined dialogue acceptance not passed",
+    "evidence": "evidence/dialogue-entry-repair-01/verification.json",
     "tests": {
       "status": "passed",
       "count": 168,
       "seconds": 134.712,
       "log": "evidence/dialogue-background-closeout-01/tests.log"
     },
-    "preparedCandidates": "build/dialogue-background-closeout-01/<locale>/candidate",
+    "preparedCandidates": "build/dialogue-entry-repair-01/<locale>/candidate",
     "locales": [
       "ar",
       "fa",
@@ -1108,7 +1108,25 @@
       "Speaker headers, dialogue choices, style-dependent dialogue and final text lengths need applicable corpus-bound checks before release; body-only synthetic samples do not establish their acceptance.",
       "Production pack/installer integration and crash recovery remain distinct from this diagnostic three-file composition, which restores on handled failures only."
     ],
-    "gameLaunchedThisTurn": false,
-    "validation": "Five candidates rebuilt; four existing direct-entry candidates match byte-for-byte. All 258 native files and 47 tables match both original and preview baselines. No game launch."
+    "gameLaunchedThisTurn": true,
+    "validation": "Entry repair verified by native scene read-back, preservation of subsequent introduction and negative wrong-route control. Earlier 168-test suite is pre-repair; 12 affected tests rerun. Rebuild verification recorded separately.",
+    "liveAttempt": {
+      "review": "evidence/dialogue-final-pass-01-ar/review.json",
+      "result": "failed: patched node0 but real trigger enters node8",
+      "keyEvents": 0,
+      "restoration": "passed",
+      "remainingLocalesNotLaunched": [
+        "fa",
+        "he",
+        "hi",
+        "th"
+      ]
+    },
+    "repairTests": {
+      "count": 12,
+      "seconds": 7.86,
+      "status": "passed",
+      "log": "evidence/dialogue-entry-repair-01/tests.log"
+    }
   }
 }

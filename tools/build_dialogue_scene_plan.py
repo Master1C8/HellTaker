@@ -47,6 +47,17 @@ def build(plan_directory, output):
     core.require(core.sha(original) == manifest[scene]['sha256'], 'Original scene changed')
     objects_path = core.PROJECT / 'evidence/scene-fields-v2/objects.json'
     objects = {r['id']: r for r in core.read_json(objects_path)}
+    if plan.get('diagnosticEntryAlias'):
+        from tools.build_scene_contract import trigger_entries
+        alias=plan['diagnosticEntryAlias']
+        core.require(len(plan['remaps'])==1,'Direct entry requires one remap')
+        remap=plan['remaps'][0]
+        object_key=remap['nodeId'].split(':dialogueArray[')[0]
+        fields=objects[object_key]['fields']
+        entries=trigger_entries(fields['chapterNumber'])
+        core.require(len(entries)==1 and remap['nodeId']==f'{object_key}:dialogueArray[{entries[0]}]'
+                     and alias['to']==remap['nodeId'],
+                     'Diagnostic alias does not target the actual trigger entry')
     metadata_path = core.PROJECT / 'evidence/unity-discovery-v2/game-fields.json'
     decoder = Decoder(core.read_json(metadata_path))
     asset = next(o.assets_file for o in UnityPy.load(original).objects)

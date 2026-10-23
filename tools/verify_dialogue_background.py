@@ -33,13 +33,15 @@ def verify(output):
         report = create(locale, output / locale, opening=True)
         plan = core.read_json(output / locale / 'plan/review.json')
         remap = plan['remaps'][0]
-        core.require(remap['nodeId'] == 'level0:414:dialogueArray[0]' and
-                     remap['expectedIndices'] == [1, 2] and len(remap['encodedLines']) == 2,
+        core.require(remap['nodeId'] == 'level0:414:dialogueArray[8]' and
+                     remap['expectedIndices'] == [19, 20] and len(remap['encodedLines']) == 2,
                      'Direct dialogue entry does not preserve the two-slot contract')
         previous = core.PROJECT / 'build/shaped-entry-01' / locale / 'candidate'
         comparisons = {}
         if previous.exists():
-            for name in ('level0', 'local/m1.json', 'sharedassets0.assets'):
+            # The trigger-entry repair changes only the scene remap; font and
+            # carrier bytes must retain the existing candidate exactly.
+            for name in ('local/m1.json', 'sharedassets0.assets'):
                 same = (previous / name).read_bytes() == (output / locale / 'candidate' / name).read_bytes()
                 core.require(same, 'Existing candidate changed: ' + locale + '/' + name)
                 comparisons[name] = 'byte-identical'

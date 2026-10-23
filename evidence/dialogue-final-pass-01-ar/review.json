@@ -1,0 +1,26 @@
+{
+  "status": "visual-review-failed",
+  "automatedResult": "capture-pass",
+  "visualReview": {
+    "status": "fail",
+    "observed": "Original English opening and ENTER/A prompt; no Arabic prepared rows visible. No notification contamination.",
+    "expected": "Two prepared Arabic dialogue rows."
+  },
+  "continuation": "not-run; stopped at first mismatch; no keyboard event sent",
+  "rootCause": {
+    "boundary": "Diagnostic scene alias -> actual trigger dispatch",
+    "oldTarget": "level0:414:dialogueArray[0]",
+    "actualEntry": "level0:414:dialogueArray[8]",
+    "source": "evidence/scene-fields-v2/all-game-qualified-v1.il.txt",
+    "method": "GoalSprite::OnTriggerEnter2D",
+    "offset": "00c4 ldc.i4.8; 00c5 call GoalSprite::Dialogue"
+  },
+  "focusSession": "Ended after first failed candidate; other four locales not launched.",
+  "restoration": "passed",
+  "processExitCode": -15,
+  "frameSha256": "d595d237f3c88c38cac2bae17a93fe64dd577758d46ce20305d2d9526819ffc8",
+  "candidate": "build/dialogue-background-closeout-01/ar/candidate",
+  "repair": "Derive actual trigger entry from shared route rule; preserve introduction; reject wrong alias before output.",
+  "repairTests": "evidence/dialogue-entry-repair-01/tests.log",
+  "remaining": "Corrected five candidates need native visual and continuation acceptance; no second live launch in this session."
+}

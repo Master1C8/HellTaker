@@ -10,6 +10,7 @@ from helltaker_localization.display_compiler import compile_carrier
 from helltaker_localization.display_layout import LayoutBudget
 from tools.build_shaped_dialogue_probe import SAMPLES
 from tools.build_dialogue_scene_plan import build
+from tools.build_scene_contract import trigger_entries
 
 
 def create(locale,output,opening=False):
@@ -38,12 +39,19 @@ def create(locale,output,opening=False):
     core.require(len(plan['remaps'][0]['lines'])==2,'Diagnostic must exercise one logical record split over two rows')
     if opening:
         # Diagnostic entry alias: show the same compiled logical record in the
-        # first speech node, whose two original source slots remain in the table.
+        # actual trigger entry, whose original source slots remain in the table.
         # This bypasses menu navigation, not the native two-slot renderer.
-        plan['remaps'][0]['nodeId']='level0:414:dialogueArray[0]'
-        plan['remaps'][0]['expectedIndices']=[1,2]
+        objects=core.read_json(core.PROJECT/'evidence/scene-fields-v2/objects.json')
+        fields=next(row['fields'] for row in objects if row['id']=='level0:414')
+        entries=trigger_entries(fields['chapterNumber'])
+        core.require(len(entries)==1,'Direct entry requires a single deterministic trigger route')
+        entry=entries[0]
+        node=f'level0:414:dialogueArray[{entry}]'
+        plan['remaps'][0]['nodeId']=node
+        plan['remaps'][0]['expectedIndices']=fields['dialogueArray'][entry]['talkText']
         plan['diagnosticEntryAlias']={'from':'level0:414:dialogueArray[2]',
-            'to':'level0:414:dialogueArray[0]','reason':'Isolate native shaped rendering and one-step continuation from menu automation'}
+            'to':node,'chapterNumber':fields['chapterNumber'],
+            'reason':'Isolate native shaped rendering and one-step continuation from menu automation'}
     metrics=plan['fontMetrics'];scale=tree['m_FontSize']/TTFont(BytesIO(font))['head'].unitsPerEm
     family='VN Compiled '+locale
     tree.update(m_FontData=list(font),m_Name=family,m_FontNames=[family],m_Ascent=metrics['ascent']*scale,
@@ -52,7 +60,7 @@ def create(locale,output,opening=False):
     plan.update(sourceFingerprint=source['fingerprint'],sourceId=sid,compiledFontAssetSha256=core.sha(native),
                 scope='Synthetic single logical story record split into two native slots; source text and all original table rows retained.',
                 recipeHashes={str(p.relative_to(core.PROJECT)):core.sha(p.read_bytes()) for p in
-                    [Path(__file__).resolve(),core.PROJECT/'helltaker_localization/display_compiler.py',core.PROJECT/'helltaker_localization/dialogue_rows.py']})
+                    [Path(__file__).resolve(),core.PROJECT/'helltaker_localization/display_compiler.py',core.PROJECT/'helltaker_localization/dialogue_rows.py',core.PROJECT/'tools/build_scene_contract.py']})
     directory=output/'plan';directory.mkdir(parents=True)
     (directory/'compiled-table.bin').write_bytes(carrier);(directory/'font-asset.bin').write_bytes(native)
     (directory/'font.ttf').write_bytes(font);(directory/'review.json').write_bytes(core.json_bytes(plan))

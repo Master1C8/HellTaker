@@ -1,0 +1,82 @@
+{
+  "status": "passed-static-dialogue-closeout",
+  "scope": "Existing five synthetic dialogue candidates only",
+  "locales": {
+    "ar": {
+      "candidate": "build/dialogue-entry-repair-01/ar/candidate",
+      "sceneSha256": "589dea10e7edc443ded17181a27b6405b39df81cff0ffa5da45db9696e95ec2b",
+      "tableSha256": "632d8c92f0a5a171b80953a82598d01a8289bc1ff10e757801915c473becfc8b",
+      "fontAssetSha256": "8596a4e0adfaf7aa489b7c276fa85f41544118d2646a1b7356ccbd4de7a1972d",
+      "previousCandidate": {},
+      "effectiveSize": 36,
+      "runtime": "not-run; explicit foreground authorization required"
+    },
+    "fa": {
+      "candidate": "build/dialogue-entry-repair-01/fa/candidate",
+      "sceneSha256": "589dea10e7edc443ded17181a27b6405b39df81cff0ffa5da45db9696e95ec2b",
+      "tableSha256": "61870eed39ea8140d6cfd409194f759bdb222fc2a103860f4de500fbf4c5e0e8",
+      "fontAssetSha256": "9b4cb9eb49324a546219667a4285fca22270b1d62993c77b884cbf866017255f",
+      "previousCandidate": {
+        "local/m1.json": "byte-identical",
+        "sharedassets0.assets": "byte-identical"
+      },
+      "effectiveSize": 36,
+      "runtime": "not-run; explicit foreground authorization required"
+    },
+    "he": {
+      "candidate": "build/dialogue-entry-repair-01/he/candidate",
+      "sceneSha256": "589dea10e7edc443ded17181a27b6405b39df81cff0ffa5da45db9696e95ec2b",
+      "tableSha256": "6c3d09e22cbb74f443ddca1f04f3ea83050f92a3d5a2db6db76f12dfb57dddfe",
+      "fontAssetSha256": "8e6f21220a64d9c99d9e5377083e26766e4a15121ad2cdf92bf618da5614f542",
+      "previousCandidate": {
+        "local/m1.json": "byte-identical",
+        "sharedassets0.assets": "byte-identical"
+      },
+      "effectiveSize": 36,
+      "runtime": "not-run; explicit foreground authorization required"
+    },
+    "hi": {
+      "candidate": "build/dialogue-entry-repair-01/hi/candidate",
+      "sceneSha256": "589dea10e7edc443ded17181a27b6405b39df81cff0ffa5da45db9696e95ec2b",
+      "tableSha256": "d72497f95fe1874aa9efdf9a40329fa10cac87afb66a283e97814e0565648bb2",
+      "fontAssetSha256": "23a5231f0a7ac818b03009a614cfa24b2c43bab3a8a3f24d27db46ead0606f9c",
+      "previousCandidate": {
+        "local/m1.json": "byte-identical",
+        "sharedassets0.assets": "byte-identical"
+      },
+      "effectiveSize": 36,
+      "runtime": "not-run; explicit foreground authorization required"
+    },
+    "th": {
+      "candidate": "build/dialogue-entry-repair-01/th/candidate",
+      "sceneSha256": "589dea10e7edc443ded17181a27b6405b39df81cff0ffa5da45db9696e95ec2b",
+      "tableSha256": "d2499de17a3bfca946e4bd538583f14d2ec3a9b28e413743b8238ccf08d4c72b",
+      "fontAssetSha256": "2414d71b00b326456c3f210c4cbd1c5e3bb21ec18e09eaa4247167acf05735b2",
+      "previousCandidate": {
+        "local/m1.json": "byte-identical",
+        "sharedassets0.assets": "byte-identical"
+      },
+      "effectiveSize": 36,
+      "runtime": "not-run; explicit foreground authorization required"
+    }
+  },
+  "before": {
+    "nativeFilesPerInstallation": 258,
+    "originalTables": 47,
+    "previewTables": 47,
+    "status": "passed"
+  },
+  "after": {
+    "nativeFilesPerInstallation": 258,
+    "originalTables": 47,
+    "previewTables": 47,
+    "status": "passed"
+  },
+  "gameLaunched": false,
+  "recipes": {
+    "tools/verify_dialogue_background.py": "cd09d771fb44d6931cde324e6e5fa254a28500a1d8db554883da55d5c6aba2c8",
+    "tools/build_shaped_carrier_probe.py": "7dfb57633992406db331d82e85fddc6e87e31d832d32fb738cd55d4e24cf0ec1",
+    "helltaker_localization/display_compiler.py": "b119c24bb32386595dbf94dd3c301200291cc2585ac70aeff485c81b3233a561",
+    "tools/build_dialogue_scene_plan.py": "7f90774252075f16943ec3f6afaa2ca0aaf1878a4af407f91f87e0b58a8cc84b"
+  }
+}

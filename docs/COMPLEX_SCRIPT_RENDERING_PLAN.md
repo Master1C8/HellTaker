@@ -14,6 +14,16 @@ The current closeout and finite live-check plan are in CHECKPOINT.json under
 they require menus/settings. Synthetic feasibility is separate from final translated
 corpus coverage and packaged-game acceptance.
 
+The final-pass direct-entry regression exposed a wrong scene target: chapter `x`
+enters `GoalSprite.Dialogue(8)` in `OnTriggerEnter2D`; node 0 is the subsequent
+Beelzebub introduction. The old alias patched node 0 and therefore left the
+English opening visible. The builder now derives its entry from the shared
+`trigger_entries` rule and the scene's chapter field. Native rebuilding rejects
+an alias to another node, even when that node's source indices are valid.
+Regression: decoded output must replace node 8's `[19,20]`, retain its outcome
+`[0]`, and preserve node 0's `[1,2]`. This is a static route repair; the corrected
+combined candidates still need native rendering and continuation acceptance.
+
 The current native Unity UI.Text path has recorded shaping/direction failures for
 Arabic, Persian, Hebrew and Hindi. Thai has a readable short baseline but no
 accepted mark-placement/line-breaking mechanism. None is excluded from the target
