@@ -1,0 +1,178 @@
+{
+  "locale": "hu",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "glossarySha256": "bcca83abe588f2a09220a53a6ae2edb5779b1dc794b781fe19200e88e556e7fa",
+  "headers": {
+    "•  Pandemonica, the Tired Demon  •": "•  Pandemonica, a Fáradt Démon  •",
+    "•  Azazel, the Curious Angel  •": "•  Azazel, a Kíváncsi Angyal  •",
+    "•  Helltaker  •": "•  Helltaker  •",
+    "•  Cerberus, the Triple Demon  •": "•  Cerberus, a Hármas Démon  •",
+    "•  Police  •": "•  Rendőrség  •",
+    "•  Justice, the Awesome Demon  •": "•  Justice, a Menő Démon  •",
+    "•  Lucifer, the CEO of Hell  •": "•  Lucifer, a Pokol Vezérigazgatója  •",
+    "•  Malina, the Sour Demon  •": "•  Malina, a Mogorva Démon  •",
+    "•  Modeus, the Lustful Demon  •": "•  Modeus, a Kéjsóvár Démon  •",
+    "•  Pandemonica, the Sadistic Demon  •": "•  Pandemonica, a Szadista Démon  •",
+    "•  Judgement, the High Prosecutor  •": "•  Judgement, a Főügyész  •",
+    "•  Zdrada, the Bitch Demon  •": "•  Zdrada, a Ribanc Démon  •",
+    "•  Beelzebub, The Great Fly  •": "•  Beelzebub, A Nagy Légy  •",
+    "•  ???  •": "•  ???  •",
+    "•  Ancient Inscription  •": "•  Ősi Felirat  •",
+    "•  Loremaster, the Science Demon  •": "•  Loremaster, a Tudomány Démona  •",
+    "•  Lucifer, the Maid Demon  •": "•  Lucifer, a Cseléd Démon  •",
+    "•  Subject 67  •": "•  67-es alany  •",
+    "•  Justice, the Apple Pie Demon  •": "•  Justice, az Almáspite Démon  •"
+  },
+  "shared": {},
+  "files": {
+    "local/1.json": {
+      "2": "Pandemonica vagyok, a Pokol Ügyfélszolgálatától.",
+      "3": "Mivel szolgálhatok?",
+      "4": "Nálam majd kitalálunk valamit.",
+      "5": "Mi lenne, ha inkább én szolgálnálak ki TÉGED?",
+      "6": "Azt hitte, élve távozhat a Pokolból? Micsoda téveszme.",
+      "7": "Kezébe fogta az arcodat, és szakszerű gyengédséggel kitörte a nyakadat.",
+      "8": "Kedves, hogy felajánlja. Egy kávé igazán jólesne.",
+      "9": "Nélküle nem vagyok önmagam."
+    },
+    "local/1h.json": {
+      "2": "Tanácsot szeretnél, de nincs kitől kérned.",
+      "3": "Még egyetlen aranyos démont sem találtál.",
+      "4": "És bármilyen aranyos is vagyok, én csak a mesélő vagyok.",
+      "5": "Keress a háremedbe illő leányokat, aztán kedvedre nyaggathatod őket tanácsért."
+    },
+    "local/2.json": {
+      "2": "Te meg én. Most.",
+      "3": "Áll az alku. Semmi kérdés.",
+      "4": "Nincs időm. Lányokat gyűjtök.",
+      "5": "Mindig ezt mondják... és mindig megpróbálnak elszökni.",
+      "6": "A biztonság kedvéért el kell törnöm a térdedet.",
+      "7": "Elővett egy pörölyt. Nem ígérkezett szép látványnak.",
+      "8": "Démonhárem? Te szegény bolond... Darabokra szaggatnak, és ezt LÁTNOM KELL."
+    },
+    "local/2h.json": {
+      "2": "Ha már együtt utazunk, akár a munkámat is végezhetem.",
+      "3": "Észrevette, mennyi akaraterőt emészt fel a Pokol felfedezése? Ha itt elfogy az akaraterő, meghal.",
+      "4": "A tüskéken járás kétszer annyi akaraterőbe kerül.",
+      "5": "A trükk az, hogy a lehető legkevesebb időt töltse a tüskéken.",
+      "6": "Köszönjük, hogy a Pokol Ügyfélszolgálatát választotta.",
+      "7": "Egy 1-től 10-ig terjedő skálán mennyire elégedett a kapott segítséggel?",
+      "8": "Köszönjük visszajelzését. Azért vagyunk, hogy szolgáljuk.",
+      "9": "Hű... Még sosem kaptam tízest..."
+    },
+    "local/3.json": {
+      "2": "Ember vagy? Igazi ember? Kérlek, vigyél magaddal minket.",
+      "3": "Áll az alku. Semmi kérdés.",
+      "4": "Ez kezd túl könnyű lenni. Vannak kérdéseim.",
+      "5": "Igen! Végre! Ideje megrontani a halandók világát!",
+      "6": "Ember kell ahhoz, hogy átjussunk a Pokol kapuján. De nem kell egy darabban maradnod.",
+      "7": "Veszett kutyákként vetették rád magukat. Kutyahangokkal együtt. Olyan aranyosak voltak, hogy szívrohamot kaptál."
+    },
+    "local/3h.json": {
+      "3": "Tanács? Egyszerű. Ugorj át minden rejtvényt, gyűjtsd össze az összes ribancot, és csináljunk végre rendes háremdolgokat.",
+      "4": "Kérem, bocsásson meg Modeusnak. A legtöbb démon ilyen. A bűn iránti vágy a vérünkben van, nehéz kordában tartani.",
+      "5": "A rejtvényt illetően... Ne töltsön túl sok időt azoknak az élőhalott rabszolgáknak a rugdosásával, és menni fog."
+    },
+    "local/4.json": {
+      "2": "Remek, még több agyhalott idióta... A te ronda pofádat még nem láttam.",
+      "3": "Mire megy ki a játék?",
+      "4": "Veled szívesen játszanék.",
+      "5": "Ez mennyei. Kérlek, sértegess még.",
+      "6": "Mármint... videojátékokra gondolsz? Persze, miért ne. Ha nem bánod a körökre osztott stratégiákat.",
+      "7": "Fantasztikus. Az én szerencsém, hogy megint egy mazochista perverzbe botlok.",
+      "8": "Egyetlen suhintására vérszökőkút tört fel a szétmarcangolt torkodból."
+    },
+    "local/4h.json": {
+      "3": "Nem úgy tűnik, hogy ehhez segítségre lenne szüksége.",
+      "4": "Vagy csak beszélgetni szeretett volna?",
+      "5": "Hé, érzed ezt? Narancs, erdei gyümölcsök és... vodka?",
+      "6": "Kétség sem fér hozzá. Ez csak Malina lehet.",
+      "7": "Adja a nehezen kaphatót, de talán ki tudod ismerni.",
+      "8": "Aztán mind együtt lóghatunk, és az MÓKÁS lesz!"
+    },
+    "local/5.json": {
+      "2": "Hali. Hallottam a háremedről. Benne vagyok.",
+      "3": "Várj. Az az érzésem, hogy ezt megbánom.",
+      "4": "Ez már nem igazán hárem. Csak körökre osztott stratégiákkal játszunk.",
+      "5": "A kurva életbe. Hadd szabadítsalak meg a szenvedéstől.",
+      "6": "Elhomályosult a látásod. Utoljára egy kést vettél észre, amely markolatig állt a bordáid között.",
+      "7": "Pech. Akkor is veled megyek. Gyerünk, próbálj megállítani."
+    },
+    "local/5h.json": {
+      "3": "Mi van? Sosem játszottál még ritmusalapú kazamatás játékkal?",
+      "4": "Ha nem tetszik a tüskék ritmusa, rugdoss köveket, amíg megfelelő nem lesz.",
+      "5": "Bűzlik ez a hely a füsttől. Zdrada biztos a közelben van.",
+      "6": "Jaj, ne... Kérlek, ne..."
+    },
+    "local/6.json": {
+      "2": "Te jó ég! Mit keres egy élő ember a Pokolban? Felettébb szokatlan.",
+      "3": "Démonokat keresek.",
+      "4": "Angyalokat keresek.",
+      "5": "Itt nem sokat találsz. Szerencsédre tudok egy jobb helyet.",
+      "6": "Kérlek, fogd meg a kezem.",
+      "7": "Ki hitte volna, hogy hazugsággal a mennyországba jutsz.",
+      "8": "A démonháremednek viszont búcsút inthetsz.",
+      "9": "Ó, te is? Hadd találjam ki: dolgozat a Modern Bűnről? Vagy Démonológiáról? Össze kellene fognunk."
+    },
+    "local/6h.json": {
+      "4": "Tőlem ne várj tippeket a rejtvényekhez. Nem vagyok kocka.",
+      "5": "Inkább nyírd ki magad valami tüskén. Az vicces lenne.",
+      "6": "A testvérem mindig ilyen. Nem hiszem el, hogy meghívtad...",
+      "7": "Ja. Mégis mit gondoltál, haver?",
+      "8": "Annak viszont örülök, hogy Malinkát is meghívtad.",
+      "9": "Túl sok időt tölt egyedül, a legkockább videojátékokkal, amiket valaha láttam.",
+      "10": "Befognád végre a szád?",
+      "11": "Tudod, mennyire felizgul tőlük játék közben?",
+      "12": "Egyszer, amikor éppen...",
+      "13": "Öld meg egyikünket. Engem vagy őt. Kérlek. Gyorsan.",
+      "14": "*ÖLD MEG MINDKETTŐT*",
+      "15": "*ÖLD MEG MAGAD*",
+      "16": "Hagyja csak őket. Idővel megszokja.",
+      "17": "Mégis mit művelsz? Hé! V-",
+      "18": "Eleged lett. Úgy döntöttél, megfogadod Zdrada tanácsát, és megölted magad a tüskéken."
+    },
+    "local/7.json": {
+      "2": "Hé, most oldottad meg azt a rejtvényt? Ez menő!",
+      "3": "Volt vele munka. Beszállsz a háremembe?",
+      "4": "Csak átugrottam a menüből. Beszállsz a háremembe?",
+      "5": "Kérdezned sem kell. Egy bulit sem hagynék ki.",
+      "6": "Pont úgy hangzik, mintha én csináltam volna.",
+      "7": "Persze, menjünk. Minél többen vagyunk, annál jobb, nem?"
+    },
+    "local/7h.json": {
+      "3": "Ez fogósnak tűnik. Lehet, hogy kísérletezni kell a lépések tökéletes sorrendjével.",
+      "4": "Csak nyugodtan. Modeus kisasszony épp a szerelemről alkotott meglehetősen torz nézeteit osztja meg velem.",
+      "5": "...erőszakossá is válhat a dolog, ezért fontos a mértékletesség. Az emberek meghalnak, ha túl erősen szereted őket.",
+      "6": "Milyen lenyűgöző! Kérlek, fejtsd ki. Minden részletet tudni akarok."
+    },
+    "local/8.json": {
+      "2": "Végre találkozunk. Minden próbámat kiálltad, és méltónak bizonyultál.",
+      "3": "Ajánld fel nekem a lelked, és a legbecsesebb rabszolgámmá teszlek.",
+      "4": "Igen, királynőm!",
+      "5": "Nem, köszönöm. De csatlakozhatsz a hárememhez.",
+      "6": "Milyen buzgó kis lélek...",
+      "7": "Ahogy letérdeltél, homlokon csókolt, és elillant belőled az élet.",
+      "8": "Mit akarsz elérni? Azt hiszed, az akaratod alá hajthatod a démonokat?",
+      "9": "Szólíts uramnak. És kérj engedélyt, mielőtt beszélsz.",
+      "10": "Kávét, körökre osztott stratégiákat és csokoládés palacsintát kínálhatok.",
+      "11": "Úgy látom, meg kell tanítanom, hol a helyed.",
+      "12": "Intett a kezével, és az összes véred ecetté változott. Nehéz leírni az érzést.",
+      "13": "Tényleg? Ennyi? Idejössz, és palacsintával akarsz megvenni?",
+      "14": "Szerencséd, hogy a palacsinta a gyengém.",
+      "15": "Azt hiszem, meggyőztél. Talán mégis szórakoztató lesz az a háremed."
+    }
+  },
+  "unchangedReasons": {
+    "local/10_az.json:L0002": "Canonical proper name retained under the approved Hungarian glossary.",
+    "local/10_ce.json:L0002": "Canonical proper name retained under the approved Hungarian glossary.",
+    "local/10_ed.json:L0002": "Canonical proper name retained under the approved Hungarian glossary.",
+    "local/10_ju.json:L0002": "Canonical proper name retained under the approved Hungarian glossary.",
+    "local/10_lu.json:L0002": "Canonical proper name retained under the approved Hungarian glossary.",
+    "local/10_ma.json:L0002": "Canonical proper name retained under the approved Hungarian glossary.",
+    "local/10_mo.json:L0002": "Canonical proper name retained under the approved Hungarian glossary.",
+    "local/10_pm.json:L0003": "Canonical proper name retained under the approved Hungarian glossary.",
+    "local/10_xx.json:L0002": "Canonical proper name retained under the approved Hungarian glossary.",
+    "local/10_zd.json:L0002": "Canonical proper name retained under the approved Hungarian glossary.",
+    "local/11.json:L0004": "Canonical proper name retained under the approved Hungarian glossary."
+  }
+}
