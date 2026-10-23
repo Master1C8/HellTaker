@@ -890,3 +890,14 @@ choice sentinels and embedded separators are rejected. Five focused tests and
 an original-English table example are recorded in `evidence/dialogue-row-plan-01`.
 This is not a translation pack: scene remapping, PUA encoding, measured layout,
 transactional installation and native runtime verification remain to implement.
+
+`tools/build_dialogue_scene_plan.py` now builds the diagnostic carrier together
+with its native scene remap. `helltaker_localization/dialogue_scene.py` locates
+speech-array spans through managed metadata, verifies original values, patches
+only those spans and decodes every field again. The real level1 example changes
+only object 684 among 723 objects, mapping node 3 from `[6]` to `[9,10]`.
+`evidence/dialogue-scene-plan-01` records nine passing tests and exact native
+container read-back. This supersedes the scene-remapping implementation gap above;
+measured layout, shaped encoding, joint runtime rollback and in-game verification
+remain pending. These diagnostic carriers are separate from validated translation
+packs and must not be installed through the ordinary fixed-row pack path.

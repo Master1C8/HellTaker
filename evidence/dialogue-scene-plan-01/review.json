@@ -1,0 +1,17 @@
+{
+  "status": "static paired scene/table verified; native launch pending",
+  "artifact": "build/dialogue-scene-plan-02",
+  "testsPassed": 9,
+  "boundary": "Actual native GoalSprite bytes and Unity container roundtrip; no mocked decoder or container. Engine rendering is not exercised.",
+  "preservation": "Only level1 object 684 changed, with only dialogueArray[3].talkText changing from [6] to [9,10]. All original table bytes/values/indices retained; final row boundary explicitly added.",
+  "attempts": [
+    "Initial builder read-back compared against UnityPy cached original object bytes after set_raw_data and rejected before writing output. Corrected verification to compare against the immutable patched byte buffer; native read-back then passed.",
+    "Final builder added original table prefix/value/count checks; nine tests passed and final scene bytes reproduce the first successful build."
+  ],
+  "limits": [
+    "No native text wrapping acceptance.",
+    "No transactional runtime swap yet.",
+    "Diagnostic original-English split has no measured fit or PUA encoding.",
+    "No original installation, engine, texture or translation writes."
+  ]
+}
