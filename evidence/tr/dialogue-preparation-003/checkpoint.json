@@ -1,0 +1,41 @@
+{
+  "locale": "tr",
+  "status": "special-scene wording draft complete; author gate review pending; not release-ready",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "inputs": {
+    "resources/source.json": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
+    "resources/dialogue-scope.json": "dc6a109e74929b7cad94ff7a111ecfe617177249275278828adf370268ada1d0",
+    "resources/special-scenes.json": "4fbc7a1477592f442c3d602ee89dab65110c795cd8a734b21b197eff8ac74b60",
+    "data/games/helltaker/locales/hu.json": "bcca83abe588f2a09220a53a6ae2edb5779b1dc794b781fe19200e88e556e7fa",
+    "data/games/helltaker/review/locales/hu.json": "400e07155f2dd22cff73fde767e4c8170582707c8e696560faa4d27fde8d719f",
+    "translations/tr/wording.json": "a39fe70ecb027d6acd836460816503cf35bb8d01a10a236d5bae73e4b0ef2709",
+    "translations/tr/translation.json": "8ea4aa1ffbdbeb0e71d457f1a35818e34c1679d1dfe56c3353be271464de6e3e"
+  },
+  "previousCommit": "8185595",
+  "previousRecordsPreserved": 343,
+  "addedRecords": 172,
+  "authoredRecordCount": 515,
+  "requiredDialogueRecordCount": 516,
+  "remainingIds": [
+    "local/m.json:L0031"
+  ],
+  "checks": {
+    "recompilation": "exact match",
+    "scope": "all authored IDs included; no protected or excluded IDs",
+    "textContract": "all authored rows validate against source and protected display values; NFC confirmed",
+    "incompletePack": "rejected for missing visible coverage before output creation"
+  },
+  "decisions": {
+    "epilogue": "Retain collective Cerberus/police, canonical female/male identities despite gender-neutral Turkish grammar, gaming profanity and the explicit blindness reveal. Preserve the exact 5:15pm token. Domestic Pandemonica uses familiar address.",
+    "abyss": "Keep false King of Hell promise, permanent banishment warning, narrator self-insert and uncertainty about the listener identity/existence. Preserve Queen Crimson title order through Kraliçe Kızıl.",
+    "scope": "Menus, settings and textures are excluded. Ordinary thanks line remains withheld until special-scene gate review."
+  },
+  "next": [
+    "Read all 515 source/target pairs for the complete semantic review; consolidate objective findings.",
+    "Review all 14 applicable special-scene decisions and bind technical contracts.",
+    "Add the ordinary thanks row after the gate, prepare immutable correction closure and independent review.",
+    "Build corpus-bound renderer resources and verify native/platform behavior."
+  ],
+  "independentReview": "not performed",
+  "runtimeAcceptance": "not performed"
+}
