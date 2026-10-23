@@ -1,0 +1,178 @@
+{
+  "locale": "cs",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "glossarySha256": "b962b86734cec3c8bb0ca2ad0ee8c75ee720bdd5c078d4975b118cb64c75002a",
+  "headers": {
+    "•  Pandemonica, the Tired Demon  •": "•  Pandemonica, Unavená Démonka  •",
+    "•  Azazel, the Curious Angel  •": "•  Azazel, Zvědavý Anděl  •",
+    "•  Helltaker  •": "•  Helltaker  •",
+    "•  Cerberus, the Triple Demon  •": "•  Cerberus, Trojitá Démonka  •",
+    "•  Police  •": "•  Policie  •",
+    "•  Justice, the Awesome Demon  •": "•  Justice, Úžasná Démonka  •",
+    "•  Lucifer, the CEO of Hell  •": "•  Lucifer, Generální Ředitelka Pekla  •",
+    "•  Malina, the Sour Demon  •": "•  Malina, Nevrlá Démonka  •",
+    "•  Modeus, the Lustful Demon  •": "•  Modeus, Chlípná Démonka  •",
+    "•  Pandemonica, the Sadistic Demon  •": "•  Pandemonica, Sadistická Démonka  •",
+    "•  Judgement, the High Prosecutor  •": "•  Judgement, Nejvyšší Žalobkyně  •",
+    "•  Zdrada, the Bitch Demon  •": "•  Zdrada, Démonka-Mrcha  •",
+    "•  Beelzebub, The Great Fly  •": "•  Beelzebub, Velká Moucha  •",
+    "•  ???  •": "•  ???  •",
+    "•  Ancient Inscription  •": "•  Prastarý Nápis  •",
+    "•  Loremaster, the Science Demon  •": "•  Loremaster, Démonka Vědy  •",
+    "•  Lucifer, the Maid Demon  •": "•  Lucifer, Démonka-Služebná  •",
+    "•  Subject 67  •": "•  Subjekt 67  •",
+    "•  Justice, the Apple Pie Demon  •": "•  Justice, Démonka Jablečného Koláče  •"
+  },
+  "shared": {},
+  "files": {
+    "local/1.json": {
+      "2": "Jmenuji se Pandemonica, Zákaznická podpora Pekla.",
+      "3": "Čím vám mohu posloužit?",
+      "4": "U mě doma už něco vymyslíme.",
+      "5": "Co kdybych místo toho posloužil já TOBĚ?",
+      "6": "Myslel jste, že z Pekla vyváznete živý? Jak bláhové.",
+      "7": "Vzala tvou tvář do dlaní a s profesionální jemností ti zlomila vaz.",
+      "8": "To je od vás milé. Káva by mi opravdu bodla.",
+      "9": "Bez ní nejsem ve své kůži."
+    },
+    "local/1h.json": {
+      "2": "Chceš radu, ale nemáš se koho zeptat.",
+      "3": "Ještě jsi nenašel žádné roztomilé démonky.",
+      "4": "A ať jsem seberozkošnější, jsem jen vypravěčka.",
+      "5": "Najdi si slečny hodné harému a můžeš je otravovat s prosbami o radu, co hrdlo ráčí."
+    },
+    "local/2.json": {
+      "2": "Ty a já. Teď.",
+      "3": "Platí. Bez otázek.",
+      "4": "Nemám čas. Sbírám holky.",
+      "5": "To říkají vždycky... a vždycky se pokusí utéct.",
+      "6": "Pro jistotu ti budu muset přerazit kolena.",
+      "7": "Vytáhla palici. Tohle nebude pěkný pohled.",
+      "8": "Harém démonek? Ty ubohý hlupáku... Roztrhají tě na kusy a to MUSÍM vidět."
+    },
+    "local/2h.json": {
+      "2": "Když už cestujeme spolu, mohu rovnou dělat svou práci.",
+      "3": "Všiml jste si, kolik vůle stojí průzkum Pekla? Když vám tu vůle dojde, zemřete.",
+      "4": "Chůze přes bodce stojí dvojnásobek vůle.",
+      "5": "Trik je strávit na bodcích co nejméně času.",
+      "6": "Děkujeme, že se spoléháte na Zákaznickou podporu Pekla.",
+      "7": "Jak byste ohodnotil celkovou spokojenost s poskytnutou pomocí na stupnici od 1 do 10?",
+      "8": "Děkujeme za zpětnou vazbu. Jsme vám k službám.",
+      "9": "Páni... Desítku jsem ještě nikdy nedostala..."
+    },
+    "local/3.json": {
+      "2": "Jsi člověk? Opravdový člověk? Prosím, vezmi nás s sebou.",
+      "3": "Platí. Bez otázek.",
+      "4": "Začíná to být moc snadné. Mám pár otázek.",
+      "5": "Ano! Konečně! Je čas zkazit svět smrtelníků!",
+      "6": "K průchodu bránou Pekla potřebujeme člověka. Nemusíš ale zůstat v jednom kuse.",
+      "7": "Vrhnuly se na tebe jako vzteklí psi. I s psími zvuky. Bylo to tak roztomilé, až jsi dostal infarkt."
+    },
+    "local/3h.json": {
+      "3": "Rada? Snadné. Přeskoč všechny hádanky, posbírej všechny děvky a pusťme se do pořádných harémových radovánek.",
+      "4": "Prosím, odpusťte Modeus. Většina démonů je jako ona. Touhu po hříchu máme v krvi a těžko se krotí.",
+      "5": "Co se hádanky týče... Neztrácejte moc času kopáním do těch nemrtvých otroků a mělo by to jít."
+    },
+    "local/4.json": {
+      "2": "Skvělé, další vymatlaní idioti... Tvůj hnusný ksicht jsem tu ještě neviděla.",
+      "3": "Na co si hraješ?",
+      "4": "S tebou bych si rád zahrál.",
+      "5": "To je slast. Prosím, urážej mě dál.",
+      "6": "Jako co... videohry? Jasně, proč ne. Pokud ti nevadí tahové strategie.",
+      "7": "Paráda. Zase mám štěstí na dalšího masochistického úchyla.",
+      "8": "Švihla rukou a z tvého rozervaného hrdla vytryskl gejzír krve."
+    },
+    "local/4h.json": {
+      "3": "Nevypadáte, že byste s touhle potřeboval pomoc.",
+      "4": "Nebo jste si jen chtěl popovídat?",
+      "5": "Hej, cítíš to? Pomeranč, lesní plody a... vodka?",
+      "6": "Není pochyb. To musí být Malina.",
+      "7": "Dělá nedostupnou, ale třeba na ni přijdeš.",
+      "8": "Pak budeme všichni spolu a bude to ZÁBAVA!"
+    },
+    "local/5.json": {
+      "2": "Čau. Slyšela jsem o tvém harému. Jdu do toho.",
+      "3": "Počkej. Mám pocit, že toho budu litovat.",
+      "4": "Už to vlastně není harém. Jen hrajeme tahové strategie.",
+      "5": "Do prdele. Radši tě zbavím trápení.",
+      "6": "Rozmazalo se ti vidění. Poslední, čeho sis všiml, byl nůž vražený až po rukojeť mezi tvá žebra.",
+      "7": "Smůla, stejně jdu s tebou. Jen do toho, zkus mě zastavit."
+    },
+    "local/5h.json": {
+      "3": "Co? Tos nikdy nehrál rytmický dungeon crawler?",
+      "4": "Jestli ti rytmus bodců nesedí, prostě chvíli kopej do kamenů, dokud ti sedět nezačne.",
+      "5": "Smrdí to tu kouřem. Zdrada musí být blízko.",
+      "6": "Ale ne... Prosím, to ne..."
+    },
+    "local/6.json": {
+      "2": "Propána! Co dělá živý člověk v Pekle? Nanejvýš neobvyklé.",
+      "3": "Hledám démonky.",
+      "4": "Hledám anděly.",
+      "5": "Těch tu moc nenajdeš. Naštěstí znám lepší místo.",
+      "6": "Prosím, chyť mě za ruku.",
+      "7": "Kdo by řekl, že tě lhaní dostane do nebe.",
+      "8": "Se svým harémem démonek se ale rozluč.",
+      "9": "Ach, ty taky? Hádám, že píšeš práci o Moderním Hříchu? Nebo je to Démonologie? Měli bychom spojit síly."
+    },
+    "local/6h.json": {
+      "4": "O rady k hádankám si mně neříkej. Nejsem žádný nerd.",
+      "5": "Radši se běž zabít na nějaké bodce. To bude zábava.",
+      "6": "Moje sestra je taková pořád. Nechápu, že jsi ji pozval...",
+      "7": "Jo. Cos měl v hlavě, chlape?",
+      "8": "Ale jsem ráda, že jsi pozval Malinku.",
+      "9": "Tráví až moc času o samotě hraním těch nejnerdštějších videoher, jaké jsem kdy viděla.",
+      "10": "Můžeš už laskavě držet hubu?",
+      "11": "Víš, jak ji to hraní vzrušuje?",
+      "12": "Jednou, když ona...",
+      "13": "Zabij jednu z nás. Mě nebo ji. Prosím. Rychle.",
+      "14": "*ZABÍT OBĚ*",
+      "15": "*ZABÍT SE*",
+      "16": "Prostě je nechte být. Časem si zvyknete.",
+      "17": "Co si myslíš, že děláš? Hej! P-",
+      "18": "Už jsi toho měl dost. Rozhodl ses poslechnout Zdradinu radu a zabil ses na bodcích."
+    },
+    "local/7.json": {
+      "2": "Hej, tys právě vyřešil tu hádanku? To je paráda!",
+      "3": "Dalo to práci. Přidáš se k mému harému?",
+      "4": "Prostě jsem ji přeskočil v nabídce. Přidáš se k mému harému?",
+      "5": "Mě se ptát nemusíš. Párty bych si nikdy nenechala ujít.",
+      "6": "To zní přesně jako něco, co bych udělala já.",
+      "7": "Jasně, jdeme. Čím víc nás bude, tím líp, ne?"
+    },
+    "local/7h.json": {
+      "3": "Tahle vypadá složitě. Najít ideální pořadí tahů možná bude chtít pár pokusů.",
+      "4": "Nespěchej. Slečna Modeus se se mnou dělí o svůj značně pokřivený pohled na lásku.",
+      "5": "...může dojít i na násilí, takže je důležitá střídmost. Lidé umírají, když je miluješ moc.",
+      "6": "Fascinující. Prosím, rozveď to. Chci znát všechny podrobnosti."
+    },
+    "local/8.json": {
+      "2": "Konečně se setkáváme. Prošel jsi všemi mými zkouškami a prokázal svou hodnotu.",
+      "3": "Odevzdej mi svou duši a udělám z tebe svého nejcennějšího otroka.",
+      "4": "Ano, má královno!",
+      "5": "Ne, díky. Ale můžeš se přidat k mému harému.",
+      "6": "To je ale dychtivá dušička...",
+      "7": "Když jsi poklekl, políbila tě na čelo a tvůj život se rozplynul.",
+      "8": "Čeho chceš dosáhnout? Myslíš, že si podrobíš démony své vůli?",
+      "9": "Říkej mi pane. A než promluvíš, požádej o svolení.",
+      "10": "Můžu nabídnout kávu, tahové strategie a čokoládové palačinky.",
+      "11": "Vidím, že ti musím ukázat, kde je tvé místo.",
+      "12": "Mávla rukou a všechna tvá krev se změnila v ocet. Ten pocit se těžko popisuje.",
+      "13": "Vážně? To je všechno? Přijdeš sem a chceš si mě koupit palačinkami?",
+      "14": "Máš štěstí, že mám pro palačinky slabost.",
+      "15": "Myslím, že jsi mě přesvědčil. Ten tvůj harém by nakonec mohl být zábavný."
+    }
+  },
+  "unchangedReasons": {
+    "local/10_az.json:L0002": "Canonical proper name retained under the approved Czech glossary.",
+    "local/10_ce.json:L0002": "Canonical proper name retained under the approved Czech glossary.",
+    "local/10_ed.json:L0002": "Canonical proper name retained under the approved Czech glossary.",
+    "local/10_ju.json:L0002": "Canonical proper name retained under the approved Czech glossary.",
+    "local/10_lu.json:L0002": "Canonical proper name retained under the approved Czech glossary.",
+    "local/10_ma.json:L0002": "Canonical proper name retained under the approved Czech glossary.",
+    "local/10_mo.json:L0002": "Canonical proper name retained under the approved Czech glossary.",
+    "local/10_pm.json:L0003": "Canonical proper name retained under the approved Czech glossary.",
+    "local/10_xx.json:L0002": "Canonical proper name retained under the approved Czech glossary.",
+    "local/10_zd.json:L0002": "Canonical proper name retained under the approved Czech glossary.",
+    "local/11.json:L0004": "Canonical proper name retained under the approved Czech glossary."
+  }
+}
