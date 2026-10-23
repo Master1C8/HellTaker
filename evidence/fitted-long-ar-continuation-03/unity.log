@@ -1,0 +1,25 @@
+Mono path[0] = '/Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/helltaker_osx.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/helltaker_osx.app/Contents/MonoBleedingEdge/etc'
+Initialize engine version: 2019.2.9f1 (ebce4d76e6e8)
+[XR] Discovering subsystems at path /Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/helltaker_osx.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1
+Initializing Metal device caps: Apple M1
+Begin MonoManager ReloadAssembly
+- Completed reload, in  0.776 seconds
+UnloadTime: 18.276166 ms
+Curl error 7: Failed to connect to config.uca.cloud.unity3d.com port 443: Connection refused
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused
+Internal: JobTempAlloc has allocations that are more than 4 frames old - this is not allowed and likely a leak
+ 
+(Filename: ./Runtime/Allocator/ThreadsafeLinearAllocator.cpp Line: 539)
+
+To Debug, enable the define: TLA_DEBUG_STACK_LEAK in ThreadsafeLinearAllocator.cpp. This will output the callstacks of the leaked allocations
+ 
+(Filename: ./Runtime/Allocator/ThreadsafeLinearAllocator.cpp Line: 541)
+
+Internal: deleting an allocation that is older than its permitted lifetime of 4 frames (age = 7)
+ 
+(Filename: ./Runtime/Allocator/ThreadsafeLinearAllocator.cpp Line: 313)
+

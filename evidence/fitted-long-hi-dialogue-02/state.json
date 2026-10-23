@@ -1,0 +1,49 @@
+{
+  "status": "capture-pending-review",
+  "beforeSha256": "493499f7af63166f080cb0a778485bd8bb2498ed80973f1a2e5846cdb5dbab36",
+  "probeSha256": "5e5999e6bdddaa16cb68a5a75c8105775b0739bb5db3106700e8ab4779ccbf00",
+  "probePack": "/Users/antonkrutov/Desktop/HellTaker/build/fitted-long-hi-02/pack",
+  "target": "/Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/local/m1.json",
+  "backup": "/Users/antonkrutov/Desktop/HellTaker/evidence/fitted-long-hi-dialogue-02/original-m1.bin",
+  "restoration": "passed",
+  "arguments": [
+    "--output",
+    "evidence/fitted-long-hi-dialogue-02",
+    "--probe-pack",
+    "build/fitted-long-hi-02/pack",
+    "--font-patch",
+    "build/fitted-long-hi-02",
+    "--advance-once",
+    "--capture-backend",
+    "native-window",
+    "--start-from-configuration"
+  ],
+  "recipes": {
+    "run_guarded_renderer_probe.py": "c00c658caaf5d9aba49ea7432f3f2988377241c209fa0da37a19e7a048c7d318",
+    "probe_advance_opening.swift": "1e4e1b097873f801c712ee5cf9cfe4d5383e32699da3ef4b36d51c7e1840bec5",
+    "probe_start_configuration.swift": "8abe2cca4166dcd89b8b746efbef95f2a9bb8690c3b7101b12545f4d57856e8b",
+    "probe_window_inventory.swift": "91a2af2d4e23aad5ccc52aeaf3903595828210657c100836fb3204dbacebb5ba",
+    "probe_opening_guard.py": "cb1ca5adfe0cd7d6dfaec69ad4848d79b4137b91f2fca56e4bd0c366076e24ff",
+    "probe_menu_guard.py": "062991bff1c88ba0838ed42fb020147024b2934eb2dd8fde4d335883f0d04871",
+    "probe_chapter_guard.py": "041dce0257ff1ec045f0c8d77119e97978d3fbc4d945bff175361041e159d588",
+    "probe_examtaker_intro_guard.py": "68d43c306ffee8134fd6bc2a928bb31c4a8b13d952a639e35b8112624fecaedb",
+    "probe_phase1_guard.py": "9ab2d7f6d645d67aa3ea873cd0be089424a1486440b6f28daef0424cb94112b8"
+  },
+  "fontPatch": {
+    "sourceSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+    "patchSha256": "19b5a5d9ab4a5f64b9c556caaf599d4fd14b284695ff93e7cf905d5bcefe9325",
+    "restoration": "passed"
+  },
+  "originalRepairs": [],
+  "inputHelper": {
+    "sourceSha256": "1e4e1b097873f801c712ee5cf9cfe4d5383e32699da3ef4b36d51c7e1840bec5",
+    "executableSha256": "fd8d788234a716e1ddcf74ea0251f6eb5d74b309fff91d0ec7ee4acdd8218211",
+    "mode": "one immutable compiled helper per run"
+  },
+  "pid": 30465,
+  "captureBackend": "native-window",
+  "captureExitCode": 0,
+  "detectedInitialScreen": "opening-prompt",
+  "progression": "next-state capture pending visual review",
+  "processExitCode": -15
+}

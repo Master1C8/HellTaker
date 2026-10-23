@@ -1,0 +1,100 @@
+{
+  "status": "capture-pending-review",
+  "beforeSha256": "493499f7af63166f080cb0a778485bd8bb2498ed80973f1a2e5846cdb5dbab36",
+  "probeSha256": "9bb2b741933beec11c0f7b2ef4676ed572f7946a35e7b0de9481d0e0388b30ec",
+  "probePack": "/Users/antonkrutov/Desktop/HellTaker/build/fitted-long-fa-02/pack",
+  "target": "/Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/local/m1.json",
+  "backup": "/Users/antonkrutov/Desktop/HellTaker/evidence/fitted-long-fa-continuation-02/original-m1.bin",
+  "restoration": "passed",
+  "arguments": [
+    "--output",
+    "evidence/fitted-long-fa-continuation-02",
+    "--probe-pack",
+    "build/fitted-long-fa-02/pack",
+    "--font-patch",
+    "build/fitted-long-fa-02",
+    "--capture-backend",
+    "native-window",
+    "--start-from-configuration",
+    "--advance-once",
+    "--opening-reviewed-sample",
+    "fa-fit-long-02",
+    "--advance-reviewed-sample",
+    "fa-fit-long-02"
+  ],
+  "recipes": {
+    "run_guarded_renderer_probe.py": "c00c658caaf5d9aba49ea7432f3f2988377241c209fa0da37a19e7a048c7d318",
+    "probe_advance_opening.swift": "1e4e1b097873f801c712ee5cf9cfe4d5383e32699da3ef4b36d51c7e1840bec5",
+    "probe_start_configuration.swift": "db03347781b84d496687f6ef34f4805438cea312a1bcd29c0260320026a7b367",
+    "probe_window_inventory.swift": "91a2af2d4e23aad5ccc52aeaf3903595828210657c100836fb3204dbacebb5ba",
+    "probe_opening_guard.py": "cb1ca5adfe0cd7d6dfaec69ad4848d79b4137b91f2fca56e4bd0c366076e24ff",
+    "probe_menu_guard.py": "062991bff1c88ba0838ed42fb020147024b2934eb2dd8fde4d335883f0d04871",
+    "probe_chapter_guard.py": "041dce0257ff1ec045f0c8d77119e97978d3fbc4d945bff175361041e159d588",
+    "probe_examtaker_intro_guard.py": "68d43c306ffee8134fd6bc2a928bb31c4a8b13d952a639e35b8112624fecaedb",
+    "probe_phase1_guard.py": "9ab2d7f6d645d67aa3ea873cd0be089424a1486440b6f28daef0424cb94112b8",
+    "probe_sample_guard.py": "d19a7f2dbfc92355f3a2ab1124b1f00f8ea3159b7397d8640f693576ebe64499"
+  },
+  "fontPatch": {
+    "sourceSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+    "patchSha256": "2c82f332e370ff60d51c2474bbe5f125f27b6d12f9802e9a3abbd41eb05d53ba",
+    "restoration": "passed"
+  },
+  "openingBinding": {
+    "locale": "fa",
+    "status": "visually-reviewed",
+    "stateKey": "opening-prompt",
+    "packFingerprint": "9e17987303fc83592a1274766aba93ee0292d992e18086683e8abdd7013caede",
+    "fontPatchSha256": "2c82f332e370ff60d51c2474bbe5f125f27b6d12f9802e9a3abbd41eb05d53ba",
+    "m1Sha256": "9bb2b741933beec11c0f7b2ef4676ed572f7946a35e7b0de9481d0e0388b30ec",
+    "referenceFrame": "evidence/fitted-long-fa-opening-02/native-window.png",
+    "referenceSha256": "ef94ffc47a535a909aac0f9c31f17a12b4169ae1ddb27aad7cc25b27661d84ef",
+    "crops": [
+      [
+        430,
+        585,
+        850,
+        650
+      ]
+    ],
+    "scope": "Reviewed complete English opening and protected continuation prompt; exact diagnostic font and pack binding."
+  },
+  "sampleRegistrySha256": "eec7295e69d013540262abacc2c7230a6090bf48b22080c085d531c7fa34ace4",
+  "sampleBinding": {
+    "locale": "fa",
+    "status": "visually-reviewed",
+    "stateKey": "sample-dialogue",
+    "packFingerprint": "9e17987303fc83592a1274766aba93ee0292d992e18086683e8abdd7013caede",
+    "fontPatchSha256": "2c82f332e370ff60d51c2474bbe5f125f27b6d12f9802e9a3abbd41eb05d53ba",
+    "m1Sha256": "9bb2b741933beec11c0f7b2ef4676ed572f7946a35e7b0de9481d0e0388b30ec",
+    "referenceFrame": "evidence/fitted-long-fa-dialogue-02/after-advance.png",
+    "referenceSha256": "e73af2759af0140b300de87d5d8d70938cabaccc1224b6d04c50fda8f5d866ee",
+    "crops": [
+      [
+        480,
+        545,
+        800,
+        580
+      ],
+      [
+        320,
+        585,
+        960,
+        657
+      ]
+    ],
+    "scope": "Complete three-group mixed-direction sample and marked tail visually reviewed. One guarded Return; next-state visual review required."
+  },
+  "originalRepairs": [],
+  "inputHelper": {
+    "sourceSha256": "1e4e1b097873f801c712ee5cf9cfe4d5383e32699da3ef4b36d51c7e1840bec5",
+    "executableSha256": "fd8d788234a716e1ddcf74ea0251f6eb5d74b309fff91d0ec7ee4acdd8218211",
+    "mode": "one immutable compiled helper per run"
+  },
+  "pid": 39963,
+  "captureBackend": "native-window",
+  "captureExitCode": 0,
+  "detectedInitialScreen": "opening-prompt",
+  "progression": "next-state capture pending visual review",
+  "sampleContinuation": "menu capture pending visual review",
+  "processExitCode": -15
+}

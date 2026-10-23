@@ -1,0 +1,121 @@
+{
+  "status": "passed-bounded-five-script-dense-dialogue-and-continuation",
+  "scope": "Synthetic three-group mixed-script dialogue plus complete second record, native body font 358 at UI size 36. This is not full writing-system or release acceptance.",
+  "locales": {
+    "ar": {
+      "fontPatchSha256": "c3e2b1c8caaa6346989a68c4afcd602e6c409496221733d2d103c487e003d5f7",
+      "fontSha256": "42a517a06c1f475aa0554c1bde5b672cf200593b8abbba130a57278ee04bb506",
+      "effectiveShapingSize": 32,
+      "rebuild": "byte-identical",
+      "candidate": "build/fitted-long-ar-03",
+      "run": "evidence/fitted-long-ar-continuation-03",
+      "visualReview": "passed",
+      "continuation": "menu visible after one guarded Return",
+      "frames": {
+        "sample-menu.png": "0de6cbb08022a160be1f6b19a38af8b6e1a7356d729cf4cb7f4a2fc1940be6e8",
+        "after-advance.png": "87bb437383281134ab619b29609ff655e711a84d1bebce228f3a9cc729b97842",
+        "native-window.png": "6c368517f70516dee686bf34ac9b829743a343a7b96c2dd13835d51049c8365a"
+      },
+      "stateSha256": "a07ba7d8352bb0918d1b73ec8e4de21a2a0df4d31f6b476248cc89dec2f4265e",
+      "restoration": "passed",
+      "processAbsent": true
+    },
+    "fa": {
+      "fontPatchSha256": "2c82f332e370ff60d51c2474bbe5f125f27b6d12f9802e9a3abbd41eb05d53ba",
+      "fontSha256": "3d6132a090d756a66171838d997e93326f31839c516a01eb0858bccfa5d3e433",
+      "effectiveShapingSize": 33,
+      "rebuild": "byte-identical",
+      "candidate": "build/fitted-long-fa-02",
+      "run": "evidence/fitted-long-fa-continuation-02",
+      "visualReview": "passed",
+      "continuation": "menu visible after one guarded Return",
+      "frames": {
+        "sample-menu.png": "79411183eca4b6ac236b093113d66933840b457c8f69c333a30907de637cf3f5",
+        "after-advance.png": "fd452a5a18210e4fa29e13c1ebeced3a0c46567ae1ac4f9bb6b4a30af7aca078",
+        "native-window.png": "dc73f9252e17ce69948a8ed456eb18366498aaba3667da6e8488cb28ef2e22f4"
+      },
+      "stateSha256": "f4a01c0357d52a330667ee088743ea60ea7ddd94cfc42c0e543cf18d682d760e",
+      "restoration": "passed",
+      "processAbsent": true
+    },
+    "he": {
+      "fontPatchSha256": "2f03e3a0f32a877ad66912d223c5142415908d12faf17d483c81ae139baa27d1",
+      "fontSha256": "b511c9af98a33263736d43ac8125607808143858d8ff178449b46802570f1632",
+      "effectiveShapingSize": 30,
+      "rebuild": "byte-identical",
+      "candidate": "build/fitted-long-he-02",
+      "run": "evidence/fitted-long-he-continuation-02",
+      "visualReview": "passed",
+      "continuation": "menu visible after one guarded Return",
+      "frames": {
+        "sample-menu.png": "2b9840aa072798aa5efe250d241a5ec4f01f6ba23f41e4f706cf55cd612511be",
+        "after-advance.png": "eda1e4985f99db2c06d8dfa07bf392809dbef41d8cb05f9541a7c286bb9ea81c",
+        "native-window.png": "5348cd60e621d6d2f7b23fcbd8bb006b4ae697bf75a6dacb89a306f8393555dd"
+      },
+      "stateSha256": "e10c8323d57090d1c137890155e881ec4cbd6e3cc0d2b261dc2a9f4e14c9d7e2",
+      "restoration": "passed",
+      "processAbsent": true
+    },
+    "hi": {
+      "fontPatchSha256": "19b5a5d9ab4a5f64b9c556caaf599d4fd14b284695ff93e7cf905d5bcefe9325",
+      "fontSha256": "47eddaeada515db04ca93a711cd68cd9933b309e009a83eca68d1bb520e0c4ea",
+      "effectiveShapingSize": 28,
+      "rebuild": "byte-identical",
+      "candidate": "build/fitted-long-hi-02",
+      "run": "evidence/fitted-long-hi-continuation-03",
+      "visualReview": "passed",
+      "continuation": "menu visible after one guarded Return",
+      "frames": {
+        "sample-menu.png": "4acffb107a8dd411e52a4be64c93bb1929731503952628ad5cbb561d2e2aa37a",
+        "after-advance.png": "3dfe5c210c8f7250d0696dd3b22d23733707b04cd7351caa5a95fe5765c9ea02",
+        "native-window.png": "409f1f91d3231a31a08da83c548fb18c7bb225258d4396b19c5a53b8a35cee83"
+      },
+      "stateSha256": "f96780cb4b8eded1fc0f858d0aa061aea38e35a93caf7f84cffb252c1e97203e",
+      "restoration": "passed",
+      "processAbsent": true
+    },
+    "th": {
+      "fontPatchSha256": "7bb8f420ecf466759172a7708c56bc6df716de7e4181fc6e44030dbd7d595de4",
+      "fontSha256": "bfb1efc377c5ef1886f5c521f4ecbcebca88e60a5caa60c804a1c3ccf6fd5c34",
+      "effectiveShapingSize": 24,
+      "rebuild": "byte-identical",
+      "candidate": "build/fitted-long-th-02",
+      "run": "evidence/fitted-long-th-continuation-02",
+      "visualReview": "passed",
+      "continuation": "menu visible after one guarded Return",
+      "frames": {
+        "sample-menu.png": "33038b1438335f258c1fe3a9b43aa174ef0970a5b4b1005a6447b23151ff8755",
+        "after-advance.png": "fc42b89c043dd382d4d12775e5eae4f9382b8f54f55922488d9097081af89ee5",
+        "native-window.png": "ae10b46a99e399f3e9d4bbd15a0566a4adb0dbf07a1dc47c4bad8400fc3021a6"
+      },
+      "stateSha256": "594f54e1043e9abff17aa4bfd80ce62195795ec7856b00d9888b3a147ebe6c08",
+      "restoration": "passed",
+      "processAbsent": true,
+      "readabilityLimit": "Effective size 24 is accepted only for this diagnostic sample; not a global production minimum."
+    }
+  },
+  "tests": {
+    "display": 25,
+    "fittedMetrics": 3,
+    "sampleGuards": 6
+  },
+  "remaining": [
+    "Font 359 and narrow settings UI native verification",
+    "Single-record wrapped carrier integration with shaped output",
+    "Full corpus, rich text and dynamic-consumer integration; final readability review"
+  ],
+  "newTranslation": false,
+  "textureChanges": false,
+  "preservation": {
+    "originalNativeFiles": 258,
+    "previewNativeFiles": 258,
+    "originalTables": 47,
+    "previewTables": 47,
+    "status": "all hashes match"
+  },
+  "recipes": {
+    "tools/build_shaped_dialogue_probe.py": "8c4a35e62a423d4a293cb5f6cf892bd2370cfd5c72ca0bdb1872387b42da50a6",
+    "helltaker_localization/display_layout.py": "2a2934e9a3b9483bc978a825b7f8d5d6ff0db9de1c8b6803bc26df5529681d74",
+    "helltaker_localization/display_baking.py": "4fa117db6dcad137ea73e70a9cb4dc964b1fe26de61033c6659116fd2fc42d55"
+  }
+}

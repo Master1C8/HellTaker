@@ -336,6 +336,106 @@
         ]
       ],
       "scope": "Complete three-group Hebrew mixed sample plus full END 678 tail; one guarded Return and next-state review."
+    },
+    "hi-fit-long-02": {
+      "locale": "hi",
+      "status": "visually-reviewed",
+      "stateKey": "sample-dialogue",
+      "packFingerprint": "fb1f54ef9519599ed1717bdaba928c32071c771c649910deccd10f198beeefd2",
+      "fontPatchSha256": "19b5a5d9ab4a5f64b9c556caaf599d4fd14b284695ff93e7cf905d5bcefe9325",
+      "m1Sha256": "5e5999e6bdddaa16cb68a5a75c8105775b0739bb5db3106700e8ab4779ccbf00",
+      "referenceFrame": "evidence/fitted-long-hi-dialogue-02/after-advance.png",
+      "referenceSha256": "e147309777557612b94a807b7eea99618dd1879248736e1acb2a242c982cafc7",
+      "crops": [
+        [
+          480,
+          545,
+          800,
+          580
+        ],
+        [
+          320,
+          585,
+          960,
+          646
+        ]
+      ],
+      "scope": "Complete three-group fitted sample and complete tail reviewed; one Return and menu review required."
+    },
+    "th-fit-long-02": {
+      "locale": "th",
+      "status": "visually-reviewed",
+      "stateKey": "sample-dialogue",
+      "packFingerprint": "de904e9b25990d40fabff6606b8e4aa2eda46635e4a454cf7cba96bb6c3b9f1f",
+      "fontPatchSha256": "7bb8f420ecf466759172a7708c56bc6df716de7e4181fc6e44030dbd7d595de4",
+      "m1Sha256": "a0388d6758fad814dff59b08c5540910f9e61b4bb6c94252255378944bb7ac05",
+      "referenceFrame": "evidence/fitted-long-th-dialogue-02/after-advance.png",
+      "referenceSha256": "cf0fc81181b7168627ff36650fdd05c96bb161be9dca37b4cb81b9666b5d6d3d",
+      "crops": [
+        [
+          480,
+          545,
+          800,
+          580
+        ],
+        [
+          320,
+          585,
+          960,
+          646
+        ]
+      ],
+      "scope": "Complete three-group fitted sample and complete tail reviewed; one Return and menu review required."
+    },
+    "ar-fit-long-03": {
+      "locale": "ar",
+      "status": "visually-reviewed",
+      "stateKey": "sample-dialogue",
+      "packFingerprint": "3525ed61ae21f688f4444b2f89807faab5d658bff9904cf906c2c3cee2a1c237",
+      "fontPatchSha256": "c3e2b1c8caaa6346989a68c4afcd602e6c409496221733d2d103c487e003d5f7",
+      "m1Sha256": "1a54f66cc99661382a0b2ddb11d6d80b33b56161b8227a11db71be53e466c140",
+      "referenceFrame": "evidence/fitted-long-ar-dialogue-03/after-advance.png",
+      "referenceSha256": "77f8d7b1ba1d835effe6f9c516e61e8837977f9092f6ab5a52d9e121db080c98",
+      "crops": [
+        [
+          480,
+          545,
+          800,
+          580
+        ],
+        [
+          320,
+          585,
+          960,
+          657
+        ]
+      ],
+      "scope": "Complete three-group mixed-direction sample and marked tail visually reviewed. One guarded Return; next-state visual review required."
+    },
+    "fa-fit-long-02": {
+      "locale": "fa",
+      "status": "visually-reviewed",
+      "stateKey": "sample-dialogue",
+      "packFingerprint": "9e17987303fc83592a1274766aba93ee0292d992e18086683e8abdd7013caede",
+      "fontPatchSha256": "2c82f332e370ff60d51c2474bbe5f125f27b6d12f9802e9a3abbd41eb05d53ba",
+      "m1Sha256": "9bb2b741933beec11c0f7b2ef4676ed572f7946a35e7b0de9481d0e0388b30ec",
+      "referenceFrame": "evidence/fitted-long-fa-dialogue-02/after-advance.png",
+      "referenceSha256": "e73af2759af0140b300de87d5d8d70938cabaccc1224b6d04c50fda8f5d866ee",
+      "crops": [
+        [
+          480,
+          545,
+          800,
+          580
+        ],
+        [
+          320,
+          585,
+          960,
+          657
+        ]
+      ],
+      "scope": "Complete three-group mixed-direction sample and marked tail visually reviewed. One guarded Return; next-state visual review required."
     }
   },
   "openings": {
@@ -452,6 +552,44 @@
         ]
       ],
       "scope": "Unchanged English continuation prompt from reviewed opening capture with identical synchronized font bytes/metrics. The first line is outside the guard crop. Bound to the exact dialogue diagnostic pack."
+    },
+    "fa-fit-long-02": {
+      "locale": "fa",
+      "status": "visually-reviewed",
+      "stateKey": "opening-prompt",
+      "packFingerprint": "9e17987303fc83592a1274766aba93ee0292d992e18086683e8abdd7013caede",
+      "fontPatchSha256": "2c82f332e370ff60d51c2474bbe5f125f27b6d12f9802e9a3abbd41eb05d53ba",
+      "m1Sha256": "9bb2b741933beec11c0f7b2ef4676ed572f7946a35e7b0de9481d0e0388b30ec",
+      "referenceFrame": "evidence/fitted-long-fa-opening-02/native-window.png",
+      "referenceSha256": "ef94ffc47a535a909aac0f9c31f17a12b4169ae1ddb27aad7cc25b27661d84ef",
+      "crops": [
+        [
+          430,
+          585,
+          850,
+          650
+        ]
+      ],
+      "scope": "Reviewed complete English opening and protected continuation prompt; exact diagnostic font and pack binding."
+    },
+    "ar-fit-long-03": {
+      "locale": "ar",
+      "status": "visually-reviewed",
+      "stateKey": "opening-prompt",
+      "packFingerprint": "3525ed61ae21f688f4444b2f89807faab5d658bff9904cf906c2c3cee2a1c237",
+      "fontPatchSha256": "c3e2b1c8caaa6346989a68c4afcd602e6c409496221733d2d103c487e003d5f7",
+      "m1Sha256": "1a54f66cc99661382a0b2ddb11d6d80b33b56161b8227a11db71be53e466c140",
+      "referenceFrame": "evidence/fitted-long-ar-opening-03/native-window.png",
+      "referenceSha256": "3e12c8516c4ced771e31c1e4db154475189017133b524327daad414d2a5da0b2",
+      "crops": [
+        [
+          430,
+          585,
+          850,
+          650
+        ]
+      ],
+      "scope": "Reviewed complete English opening and protected continuation prompt; exact diagnostic font and pack binding."
     }
   }
 }

@@ -986,3 +986,18 @@ not a universal readability policy. Hindi29 and Thai25 captures from before the
 raster-bound change show complete blocks but no continuation; Persian34 has only
 an opening capture. They are not acceptance of the latest recipe. Remaining
 long-script candidates must be rebuilt and checked against the new bound.
+
+The final raster-bound recipe now reproduces all five dense-dialogue candidates
+byte-for-byte. `evidence/fitted-five-script-review-01.json` records native complete
+blocks and guarded continuation to the menu for Arabic32, Persian33, Hebrew30,
+Hindi28 and Thai24 (effective sizes; native UI size remains 36). All mixed Latin
+and digit runs retain their order; the second records remain visible. Thai24 is a
+bounded diagnostic, not an approved production size floor. The four new Arabic/
+Persian runs and retained Hindi/Thai/Hebrew runs restore their temporary payloads;
+258 native files and 47 tables match both original and preview baselines.
+The configuration helper reconciles a unique task-owned CoreGraphics configuration
+window with its AX title before pressing Play!, then requires the actual game
+window as its postcondition. No repeated Play! action is sent after an AX error.
+Thirty-four focused display, fitting and guard tests pass. Font 359/settings UI,
+shaped split-record integration and full-corpus acceptance remain open; this
+milestone closes the five dense-body samples only.

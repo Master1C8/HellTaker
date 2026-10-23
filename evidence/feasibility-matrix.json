@@ -438,10 +438,17 @@
       "shapingBidiLayout": "not-run",
       "runtimeAndProgression": "not-run",
       "feasibility": "unverified",
-      "nextAction": "Native review of new candidates and combined Arabic/Persian dialogue when task-owned foreground can be verified. Complete font roles, layout consumers and corpus integration before new translation.",
+      "nextAction": "Verify font 359/settings UI and integrate shaped wrapped records, rich text and dynamic consumers before full script acceptance.",
       "itemizedCompilerProbe": {
         "review": "evidence/complex-itemization-01/review.json",
         "status": "static candidate; native review pending"
+      },
+      "denseDialogue": {
+        "status": "passed-bounded-five-script-dense-dialogue-and-continuation",
+        "evidence": "evidence/fitted-five-script-review-01.json",
+        "sha256": "d7a4e0ae4f36e2e5a395daa2b53aea3f3fc822ed176b314a27858a2597816ae0",
+        "fontRole": "358 body only",
+        "effectiveShapingSize": 24
       }
     },
     {
@@ -560,7 +567,7 @@
       "shapingBidiLayout": "Limited shaped opening prototype observed; complete bidi, mixed text and wrapping remain unverified.",
       "runtimeAndProgression": "Shaped synthetic opening advanced to Beelzebub dialogue.",
       "feasibility": "limited-prototype-pass; full locale feasibility unverified",
-      "nextAction": "Native review of new candidates and combined Arabic/Persian dialogue when task-owned foreground can be verified. Complete font roles, layout consumers and corpus integration before new translation.",
+      "nextAction": "Verify font 359/settings UI and integrate shaped wrapped records, rich text and dynamic consumers before full script acceptance.",
       "runtimeEvidence": {
         "path": "evidence/renderer-probe-10/review.json",
         "sha256": "b43484a46ac5b138505f6600e6a17316047bd57febe45a5eb79ad39de82a4fba",
@@ -625,6 +632,13 @@
       "itemizedCompilerProbe": {
         "review": "evidence/complex-itemization-01/review.json",
         "status": "reproduces prior limited native sample bytes; combined dialogue pending"
+      },
+      "denseDialogue": {
+        "status": "passed-bounded-five-script-dense-dialogue-and-continuation",
+        "evidence": "evidence/fitted-five-script-review-01.json",
+        "sha256": "d7a4e0ae4f36e2e5a395daa2b53aea3f3fc822ed176b314a27858a2597816ae0",
+        "fontRole": "358 body only",
+        "effectiveShapingSize": 32
       }
     },
     {
@@ -715,7 +729,7 @@
       "shapingBidiLayout": "Original-font opening baseline: disconnected letters and wrong reading order; ZWNJ handling not accepted.",
       "runtimeAndProgression": "Original-font opening baseline failed direction/shaping requirements; progression not accepted.",
       "feasibility": "baseline-failed; replacement mechanism not yet established",
-      "nextAction": "Native review of new candidates and combined Arabic/Persian dialogue when task-owned foreground can be verified. Complete font roles, layout consumers and corpus integration before new translation.",
+      "nextAction": "Verify font 359/settings UI and integrate shaped wrapped records, rich text and dynamic consumers before full script acceptance.",
       "baselineRuntimeEvidence": {
         "run": "evidence/script-runtime-01-fa",
         "status": "failed",
@@ -763,6 +777,13 @@
       "itemizedCompilerProbe": {
         "review": "evidence/complex-itemization-01/review.json",
         "status": "reproduces prior limited native sample bytes; combined dialogue pending"
+      },
+      "denseDialogue": {
+        "status": "passed-bounded-five-script-dense-dialogue-and-continuation",
+        "evidence": "evidence/fitted-five-script-review-01.json",
+        "sha256": "d7a4e0ae4f36e2e5a395daa2b53aea3f3fc822ed176b314a27858a2597816ae0",
+        "fontRole": "358 body only",
+        "effectiveShapingSize": 33
       }
     },
     {
@@ -831,7 +852,7 @@
       "shapingBidiLayout": "Original-font opening baseline: pre-base vowels and conjuncts not composed correctly.",
       "runtimeAndProgression": "Original-font opening baseline failed direction/shaping requirements; progression not accepted.",
       "feasibility": "baseline-failed; replacement mechanism not yet established",
-      "nextAction": "Native review of new candidates and combined Arabic/Persian dialogue when task-owned foreground can be verified. Complete font roles, layout consumers and corpus integration before new translation.",
+      "nextAction": "Verify font 359/settings UI and integrate shaped wrapped records, rich text and dynamic consumers before full script acceptance.",
       "baselineRuntimeEvidence": {
         "run": "evidence/script-runtime-01-hi",
         "status": "failed",
@@ -842,6 +863,13 @@
       "itemizedCompilerProbe": {
         "review": "evidence/complex-itemization-01/review.json",
         "status": "static candidate; native review pending"
+      },
+      "denseDialogue": {
+        "status": "passed-bounded-five-script-dense-dialogue-and-continuation",
+        "evidence": "evidence/fitted-five-script-review-01.json",
+        "sha256": "d7a4e0ae4f36e2e5a395daa2b53aea3f3fc822ed176b314a27858a2597816ae0",
+        "fontRole": "358 body only",
+        "effectiveShapingSize": 28
       }
     },
     {
@@ -1016,7 +1044,7 @@
       "shapingBidiLayout": "Original-font opening baseline: incorrect LTR visual order and displaced marks.",
       "runtimeAndProgression": "Original-font opening baseline failed direction/shaping requirements; progression not accepted.",
       "feasibility": "baseline-failed; replacement mechanism not yet established",
-      "nextAction": "Native review of new candidates and combined Arabic/Persian dialogue when task-owned foreground can be verified. Complete font roles, layout consumers and corpus integration before new translation.",
+      "nextAction": "Verify font 359/settings UI and integrate shaped wrapped records, rich text and dynamic consumers before full script acceptance.",
       "baselineRuntimeEvidence": {
         "run": "evidence/script-runtime-01-he",
         "status": "failed",
@@ -1027,6 +1055,13 @@
       "itemizedCompilerProbe": {
         "review": "evidence/complex-itemization-01/review.json",
         "status": "static candidate; native review pending"
+      },
+      "denseDialogue": {
+        "status": "passed-bounded-five-script-dense-dialogue-and-continuation",
+        "evidence": "evidence/fitted-five-script-review-01.json",
+        "sha256": "d7a4e0ae4f36e2e5a395daa2b53aea3f3fc822ed176b314a27858a2597816ae0",
+        "fontRole": "358 body only",
+        "effectiveShapingSize": 30
       }
     }
   ]

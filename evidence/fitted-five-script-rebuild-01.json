@@ -1,0 +1,37 @@
+{
+  "ar": {
+    "fontPatchSha256": "c3e2b1c8caaa6346989a68c4afcd602e6c409496221733d2d103c487e003d5f7",
+    "fontSha256": "42a517a06c1f475aa0554c1bde5b672cf200593b8abbba130a57278ee04bb506",
+    "effectiveShapingSize": 32,
+    "rebuild": "byte-identical",
+    "candidate": "build/fitted-long-ar-03"
+  },
+  "fa": {
+    "fontPatchSha256": "2c82f332e370ff60d51c2474bbe5f125f27b6d12f9802e9a3abbd41eb05d53ba",
+    "fontSha256": "3d6132a090d756a66171838d997e93326f31839c516a01eb0858bccfa5d3e433",
+    "effectiveShapingSize": 33,
+    "rebuild": "byte-identical",
+    "candidate": "build/fitted-long-fa-02"
+  },
+  "he": {
+    "fontPatchSha256": "2f03e3a0f32a877ad66912d223c5142415908d12faf17d483c81ae139baa27d1",
+    "fontSha256": "b511c9af98a33263736d43ac8125607808143858d8ff178449b46802570f1632",
+    "effectiveShapingSize": 30,
+    "rebuild": "byte-identical",
+    "candidate": "build/fitted-long-he-02"
+  },
+  "hi": {
+    "fontPatchSha256": "19b5a5d9ab4a5f64b9c556caaf599d4fd14b284695ff93e7cf905d5bcefe9325",
+    "fontSha256": "47eddaeada515db04ca93a711cd68cd9933b309e009a83eca68d1bb520e0c4ea",
+    "effectiveShapingSize": 28,
+    "rebuild": "byte-identical",
+    "candidate": "build/fitted-long-hi-02"
+  },
+  "th": {
+    "fontPatchSha256": "7bb8f420ecf466759172a7708c56bc6df716de7e4181fc6e44030dbd7d595de4",
+    "fontSha256": "bfb1efc377c5ef1886f5c521f4ecbcebca88e60a5caa60c804a1c3ccf6fd5c34",
+    "effectiveShapingSize": 24,
+    "rebuild": "byte-identical",
+    "candidate": "build/fitted-long-th-02"
+  }
+}
