@@ -4,7 +4,7 @@
   "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
   "glossarySha256": "58137658d8448ac00e71d087bb65c24228ac4d047c55779ed46d10434673f82b",
   "status": "draft",
-  "scope": "Partial authoring batch; cannot build a complete translation pack.",
+  "scope": "All 516 dialogue-scope records; menus and settings excluded. Author semantic pass complete; independent review pending.",
   "translations": {
     "local/1.json:L0001": {
       "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
@@ -113,7 +113,7 @@
     },
     "local/10_az.json:L0011": {
       "sourceSha256": "e2befdc4165d7f6e50fd4e9dd51129d19867c4172c40689c7e063e0c0d8826ec",
-      "text": "Üstelik araştırmamda daha yüzeyi ancak kazıdım. Bugün çalışmalarıma katılmak ister misin?"
+      "text": "Üstelik araştırmamda henüz işin çok başındayım. Bugün çalışmalarıma katılmak ister misin?"
     },
     "local/10_az.json:L0012": {
       "sourceSha256": "2ff7626c9b567a81c529e5aff8b2581a21d0f9600a099531236f3c8c1b747e22",
@@ -386,7 +386,7 @@
     },
     "local/10_mo.json:L0009": {
       "sourceSha256": "305ea6f45da68d2bc247efa9e9a8670c87af719b500291dda2bb216be5da8c2b",
-      "text": "Sapkın bir yozlaşmış olduğunu hep biliyordum."
+      "text": "Yozlaşmış bir sapık olduğunu hep biliyordum."
     },
     "local/10_pm.json:L0001": {
       "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
@@ -664,7 +664,7 @@
     },
     "local/11_1.json:L0017": {
       "sourceSha256": "16a3f62f06a9272eaac5a636d0595e880e708c559232ac5ebdca3e5654b524c6",
-      "text": "Öngörülebilir bir gelecek boyunca burada mahsur kaldığımıza göre..."
+      "text": "Yakın zamanda buradan kurtulamayacağımıza göre..."
     },
     "local/11_1.json:L0018": {
       "sourceSha256": "ae08ba3a0bc0d613a40baa0f49bf335f2d7dc8a83cfe471a7f87df96cd3d749f",
@@ -672,7 +672,7 @@
     },
     "local/11_1.json:L0019": {
       "sourceSha256": "b70cafdaf5c8c8f1a0070ad5f8e348eae7fa6082d820da4be6bda13139d3ab90",
-      "text": "Birçok adım var. Salgınların Hükümdarı, Çürümenin Muhafızı, Sineklerin Hanımı, şu..."
+      "text": "Birçok adım var. Salgınların Hükümdarı, Çürümenin Muhafızı, Sineklerin Hanımı..."
     },
     "local/11_1.json:L0020": {
       "sourceSha256": "68388bf455270d6652a804e8f456a4139294d17c4392e3eddd527ca5f81618e4",
@@ -1226,7 +1226,7 @@
     },
     "local/8.json:L0008": {
       "sourceSha256": "b748d61f15875751c686015354d790aeced94d1c7a62a190408ad300ee3395f3",
-      "text": "Neyi başarmaya çalışıyorsun? İblisleri iradene boyun eğdirebileceğini mi sanıyorsun?"
+      "text": "Neyi başarmaya çalışıyorsun? İblisleri kendi iradene köle edebileceğini mi sanıyorsun?"
     },
     "local/8.json:L0009": {
       "sourceSha256": "0532e19ab3a85d439ca383e3d755e5ed07b5d24bf2cc611ada7f93ec771089b7",
@@ -1419,7 +1419,7 @@
     },
     "local/9_3.json:L0009": {
       "sourceSha256": "ee7540604577dd06ed06ef0be9bee4e40a077f0794f1b55935d2b5cb81b4e350",
-      "text": "Şansımı biliyorum, zaten Necropolis oynuyordur."
+      "text": "Şansımı biliyorum, zaten Necropolis’le oynuyordur."
     },
     "local/9_3.json:L0010": {
       "sourceSha256": "aa702e74c06f9fd8c8736e92e94e113b4f0e531b0f523298406beb8e91efa426",
@@ -1435,7 +1435,7 @@
     },
     "local/9_3.json:L0013": {
       "sourceSha256": "2ecb8b86c5309b4428a489c45e00e268cfe14cf237d1f7e3bf903a826b54552b",
-      "text": "O kıyafet öldürüyor! On üzerinden on!"
+      "text": "Bu kıyafet öldürür! On üzerinden on!"
     },
     "local/9_3.json:L0014": {
       "sourceSha256": "2b6af174471a3dae6f0e75d3e55e60f5165706243ddb0ac9614a022aa15717e8",
@@ -1574,7 +1574,7 @@
     },
     "local/9h.json:L0008": {
       "sourceSha256": "c57aff131411ed1906eb7238ec01f4bf8cecdfaade0ba7d7a3e2d10a1483d780",
-      "text": "Bir anlığına SANA kölesi olmayı teklif etmesini umdum."
+      "text": "Bir anlığına SANA, kölesi olmak isteyip istemediğini soracağını umdum."
     },
     "local/9h.json:L0009": {
       "sourceSha256": "4319ac5e6c90e15d59cc29c80ae564f3824dab8479b4ea0f7c4a5fce0af2c8d3",
@@ -1583,6 +1583,10 @@
     "local/9h.json:L0010": {
       "sourceSha256": "e12ab1e92070a4561b552b7bce76d33fdaeff7790f42daa1a8213fbb4c514b25",
       "text": "Hadi ama. Hizmetçilik rolü yapmaktan hoşlanacağına eminim."
+    },
+    "local/m.json:L0031": {
+      "sourceSha256": "8837545315de75bb3be930f306efd46ada6b9d3fcf419e019794a704aa297237",
+      "text": "Oynadığın için teşekkürler!"
     },
     "local/m.json:L0033": {
       "sourceSha256": "7c62ca8f7281455d8853c7a6a534906f26d31800023e09b0704f50a09a69e823",
@@ -1986,7 +1990,7 @@
     },
     "localHM/hm_7.json:L0014": {
       "sourceSha256": "f0eb6d07a4029d4ab8005bfcc04e65fe238508e8a1390489453c06fae6249cc1",
-      "text": "İti an, çomağı hazırla. Justice’ın bize sunduğu nimetlerin sonu gelmiyor."
+      "text": "Lafını ettik, geldi. Justice’ın iyilikleri bitmek bilmiyor."
     },
     "localHM/hm_7.json:L0015": {
       "sourceSha256": "27552c96dd81d00badbe2505af8e772bc6f31ddf9dea1e4c0270b50f704bdb7b",
@@ -2010,7 +2014,7 @@
     },
     "localHM/hm_7.json:L0020": {
       "sourceSha256": "bc4589407a6767224f546d7b824606f5dfc81f17072469a4923bf4e4f4202694",
-      "text": "Denek 67, sen yeni bir iblis türünün ilk sağlıklı ve kararlı örneğisin."
+      "text": "Denek 67, sen yeni bir iblis türünün ilk sağlıklı ve stabil örneğisin."
     },
     "localHM/hm_7.json:L0021": {
       "sourceSha256": "08a7977e7c29b6483b86ef04bd5823d97f012268d49f5337ed91eebed7e2a22a",

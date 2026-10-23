@@ -1552,20 +1552,23 @@
     "turkish": {
       "locale": "tr",
       "processBinding": "processBinding",
-      "stage": "Special-scene draft complete; full author and independent review pending",
+      "stage": "translate-edit: author semantic pass complete; independent review pending",
       "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
       "inventorySha256": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
       "glossarySha256": "58137658d8448ac00e71d087bb65c24228ac4d047c55779ed46d10434673f82b",
       "requiredRecords": 516,
-      "authoredRecords": 515,
-      "address": "Professional Pandemonica uses polite plural siz forms; other recruitment dialogue and the narrator use familiar singular sen forms. Turkish pronouns remain gender-neutral; canonical identities and collective Cerberus are preserved.",
-      "editorial": "515 records prepared and technically validated; previous 343 records preserved. Full author semantic review and special-scene gate pending. Ordinary thanks remains withheld.",
-      "resources": "Full corpus and renderer resources pending.",
+      "authoredRecords": 516,
+      "address": "Familiar singular sen for most dialogue and narrator listener. Professional Pandemonica and Lucy-to-Loremaster use polite siz forms; domestic Pandemonica uses familiar forms. Turkish grammar remains gender-neutral; preserve canonical identities and collective Cerberus.",
+      "editorial": "All 515 preparation pairs read; ten consolidated corrections; 14 special-scene decisions accepted by author; ordinary thanks row authored afterward. Independent 366-record closure pending.",
+      "resources": "Original font covers all 81 preparation characters; corpus layout and native resources pending.",
       "runtime": "not-run",
-      "next": "Read all 515 source/target pairs, consolidate corrections, review 14 special-scene decisions, then add ordinary thanks and construct independent-review closure.",
+      "next": "Build corpus-bound Turkish layout/native resources, verify installation and in-game dialogue; obtain independent review before release.",
       "wording": "translations/tr/wording.json",
-      "compiledDraft": "translations/tr/translation.json",
-      "evidence": "evidence/tr/dialogue-preparation-003/checkpoint.json"
+      "compiledDraft": "translations/tr/dialogue-translation.json",
+      "specialDecisions": "translations/tr/dialogue-decisions.json",
+      "evidence": "evidence/tr/cycle-001/semantic-review.json",
+      "draft": "build/tr-dialogue-draft-001",
+      "draftFingerprint": "a5c7099a5a4042570cbe1e4a029e6f2558250f3a897efaef1bf069014626e191"
     }
   }
 }

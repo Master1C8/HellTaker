@@ -1,0 +1,62 @@
+[
+  {
+    "id": "local/10_az.json:L0011",
+    "before": "Üstelik araştırmamda daha yüzeyi ancak kazıdım. Bugün çalışmalarıma katılmak ister misin?",
+    "after": "Üstelik araştırmamda henüz işin çok başındayım. Bugün çalışmalarıma katılmak ister misin?",
+    "reason": "Replace the literal scratched-surface construction with natural Turkish expressing that the research has only just begun."
+  },
+  {
+    "id": "local/10_mo.json:L0009",
+    "before": "Sapkın bir yozlaşmış olduğunu hep biliyordum.",
+    "after": "Yozlaşmış bir sapık olduğunu hep biliyordum.",
+    "reason": "Repair the adjective-as-noun construction while retaining both degeneracy and sexual-perversion accusations."
+  },
+  {
+    "id": "local/11_1.json:L0017",
+    "before": "Öngörülebilir bir gelecek boyunca burada mahsur kaldığımıza göre...",
+    "after": "Yakın zamanda buradan kurtulamayacağımıza göre...",
+    "reason": "Replace the literal foreseeable-future calque with a natural statement of continued confinement."
+  },
+  {
+    "id": "local/11_1.json:L0019",
+    "before": "Birçok adım var. Salgınların Hükümdarı, Çürümenin Muhafızı, Sineklerin Hanımı, şu...",
+    "after": "Birçok adım var. Salgınların Hükümdarı, Çürümenin Muhafızı, Sineklerin Hanımı...",
+    "reason": "Remove the stray demonstrative used for the English trailing article; retain the interrupted title list."
+  },
+  {
+    "id": "local/8.json:L0008",
+    "before": "Neyi başarmaya çalışıyorsun? İblisleri iradene boyun eğdirebileceğini mi sanıyorsun?",
+    "after": "Neyi başarmaya çalışıyorsun? İblisleri kendi iradene köle edebileceğini mi sanıyorsun?",
+    "reason": "Repair the incorrect object case in the causative bow-to-will construction while keeping the enslavement meaning."
+  },
+  {
+    "id": "local/9_3.json:L0009",
+    "before": "Şansımı biliyorum, zaten Necropolis oynuyordur.",
+    "after": "Şansımı biliyorum, zaten Necropolis’le oynuyordur.",
+    "reason": "Specify playing as the Necropolis faction rather than presenting it as a separate game."
+  },
+  {
+    "id": "local/9_3.json:L0013",
+    "before": "O kıyafet öldürüyor! On üzerinden on!",
+    "after": "Bu kıyafet öldürür! On üzerinden on!",
+    "reason": "Use the natural Turkish hyperbolic compliment while keeping the killing metaphor and ten-out-of-ten score."
+  },
+  {
+    "id": "local/9h.json:L0008",
+    "before": "Bir anlığına SANA kölesi olmayı teklif etmesini umdum.",
+    "after": "Bir anlığına SANA, kölesi olmak isteyip istemediğini soracağını umdum.",
+    "reason": "Make the offered role explicit: Lucifer would become his slave; remove ambiguity about who offers to serve whom."
+  },
+  {
+    "id": "localHM/hm_7.json:L0014",
+    "before": "İti an, çomağı hazırla. Justice’ın bize sunduğu nimetlerin sonu gelmiyor.",
+    "after": "Lafını ettik, geldi. Justice’ın iyilikleri bitmek bilmiyor.",
+    "reason": "Keep the arrival idiom and warm praise of continuing generosity without the added dog insult of the earlier Turkish proverb."
+  },
+  {
+    "id": "localHM/hm_7.json:L0020",
+    "before": "Denek 67, sen yeni bir iblis türünün ilk sağlıklı ve kararlı örneğisin.",
+    "after": "Denek 67, sen yeni bir iblis türünün ilk sağlıklı ve stabil örneğisin.",
+    "reason": "Use biological stability rather than kararlı, which suggests determination of character."
+  }
+]

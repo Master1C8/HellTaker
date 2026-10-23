@@ -1,0 +1,14 @@
+{
+  "locale": "tr",
+  "status": "passed-author-pretranslation-gate; not independent or runtime acceptance",
+  "records": 515,
+  "review": "All 515 source/target pairs read in two complete bounded batches (260 and 255). All 14 case decisions checked against target context. Ten consolidated corrections repair literal idioms, grammatical roles, the faction reference, compliment phrasing, slavery-offer direction, generosity praise and biological stability. Original choice identities and outcome logic retained.",
+  "snapshotTargetSha256": "3412d7fa2bcd9152dd3c38dfdafaf937748a4aeb8511ba6f892dfbab193a4ba3",
+  "snapshotDecisionsSha256": "7224e8755fbaeff4f5250a7e42aaad80982f1cb8af00dee19df3cd70caecc574",
+  "ordinaryRowAbsent": "local/m.json:L0031",
+  "correctionDelta": "evidence/tr/cycle-001/correction-delta.json",
+  "limits": [
+    "Original-font character coverage only; full layout and native acceptance pending.",
+    "Independent review pending."
+  ]
+}
