@@ -1,0 +1,51 @@
+{
+  "status": "carrier planned; scene application and native rendering unverified",
+  "sourceSha256": "f19b0de55fe39278d28ba3142192cf0630b85bea1471e74ad95afe44832ec774",
+  "compiledSha256": "61bad702c016955801df10f859c879a7fc51ead1381a615b23ed56b4bb488ed6",
+  "originalRows": 9,
+  "appendedRows": 2,
+  "finalSourceRowTerminatorAdded": true,
+  "remaps": [
+    {
+      "nodeId": "level1:684:dialogueArray[3]",
+      "expectedIndices": [
+        6
+      ],
+      "compiledIndices": [
+        9,
+        10
+      ],
+      "sourceIds": [
+        "local/1.json:L0007"
+      ],
+      "lines": [
+        {
+          "sourceId": "local/1.json:L0007",
+          "startUtf16": 0,
+          "endUtf16": 36,
+          "logical": "She took your face in her hands and "
+        },
+        {
+          "sourceId": "local/1.json:L0007",
+          "startUtf16": 36,
+          "endUtf16": 83,
+          "logical": "snapped your neck with professional gentleness."
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Not a validated translation pack or an installation transaction.",
+    "Caller must bind layout metrics, native object version and all consumers.",
+    "More than two explicit lines requires another supported layout solution."
+  ],
+  "sourceId": "local/1.json:L0007",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "recipeSha256": "44ff9344edc816d1a2d23f32db24ab27266fd7c534124867f8ae0d7d842f91a3",
+  "testsPassed": 5,
+  "scope": "Original English source demonstrates byte-preserving appended rows and remapping only. Split position is diagnostic, not a measured final layout. No scene patch, font encoding, game launch or translation changes.",
+  "reviewedConsumer": "GoalSprite+<Dialogue>d__58::MoveNext: talkText length > 1 assembles only indices 0 and 1 with newline; further slots are not rendered.",
+  "attemptAccounting": [
+    "Initial real-table plan rejected an unterminated final row. Added explicit boundary handling, preserving every input byte and every original value/index; positive and stale-replay tests passed."
+  ]
+}

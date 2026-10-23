@@ -880,3 +880,13 @@ baselines independently verified. All five complex scripts now have bounded
 regular-body sample continuation evidence. This does not close the shared gate:
 native wrapping, font-359 small UI, final styling and full-corpus validation remain
 unverified. Diagnostic sans donors are not final artistic approval.
+
+`helltaker_localization/dialogue_rows.py` plans a separate compiled table carrier
+for the existing GoalSprite two-slot assembly. It appends complete display lines,
+retains all original bytes/values/indices, and records the required node remap.
+For an unterminated final source row, it explicitly adds a boundary before the
+new rows. More than two lines, missing logical suffixes, changed source values,
+choice sentinels and embedded separators are rejected. Five focused tests and
+an original-English table example are recorded in `evidence/dialogue-row-plan-01`.
+This is not a translation pack: scene remapping, PUA encoding, measured layout,
+transactional installation and native runtime verification remain to implement.
