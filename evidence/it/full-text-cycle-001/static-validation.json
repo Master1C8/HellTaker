@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "tablePack": {
+    "path": "build/it-full-text-draft-001",
+    "verification": "python3 -m helltaker_localization verify build/it-full-text-draft-001",
+    "files": 47,
+    "status": "passed",
+    "manifestPath": "build/it-full-text-draft-001/pack.json",
+    "manifestSha256": "df055b6d6fde4865fc76be4dc3160c079995a93f69dcff5290d40f08c3703264"
+  },
+  "nativeReceipt": "evidence/it/initial-ui-draft-001.json",
+  "closure": {
+    "coverage": 969,
+    "changed": 0,
+    "pending": 643,
+    "inheritedPending": 190,
+    "manifestSha256": "beb8f57e3f00cbe88f059e611984e7b4f879b8733f98c163cbcff1936160ac99"
+  },
+  "boundaries": [
+    "Recompile complete authored targets against source and glossary",
+    "Build and verify all 47 UTF-16 tables, retaining protected rows and line endings",
+    "Native roundtrip: 404 display changes, 331 protected fields exact, all unselected objects byte-exact",
+    "Archive prior 516 target and bind complete prior author review; retain all independent pending IDs"
+  ],
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false
+}

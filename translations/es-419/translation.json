@@ -4,7 +4,7 @@
   "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
   "glossarySha256": "6d2031041fc0e9fa0703cfafdf2465017c8a56310f364b8fc8e7430870f9c6ce",
   "status": "draft",
-  "scope": "All 516 dialogue-scope records; menus and settings excluded. Author semantic pass complete; independent review pending.",
+  "scope": "All 47 external local/ and localHM/ tables; embedded assets not certified.",
   "translations": {
     "local/1.json:L0001": {
       "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
@@ -1585,6 +1585,108 @@
       "sourceSha256": "e12ab1e92070a4561b552b7bce76d33fdaeff7790f42daa1a8213fbb4c514b25",
       "text": "Vamos. Seguro que te gustaría jugar a ser la sirvienta."
     },
+    "local/m.json:L0001": {
+      "sourceSha256": "f47488ae0812799be009b85655116ef9611dc07f351cad6c70be1268dc4ec5c7",
+      "text": "Versión de Helltaker en español latinoamericano"
+    },
+    "local/m.json:L0003": {
+      "sourceSha256": "3ed849590f11d9024b5aea7233fc6839e3d745cf86cdf027d36cc78c57aca412",
+      "text": "•  REINICIAR [R or RB]  •"
+    },
+    "local/m.json:L0004": {
+      "sourceSha256": "219607ac98c1625835728153d249c372fe83463c70b59eb015339acbdbead529",
+      "text": "•  CONSEJO DE VIDA [L or LB]  •"
+    },
+    "local/m.json:L0005": {
+      "sourceSha256": "a9ee3df3ead27a5316bd377f0d8214f891f1cb09f131413756e3795312bc3ac4",
+      "text": "•  MENÚ DE PAUSA  •"
+    },
+    "local/m.json:L0006": {
+      "sourceSha256": "08d5f92ca9e9cecc2807e89018f28f8d705476ab927b7c4ca79bda0efbe4baab",
+      "text": "MÚSICA"
+    },
+    "local/m.json:L0007": {
+      "sourceSha256": "4613822d04f273d0df31e79a3dd9bc7bea0acd15db18ef9e7515ea66a84d6691",
+      "text": "SONIDO"
+    },
+    "local/m.json:L0008": {
+      "sourceSha256": "cb2a495822a6dd4c079ca88308e0164c183e8929dddb47373a52a03cd2ba0094",
+      "text": "MENÚ PRINCIPAL"
+    },
+    "local/m.json:L0009": {
+      "sourceSha256": "0747c96a23dbfa586507337fc4ed4bdddb7b05833243622c4e6bb357b87adb0c",
+      "text": "REANUDAR"
+    },
+    "local/m.json:L0010": {
+      "sourceSha256": "31acb27b6452e93d9cd45d276dd2533cbf92143d6e3d77b7fbd087f1e2a5f39b",
+      "text": "OMITIR ROMPECABEZAS"
+    },
+    "local/m.json:L0014": {
+      "sourceSha256": "28aad11f2a5b6ed58f4a1741a4965fcf13f4b79d5b235eaf39d10277666c2530",
+      "text": "¡NO HAY ESCAPATORIA!"
+    },
+    "local/m.json:L0015": {
+      "sourceSha256": "8dd6857baf02685094c2585a53d1f1fb4806c188f3a303eba245cd16e917f840",
+      "text": "Silencio"
+    },
+    "local/m.json:L0016": {
+      "sourceSha256": "f793de205ead5ac302c4a1627829dea41f176b1068b993a32373fc869918374b",
+      "text": "Bajo"
+    },
+    "local/m.json:L0017": {
+      "sourceSha256": "8e588cd187741f1cd76f5fab77b7208782a8c21d764ce7d7a4cf3ac4e0968873",
+      "text": "Medio"
+    },
+    "local/m.json:L0018": {
+      "sourceSha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a",
+      "text": "Alto"
+    },
+    "local/m.json:L0019": {
+      "sourceSha256": "463787832ccdc9fe600c888bd36c4fd1165ebe7df4cb9c82d14e6e82b3823033",
+      "text": "I. Cadenas de Superbia"
+    },
+    "local/m.json:L0020": {
+      "sourceSha256": "0ea63c61067b90bd77dec593684f61031c12bc266640002b12e8c454ff32102a",
+      "text": "II. Cadenas de Avaritia"
+    },
+    "local/m.json:L0021": {
+      "sourceSha256": "7cf9bf9a0fa38a3daca7aaf46c339faa0e6b1d587081fbb10512909fe84d3f07",
+      "text": "III. Cadenas de Luxuria"
+    },
+    "local/m.json:L0022": {
+      "sourceSha256": "c24f7b7cd0057d07128455ea3f9e49bb8de5ee7cff9a8bdd356f0d5587241f43",
+      "text": "IV. Cadenas de la Desesperación"
+    },
+    "local/m.json:L0024": {
+      "sourceSha256": "8a404a6e10208983df77da12de36f66a19d9fbb2d911985dcb6decf95830a964",
+      "text": "Juego de"
+    },
+    "local/m.json:L0025": {
+      "sourceSha256": "34262181ad9af89fda848a75670ac270ae7fa201821beece6d71b029153c1879",
+      "text": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "unchangedReason": "Original credit name and link retained exactly for attribution."
+    },
+    "local/m.json:L0026": {
+      "sourceSha256": "9cbcd007c3427cdc0a32e6a41fe9e192f2dd95e2d026311ef54bd03d29fedf3b",
+      "text": "Diseño de sonido de"
+    },
+    "local/m.json:L0027": {
+      "sourceSha256": "b5311a76441f118cd7178b8b63edfcbc7e439875dce004d3fd18e8a5110872ea",
+      "text": "Patryk Karwat (pkaudio.info)",
+      "unchangedReason": "Original credit name and link retained exactly for attribution."
+    },
+    "local/m.json:L0028": {
+      "sourceSha256": "e8d29731caeb0106332142a8ba1b42fce952a19acb0384574471e41b19926eb3",
+      "text": "Pistas musicales"
+    },
+    "local/m.json:L0029": {
+      "sourceSha256": "e9771a7ddb87edc62a3bf8d454389f328a808fb7cb73b94541bac9c0fe3e54dc",
+      "text": "Apropos, Vitality, Epitomize y Luminescent"
+    },
+    "local/m.json:L0030": {
+      "sourceSha256": "b2a75550f4d6d51c7994c497bfe79f15b69f2cec0829433d739d57681dfb8cc4",
+      "text": "de Mittsies (youtube.com/mittsies)"
+    },
     "local/m.json:L0031": {
       "sourceSha256": "8837545315de75bb3be930f306efd46ada6b9d3fcf419e019794a704aa297237",
       "text": "¡Gracias por jugar!"
@@ -1608,6 +1710,18 @@
     "local/m1.json:L0003": {
       "sourceSha256": "5e88ffe59294422b8a0a3c502d5ffda0ec60a397816b9feaf92bf062b801e333",
       "text": "Solo soy yo, su vieja amiga Beelzebub."
+    },
+    "local/m1.json:L0005": {
+      "sourceSha256": "f5615c7fe53edd3416a7acdba8ba8576c9eaf1136fad92e6f1640274a9e83a5f",
+      "text": "NUEVA PARTIDA"
+    },
+    "local/m1.json:L0006": {
+      "sourceSha256": "dc6cfa218fef52ad3c082e7f9095e0b31cd3f693733c484f75dbafbf8fcddd83",
+      "text": "SELECCIONAR CAPÍTULO"
+    },
+    "local/m1.json:L0007": {
+      "sourceSha256": "3a0931580d18a6e0308c1135ee9c807f0aaa83cad286d951d3a8dfa6017aecf1",
+      "text": "SALIR"
     },
     "local/m1.json:L0009": {
       "sourceSha256": "37046b4e426d98cb78d8447056463ece1766845628ffac666c427e4d10f680a0",
@@ -1660,6 +1774,46 @@
     "local/m1.json:L0023": {
       "sourceSha256": "c7bb6162978c752ed8257e387b1638076486ed11f5573e90957e9f4f9c301cc3",
       "text": "¿Desea algo más?"
+    },
+    "local/m2.json:L0001": {
+      "sourceSha256": "38f45cfddf5f31cf1aad7520706324e987896ea197ca82699b9c85d0234347e3",
+      "text": "Capítulo I - La Demonio Cansada"
+    },
+    "local/m2.json:L0002": {
+      "sourceSha256": "ac539ca206a1556d546c2c784b337e510f5f43449cf140ae323339b47d6ae75c",
+      "text": "Capítulo II - La Demonio Lujuriosa"
+    },
+    "local/m2.json:L0003": {
+      "sourceSha256": "b07f79ab2cbfe7abadcde84f88ae738ba1e7cb9929cb1bed6ffee0a7d3aaa593",
+      "text": "Capítulo III - La Demonio Triple"
+    },
+    "local/m2.json:L0004": {
+      "sourceSha256": "694e39cd1c1e06738f834b71309dfe41df7c851a4b9319b0dfa3665b182787c3",
+      "text": "Capítulo IV - La Demonio Malhumorada"
+    },
+    "local/m2.json:L0005": {
+      "sourceSha256": "05ab0ef3a9e62356ae1fcfc9d73b476cb207ca5c58959985bb11842a14d22ba3",
+      "text": "Capítulo V - La Demonio Cabrona"
+    },
+    "local/m2.json:L0006": {
+      "sourceSha256": "ca50e6b219492f0d3e100063ef300fd545f1de23001eec2b18aacdcc9308cc6a",
+      "text": "Capítulo VI - El Ángel Curioso"
+    },
+    "local/m2.json:L0007": {
+      "sourceSha256": "f8cd058527d7672297149a1d3ba9c74f803fcb5f25fdb327dbf44530837dceb0",
+      "text": "Capítulo VII - La Demonio Increíble"
+    },
+    "local/m2.json:L0008": {
+      "sourceSha256": "e012a476211a7c8cd723bd01b8771714043720de15510b7a2f812cf78446a25a",
+      "text": "Capítulo VIII - La Directora Ejecutiva del Infierno"
+    },
+    "local/m2.json:L0009": {
+      "sourceSha256": "7922d033b91b5c1b7a3a49ab99c859307ef53cc50101a30109b6f06b09fdad1e",
+      "text": "Capítulo IX - Judgement"
+    },
+    "local/m2.json:L0010": {
+      "sourceSha256": "31fbed287fc9b7f1bbbb797e91f1142062b95b3613299f0819d226833134f451",
+      "text": "Capítulo X - Epílogo"
     },
     "localHM/hm_0.json:L0001": {
       "sourceSha256": "2314619897b3cda51c3ebcfddf8ebec6bf9dfcca1b917c1b75d4ad9becec6b0f",
@@ -2098,6 +2252,52 @@
     "localHM/hm_8.json:L0018": {
       "sourceSha256": "34a70d32ee976ccf59d2ef10404e3d8fb34a17f5bc2d459e9a8651e90cd5fa74",
       "text": "FIN"
+    },
+    "localHM/hm_m.json:L0001": {
+      "sourceSha256": "6c507f3c1ab62a61c2fb57e44930f95bc562ce6fd80d19ddf5a33a8f3351f283",
+      "text": "Capítulo adicional - Examtaker"
+    },
+    "localHM/hm_m.json:L0002": {
+      "sourceSha256": "402e6f7bc3b42a6b766d55772d1c38846173888fd8bc77d561b52344e1977786",
+      "text": "MODO DIOS"
+    },
+    "localHM/hm_m.json:L0003": {
+      "sourceSha256": "c4256ae1aec2836b47e7e9c7fdbaf26268b8c4bb20e56323a9088c98a5c74e3e",
+      "text": "OMITIR SUFRIMIENTO"
+    },
+    "localHM/hm_m.json:L0004": {
+      "sourceSha256": "8a404a6e10208983df77da12de36f66a19d9fbb2d911985dcb6decf95830a964",
+      "text": "Juego de"
+    },
+    "localHM/hm_m.json:L0005": {
+      "sourceSha256": "34262181ad9af89fda848a75670ac270ae7fa201821beece6d71b029153c1879",
+      "text": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "unchangedReason": "Original credit name and link retained exactly for attribution."
+    },
+    "localHM/hm_m.json:L0006": {
+      "sourceSha256": "9cbcd007c3427cdc0a32e6a41fe9e192f2dd95e2d026311ef54bd03d29fedf3b",
+      "text": "Diseño de sonido de"
+    },
+    "localHM/hm_m.json:L0007": {
+      "sourceSha256": "b5311a76441f118cd7178b8b63edfcbc7e439875dce004d3fd18e8a5110872ea",
+      "text": "Patryk Karwat (pkaudio.info)",
+      "unchangedReason": "Original credit name and link retained exactly for attribution."
+    },
+    "localHM/hm_m.json:L0008": {
+      "sourceSha256": "e8d29731caeb0106332142a8ba1b42fce952a19acb0384574471e41b19926eb3",
+      "text": "Pistas musicales"
+    },
+    "localHM/hm_m.json:L0009": {
+      "sourceSha256": "2a8b76604e6a428952c0ef8b321c48bcebbd6e014a804b4f549c1aa5a889b3b5",
+      "text": "Alchemy, Titanium y Luminescent"
+    },
+    "localHM/hm_m.json:L0010": {
+      "sourceSha256": "b2a75550f4d6d51c7994c497bfe79f15b69f2cec0829433d739d57681dfb8cc4",
+      "text": "de Mittsies (youtube.com/mittsies)"
+    },
+    "localHM/hm_m.json:L0013": {
+      "sourceSha256": "8837545315de75bb3be930f306efd46ada6b9d3fcf419e019794a704aa297237",
+      "text": "¡Gracias por jugar!"
     }
   }
 }

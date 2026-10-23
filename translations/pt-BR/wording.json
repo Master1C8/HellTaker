@@ -516,7 +516,32 @@
     },
     "local/m.json": {
       "34": "Fragmento de um ritual. Conhecimento proibido, sem dúvida.",
-      "31": "Obrigado por jogar!"
+      "31": "Obrigado por jogar!",
+      "3": "•  REINICIAR [R or RB]  •",
+      "4": "•  CONSELHO DE VIDA [L or LB]  •",
+      "5": "•  MENU DE PAUSA  •",
+      "6": "MÚSICA",
+      "7": "SOM",
+      "8": "MENU PRINCIPAL",
+      "9": "RETOMAR",
+      "10": "PULAR QUEBRA-CABEÇA",
+      "14": "NÃO HÁ ESCAPATÓRIA!",
+      "15": "Mudo",
+      "16": "Baixo",
+      "17": "Médio",
+      "18": "Alto",
+      "19": "I. Correntes de Superbia",
+      "20": "II. Correntes de Avaritia",
+      "21": "III. Correntes de Luxuria",
+      "22": "IV. Correntes do Desespero",
+      "1": "Versão de Helltaker em português brasileiro",
+      "24": "Jogo de",
+      "25": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "26": "Design de som de",
+      "27": "Patryk Karwat (pkaudio.info)",
+      "28": "Faixas musicais",
+      "29": "Apropos, Vitality, Epitomize e Luminescent",
+      "30": "de Mittsies (youtube.com/mittsies)"
     },
     "local/m1.json": {
       "2": "Saudações, pequenino. Por favor, não ligue para mim.",
@@ -533,7 +558,35 @@
       "19": "Já tentei muitas vezes. Sem muito sucesso até agora.",
       "20": "Você se vê cercado pelo vazio.",
       "21": "Pressione [ENTER or A] para continuar.",
-      "23": "Deseja mais alguma coisa?"
+      "23": "Deseja mais alguma coisa?",
+      "5": "NOVO JOGO",
+      "6": "SELECIONAR CAPÍTULO",
+      "7": "SAIR"
+    },
+    "local/m2.json": {
+      "1": "Capítulo I - A Demônia Cansada",
+      "2": "Capítulo II - A Demônia Luxuriosa",
+      "3": "Capítulo III - A Demônia Tripla",
+      "4": "Capítulo IV - A Demônia Mal-Humorada",
+      "5": "Capítulo V - A Demônia Vadia",
+      "6": "Capítulo VI - O Anjo Curioso",
+      "7": "Capítulo VII - A Demônia Incrível",
+      "8": "Capítulo VIII - A Diretora Executiva do Inferno",
+      "9": "Capítulo IX - Judgement",
+      "10": "Capítulo X - Epílogo"
+    },
+    "localHM/hm_m.json": {
+      "1": "Capítulo extra - Examtaker",
+      "2": "MODO DEUS",
+      "3": "PULAR SOFRIMENTO",
+      "4": "Jogo de",
+      "5": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "6": "Design de som de",
+      "7": "Patryk Karwat (pkaudio.info)",
+      "8": "Faixas musicais",
+      "9": "Alchemy, Titanium e Luminescent",
+      "10": "de Mittsies (youtube.com/mittsies)",
+      "13": "Obrigado por jogar!"
     }
   },
   "unchangedReasons": {

@@ -1,0 +1,25 @@
+{
+  "locale": "pt-BR",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "57da7be8a1baf90ae1b5ee0bafce11cefca2b6ba58476338c44887847f46217b",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "Capítulo II - A Demônia Carente de Amor",
+    "•  paus  •": "•  pausa  •",
+    "High": "Alto",
+    "res": "retomar",
+    "•  REST4RT [R or RB]  •": "•  REINICI4R [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  CONSELHO D3 VIDA [L or LB]  •",
+    "rest": "pular",
+    "ext": "menu",
+    "mus": "mús.",
+    "snd": "som",
+    "XX. Chains of X": "XX. Correntes de X"
+  },
+  "decisions": {
+    "initialTitle": "Carente de Amor preserves deprivation of love, distinct from runtime Luxuriosa.",
+    "placeholders": "res=resume, rest=skip puzzle, ext=main menu according to consumers. All 150 High duplicates are included.",
+    "leet": "REINICI4R and CONSELHO D3 VIDA retain source 4/3 substitutions; controls exact.",
+    "protected": "All 331 protected initial values and XX/X markers exact."
+  },
+  "editorial": "Author wording reviewed; independent/native acceptance pending."
+}

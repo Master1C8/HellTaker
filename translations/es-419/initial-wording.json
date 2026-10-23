@@ -1,0 +1,25 @@
+{
+  "locale": "es-419",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "6d2031041fc0e9fa0703cfafdf2465017c8a56310f364b8fc8e7430870f9c6ce",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "Capítulo II - La Demonio Ávida de Amor",
+    "•  paus  •": "•  pausa  •",
+    "High": "Alto",
+    "res": "reanudar",
+    "•  REST4RT [R or RB]  •": "•  REINICI4R [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  CONSEJO D3 VIDA [L or LB]  •",
+    "rest": "omitir",
+    "ext": "menú",
+    "mus": "mús.",
+    "snd": "son.",
+    "XX. Chains of X": "XX. Cadenas de X"
+  },
+  "decisions": {
+    "initialTitle": "Ávida de Amor preserves longing for affection and remains distinct from Lujuriosa.",
+    "placeholders": "Consumer bindings identify res as resume, rest as skip puzzle, ext as main menu. All 150 High duplicates remain included.",
+    "leet": "REINICI4R and CONSEJO D3 VIDA retain 4 and 3 substitutions separately from puzzle quantities. Controls unchanged.",
+    "protected": "All 331 protected values and XX/X markers remain exact."
+  },
+  "editorial": "Author wording reviewed; independent and native acceptance pending."
+}

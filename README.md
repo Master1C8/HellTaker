@@ -42,6 +42,17 @@ dialogue review IDs. Review reuse requires matching source, glossary, reviewed
 wording and every old closure dependency; changed baseline wording is rejected.
 Font/layout composition, combined packaging and runtime acceptance remain pending.
 
+Latin American Spanish, Brazilian Portuguese and Italian now have the same
+969-occurrence full-text draft coverage, each under `translations/<locale>` with
+separate `build/<locale>-full-text-draft-001` and
+`build/<locale>-initial-ui-draft-001` components. Their expanded author reviews
+reuse 516 unchanged dialogue rows and review 453 new UI occurrences per locale.
+The respective pending independent closures contain 658, 757 and 643 rows;
+none is an independent acceptance. The current coverage receipt is
+`evidence/all-locales-static-inventory-2026-10-24-004.json` (11,427 authored
+occurrences of 29,070 required across 30 locales). All game launches remain
+outside the current authorization.
+
 Protected quantities and Roman chapter markers may adjoin CJK prose without
 invented spaces (`实验体67`, `第II章`). They retain exact values and order; input
 brackets and full links remain protected. The two initial Latin leet placeholders

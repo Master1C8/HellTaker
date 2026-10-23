@@ -355,7 +355,10 @@
       "19": "Ci ho provato molte volte. Finora con scarso successo.",
       "20": "Ti ritrovi circondato dal vuoto.",
       "21": "Premi [ENTER or A] per continuare.",
-      "23": "Desideri qualcos’altro?"
+      "23": "Desideri qualcos’altro?",
+      "5": "NUOVA PARTITA",
+      "6": "SELEZIONA CAPITOLO",
+      "7": "ESCI"
     },
     "local/10.json": {
       "1": "Così il tuo viaggio giunse al termine.",
@@ -540,7 +543,57 @@
     },
     "local/m.json": {
       "34": "Frammento di un rituale. Sapere proibito, senza dubbio.",
-      "31": "Grazie per aver giocato!"
+      "31": "Grazie per aver giocato!",
+      "3": "•  RIAVVIA [R or RB]  •",
+      "4": "•  CONSIGLIO DI VITA [L or LB]  •",
+      "5": "•  MENU DI PAUSA  •",
+      "6": "MUSICA",
+      "7": "SUONI",
+      "8": "MENU PRINCIPALE",
+      "9": "RIPRENDI",
+      "10": "SALTA ENIGMA",
+      "14": "NON C’È VIA DI FUGA!",
+      "15": "Muto",
+      "16": "Basso",
+      "17": "Medio",
+      "18": "Alto",
+      "19": "I. Catene di Superbia",
+      "20": "II. Catene di Avaritia",
+      "21": "III. Catene di Luxuria",
+      "22": "IV. Catene della Disperazione",
+      "1": "Versione italiana di Helltaker",
+      "24": "Un gioco di",
+      "25": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "26": "Design audio di",
+      "27": "Patryk Karwat (pkaudio.info)",
+      "28": "Brani musicali",
+      "29": "Apropos, Vitality, Epitomize e Luminescent",
+      "30": "di Mittsies (youtube.com/mittsies)"
+    },
+    "local/m2.json": {
+      "1": "Capitolo I - La Demone Stanca",
+      "2": "Capitolo II - La Demone Lussuriosa",
+      "3": "Capitolo III - La Triplice Demone",
+      "4": "Capitolo IV - La Demone Scontrosa",
+      "5": "Capitolo V - La Demone Stronza",
+      "6": "Capitolo VI - L’Angelo Curioso",
+      "7": "Capitolo VII - La Demone Fantastica",
+      "8": "Capitolo VIII - L’Amministratrice Delegata dell’Inferno",
+      "9": "Capitolo IX - Judgement",
+      "10": "Capitolo X - Epilogo"
+    },
+    "localHM/hm_m.json": {
+      "1": "Capitolo bonus - Examtaker",
+      "2": "MODALITÀ DIO",
+      "3": "SALTA SOFFERENZA",
+      "4": "Un gioco di",
+      "5": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "6": "Design audio di",
+      "7": "Patryk Karwat (pkaudio.info)",
+      "8": "Brani musicali",
+      "9": "Alchemy, Titanium e Luminescent",
+      "10": "di Mittsies (youtube.com/mittsies)",
+      "13": "Grazie per aver giocato!"
     }
   },
   "unchangedReasons": {

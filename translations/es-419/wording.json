@@ -591,7 +591,32 @@
     "local/m.json": {
       "33": "•  Inscripción Antigua  •",
       "34": "Fragmento de un ritual. Saber prohibido, sin duda.",
-      "31": "¡Gracias por jugar!"
+      "31": "¡Gracias por jugar!",
+      "3": "•  REINICIAR [R or RB]  •",
+      "4": "•  CONSEJO DE VIDA [L or LB]  •",
+      "5": "•  MENÚ DE PAUSA  •",
+      "6": "MÚSICA",
+      "7": "SONIDO",
+      "8": "MENÚ PRINCIPAL",
+      "9": "REANUDAR",
+      "10": "OMITIR ROMPECABEZAS",
+      "14": "¡NO HAY ESCAPATORIA!",
+      "15": "Silencio",
+      "16": "Bajo",
+      "17": "Medio",
+      "18": "Alto",
+      "19": "I. Cadenas de Superbia",
+      "20": "II. Cadenas de Avaritia",
+      "21": "III. Cadenas de Luxuria",
+      "22": "IV. Cadenas de la Desesperación",
+      "1": "Versión de Helltaker en español latinoamericano",
+      "24": "Juego de",
+      "25": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "26": "Diseño de sonido de",
+      "27": "Patryk Karwat (pkaudio.info)",
+      "28": "Pistas musicales",
+      "29": "Apropos, Vitality, Epitomize y Luminescent",
+      "30": "de Mittsies (youtube.com/mittsies)"
     },
     "local/m1.json": {
       "1": "•  Beelzebub, La Gran Mosca  •",
@@ -609,7 +634,35 @@
       "19": "Lo he intentado muchas veces. Hasta ahora, con poco éxito.",
       "20": "Se encuentra rodeado por el vacío.",
       "21": "Pulse [ENTER or A] para continuar.",
-      "23": "¿Desea algo más?"
+      "23": "¿Desea algo más?",
+      "5": "NUEVA PARTIDA",
+      "6": "SELECCIONAR CAPÍTULO",
+      "7": "SALIR"
+    },
+    "local/m2.json": {
+      "1": "Capítulo I - La Demonio Cansada",
+      "2": "Capítulo II - La Demonio Lujuriosa",
+      "3": "Capítulo III - La Demonio Triple",
+      "4": "Capítulo IV - La Demonio Malhumorada",
+      "5": "Capítulo V - La Demonio Cabrona",
+      "6": "Capítulo VI - El Ángel Curioso",
+      "7": "Capítulo VII - La Demonio Increíble",
+      "8": "Capítulo VIII - La Directora Ejecutiva del Infierno",
+      "9": "Capítulo IX - Judgement",
+      "10": "Capítulo X - Epílogo"
+    },
+    "localHM/hm_m.json": {
+      "1": "Capítulo adicional - Examtaker",
+      "2": "MODO DIOS",
+      "3": "OMITIR SUFRIMIENTO",
+      "4": "Juego de",
+      "5": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "6": "Diseño de sonido de",
+      "7": "Patryk Karwat (pkaudio.info)",
+      "8": "Pistas musicales",
+      "9": "Alchemy, Titanium y Luminescent",
+      "10": "de Mittsies (youtube.com/mittsies)",
+      "13": "¡Gracias por jugar!"
     }
   },
   "unchangedReasons": {

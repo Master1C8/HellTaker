@@ -1,0 +1,25 @@
+{
+  "locale": "it",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "7dfe89447887789cda1d56f6a471237c77586a40adfb94526be3d2a010ffac8d",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "Capitolo II - La Demone Affamata d’Amore",
+    "•  paus  •": "•  pausa  •",
+    "High": "Alto",
+    "res": "riprendi",
+    "•  REST4RT [R or RB]  •": "•  RI4VVIA [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  CONSIGLIO P3R LA VITA [L or LB]  •",
+    "rest": "salta",
+    "ext": "menu",
+    "mus": "mus.",
+    "snd": "suoni",
+    "XX. Chains of X": "XX. Catene di X"
+  },
+  "decisions": {
+    "initialTitle": "Affamata d’Amore preserves deprivation of love, distinct from runtime Lussuriosa.",
+    "placeholders": "Consumer map binds res=resume, rest=skip puzzle, ext=main menu. Include all 150 High duplicates.",
+    "leet": "RI4VVIA substitutes 4 for A; CONSIGLIO P3R LA VITA substitutes 3 for E while retaining advice-for-life meaning. Controls exact.",
+    "protected": "All 331 protected values and XX/X markers exact."
+  },
+  "editorial": "Author wording reviewed; independent/native acceptance pending."
+}
