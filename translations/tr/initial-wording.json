@@ -1,0 +1,25 @@
+{
+  "locale": "tr",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "58137658d8448ac00e71d087bb65c24228ac4d047c55779ed46d10434673f82b",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "Bölüm II - Sevgiye Aç İblis",
+    "•  paus  •": "•  duraklatma  •",
+    "High": "Yüksek",
+    "res": "devam",
+    "•  REST4RT [R or RB]  •": "•  YENİDEN B4ŞLA [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  HAYAT TAVSİY3Sİ [L or LB]  •",
+    "rest": "atla",
+    "ext": "ana menü",
+    "mus": "müz.",
+    "snd": "ses",
+    "XX. Chains of X": "XX. X Zincirleri"
+  },
+  "decisions": {
+    "initialTitle": "Sevgiye Aç preserves emotional deprivation, distinct from runtime Şehvetli.",
+    "placeholders": "Consumer-bound res=resume, rest=skip puzzle, ext=main menu; include all 150 High duplicates.",
+    "leet": "YENİDEN B4ŞLA substitutes 4 for A; HAYAT TAVSİY3Sİ substitutes 3 for E. Turkish dotted İ and dotless I are authored explicitly; Roman numerals remain Latin I.",
+    "protected": "All 331 protected fields, controls and XX/X markers exact."
+  },
+  "editorial": "Author wording reviewed; independent/native acceptance pending."
+}

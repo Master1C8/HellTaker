@@ -523,7 +523,32 @@
     },
     "local/m.json": {
       "34": "Bir ritüelin parçası. Şüphesiz yasak bilgi.",
-      "31": "Oynadığın için teşekkürler!"
+      "31": "Oynadığın için teşekkürler!",
+      "3": "•  YENİDEN BAŞLA [R or RB]  •",
+      "4": "•  HAYAT TAVSİYESİ [L or LB]  •",
+      "5": "•  DURAKLATMA MENÜSÜ  •",
+      "6": "MÜZİK",
+      "7": "SES",
+      "8": "ANA MENÜ",
+      "9": "DEVAM ET",
+      "10": "BULMACAYI ATLA",
+      "14": "KAÇIŞ YOK!",
+      "15": "Sessiz",
+      "16": "Düşük",
+      "17": "Orta",
+      "18": "Yüksek",
+      "19": "I. Superbia Zincirleri",
+      "20": "II. Avaritia Zincirleri",
+      "21": "III. Luxuria Zincirleri",
+      "22": "IV. Umutsuzluk Zincirleri",
+      "1": "Helltaker Türkçe sürümü",
+      "24": "Oyunu yapan",
+      "25": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "26": "Ses tasarımı:",
+      "27": "Patryk Karwat (pkaudio.info)",
+      "28": "Müzik parçaları",
+      "29": "Apropos, Vitality, Epitomize ve Luminescent",
+      "30": "Mittsies’ten (youtube.com/mittsies)"
     },
     "local/m1.json": {
       "2": "Selam, küçüğüm. Lütfen bana aldırma.",
@@ -540,7 +565,35 @@
       "19": "Birçok kez denedim. Şimdiye kadar pek başarılı olamadım.",
       "20": "Kendini boşlukla çevrili buluyorsun.",
       "21": "Devam etmek için [ENTER or A] tuşuna bas.",
-      "23": "Arzuladığın başka bir şey var mı?"
+      "23": "Arzuladığın başka bir şey var mı?",
+      "5": "YENİ OYUN",
+      "6": "BÖLÜM SEÇ",
+      "7": "ÇIKIŞ"
+    },
+    "local/m2.json": {
+      "1": "Bölüm I - Yorgun İblis",
+      "2": "Bölüm II - Şehvetli İblis",
+      "3": "Bölüm III - Üçlü İblis",
+      "4": "Bölüm IV - Huysuz İblis",
+      "5": "Bölüm V - Sürtük İblis",
+      "6": "Bölüm VI - Meraklı Melek",
+      "7": "Bölüm VII - Müthiş İblis",
+      "8": "Bölüm VIII - Cehennem’in CEO’su",
+      "9": "Bölüm IX - Judgement",
+      "10": "Bölüm X - Sonsöz"
+    },
+    "localHM/hm_m.json": {
+      "1": "Ek Bölüm - Examtaker",
+      "2": "TANRI MODU",
+      "3": "ACIYI ATLA",
+      "4": "Oyunu yapan",
+      "5": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "6": "Ses tasarımı:",
+      "7": "Patryk Karwat (pkaudio.info)",
+      "8": "Müzik parçaları",
+      "9": "Alchemy, Titanium ve Luminescent",
+      "10": "Mittsies’ten (youtube.com/mittsies)",
+      "13": "Oynadığın için teşekkürler!"
     }
   },
   "unchangedReasons": {

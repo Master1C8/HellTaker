@@ -6,10 +6,11 @@ Draft translation and static builds are authorized with native acceptance pendin
 do not launch or activate the game. Earlier dialogue-only evidence below applies
 only to its pinned subset, not to the newly included interface surfaces.
 
-Current authoring coverage is 12,786 of 29,070 required text occurrences,
-bound in `evidence/all-locales-static-inventory-2026-10-24-005.json`.
+Current authoring coverage is 14,145 of 29,070 required text occurrences,
+bound in `evidence/all-locales-static-inventory-2026-10-24-006.json`.
 Complete 969-occurrence author drafts exist for `ru`, `id`, `zh`, `es`,
-`es-419`, `pt-BR`, `it`, `nl`, `pl` and `cs`. Independent review, full resource
+`es-419`, `pt-BR`, `it`, `nl`, `pl`, `cs`, `ro`, `hu` and `tr`.
+Independent review, full resource
 composition and native acceptance remain separate pending gates.
 
 The Russian initial-UI draft covers all 404 display occurrences and preserves all
@@ -64,6 +65,14 @@ all prior dialogue review obligations. Czech uses the approved natural
 `RADA DO ŽIVOTA` in the initial life-advice placeholder: its target-bound leet
 adaptation is explicit because that phrase contains no E to replace with 3.
 This exception preserves every control and protected value.
+
+Romanian, Hungarian and Turkish have the same full-text draft components.
+Their expanded author reviews each reuse 516 unchanged dialogue rows and
+cover 453 new UI occurrences. Pending independent closures contain 692, 782
+and 819 rows. Hungarian chapter labels use `I. fejezet` numbering; Turkish
+labels preserve local dotted/dotless I spelling and the original Roman markers.
+All three native UI drafts pass field readback and exact unselected-object
+comparison; this does not establish final font/layout composition or runtime fit.
 
 Protected quantities and Roman chapter markers may adjoin CJK prose without
 invented spaces (`实验体67`, `第II章`). They retain exact values and order; input

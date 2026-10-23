@@ -1,0 +1,25 @@
+{
+  "locale": "hu",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "bcca83abe588f2a09220a53a6ae2edb5779b1dc794b781fe19200e88e556e7fa",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "II. fejezet - A Szeretetéhes Démon",
+    "•  paus  •": "•  szünet  •",
+    "High": "Magas",
+    "res": "folytatás",
+    "•  REST4RT [R or RB]  •": "•  ÚJR4KEZDÉS [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  ÉL3TTANÁCS [L or LB]  •",
+    "rest": "átugrás",
+    "ext": "főmenü",
+    "mus": "zene",
+    "snd": "hang",
+    "XX. Chains of X": "XX. X láncai"
+  },
+  "decisions": {
+    "initialTitle": "Szeretetéhes expresses deprivation of affection, distinct from Kéjsóvár. Hungarian chapter numbering uses II. fejezet without changing the Roman value.",
+    "placeholders": "Consumer-bound res=resume, rest=skip puzzle, ext=main menu. Include all 150 High duplicates.",
+    "leet": "ÚJR4KEZDÉS uses 4 for A; ÉL3TTANÁCS uses 3 for the unaccented E after L. Exact controls preserved.",
+    "protected": "All 331 protected values and XX/X markers exact; Hungarian possessive order retains XX then X."
+  },
+  "editorial": "Author wording reviewed; independent/native acceptance pending."
+}

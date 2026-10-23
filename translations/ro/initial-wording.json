@@ -1,0 +1,25 @@
+{
+  "locale": "ro",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "c58cfdee6a73998961b5ca7cc22ba62ff28c3a2d7b300616d7b7752592bb3809",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "Capitolul II - Demonița Înfometată de Iubire",
+    "•  paus  •": "•  pauză  •",
+    "High": "Ridicat",
+    "res": "continuă",
+    "•  REST4RT [R or RB]  •": "•  REI4 DE LA ÎNCEPUT [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  SFAT D3 VIAȚĂ [L or LB]  •",
+    "rest": "sari",
+    "ext": "meniu principal",
+    "mus": "muz.",
+    "snd": "sunet",
+    "XX. Chains of X": "XX. Lanțurile X"
+  },
+  "decisions": {
+    "initialTitle": "Înfometată de Iubire retains deprivation of love, distinct from runtime Desfrânată.",
+    "placeholders": "Consumer-bound res=resume, rest=skip puzzle, ext=main menu. Include all 150 High duplicates; level adjectives agree with volum.",
+    "leet": "REI4 DE LA ÎNCEPUT substitutes 4 for A in REIA and explicitly restarts from the beginning; SFAT D3 VIAȚĂ substitutes 3 for E. Controls exact.",
+    "protected": "All 331 protected fields and XX/X markers exact."
+  },
+  "editorial": "Author wording reviewed; independent/native acceptance pending."
+}

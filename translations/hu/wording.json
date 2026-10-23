@@ -523,7 +523,32 @@
     },
     "local/m.json": {
       "34": "Egy rituálé töredéke. Kétségtelenül tiltott tudás.",
-      "31": "Köszönjük, hogy játszottál!"
+      "31": "Köszönjük, hogy játszottál!",
+      "3": "•  ÚJRAKEZDÉS [R or RB]  •",
+      "4": "•  ÉLETTANÁCS [L or LB]  •",
+      "5": "•  SZÜNETMENÜ  •",
+      "6": "ZENE",
+      "7": "HANG",
+      "8": "FŐMENÜ",
+      "9": "FOLYTATÁS",
+      "10": "REJTVÉNY ÁTUGRÁSA",
+      "14": "NINCS MENEKVÉS!",
+      "15": "Néma",
+      "16": "Alacsony",
+      "17": "Közepes",
+      "18": "Magas",
+      "19": "I. Superbia láncai",
+      "20": "II. Avaritia láncai",
+      "21": "III. Luxuria láncai",
+      "22": "IV. Kétségbeesés láncai",
+      "1": "A Helltaker magyar változata",
+      "24": "A játék készítője:",
+      "25": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "26": "Hangtervezés:",
+      "27": "Patryk Karwat (pkaudio.info)",
+      "28": "Zeneszámok",
+      "29": "Apropos, Vitality, Epitomize és Luminescent",
+      "30": "Mittsies-től (youtube.com/mittsies)"
     },
     "local/m1.json": {
       "2": "Üdvözöllek, kicsinyem. Kérlek, ne törődj velem.",
@@ -540,7 +565,35 @@
       "19": "Sokszor próbáltam már. Eddig nem sok sikerrel.",
       "20": "Az üresség vesz körül.",
       "21": "A folytatáshoz nyomd meg: [ENTER or A].",
-      "23": "Kívánsz még valamit?"
+      "23": "Kívánsz még valamit?",
+      "5": "ÚJ JÁTÉK",
+      "6": "FEJEZETVÁLASZTÁS",
+      "7": "KILÉPÉS"
+    },
+    "local/m2.json": {
+      "1": "I. fejezet - A Fáradt Démon",
+      "2": "II. fejezet - A Kéjsóvár Démon",
+      "3": "III. fejezet - A Hármas Démon",
+      "4": "IV. fejezet - A Mogorva Démon",
+      "5": "V. fejezet - A Ribanc Démon",
+      "6": "VI. fejezet - A Kíváncsi Angyal",
+      "7": "VII. fejezet - A Menő Démon",
+      "8": "VIII. fejezet - A Pokol Vezérigazgatója",
+      "9": "IX. fejezet - Judgement",
+      "10": "X. fejezet - Epilógus"
+    },
+    "localHM/hm_m.json": {
+      "1": "Bónuszfejezet - Examtaker",
+      "2": "ISTENMÓD",
+      "3": "SZENVEDÉS ÁTUGRÁSA",
+      "4": "A játék készítője:",
+      "5": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "6": "Hangtervezés:",
+      "7": "Patryk Karwat (pkaudio.info)",
+      "8": "Zeneszámok",
+      "9": "Alchemy, Titanium és Luminescent",
+      "10": "Mittsies-től (youtube.com/mittsies)",
+      "13": "Köszönjük, hogy játszottál!"
     }
   },
   "unchangedReasons": {

@@ -523,7 +523,32 @@
     },
     "local/m.json": {
       "34": "Fragment de ritual. Cunoaștere interzisă, fără îndoială.",
-      "31": "Mulțumim că ai jucat!"
+      "31": "Mulțumim că ai jucat!",
+      "3": "•  REÎNCEPE [R or RB]  •",
+      "4": "•  SFAT DE VIAȚĂ [L or LB]  •",
+      "5": "•  MENIU DE PAUZĂ  •",
+      "6": "MUZICĂ",
+      "7": "SUNET",
+      "8": "MENIU PRINCIPAL",
+      "9": "CONTINUĂ",
+      "10": "SARI PESTE PUZZLE",
+      "14": "NU EXISTĂ SCĂPARE!",
+      "15": "Fără sunet",
+      "16": "Scăzut",
+      "17": "Mediu",
+      "18": "Ridicat",
+      "19": "I. Lanțurile Superbia",
+      "20": "II. Lanțurile Avaritia",
+      "21": "III. Lanțurile Luxuria",
+      "22": "IV. Lanțurile Disperării",
+      "1": "Helltaker în română",
+      "24": "Joc de",
+      "25": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "26": "Design de sunet de",
+      "27": "Patryk Karwat (pkaudio.info)",
+      "28": "Piese muzicale",
+      "29": "Apropos, Vitality, Epitomize și Luminescent",
+      "30": "de Mittsies (youtube.com/mittsies)"
     },
     "local/m1.json": {
       "2": "Salutări, micuțule. Te rog, nu mă lua în seamă.",
@@ -540,7 +565,35 @@
       "19": "Am încercat de multe ori. Fără prea mult succes până acum.",
       "20": "Te trezești înconjurat de vid.",
       "21": "Apasă [ENTER or A] pentru a continua.",
-      "23": "Mai dorești ceva?"
+      "23": "Mai dorești ceva?",
+      "5": "JOC NOU",
+      "6": "ALEGE CAPITOLUL",
+      "7": "IEȘIRE"
+    },
+    "local/m2.json": {
+      "1": "Capitolul I - Demonița Obosită",
+      "2": "Capitolul II - Demonița Desfrânată",
+      "3": "Capitolul III - Demonița Triplă",
+      "4": "Capitolul IV - Demonița Morocănoasă",
+      "5": "Capitolul V - Demonița Scorpie",
+      "6": "Capitolul VI - Îngerul Curios",
+      "7": "Capitolul VII - Demonița Grozavă",
+      "8": "Capitolul VIII - Directoarea Generală a Iadului",
+      "9": "Capitolul IX - Judgement",
+      "10": "Capitolul X - Epilog"
+    },
+    "localHM/hm_m.json": {
+      "1": "Capitol bonus - Examtaker",
+      "2": "MOD ZEU",
+      "3": "SARI PESTE SUFERINȚĂ",
+      "4": "Joc de",
+      "5": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "6": "Design de sunet de",
+      "7": "Patryk Karwat (pkaudio.info)",
+      "8": "Piese muzicale",
+      "9": "Alchemy, Titanium și Luminescent",
+      "10": "de Mittsies (youtube.com/mittsies)",
+      "13": "Mulțumim că ai jucat!"
     }
   },
   "unchangedReasons": {
