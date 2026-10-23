@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-12.png",
+  "sha256": "996a507c49b57196d755b709b6b5d4ebe65472c1bd73bccd387dd6a29ba69aa0",
+  "crops": [
+    [
+      340,
+      548,
+      940,
+      641
+    ]
+  ],
+  "observedState": "Pandemonica Spanish bold title and two complete body rows render correctly; Atenci\u00f3n and \u00bfEn qu\u00e9...? accents clear, no overflow. Advance to the story choices.",
+  "verticalTolerance": 0
+}

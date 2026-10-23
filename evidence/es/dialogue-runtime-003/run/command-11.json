@@ -1,0 +1,21 @@
+{
+  "action": "down",
+  "reference": "after-10.png",
+  "sha256": "6b23f3ec199e33a3a84ab8b72dc1080f01be079620683e8227a44587a5a546ed",
+  "crops": [
+    [
+      430,
+      190,
+      845,
+      241
+    ],
+    [
+      570,
+      257,
+      710,
+      284
+    ]
+  ],
+  "observedState": "Pause menu RESUME selected; SKIP PUZZLE is immediately below. Move down once to that observed option. Menu text is outside localization scope.",
+  "verticalTolerance": 0
+}

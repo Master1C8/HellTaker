@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "pid": 88980,
+  "stateKey": "review-return",
+  "referenceSha256": "be143d402bf17727dfbe77620faaddbf8d65539c4457534987ab1405f0c1b207",
+  "frameSha256": "0caf95a598793fee8217c1387fcc04001359a1ebc19d9e9b28afb83ba32a39d8",
+  "observedState": "Spanish opening prompt fully rendered: Se encuentra rodeado por el vacío. / Pulse [ENTER or A] para continuar. No missing glyphs, clipping or notification. Advance once to the introduction.",
+  "verticalAlignment": 0,
+  "cropErrors": [
+    0.0
+  ]
+}

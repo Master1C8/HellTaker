@@ -996,8 +996,15 @@ bounded diagnostic, not an approved production size floor. The four new Arabic/
 Persian runs and retained Hindi/Thai/Hebrew runs restore their temporary payloads;
 258 native files and 47 tables match both original and preview baselines.
 The configuration helper reconciles a unique task-owned CoreGraphics configuration
-window with its AX title before pressing Play!, then requires the actual game
-window as its postcondition. No repeated Play! action is sent after an AX error.
+window with its AX title and observes its unique Play! button. AXPress can time out
+while the launcher remains open, so the helper now requires exact executable and
+foreground PID identity plus an AX hit-test at that button before one native mouse
+click. It still requires the actual game window and absence of the configuration
+window afterward; it never repeats an ambiguous action in the same launch.
+Regression: a wrong foreground app, wrong hit-test PID/title, missing button or
+unknown window state must reject before either mouse event. Native capture has a
+bounded 30-second timeout: a partially written image is not command completion or
+visual acceptance, and a timeout still stops inputs and restores the preview.
 Thirty-four focused display, fitting and guard tests pass. Font 359/settings UI,
 shaped split-record integration and full-corpus acceptance remain open; this
 milestone closes the five dense-body samples only.

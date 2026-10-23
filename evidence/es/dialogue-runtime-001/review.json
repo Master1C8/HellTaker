@@ -1,0 +1,13 @@
+{
+  "locale": "es",
+  "status": "automated-fail before dialogue input; restored",
+  "candidateSha256": "c15f3a0f87c6d95f4124cab480a2e528397b8ba3a3a547049fa7382e8e4d8915",
+  "pid": 88599,
+  "error": "Command '['/usr/bin/swift', '/Users/antonkrutov/Desktop/HellTaker/tools/probe_start_configuration.swift', '88599']' returned non-zero exit status 2.",
+  "keyboardInputs": 0,
+  "configurationAction": "one AXPress, error -25204 and configuration window persisted",
+  "visualAcceptance": "none",
+  "firstDivergence": "AX launcher action did not establish game window",
+  "resolution": "Guarded native click with exact foreground and AX hit-test verified by runs 002 and 003.",
+  "restoration": "passed; next run independently validated complete native/table baselines before installation"
+}

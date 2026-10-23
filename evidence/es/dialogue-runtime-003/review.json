@@ -1,0 +1,159 @@
+{
+  "locale": "es",
+  "status": "partial native corpus acceptance; full release not accepted",
+  "candidate": "build/es-dialogue-native-001",
+  "candidateSha256": "c15f3a0f87c6d95f4124cab480a2e528397b8ba3a3a547049fa7382e8e4d8915",
+  "automatedResult": "pass",
+  "visualReview": {
+    "status": "pass for the 11 listed frames only",
+    "nativeDimensions": [
+      1280,
+      776
+    ]
+  },
+  "frames": {
+    "native-window.png": {
+      "sha256": "be143d402bf17727dfbe77620faaddbf8d65539c4457534987ab1405f0c1b207",
+      "sourceIds": [
+        "local/m1.json:L0020",
+        "local/m1.json:L0021"
+      ],
+      "visualReview": "passed: full text, spacing, accents and punctuation readable, no clipping or notifications"
+    },
+    "after-01.png": {
+      "sha256": "37febb95d58714ad1065daa59fcf1679d272a250fd70df52a3d3081848d9e94b",
+      "sourceIds": [
+        "local/m1.json:L0001",
+        "local/m1.json:L0002",
+        "local/m1.json:L0003"
+      ],
+      "visualReview": "passed: full text, spacing, accents and punctuation readable, no clipping or notifications"
+    },
+    "after-03.png": {
+      "sha256": "f488b7a3cc704485138cbe90c88e471944f9c8f9e4a2e934c8260d73ab80f5e0",
+      "sourceIds": [
+        "local/m1.json:L0009"
+      ],
+      "visualReview": "passed: full text, spacing, accents and punctuation readable, no clipping or notifications"
+    },
+    "after-04.png": {
+      "sha256": "a79e52a9c3bf50597e85cb4dff9234612670eec9985b4ef9307f53c8bdd22cc2",
+      "sourceIds": [
+        "local/m1.json:L0010"
+      ],
+      "visualReview": "passed: full text, spacing, accents and punctuation readable, no clipping or notifications"
+    },
+    "after-05.png": {
+      "sha256": "2f5607beb7a5720e790e025ecf65b9e15d5216c74dd02f395bfd0a45afaeaebe",
+      "sourceIds": [
+        "local/m1.json:L0011"
+      ],
+      "visualReview": "passed: full text, spacing, accents and punctuation readable, no clipping or notifications"
+    },
+    "after-06.png": {
+      "sha256": "fdcc2c6ebf7d9271770908b56b1104313239efe4de2e4f1073e3d8183adbe10a",
+      "sourceIds": [
+        "local/m1.json:L0012",
+        "local/m1.json:L0013"
+      ],
+      "visualReview": "passed: full text, spacing, accents and punctuation readable, no clipping or notifications"
+    },
+    "after-07.png": {
+      "sha256": "2cd9b3f71bad6cc703e7e92e90a3e37a838137b757d85abcb06ee8a3c3a90bc3",
+      "sourceIds": [
+        "local/m1.json:L0014",
+        "local/m1.json:L0015"
+      ],
+      "visualReview": "passed: full text, spacing, accents and punctuation readable, no clipping or notifications"
+    },
+    "after-08.png": {
+      "sha256": "ec38731f79424479e91b614feb1c40e2685a211eaea9539ee65342600b76088b",
+      "sourceIds": [
+        "local/m1.json:L0016",
+        "local/m1.json:L0017"
+      ],
+      "visualReview": "passed: full text, spacing, accents and punctuation readable, no clipping or notifications"
+    },
+    "after-12.png": {
+      "sha256": "996a507c49b57196d755b709b6b5d4ebe65472c1bd73bccd387dd6a29ba69aa0",
+      "sourceIds": [
+        "local/1.json:L0001",
+        "local/1.json:L0002",
+        "local/1.json:L0003"
+      ],
+      "visualReview": "passed: full text, spacing, accents and punctuation readable, no clipping or notifications"
+    },
+    "after-14.png": {
+      "sha256": "93b4a37e26a5f673ce12a0fef108eb31e076654823225b2095919c30ca748e97",
+      "sourceIds": [
+        "local/1.json:L0001",
+        "local/1.json:L0002",
+        "local/1.json:L0003",
+        "local/1.json:L0004",
+        "local/1.json:L0005"
+      ],
+      "visualReview": "passed: full text, spacing, accents and punctuation readable, no clipping or notifications"
+    },
+    "after-15.png": {
+      "sha256": "c2603eb888417f9d42a29ca5402bd7b13afe230ec0f65a2d96cb2d519217dc8d",
+      "sourceIds": [
+        "local/1.json:L0001",
+        "local/1.json:L0008",
+        "local/1.json:L0009"
+      ],
+      "visualReview": "passed: full text, spacing, accents and punctuation readable, no clipping or notifications"
+    }
+  },
+  "acceptedSourceIds": [
+    "local/1.json:L0001",
+    "local/1.json:L0002",
+    "local/1.json:L0003",
+    "local/1.json:L0004",
+    "local/1.json:L0005",
+    "local/1.json:L0008",
+    "local/1.json:L0009",
+    "local/m1.json:L0001",
+    "local/m1.json:L0002",
+    "local/m1.json:L0003",
+    "local/m1.json:L0009",
+    "local/m1.json:L0010",
+    "local/m1.json:L0011",
+    "local/m1.json:L0012",
+    "local/m1.json:L0013",
+    "local/m1.json:L0014",
+    "local/m1.json:L0015",
+    "local/m1.json:L0016",
+    "local/m1.json:L0017",
+    "local/m1.json:L0020",
+    "local/m1.json:L0021"
+  ],
+  "acceptedSourceCount": 21,
+  "guardedKeyPairs": 15,
+  "coverage": [
+    "Complete opening narrative with correct guarded progression",
+    "Original-font regular and bold speaker text; Spanish inverted punctuation and accents",
+    "Size-30 quotation with interpreted rich-text tags and both rows",
+    "Pandemonica full header/body/choice panel",
+    "Second choice retains service direction and reaches coffee response/SUCCESS"
+  ],
+  "route": "NEW GAME, opening narrative, chapter I, built-in SKIP PUZZLE, second Pandemonica choice. No puzzle-solving acceptance claimed.",
+  "captureMethod": "Project native-window-ID capture; Oculix cursor startup incompatibility already established. No image annotation or resizing.",
+  "restoration": {
+    "status": "passed",
+    "nativeFiles": 258,
+    "tables": 47,
+    "gameRunning": false,
+    "saveProtection": "Existing read-only sandbox denies file writes except the task Unity log."
+  },
+  "pending": [
+    "Other Spanish scenes, including Examtaker and endings",
+    "Remaining scaled blocks and longer headers/choices",
+    "Negative choice branch and additional progression routes",
+    "Other established target platforms",
+    "Independent editorial review and final packaging"
+  ],
+  "priorAttempts": [
+    "evidence/es/dialogue-runtime-001/review.json",
+    "evidence/es/dialogue-runtime-002/review.json"
+  ]
+}

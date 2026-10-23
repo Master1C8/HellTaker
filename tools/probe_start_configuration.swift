@@ -77,11 +77,45 @@ func walk(_ element: AXUIElement, _ depth: Int) {
 }
 walk(candidates[0], 0)
 guard buttons.count == 1 else { fatalError("Expected one observed Play! button") }
-let pressResult = AXUIElementPerformAction(buttons[0], kAXPressAction as CFString)
-FileHandle.standardError.write(Data("Play! AX result: \(pressResult.rawValue); reconciling next window without repeating input\n".utf8))
-// AX can time out while Unity initializes after accepting Play!. An error does
-// not prove that no input reached the app. Reconcile the semantic postcondition;
-// never press again merely because the synchronous call reported an error.
+// AXPress has repeatedly timed out while the configuration window remained
+// open. Click the observed button once, after exact foreground and hit-test
+// validation; do not retry an ambiguous action in the same launch.
+func pointValue(_ element: AXUIElement, _ name: CFString) -> CGPoint? {
+    guard let raw = attribute(element, name), CFGetTypeID(raw) == AXValueGetTypeID() else { return nil }
+    var point = CGPoint.zero
+    guard AXValueGetValue(unsafeBitCast(raw, to: AXValue.self), .cgPoint, &point) else { return nil }
+    return point
+}
+func sizeValue(_ element: AXUIElement, _ name: CFString) -> CGSize? {
+    guard let raw = attribute(element, name), CFGetTypeID(raw) == AXValueGetTypeID() else { return nil }
+    var size = CGSize.zero
+    guard AXValueGetValue(unsafeBitCast(raw, to: AXValue.self), .cgSize, &size) else { return nil }
+    return size
+}
+guard NSWorkspace.shared.frontmostApplication?.processIdentifier == pid,
+      hasNativeWindow("Helltaker Configuration"), !hasNativeWindow("Helltaker"),
+      let position = pointValue(buttons[0], kAXPositionAttribute as CFString),
+      let size = sizeValue(buttons[0], kAXSizeAttribute as CFString),
+      size.width > 0, size.height > 0 else {
+    FileHandle.standardError.write(Data("Configuration button foreground/geometry guard failed\n".utf8))
+    exit(2)
+}
+let center = CGPoint(x: position.x + size.width / 2, y: position.y + size.height / 2)
+var hit: AXUIElement?
+var hitPid: pid_t = 0
+guard AXUIElementCopyElementAtPosition(AXUIElementCreateSystemWide(), Float(center.x), Float(center.y), &hit) == .success,
+      let target = hit, AXUIElementGetPid(target, &hitPid) == .success, hitPid == pid,
+      attribute(target, kAXRoleAttribute as CFString) as? String == "AXButton",
+      attribute(target, kAXTitleAttribute as CFString) as? String == "Play!",
+      let down = CGEvent(mouseEventSource: nil, mouseType: .leftMouseDown, mouseCursorPosition: center, mouseButton: .left),
+      let up = CGEvent(mouseEventSource: nil, mouseType: .leftMouseUp, mouseCursorPosition: center, mouseButton: .left) else {
+    FileHandle.standardError.write(Data("Configuration button hit-test guard failed\n".utf8))
+    exit(2)
+}
+FileHandle.standardError.write(Data("One guarded native Play! click at \(center.x),\(center.y), PID \(pid)\n".utf8))
+down.post(tap: .cghidEventTap)
+Thread.sleep(forTimeInterval: 0.08)
+up.post(tap: .cghidEventTap)
 let launchDeadline = Date().addingTimeInterval(20)
 var gameWindows: [AXUIElement] = []
 repeat {
@@ -95,7 +129,7 @@ repeat {
     RunLoop.main.run(until: Date().addingTimeInterval(0.1))
 } while Date() < launchDeadline
 guard hasNativeWindow("Helltaker") && !hasNativeWindow("Helltaker Configuration") else {
-    FileHandle.standardError.write(Data("Play! postcondition missing; AX result \(pressResult.rawValue), windows: \(observedTitles)\n".utf8))
+    FileHandle.standardError.write(Data("Play! postcondition missing after one native click; windows: \(observedTitles)\n".utf8))
     exit(2)
 }
-print("Observed Helltaker game window after one Play! action for PID \(pid); AX result \(pressResult.rawValue)")
+print("Observed Helltaker game window after one native Play! click for PID \(pid)")

@@ -1268,7 +1268,7 @@
       "address": "Peninsular Spanish es. Narrator and early Pandemonica use polite singular usted; most characters use tú; collective Cerberus uses nosotras and receives vosotras. Preserve feminine referents for Azazel/Loremaster despite grammatical el ángel.",
       "editorial": "All 515 special records and the final ordinary row author-reviewed; five corrections applied and rechecked.",
       "resources": "402 body blocks fit at sizes 30–36; original font retained. Native header/choice/bold acceptance pending.",
-      "runtime": "not-run for final corpus",
+      "runtime": "Partial native acceptance: 21 source IDs across 11 reviewed frames and 15 guarded key pairs. Opening, scaled quotation, first encounter and service-offer coffee branch passed; remaining corpus/platform checks pending.",
       "next": "Complete independent review and artifact-bound native/platform acceptance; continue remaining locale authoring.",
       "wording": "translations/es/wording.json",
       "compiledDraft": "translations/es/translation.json",
@@ -1280,7 +1280,9 @@
       "independentReviewClosure": "evidence/es/cycle-001/closure/manifest.json",
       "nativeCandidate": "build/es-dialogue-native-001",
       "resourceEvidence": "evidence/es/dialogue-native-001.json",
-      "installationEvidence": "evidence/es/dialogue-installation-001/report.json"
+      "installationEvidence": "evidence/es/dialogue-installation-001/report.json",
+      "runtimeEvidence": "evidence/es/dialogue-runtime-003/review.json",
+      "runtimeHelperRepair": "Guarded native Play! click replaces unreliable AXPress; exact executable, foreground PID and AX hit-test required. Native capture bound 30 seconds. Two failed attempts preserved; all three restored."
     }
   }
 }

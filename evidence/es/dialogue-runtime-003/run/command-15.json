@@ -1,0 +1,21 @@
+{
+  "action": "return",
+  "reference": "after-14.png",
+  "sha256": "93b4a37e26a5f673ce12a0fef108eb31e076654823225b2095919c30ca748e97",
+  "crops": [
+    [
+      320,
+      703,
+      960,
+      754
+    ],
+    [
+      520,
+      715,
+      755,
+      743
+    ]
+  ],
+  "observedState": "The second service-offer choice \u00bfY si le sirvo yo a USTED? is red-highlighted. Header, dialogue and both choices are fully visible together. Confirm this choice and check the original coffee branch.",
+  "verticalTolerance": 0
+}

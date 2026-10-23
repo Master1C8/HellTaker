@@ -179,7 +179,7 @@ def capture_frame(destination):
     (run/(destination.stem+'-windows.json')).write_text(raw)
     matches=[w for w in json.loads(raw) if w.get('kCGWindowOwnerPID')==proc.pid and w.get('kCGWindowName')=='Helltaker' and w.get('kCGWindowLayer')==0 and w.get('kCGWindowBounds',{}).get('Width',0)>=100 and w.get('kCGWindowBounds',{}).get('Height',0)>=100]
     if len(matches)!=1:raise RuntimeError('Expected exactly one current task-owned Helltaker window')
-    subprocess.run(['/usr/sbin/screencapture','-x','-o','-l',str(matches[0]['kCGWindowNumber']),str(destination)],check=True,timeout=10)
+    subprocess.run(['/usr/sbin/screencapture','-x','-o','-l',str(matches[0]['kCGWindowNumber']),str(destination)],check=True,timeout=30)
 try:
     if pair_swap:
         pair_swap.apply(1 if args.test_failure_after_dialogue_write else None)
@@ -222,7 +222,7 @@ try:
             if len(windows)!=1:raise RuntimeError('Expected one task-owned game window; found '+str(len(windows)))
             window=windows[0]
             capture_frame(run/'native-window.png')
-            (run/'capture.json').write_text(json.dumps({'pid':proc.pid,'window':window,'visualReview':'pending','inputActions':'guarded AXPress Play! in configuration' if args.start_from_configuration else 'none','method':'native window-ID capture; Oculix cursor startup incompatible'},indent=2)+'\n')
+            (run/'capture.json').write_text(json.dumps({'pid':proc.pid,'window':window,'visualReview':'pending','inputActions':'guarded native Play! click in configuration' if args.start_from_configuration else 'none','method':'native window-ID capture; Oculix cursor startup incompatible'},indent=2)+'\n')
             state['captureExitCode']=0
             if args.advance_once:
                 initial_screen=args.initial_screen

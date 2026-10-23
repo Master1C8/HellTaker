@@ -1,0 +1,21 @@
+{
+  "action": "return",
+  "reference": "after-02.png",
+  "sha256": "53c062eccce20cdbf9c41217862b8cd3392468c6e6cca52270d92a9d323383dd",
+  "crops": [
+    [
+      320,
+      595,
+      960,
+      650
+    ],
+    [
+      570,
+      608,
+      708,
+      635
+    ]
+  ],
+  "observedState": "Original menu appears after Spanish introduction. NEW GAME is the red highlighted first choice; select it to inspect the Spanish story. Menu localization is excluded.",
+  "verticalTolerance": 0
+}

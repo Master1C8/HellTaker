@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-04.png",
+  "sha256": "a79e52a9c3bf50597e85cb4dff9234612670eec9985b4ef9307f53c8bdd22cc2",
+  "crops": [
+    [
+      430,
+      580,
+      850,
+      615
+    ]
+  ],
+  "observedState": "Spanish m1 L0010 complete and unclipped: \u00bfNecesita por casualidad una narradora? Continue.",
+  "verticalTolerance": 0
+}

@@ -1,0 +1,13 @@
+{
+  "locale": "es",
+  "status": "automated-fail before dialogue input; restored",
+  "candidateSha256": "c15f3a0f87c6d95f4124cab480a2e528397b8ba3a3a547049fa7382e8e4d8915",
+  "pid": 88726,
+  "error": "Command '['/usr/sbin/screencapture', '-x', '-o', '-l', '7073', '/Users/antonkrutov/Desktop/HellTaker/evidence/es/dialogue-runtime-002/run/native-window.png']' timed out after 9.999773208 seconds",
+  "keyboardInputs": 0,
+  "configurationAction": "one guarded native click; game window postcondition passed",
+  "visualAcceptance": "none: partial splash screenshot; capture command timed out",
+  "firstDivergence": "native capture exceeded 10 seconds after image creation",
+  "resolution": "Same capture/window ownership checks with 30-second bound; run 003 completed.",
+  "restoration": "passed; next run independently validated complete native/table baselines before installation"
+}
