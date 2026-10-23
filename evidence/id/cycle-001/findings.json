@@ -1,0 +1,47 @@
+{
+  "reviewedRowsSha256": "34ca202da9f4304dce1d2d4f312068192b64e13b6ba7043c3208b12fdee86d88",
+  "findings": [
+    {
+      "id": "local/4h.json:L0005",
+      "before": "Hei, kalian mencium baunya? Jeruk, buah beri, dan... vodka?",
+      "after": "Hei, kau mencium baunya? Jeruk, buah beri, dan... vodka?",
+      "reason": "Cerberus addresses the single protagonist; do not invent plural addressees."
+    },
+    {
+      "id": "localHM/hm_0.json:L0002",
+      "before": "Atau langsung kulanjutkan ke bagian akhir kisahnya?",
+      "after": "Atau kulanjutkan ke bagian kisah yang lebih jauh?",
+      "reason": "Later stages does not promise the final ending; retain the navigation distinction."
+    },
+    {
+      "id": "localHM/hm_0.json:L0005",
+      "before": "Namun, itu mimpi buruk yang mengigau.",
+      "after": "Namun, itu mimpi buruk penuh igauan demam.",
+      "reason": "A nightmare cannot itself deliriously speak; retain feverish imagery with natural noun syntax."
+    },
+    {
+      "id": "localHM/hm_7.json:L0019",
+      "before": "Lucy, Sayang, ambilkan juga kopi untuk kita.",
+      "after": "Lucy, Sayang, ambilkan juga kopi untuk kami.",
+      "reason": "Kami excludes the addressed coffee-fetcher Lucy; kita incorrectly includes her in the requested recipient group."
+    }
+  ],
+  "review": "Author read all 515 source/target dialogue-special rows in three bounded complete batches. New UI and initial wording read directly against the pinned source; not an independent review.",
+  "conceptContextIds": [
+    "local/4h.json:L0005",
+    "local/4h.json:L0006",
+    "local/4h.json:L0007",
+    "local/4h.json:L0008",
+    "localHM/hm_0.json:L0001",
+    "localHM/hm_0.json:L0002",
+    "localHM/hm_0.json:L0003",
+    "localHM/hm_0.json:L0004",
+    "localHM/hm_0.json:L0005",
+    "localHM/hm_0.json:L0006",
+    "localHM/hm_7.json:L0009",
+    "localHM/hm_7.json:L0010",
+    "localHM/hm_7.json:L0018",
+    "localHM/hm_7.json:L0019",
+    "localHM/hm_7.json:L0020"
+  ]
+}

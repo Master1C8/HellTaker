@@ -1,0 +1,301 @@
+{
+  "scope": "All visible text including menus/settings; all original textures preserved.",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "sourceSha256": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
+  "initialSourceSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "locales": {
+    "zh": {
+      "externalAuthored": 0,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "5b57da5c89d6d494d7c2e52c1f0228dfe9e4e04a61ad7756584b6cd91c4e952e",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets"
+    },
+    "ru": {
+      "externalAuthored": 565,
+      "externalRequired": 565,
+      "initialAuthored": 404,
+      "initialRequired": 404,
+      "glossarySha256": "771b5746765482d51d266ad1f3625539e636a000259d123b5f3641c444f50aed",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets",
+      "wordingSha256": "1f23b964a3902b7efd3cf6a22c4fab2757fcded0d456af47522272861f01faa7"
+    },
+    "es": {
+      "externalAuthored": 516,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "1cbbc9fd0c7a68706979073cd289e66a4cc6ff4cab5081a92fd6971a00815ccf",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets",
+      "wordingSha256": "b3ce0ef4ca8b68a13ddb46f9bf6887702d57baf799b50a2d63a97036e7100a81"
+    },
+    "es-419": {
+      "externalAuthored": 516,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "6d2031041fc0e9fa0703cfafdf2465017c8a56310f364b8fc8e7430870f9c6ce",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets",
+      "wordingSha256": "398f917258ad561419cbbd8529332857041cccef2c6731ea3668dd66eba5ccf2"
+    },
+    "pt-BR": {
+      "externalAuthored": 516,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "57da7be8a1baf90ae1b5ee0bafce11cefca2b6ba58476338c44887847f46217b",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets",
+      "wordingSha256": "e30676e7780cb5a1359eca119e28137386e92ebe4e1a34c7d12b687fc2433a64"
+    },
+    "ja": {
+      "externalAuthored": 0,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "365dbcdd35283a26137cac56fd14cb725ace77782605ddc647ea0355a8903e64",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets"
+    },
+    "de": {
+      "externalAuthored": 516,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "0b9ed052842cc2f059c593fabd61569cc3803cfd0cc898edc90cb286ba77415a",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets",
+      "wordingSha256": "71042f195a8c4cbd77f4c3e095072a3598a3540730ed25f6ee476a540fd7fc24"
+    },
+    "ko": {
+      "externalAuthored": 0,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "329995d7a4f8149a4e63ea57e9ea6aa7a0ccd0c952c4421205dd0edcc6d462e4",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets"
+    },
+    "fr": {
+      "externalAuthored": 516,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "152f0df28dcfbd561de486894e4ff1ed1c39f5371f27b6fb88000d21682b5813",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets",
+      "wordingSha256": "c1aa8edb4adece684e547941c2db193d81b03af52da8f210ad1557ac5718eb0b"
+    },
+    "tr": {
+      "externalAuthored": 516,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "58137658d8448ac00e71d087bb65c24228ac4d047c55779ed46d10434673f82b",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets",
+      "wordingSha256": "100cb6984f19624766efce6ab4ef0115ad735b91025583dc65b33becb525976d"
+    },
+    "pl": {
+      "externalAuthored": 516,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "26ce6a693af7db212e4bd5a8b2fc3a40300819518165cd845af4783cbbdfc003",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets",
+      "wordingSha256": "08931ddde9eea57a05b454854802837d8d0f1a0227ebfc17a4e1b7f97d6061af"
+    },
+    "zh-TW": {
+      "externalAuthored": 0,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "84135f91288c1c354f1831c91530248e681a1f68a513f6188732cf78b262bad3",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets"
+    },
+    "it": {
+      "externalAuthored": 516,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "7dfe89447887789cda1d56f6a471237c77586a40adfb94526be3d2a010ffac8d",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets",
+      "wordingSha256": "70f59e6e920ca20caecb65deb236b864be29a62f48c3e13df0143206a7bc4b46"
+    },
+    "th": {
+      "externalAuthored": 0,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "354c19aa4053fbccb2a2ab80422b48041ab1e07bb2034306e63467e7c7cb3741",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets"
+    },
+    "vi": {
+      "externalAuthored": 0,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "c58fd967df782a4d6a6407dc7b974f25d2240500b57d3188b389e31a29c5e31e",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets"
+    },
+    "id": {
+      "externalAuthored": 565,
+      "externalRequired": 565,
+      "initialAuthored": 404,
+      "initialRequired": 404,
+      "glossarySha256": "582f2a18d6f60377e52dcd3b51034cc35b2c571e28736f2881d2df18efdae0b7",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets",
+      "wordingSha256": "d2b561f9e474b0f00ab70c00467a9b75e9d4edb587301a5aa6dd0aa58586e525"
+    },
+    "uk": {
+      "externalAuthored": 0,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "95f11826c1d9caa68e6ea5fbfaf81dfd00bdf7d2d79dbe66589b01207a166394",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets"
+    },
+    "ar": {
+      "externalAuthored": 0,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "32729d0c5f82c4281b3f4a557f4927ba06e411aeafe8e0ad9b8d124d7e2ec176",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets"
+    },
+    "cs": {
+      "externalAuthored": 516,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "b962b86734cec3c8bb0ca2ad0ee8c75ee720bdd5c078d4975b118cb64c75002a",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets",
+      "wordingSha256": "82a5b53ae1a84b8da25daf21d3047f0daefd64028f0bf08570d403a0d23afc03"
+    },
+    "hu": {
+      "externalAuthored": 516,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "bcca83abe588f2a09220a53a6ae2edb5779b1dc794b781fe19200e88e556e7fa",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets",
+      "wordingSha256": "fe39179b8fad1a3f8a23041cb573bd46cb90751962454b17f238acb9006cb243"
+    },
+    "nl": {
+      "externalAuthored": 516,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "c63c4281ee886ad8ff599a0ebe4fdf1640ddda5122829729e4b38dd92be5ef5a",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets",
+      "wordingSha256": "dca1f9ec56ea7df9a38a51398544bd0f1b40c0065b10513d089372d8c09209d6"
+    },
+    "fa": {
+      "externalAuthored": 0,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "2e37fe360265024f87217e67cc51a07ec2680e0e740fd55e35547cc157de6d40",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets"
+    },
+    "ro": {
+      "externalAuthored": 516,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "c58cfdee6a73998961b5ca7cc22ba62ff28c3a2d7b300616d7b7752592bb3809",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets",
+      "wordingSha256": "88a5db3a92857c55975679b820dc6af94459ee8187853de00c702bc98730dddb"
+    },
+    "hi": {
+      "externalAuthored": 0,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "58b900fcb2591abc7ae7526806ab872382d1ee1a689a287cab93f2e50dce9bf0",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets"
+    },
+    "fil": {
+      "externalAuthored": 0,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "24247744bc86654e06cfb725adffc071af078aa51aca35a374ac512e4f6316f0",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets"
+    },
+    "el": {
+      "externalAuthored": 0,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "2be333afe9123d3cd1a0712775a88489553c223aac127c31454cc9c1ea00c69c",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets"
+    },
+    "bg": {
+      "externalAuthored": 0,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "2bf34c205cdcf159d65bd346909c13d51d52555508c21b7595ed7e94958f6f19",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets"
+    },
+    "sr": {
+      "externalAuthored": 0,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "afb46e88bb3738ff0f9cd530111707e80bab7ea1b4db7d96d1059e8574aa5de9",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets"
+    },
+    "sw": {
+      "externalAuthored": 0,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "74f4b64e14ac0bc225f92c9d7408d8414937039bba1f1c1c03401820d5f784c9",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets"
+    },
+    "he": {
+      "externalAuthored": 516,
+      "externalRequired": 565,
+      "initialAuthored": 0,
+      "initialRequired": 404,
+      "glossarySha256": "ebf8059a49599bacdf6e1600ad8b3e0ff60af48e534d9cb5458bfb1f496182ca",
+      "independentEditorial": "pending",
+      "runtime": "no new launch; existing evidence applies only to its pinned subsets",
+      "wordingSha256": "f5759db2512d88c1a3c433483e841bb54cab960dd6923c3fa9350e98c37d65dd"
+    }
+  },
+  "authoredExternal": 7838,
+  "authoredInitial": 808,
+  "requiredExternal": 16950,
+  "requiredInitial": 12120,
+  "verification": "Recompile all existing authored text against the pinned source and exact locale glossary; compare both saved initial targets; authored coverage is not independent editorial or release acceptance.",
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false
+}

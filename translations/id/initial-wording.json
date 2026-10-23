@@ -1,0 +1,25 @@
+{
+  "locale": "id",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "582f2a18d6f60377e52dcd3b51034cc35b2c571e28736f2881d2df18efdae0b7",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "Bab II - Iblis Haus Kasih Sayang",
+    "•  paus  •": "•  jeda  •",
+    "High": "Tinggi",
+    "res": "lanjut",
+    "•  REST4RT [R or RB]  •": "•  UL4NGI [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  NASIHAT K3HIDUPAN [L or LB]  •",
+    "rest": "lewati",
+    "ext": "menu",
+    "mus": "musik",
+    "snd": "suara",
+    "XX. Chains of X": "XX. Rantai X"
+  },
+  "decisions": {
+    "initialTitles": "Love-Starved means craving affection, distinct from the runtime Penuh Nafsu.",
+    "placeholders": "res means resume, rest means skip puzzle, ext means main menu according to source consumers. Preserve concise initial labels and all inactive duplicates.",
+    "leet": "Preserve 4/3 as letter substitutions in UL4NGI/K3HIDUPAN and retain whole input-bracket literals.",
+    "protected": "Roman XX/X and every protected counter/placeholder remain exact."
+  },
+  "editorial": "Author wording read; independent and native acceptance pending."
+}

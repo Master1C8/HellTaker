@@ -15,6 +15,17 @@ translations/ru/initial-translation.json`. The existing native builder produces
 candidate and needs font/resource composition, independent review and native
 acceptance before delivery. No texture or installed game file was modified.
 
+The Indonesian author draft now covers all 565 external visible rows and all 404
+initial display fields. Its separate static components are
+`build/id-full-text-draft-001` and `build/id-initial-ui-draft-001`. The latter
+rebuilds byte-for-byte across all 30 scene files. The full 969-occurrence author
+review is in `evidence/id/cycle-001/semantic-review.json`; its immutable 669-row
+dependency closure awaits independent review. Final wrapping/font composition,
+combined packaging and native acceptance remain pending. Generate full-text
+closures with `python3 -m tools.build_full_text_audit_closure`, supplying the
+explicit locale, cycle and a new output directory. Current all-locale coverage is
+bound in `evidence/all-locales-static-inventory-2026-10-24.json`.
+
 An offline text adapter for the installed Steam English tables from build **6791993**. It exports stable line IDs, validates authored translations, builds native UTF-16 resources, selects a language pack, and restores the exact original files. The game itself is not launched by any command.
 
 The adapter covers both the main game (`local/`) and Examtaker (`localHM/`): **47 files, 586 physical lines, 565 visible-text records and 21 preserved records**. It does not pretend that glossary translations are translated game dialogue.
