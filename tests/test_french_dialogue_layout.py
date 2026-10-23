@@ -87,3 +87,16 @@ class FrenchDialogueLayoutTests(unittest.TestCase):
         self.assertEqual(result['lines'][-1]['endUtf16'],len(text.encode('utf-16-le'))//2)
         with self.assertRaisesRegex(ValueError,'Unsupported script'):
             shape_runs('Привет',self.font,'pt-BR')
+
+    def test_dutch_diaeresis_accents_and_controls(self):
+        text='Eén naïeve engel, knieën en hiërarchie. Druk op [ENTER or A].'
+        shaped=shape_runs(text,self.font,'nl')
+        self.assertEqual(shaped['baseDirection'],'ltr')
+        self.assertEqual(''.join(r['logical'] for r in shaped['runsInVisualOrder']),text)
+        self.assertTrue(all(g['glyphId']>0 for r in shaped['runsInVisualOrder'] for g in r['glyphs']))
+        result=fit_block([{'id':'dutch','text':text}],self.font,'nl',
+                         [LayoutBudget(960,120,60,36)],max_lines=2)
+        self.assertEqual(''.join(r['logical'] for r in result['lines']),text)
+        self.assertEqual(result['lines'][-1]['endUtf16'],len(text.encode('utf-16-le'))//2)
+        with self.assertRaisesRegex(ValueError,'Unsupported script'):
+            shape_runs('Привет',self.font,'nl')

@@ -18,7 +18,7 @@ def verify(candidate):
         if path.name == 'layout.json':
             plans.append(path.parent)
     shaped = report.get('locale') == 'he' and 'compilation' in report
-    original_font = report.get('locale') in ('fr', 'es', 'es-419', 'de', 'it', 'pt-BR') and report.get('adapter') == 'original-font-latin-v1'
+    original_font = report.get('locale') in ('fr', 'es', 'es-419', 'de', 'it', 'pt-BR', 'nl') and report.get('adapter') == 'original-font-latin-v1'
     if original_font:
         from tools.build_original_font_dialogue import build as build_original_font
         layout_name, pack_name = report['layoutPlan'], report['tablePack']

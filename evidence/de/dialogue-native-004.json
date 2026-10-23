@@ -1,0 +1,27 @@
+{
+  "locale": "de",
+  "candidate": "build/de-dialogue-native-004",
+  "candidateSha256": "ca0d609d671dee99367f7e112dbf2731b932575aba3d543f74e11bff496c3bdf",
+  "verifiedFreshRebuild": true,
+  "counts": {
+    "dialogueRecords": 516,
+    "tables": 47,
+    "scenes": 28,
+    "remappedBodyNodes": 402,
+    "preservedNodes": 19
+  },
+  "fontUnchanged": true,
+  "bodySizeCounts": {
+    "36": 398,
+    "34": 3,
+    "32": 1
+  },
+  "pending": [
+    "Independent review",
+    "Full native dialogue and platform acceptance",
+    "Final release packaging"
+  ],
+  "previousCandidate": "build/de-dialogue-native-003",
+  "identicalPayloadFiles": 75,
+  "reuse": "Prior installation and bounded native evidence applies to identical payload bytes only; no additional scene or platform acceptance."
+}
