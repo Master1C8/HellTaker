@@ -32,6 +32,16 @@ components are `build/zh-full-text-draft-001` and
 composition or native acceptance. Recompute all-locale structural coverage with
 `python3 -m tools.inventory_text_progress --output evidence/<new-receipt>.json`.
 
+The Spanish full-text draft now covers 969 occurrences in
+`build/es-full-text-draft-001` and `build/es-initial-ui-draft-001`. Its prior
+516 dialogue translations are unchanged. The expanded author review binds that
+complete prior review to an archived target snapshot and covers 453 new menu,
+credit and initial UI occurrences. The 823-row independent closure in
+`evidence/es/full-text-cycle-001/closure` preserves all 370 previously pending
+dialogue review IDs. Review reuse requires matching source, glossary, reviewed
+wording and every old closure dependency; changed baseline wording is rejected.
+Font/layout composition, combined packaging and runtime acceptance remain pending.
+
 Protected quantities and Roman chapter markers may adjoin CJK prose without
 invented spaces (`实验体67`, `第II章`). They retain exact values and order; input
 brackets and full links remain protected. The two initial Latin leet placeholders

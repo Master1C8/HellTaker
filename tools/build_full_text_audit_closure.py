@@ -55,6 +55,43 @@ def build(cycle, locale, output):
     objects = {row['id']: row for row in read(core.PROJECT / 'evidence/scene-fields-v2/objects.json')}
     catalog = read(core.PROJECT / 'resources/dialogue-editorial-regressions.json')
     scope = read(core.PROJECT / 'resources/dialogue-scope.json')
+    prior_pending = set()
+    for binding in findings.get('priorReviewBindings', []):
+        manifest_path = core.checked_path(core.PROJECT, binding['closureManifest'])
+        review_path = core.checked_path(core.PROJECT, binding['semanticReview'])
+        snapshot_path = core.checked_path(core.PROJECT, binding['translationSnapshot'])
+        for path, field in [(manifest_path, 'closureManifestSha256'),
+                            (review_path, 'semanticReviewSha256'),
+                            (snapshot_path, 'translationSnapshotSha256')]:
+            core.require(core.sha(path.read_bytes()) == binding[field], 'Prior review binding changed: ' + field)
+        prior, review, snapshot = read(manifest_path), read(review_path), read(snapshot_path)
+        snapshot_hash = core.sha(snapshot_path.read_bytes())
+        core.require(prior['locale'] == review['locale'] == snapshot['locale'] == locale and
+                     prior['sourceFingerprint'] == snapshot['sourceFingerprint'] == source['fingerprint'],
+                     'Prior review locale/source mismatch')
+        core.require(review['finalTranslationSha256'] == snapshot_hash and
+                     snapshot['glossarySha256'] == target['glossarySha256'], 'Prior reviewed artifact mismatch')
+        prior_ids = set(snapshot['translations'])
+        core.require(prior_ids == set(scope['included']) == set(review['reviewedIds']) and
+                     review['reviewedCount'] == len(prior_ids), 'Prior dialogue semantic coverage incomplete')
+        for key, row in snapshot['translations'].items():
+            core.require(row['sourceSha256'] == source['records'][key]['sourceSha256'] and
+                         row['text'] == before[key]['target'], 'Prior reviewed wording differs from baseline: ' + key)
+        for name, digest in prior['inputs'].items():
+            if name == f'translations/{locale}/translation.json':
+                core.require(digest == snapshot_hash, 'Prior closure target version differs')
+            else:
+                path = core.checked_path(core.PROJECT, name)
+                core.require(core.sha(path.read_bytes()) == digest, 'Prior closure dependency changed: ' + name)
+                paths[name] = digest
+        for name, digest in prior['files'].items():
+            path = core.checked_path(manifest_path.parent, name)
+            core.require(core.sha(path.read_bytes()) == digest, 'Prior closure file changed: ' + name)
+            paths[str(path.relative_to(core.PROJECT))] = digest
+        pending = read(manifest_path.parent / 'closure-ids.json')
+        core.require(len(pending) == len(set(pending)) == prior['closureCount'] and
+                     set(pending) <= prior_ids, 'Prior pending closure coverage differs')
+        prior_pending.update(pending)
     origins = {row['origin'] for key in changed if key in bindings for row in bindings[key]['runtimeBindings']}
     renderers = {row['renderer'] for key in changed if key in bindings for row in bindings[key]['runtimeBindings']}
     neighbors, context = set(origins), {}
@@ -71,6 +108,8 @@ def build(cycle, locale, output):
                       repetitions=set(), nativeExchange=set(), sharedRenderer=set(),
                       mandatoryRegressions=set(catalog['explicitIds']) | set(scope['excludedVisible']) |
                         {row['id'] for row in initial['records'] if row['role'] == 'localize-display'})
+    if findings.get('priorReviewBindings'):
+        components['pendingPriorReview'] = prior_pending
     repeated_source = {source_rows[key] for key in changed}
     repeated_target = {before[key]['target'] for key in changed} | {values[key] for key in changed}
     for key, row in before.items():
@@ -95,7 +134,7 @@ def build(cycle, locale, output):
         changedCount=len(changed), closureCount=len(closure), inputs=paths,
         files={name: core.sha(raw) for name, raw in encoded.items()},
         status='ready for independent full-text diff review; no independent acceptance',
-        selector='Changed rows, declared concept dependencies, repetitions, native predecessor/successor context, shared renderers and mandatory regressions. Newly included menus/settings and all initial fields are mandatory first full-scope review surfaces.',
+        selector='Changed rows, declared concept dependencies, repetitions, native predecessor/successor context, shared renderers and mandatory regressions. Newly included menus/settings and all initial fields are mandatory first full-scope review surfaces. Any inherited pending dialogue closure requires an unchanged, hash-bound complete semantic review and an archived target snapshot matching the baseline.',
         serialization='UTF-8 JSON, LF, final newline')
     output.mkdir(parents=True)
     for name, raw in encoded.items(): core.atomic_write(output / name, raw)

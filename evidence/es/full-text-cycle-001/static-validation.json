@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "tests": 4,
+  "command": "python3 -m unittest tests.test_full_text_audit_closure -v",
+  "boundaries": [
+    "Complete 969-record coverage and mandatory new UI",
+    "Resealed wrong source rejected",
+    "Every inherited pending dialogue ID retained",
+    "Resealed altered prior baseline rejected before output creation"
+  ],
+  "inputs": {
+    "tools/build_full_text_audit_closure.py": "d62fc9b23bc56e44d5af72d3b2b3f9e18f92b5a3307822323e8fa4e036622e3d",
+    "tests/test_full_text_audit_closure.py": "fb54500c5a5d3d59ee0c1665118bc2f90c73656a3150454e09f08cdfd4afba1a"
+  },
+  "tablePack": {
+    "path": "build/es-full-text-draft-001",
+    "verification": "python3 -m helltaker_localization verify build/es-full-text-draft-001",
+    "status": "passed",
+    "files": 47
+  },
+  "nativeReceipt": "evidence/es/initial-ui-draft-001.json",
+  "runtime": "not-run",
+  "texturesChanged": false
+}

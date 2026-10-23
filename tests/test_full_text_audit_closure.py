@@ -44,5 +44,33 @@ class FullTextAuditClosureTests(unittest.TestCase):
             build(self.cycle, 'id', self.root / 'negative')
         self.assertFalse((self.root / 'negative').exists())
 
+    def test_prior_review_pending_ids_survive_scope_expansion(self):
+        cycle = core.PROJECT / 'evidence/es/full-text-cycle-001'
+        result = build(cycle, 'es', self.root / 'closure')
+        self.assertEqual(969, result['coverage'])
+        components = core.read_json(self.root / 'closure/components.json')
+        prior = core.read_json(core.PROJECT / 'evidence/es/cycle-001/closure/closure-ids.json')
+        self.assertEqual(set(prior), set(components['pendingPriorReview']))
+        self.assertTrue(set(prior) <= set(core.read_json(self.root / 'closure/closure-ids.json')))
+
+    def test_changed_prior_wording_cannot_reuse_review(self):
+        cycle = core.PROJECT / 'evidence/es/full-text-cycle-001'
+        build(cycle, 'es', self.root / 'positive')
+        for name in ('before-review-rows.json', 'findings.json'):
+            shutil.copyfile(cycle / name, self.cycle / name)
+        path = self.cycle / 'before-review-rows.json'
+        rows = core.read_json(path)
+        snapshot = core.read_json(cycle / 'previous-translation.json')
+        row = next(row for row in rows if row['id'] in snapshot['translations'])
+        actual = row['target']; row['target'] += ' changed'
+        core.atomic_write(path, core.json_bytes(rows))
+        findings = core.read_json(self.cycle / 'findings.json')
+        findings['reviewedRowsSha256'] = core.sha(path.read_bytes())
+        findings['findings'] = [dict(id=row['id'], before=row['target'], after=actual, reason='test')]
+        core.atomic_write(self.cycle / 'findings.json', core.json_bytes(findings))
+        with self.assertRaisesRegex(ValueError, 'Prior reviewed wording differs from baseline'):
+            build(self.cycle, 'es', self.root / 'negative')
+        self.assertFalse((self.root / 'negative').exists())
+
 
 if __name__ == '__main__': unittest.main()

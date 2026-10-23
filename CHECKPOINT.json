@@ -1651,6 +1651,17 @@
         "editorial": "complete author semantic coverage; independent review pending",
         "runtime": "not-run",
         "release": "not-ready; final CJK font/layout composition pending"
+      },
+      "es": {
+        "authored": 404,
+        "required": 404,
+        "wording": "translations/es/initial-wording.json",
+        "target": "translations/es/initial-translation.json",
+        "staticBuild": "build/es-initial-ui-draft-001",
+        "evidence": "evidence/es/initial-ui-draft-001.json",
+        "editorial": "complete author semantic coverage; independent review pending",
+        "runtime": "not-run",
+        "release": "not-ready; full resource composition pending"
       }
     }
   },
@@ -1693,11 +1704,11 @@
       "initial": 404,
       "total": 969
     },
-    "currentCoverageReceipt": "evidence/all-locales-static-inventory-2026-10-24-002.json",
+    "currentCoverageReceipt": "evidence/all-locales-static-inventory-2026-10-24-003.json",
     "coverage": {
-      "externalAuthored": 8403,
+      "externalAuthored": 8452,
       "externalRequired": 16950,
-      "initialAuthored": 1212,
+      "initialAuthored": 1616,
       "initialRequired": 12120
     },
     "locales": {
@@ -1754,6 +1765,33 @@
         "independentReviewClosure": "evidence/zh/cycle-001/closure/manifest.json",
         "tablePack": "build/zh-full-text-draft-001",
         "next": "Finish CJK full-scope resources and required acceptance; continue existing locale UI expansions under static-only authorization."
+      },
+      "es": {
+        "processBinding": "processBinding",
+        "stage": "editorial/resources; author draft complete, independent review and full resource composition pending",
+        "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+        "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
+        "glossarySha256": "1cbbc9fd0c7a68706979073cd289e66a4cc6ff4cab5081a92fd6971a00815ccf",
+        "stages": {
+          "scope": "passed",
+          "probe": "static-only continuation authorized; final native feasibility/acceptance pending",
+          "source": "reuse unchanged shared 969-text-occurrence inventory; original textures preserved",
+          "glossary": "passed author review on matching 72-entry locale snapshot",
+          "translate-edit": "passed author draft for 969/969 visible text occurrences",
+          "editorial": "516 unchanged prior author-reviewed rows reused; 453 new UI occurrences author-reviewed; independent 823-row closure pending",
+          "resources": "47-table draft and 30-file initial UI draft verified; full wrapping/font/composition pending",
+          "package": "draft components only; final package not ready",
+          "runtime": "not-run for expanded full-text scope; authorization withheld",
+          "delivery": "in-progress; no release acceptance"
+        },
+        "wording": "translations/es/wording.json",
+        "target": "translations/es/translation.json",
+        "initial": "translations/es/initial-translation.json",
+        "specialDecisions": "translations/es/full-text-decisions.json",
+        "semanticReview": "evidence/es/full-text-cycle-001/semantic-review.json",
+        "independentReviewClosure": "evidence/es/full-text-cycle-001/closure/manifest.json",
+        "tablePack": "build/es-full-text-draft-001",
+        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission."
       }
     },
     "legacyDialogueEvidence": "dialogueLocalization retains earlier subset-specific evidence; it does not establish menu/settings or full-text release acceptance."

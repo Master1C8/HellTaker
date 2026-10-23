@@ -1,0 +1,25 @@
+{
+  "locale": "es",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "1cbbc9fd0c7a68706979073cd289e66a4cc6ff4cab5081a92fd6971a00815ccf",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "Capítulo II - La Demonio Ávida de Amor",
+    "•  paus  •": "•  pausa  •",
+    "High": "Alto",
+    "res": "reanudar",
+    "•  REST4RT [R or RB]  •": "•  REINICI4R [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  CONS3JO VITAL [L or LB]  •",
+    "rest": "saltar",
+    "ext": "menú",
+    "mus": "mús.",
+    "snd": "son.",
+    "XX. Chains of X": "XX. Cadenas de X"
+  },
+  "decisions": {
+    "initialTitle": "Ávida de Amor retains longing for affection, distinct from the runtime Lujuriosa. Preserve the approved female la Demonio title strategy and grammatical El Ángel Curioso without changing Azazel identity.",
+    "placeholders": "res=resume, rest=skip puzzle and ext=main menu according to the pinned consumer map. All 150 High occurrences, including dormant duplicates, remain included.",
+    "leet": "Preserve the source digit substitutions in REINICI4R and CONS3JO; they are not puzzle quantities. Input brackets stay exact.",
+    "protected": "All 331 protected values and Roman XX/X markers remain unchanged."
+  },
+  "editorial": "Author draft and immediate review; independent/native acceptance pending."
+}
