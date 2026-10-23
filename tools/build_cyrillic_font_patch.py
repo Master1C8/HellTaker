@@ -120,6 +120,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--probe-pack', type=Path, required=True)
+    parser.add_argument('--corpus', type=Path,
+                        default=core.PROJECT / 'translations/ru/translation.json')
+    parser.add_argument('--dialogue-only', action='store_true',
+                        help='Bind the dialogue-scoped draft and change only its shared font 358')
     args = parser.parse_args()
     if args.output.exists():
         raise ValueError('Choose a new output directory')
@@ -128,11 +132,27 @@ def main():
     provenance = core.read_json(vendor / 'provenance.json')
     donor_bytes = (vendor / 'NotoSerif-variable.ttf').read_bytes()
     assert sha(donor_bytes) == provenance['files']['NotoSerif-variable.ttf']['sha256']
-    corpus_path = core.PROJECT / 'translations/ru/translation.json'
+    corpus_path = args.corpus
     glossary_path = core.PROJECT / 'data/games/helltaker/locales/ru.json'
     corpus = core.read_json(corpus_path)
+    core.require(corpus['locale'] == 'ru', 'This recipe requires the Russian corpus')
+    pack = core.read_json(args.probe_pack / 'pack.json')
+    core.require(pack['locale'] == 'ru' and pack['sourceFingerprint'] == corpus['sourceFingerprint'],
+                 'Pack and corpus bindings differ')
+    if args.dialogue_only:
+        from tools.build_dialogue_scope import load_scope, scope_translation
+        source, scope = load_scope()
+        core.require(corpus == scope_translation(source, scope, corpus), 'Expected dialogue-scoped draft')
+        for name in source['files']:
+            rows = core.split_table((args.probe_pack / 'files' / name).read_bytes())
+            for number, (value, ending) in enumerate(rows, 1):
+                key = f'{name}:L{number:04d}'
+                record = source['records'][key]
+                expected_value = corpus['translations'][key]['text'] if key in scope['included'] else record['text']
+                core.require(value == expected_value and ending == record['ending'], 'Pack/corpus row mismatch: ' + key)
     text = ''.join(row['text'] for row in corpus['translations'].values())
-    text += glossary_path.read_text()  # Includes all term/meaning strings and ASCII schema.
+    if not args.dialogue_only:
+        text += glossary_path.read_text()  # Historical broad candidate also covers glossary prose.
     required = {ord(c) for c in text if not c.isspace()}
     required |= set(range(0x410, 0x450)) | {0x401, 0x451, 0x20}
     source_path = core.PROJECT / 'build/ru-runtime/helltaker_osx.app/Contents/Resources/Data/sharedassets0.assets'
@@ -144,7 +164,10 @@ def main():
     before = {k: sha(o.get_raw_data()) for k, o in asset.objects.items()}
     fonts = []
     prepared = {}
-    for path_id, family in [(358, 'VN Revival Serif RU'), (359, 'VN Revival Display RU')]:
+    assignments = [(358, 'VN Revival Serif RU')]
+    if not args.dialogue_only:
+        assignments.append((359, 'VN Revival Display RU'))
+    for path_id, family in assignments:
         obj = asset.objects[path_id]
         tree = obj.read_typetree()
         payload, report = extend(bytes(tree['m_FontData']), donor_bytes, required, family)
@@ -160,7 +183,7 @@ def main():
     after = next(o.assets_file for o in reread.objects)
     assert set(after.objects) == set(before)
     changed = [k for k, o in after.objects.items() if sha(o.get_raw_data()) != before[k]]
-    assert changed == [358, 359], changed
+    assert changed == [pid for pid, _ in assignments], changed
     for report in fonts:
         assert sha(bytes(after.objects[report['pathId']].read_typetree()['m_FontData'])) == report['fontSha256']
     args.output.mkdir(parents=True)
@@ -176,6 +199,13 @@ def main():
               'builderSha256': sha(Path(__file__).read_bytes()),
               'limits': ['Embedded text inventory remains incomplete', 'No native role/layout acceptance',
                          'Segment7 numeric display is unchanged', 'No imported Cyrillic kerning']}
+    if args.dialogue_only:
+        report.update(scope='Complete Russian dialogue draft; original menus, settings and textures retained',
+                      packFingerprint=pack['fingerprint'],
+                      dialogueScopeSha256=sha((core.PROJECT / 'resources/dialogue-scope.json').read_bytes()),
+                      limits=['Full-corpus native layout and progression acceptance pending',
+                              'No imported Cyrillic kerning; original outlines, advances and vertical metrics preserved',
+                              'Only shared dialogue font 358 changed; all other native objects are byte-identical'])
     (args.output / 'patch.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
     print(json.dumps({'output': str(args.output), 'changedObjects': changed,
                       'addedGlyphs': {f['family']: len(f['added']) for f in fonts}}))

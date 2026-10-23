@@ -14,8 +14,9 @@
   "canonicalIntegration": "Local main repository initialized with owner-provided author identity. Initial QA tooling/evidence milestone is committed separately; remaining localization work is not yet integrated or accepted.",
   "publication": "not-run; explicitly prohibited by owner",
   "nextSteps": [
-    "Build full-corpus dialogue font/layout resources from the 516-record shared scope; retain English UI and original textures.",
-    "Complete independent review and installation/runtime acceptance for Russian, then apply the same workflow to all remaining target locales."
+    "Implement guarded multi-file installation/restoration for the complete Russian dialogue candidate and verify failure paths.",
+    "Run artifact-bound native body/header/choice and progression acceptance; complete independent review.",
+    "Author remaining target-language special-scene groups and dialogue corpora, then apply the same resource and acceptance workflow."
   ],
   "supersedes": "The Excel file is a mistaken earlier deliverable and is not the project glossary.",
   "size": {
@@ -1184,6 +1185,9 @@
     "russianEvidence": "evidence/ru/dialogue-scope-001.json",
     "russianPack": "build/ru-dialogue-draft-001",
     "sourceAndGlossary": "Reuse existing pinned local English source and 30 reviewed local glossary layers; SiteForMods glossary work reports no published/canonical Helltaker entry there. No source or locale glossary changes made.",
-    "pending": "Other locale dialogue wording, final independent reviews, corpus-specific resources, packaging and target-platform runtime acceptance."
+    "pending": "Other locale dialogue wording, final independent reviews, corpus-specific resources, packaging and target-platform runtime acceptance.",
+    "russianNativeCandidate": "build/ru-dialogue-native-001",
+    "russianResourceEvidence": "evidence/ru/dialogue-native-001.json",
+    "russianResourceStatus": "All 516 dialogue records covered by font 358; 402 body layouts composed across 28 scenes, 70 excluded/protected values preserved. Static only; headers/choices/bold narration and actual progression await artifact-bound native QA."
   }
 }
