@@ -44,7 +44,7 @@
       "2": "Ihr wollt einen Rat, doch Ihr habt niemanden, den Ihr fragen könnt.",
       "3": "Ihr habt noch keine süßen Dämoninnen gefunden.",
       "4": "Und so süß ich auch sein mag, ich bin nur die Erzählerin.",
-      "5": "Sucht Euch ein paar haremswürdige Maiden. Dann könnt Ihr sie nach Herzenslust um Rat anbetteln."
+      "5": "Sucht Euch ein paar haremswürdige Maiden. Dann könnt Ihr sie nach Herzenslust mit Bitten um Rat nerven."
     },
     "local/2.json": {
       "2": "Du und ich. Jetzt.",
@@ -57,7 +57,7 @@
     },
     "local/2h.json": {
       "2": "Da wir gemeinsam reisen, kann ich auch gleich meine Arbeit machen.",
-      "3": "Sie merken, wie viel Willenskraft die Hölle kostet? Geht sie Ihnen hier aus, sterben Sie.",
+      "3": "Sie merken, wie viel Willenskraft das Erkunden der Hölle kostet? Geht sie Ihnen hier aus, sterben Sie.",
       "4": "Über Stacheln zu laufen kostet doppelt so viel Willenskraft.",
       "5": "Der Trick ist, möglichst wenig Zeit auf Stacheln zu verbringen.",
       "6": "Danke für Ihr Vertrauen in den Höllenkundendienst.",
@@ -223,7 +223,7 @@
       "11": "ALSO SCHÄTZ DICH GLÜCKLICH UND GEH MIR AUS DEN AUGEN!",
       "15": "ICH SAGTE, DU KANNST GEHEN! VERSCHWINDE!",
       "16": "WAS? DU WILLST MICH IN DEINEN HAREM EINLADEN? SEI NICHT LÄCHERLICH!",
-      "17": "Du willst mit einer unsterblichen Verkörperung des Schmerzes leben, die geschworen hat, dich zu Tode zu foltern?",
+      "17": "Du willst mit einer unsterblichen Verkörperung des Schmerzes leben, die per Blutschwur gelobt hat, dich zu Tode zu foltern?",
       "18": "Anders würde ich es nicht wollen.",
       "19": "Glaub mir, in meinem Harem gibt es schon Schlimmeres.",
       "20": "Warte. Das meinst du ernst?",
@@ -240,7 +240,8 @@
       "10": "Ach komm. Dir würde ein Dienstmädchen-Rollenspiel bestimmt gefallen."
     },
     "local/m.json": {
-      "34": "Teil eines Rituals. Zweifellos verbotenes Wissen."
+      "34": "Teil eines Rituals. Zweifellos verbotenes Wissen.",
+      "31": "Danke fürs Spielen!"
     },
     "local/m1.json": {
       "2": "Seid gegrüßt, Kleiner. Beachtet mich gar nicht.",
@@ -346,14 +347,14 @@
     "localHM/hm_8.json": {
       "4": "So, bitte.",
       "5": "Jetzt siehst du aus wie ein richtig stattlicher Dämon.",
-      "6": "Findest du meine Erniedrigung lustig, du elender kleiner Teufel?",
+      "6": "Findest du meine Erniedrigung lustig, du elende kleine Teufelin?",
       "7": "Ach komm. Es steht dir gut. Ehrlich.",
       "8": "Als könntest du dir groß aussuchen, was du anziehst. Du gehörst jetzt unserem kleinen „Engel“.",
       "9": "Wie die ganze Hölle übrigens. Eine verdammte Schande.",
       "10": "Eines Tages hole ich mir meine Krone zurück. Merk dir meine Worte.",
       "11": "Eines frage ich mich aber ... Wenn es so weit ist, stehst du dann auf meiner Seite oder auf ihrer?",
       "13": "Sie kennt mich gut. Aber dich kennt sie nicht.",
-      "14": "Du bist unberechenbar und deshalb nützlich.",
+      "14": "Du kannst unberechenbar sein und damit nützlich.",
       "15": "Denk über meine Worte nach, ja?",
       "16": "Du erinnerst mich an einen Mann, den ich mal kannte.",
       "17": "Ich frage mich, wie es ihm heute geht."
@@ -503,7 +504,7 @@
       "15": "Habt Ihr mir den Quatsch vom König der Hölle wirklich abgekauft? Nein, das kann nicht sein. Warum dann ...",
       "16": "Wartet. Ich glaube, ich will es gar nicht wissen.",
       "17": "Da wir nun auf absehbare Zeit hier festsitzen ...",
-      "18": "Sollten wir uns wohl ordentlich vorstellen, oder?",
+      "18": "sollten wir uns wohl ordentlich vorstellen, oder?",
       "19": "Ich habe viele Namen. Die Herrscherin der Pestilenz, Die Wächterin des Verfalls, Die Herrin der Fliegen, Die ...",
       "20": "Moment, wo bleiben meine Manieren? Ich habe einen Gast. Ich sollte mich etwas vorzeigbarer machen.",
       "21": "So. Mit dieser Gestalt lässt es sich wohl etwas angenehmer reden.",

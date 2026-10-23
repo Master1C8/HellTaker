@@ -1,0 +1,38 @@
+[
+  {
+    "id": "local/1h.json:L0005",
+    "before": "Sucht Euch ein paar haremswürdige Maiden. Dann könnt Ihr sie nach Herzenslust um Rat anbetteln.",
+    "after": "Sucht Euch ein paar haremswürdige Maiden. Dann könnt Ihr sie nach Herzenslust mit Bitten um Rat nerven.",
+    "reason": "Restore pestering for advice rather than begging; retain narrator address and harem-worthy maidens."
+  },
+  {
+    "id": "local/2h.json:L0003",
+    "before": "Sie merken, wie viel Willenskraft die Hölle kostet? Geht sie Ihnen hier aus, sterben Sie.",
+    "after": "Sie merken, wie viel Willenskraft das Erkunden der Hölle kostet? Geht sie Ihnen hier aus, sterben Sie.",
+    "reason": "Restore exploring as the action consuming will, rather than implying that Hell itself is the cost trigger."
+  },
+  {
+    "id": "local/11_1.json:L0018",
+    "before": "Sollten wir uns wohl ordentlich vorstellen, oder?",
+    "after": "sollten wir uns wohl ordentlich vorstellen, oder?",
+    "reason": "Correct the continuation after Da wir nun ... in the preceding native dialogue node: verb-first question order was ungrammatical for that subordinate-clause opening."
+  },
+  {
+    "id": "local/9_4.json:L0017",
+    "before": "Du willst mit einer unsterblichen Verkörperung des Schmerzes leben, die geschworen hat, dich zu Tode zu foltern?",
+    "after": "Du willst mit einer unsterblichen Verkörperung des Schmerzes leben, die per Blutschwur gelobt hat, dich zu Tode zu foltern?",
+    "reason": "Restore the omitted blood-sworn detail; retain immortality, shared living and murder by torture."
+  },
+  {
+    "id": "localHM/hm_8.json:L0006",
+    "before": "Findest du meine Erniedrigung lustig, du elender kleiner Teufel?",
+    "after": "Findest du meine Erniedrigung lustig, du elende kleine Teufelin?",
+    "reason": "Subject 67 addresses Lucifer, a woman. Make the person-directed imp insult feminine instead of presenting her as a male little devil."
+  },
+  {
+    "id": "localHM/hm_8.json:L0014",
+    "before": "Du bist unberechenbar und deshalb nützlich.",
+    "after": "Du kannst unberechenbar sein und damit nützlich.",
+    "reason": "Restore the source possibility can be rather than asserting that he is necessarily unpredictable and useful."
+  }
+]

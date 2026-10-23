@@ -4,7 +4,7 @@
   "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
   "glossarySha256": "0b9ed052842cc2f059c593fabd61569cc3803cfd0cc898edc90cb286ba77415a",
   "status": "draft",
-  "scope": "Partial authoring batch; cannot build a complete translation pack.",
+  "scope": "All 516 dialogue-scope records; menus and settings excluded. Author semantic pass complete; independent review pending.",
   "translations": {
     "local/1.json:L0001": {
       "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
@@ -668,7 +668,7 @@
     },
     "local/11_1.json:L0018": {
       "sourceSha256": "ae08ba3a0bc0d613a40baa0f49bf335f2d7dc8a83cfe471a7f87df96cd3d749f",
-      "text": "Sollten wir uns wohl ordentlich vorstellen, oder?"
+      "text": "sollten wir uns wohl ordentlich vorstellen, oder?"
     },
     "local/11_1.json:L0019": {
       "sourceSha256": "b70cafdaf5c8c8f1a0070ad5f8e348eae7fa6082d820da4be6bda13139d3ab90",
@@ -802,7 +802,7 @@
     },
     "local/1h.json:L0005": {
       "sourceSha256": "de736552a2772123f79361f3ec4561369047322c0c191a36a39f034e262efc89",
-      "text": "Sucht Euch ein paar haremswürdige Maiden. Dann könnt Ihr sie nach Herzenslust um Rat anbetteln."
+      "text": "Sucht Euch ein paar haremswürdige Maiden. Dann könnt Ihr sie nach Herzenslust mit Bitten um Rat nerven."
     },
     "local/2.json:L0001": {
       "sourceSha256": "0231071cea08ade7b4999f8b5c4859ff28b0fe2193e905ffbd1c517a4eea79d7",
@@ -846,7 +846,7 @@
     },
     "local/2h.json:L0003": {
       "sourceSha256": "fe1b0585c53cc0fafd19f897141ae4d925c1810e22e60096e084b8258423d7d6",
-      "text": "Sie merken, wie viel Willenskraft die Hölle kostet? Geht sie Ihnen hier aus, sterben Sie."
+      "text": "Sie merken, wie viel Willenskraft das Erkunden der Hölle kostet? Geht sie Ihnen hier aus, sterben Sie."
     },
     "local/2h.json:L0004": {
       "sourceSha256": "ddbe28f225b3e0eb42727b7b4ecca428ee70bb2dff963ac181b8af9372e25781",
@@ -1526,7 +1526,7 @@
     },
     "local/9_4.json:L0017": {
       "sourceSha256": "8517488f344b84b1c4aa3411a10e2772c5ec05bd8adac9178f37f80ffbedddee",
-      "text": "Du willst mit einer unsterblichen Verkörperung des Schmerzes leben, die geschworen hat, dich zu Tode zu foltern?"
+      "text": "Du willst mit einer unsterblichen Verkörperung des Schmerzes leben, die per Blutschwur gelobt hat, dich zu Tode zu foltern?"
     },
     "local/9_4.json:L0018": {
       "sourceSha256": "4c1fddbf4699fe4250937aa308b5f746fba4542a3f67bd8ee9cfd71a8978e711",
@@ -1583,6 +1583,10 @@
     "local/9h.json:L0010": {
       "sourceSha256": "e12ab1e92070a4561b552b7bce76d33fdaeff7790f42daa1a8213fbb4c514b25",
       "text": "Ach komm. Dir würde ein Dienstmädchen-Rollenspiel bestimmt gefallen."
+    },
+    "local/m.json:L0031": {
+      "sourceSha256": "8837545315de75bb3be930f306efd46ada6b9d3fcf419e019794a704aa297237",
+      "text": "Danke fürs Spielen!"
     },
     "local/m.json:L0033": {
       "sourceSha256": "7c62ca8f7281455d8853c7a6a534906f26d31800023e09b0704f50a09a69e823",
@@ -2043,7 +2047,7 @@
     },
     "localHM/hm_8.json:L0006": {
       "sourceSha256": "3e44525d970d1f70ee52f7737c5d96aab6ac75b3a1d098df591b165d29124f55",
-      "text": "Findest du meine Erniedrigung lustig, du elender kleiner Teufel?"
+      "text": "Findest du meine Erniedrigung lustig, du elende kleine Teufelin?"
     },
     "localHM/hm_8.json:L0007": {
       "sourceSha256": "2b3860c66d9f8e677d1e2e7024d602368506b43e1b899c544e8e626deb34225c",
@@ -2076,7 +2080,7 @@
     },
     "localHM/hm_8.json:L0014": {
       "sourceSha256": "ecd1931b7b36bacfb688cc6dc7973ab0ce033b56b7eba53ae49fb6f7fcde999d",
-      "text": "Du bist unberechenbar und deshalb nützlich."
+      "text": "Du kannst unberechenbar sein und damit nützlich."
     },
     "localHM/hm_8.json:L0015": {
       "sourceSha256": "f864ce5a652cbbb9b0fcd9c37b60ac2d835eb3dcfe266cf116edff2a52a295ff",

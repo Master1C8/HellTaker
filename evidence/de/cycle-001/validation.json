@@ -1,0 +1,23 @@
+{
+  "locale": "de",
+  "status": "passed static draft validation; not release acceptance",
+  "packFingerprint": "3cc3e171e2c41f186a2079bb35d2fcce7033184ba5102235fc4aaaf48099f06e",
+  "files": 47,
+  "authoredRowsMatched": 516,
+  "excludedAndProtectedRowsUnchanged": 70,
+  "physicalLineEndingsUnchanged": 586,
+  "correctionBatch": "All six proposed target changes compile together; unchanged target rows preserved exactly.",
+  "pending": [
+    "Corpus layout and native resources",
+    "Independent review",
+    "Installation/restoration",
+    "Native dialogue/platform acceptance",
+    "Final packaging"
+  ],
+  "fontCoverage": {
+    "fontSha256": "e9dcb2b502a53610381e2c55b2b5e334ba7ebb3a11da6210ab772f8ab814d21e",
+    "uniqueCharacters": 77,
+    "missingCharacters": [],
+    "scope": "cmap only; not layout or native rendering"
+  }
+}
