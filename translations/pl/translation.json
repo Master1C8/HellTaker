@@ -4,7 +4,7 @@
   "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
   "glossarySha256": "26ce6a693af7db212e4bd5a8b2fc3a40300819518165cd845af4783cbbdfc003",
   "status": "draft",
-  "scope": "Partial authoring batch; cannot build a complete translation pack.",
+  "scope": "All 516 dialogue-scope records; menus and settings excluded. Author semantic pass complete; independent review pending.",
   "translations": {
     "local/1.json:L0001": {
       "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
@@ -113,7 +113,7 @@
     },
     "local/10_az.json:L0011": {
       "sourceSha256": "e2befdc4165d7f6e50fd4e9dd51129d19867c4172c40689c7e063e0c0d8826ec",
-      "text": "A moje badania ledwie musnęły powierzchnię. Dołączysz dziś do moich studiów?"
+      "text": "A moje badania ledwie musnęły powierzchnię. Chcesz dziś dołączyć do moich badań?"
     },
     "local/10_az.json:L0012": {
       "sourceSha256": "2ff7626c9b567a81c529e5aff8b2581a21d0f9600a099531236f3c8c1b747e22",
@@ -193,7 +193,7 @@
     },
     "local/10_ed.json:L0011": {
       "sourceSha256": "7a932505b7972748b2d58604e3e740fa0362e3b5e15cdbba4eafb3b7e70f4774",
-      "text": "Opowiedziana wam przez starą, dobrą Beelzebub."
+      "text": "Opowiedziana ci przez starą, dobrą Beelzebub."
     },
     "local/10_ed.json:L0012": {
       "sourceSha256": "5ea3eb6d59b4cde7ebfcafcf3ffbac0da0a920e318b296fb9513031271575cf8",
@@ -299,7 +299,7 @@
     },
     "local/10_lu.json:L0006": {
       "sourceSha256": "0bbfb26cd9f60e091a4422e5cde597213a1e8048ded592b536fd9063db736186",
-      "text": "Nie ma o czym mówić. Tyle mogę zrobić."
+      "text": "Nie ma o czym mówić. To najmniej, co mogę zrobić."
     },
     "local/10_lu.json:L0007": {
       "sourceSha256": "e781fd4d77b825e677eef825fe85371e924fa7243b795eb462a5ee6efd6131fe",
@@ -611,7 +611,7 @@
     },
     "local/11_1.json:L0004": {
       "sourceSha256": "5780b5134eeab7304ff9d41117670caa9a5b56d75b611f69a7bbf5b5ae91156a",
-      "text": "Raczej je czujesz, niż widzisz. Wzrok przestał mieć znaczenie."
+      "text": "Raczej je czujesz, niż widzisz. Samo pojęcie wzroku już nie istnieje."
     },
     "local/11_1.json:L0005": {
       "sourceSha256": "d1bf9407a3ce984a440f9d9186aa54b9b4e83c8b5d6f7c169b28ba52cd2d8e98",
@@ -619,7 +619,7 @@
     },
     "local/11_1.json:L0006": {
       "sourceSha256": "75f0af21a24b0a70bfaafbf0e0dccce1cf1e402bcd3da8e038d19328d67207fa",
-      "text": "Ale nie umierasz. Śmierć też przestała mieć znaczenie."
+      "text": "Ale nie umierasz. Samo pojęcie śmierci też już nie istnieje."
     },
     "local/11_1.json:L0007": {
       "sourceSha256": "b363a9c819c650e24942da6bb3d9b4a6974e43bcb40247299f1a4da62d1e6b35",
@@ -742,7 +742,7 @@
     },
     "local/11_1.json:L0036": {
       "sourceSha256": "7a932505b7972748b2d58604e3e740fa0362e3b5e15cdbba4eafb3b7e70f4774",
-      "text": "Opowiedziana wam przez starą, dobrą Beelzebub."
+      "text": "Opowiedziana ci przez starą, dobrą Beelzebub."
     },
     "local/11_1.json:L0037": {
       "sourceSha256": "bf949d58721660bb1f8389d6842a01e22539395fbf4baec02426f555ac7fe8f9",
@@ -1584,6 +1584,10 @@
       "sourceSha256": "e12ab1e92070a4561b552b7bce76d33fdaeff7790f42daa1a8213fbb4c514b25",
       "text": "Och, daj spokój. Na pewno spodobałoby ci się odgrywanie pokojówki."
     },
+    "local/m.json:L0031": {
+      "sourceSha256": "8837545315de75bb3be930f306efd46ada6b9d3fcf419e019794a704aa297237",
+      "text": "Dzięki za grę!"
+    },
     "local/m.json:L0033": {
       "sourceSha256": "7c62ca8f7281455d8853c7a6a534906f26d31800023e09b0704f50a09a69e823",
       "text": "•  Pradawna Inskrypcja  •"
@@ -1670,7 +1674,7 @@
     },
     "localHM/hm_0.json:L0004": {
       "sourceSha256": "a8cc5803e33959fbd4c30dcc4ad7525c41e8ad69591f6c617ea3d5ac461ecd3f",
-      "text": "Pewnego dnia bohater budzi się ze snu."
+      "text": "Pewnego dnia bohater budzi się z marzeniem."
     },
     "localHM/hm_0.json:L0005": {
       "sourceSha256": "0f0909f8ac03b9161bbef89b430fa5fa453b708d3703119ce9b6b4e4a01b72ea",

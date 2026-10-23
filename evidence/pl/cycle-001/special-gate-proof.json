@@ -1,0 +1,14 @@
+{
+  "locale": "pl",
+  "status": "passed-author-pretranslation-gate; not independent or runtime acceptance",
+  "records": 515,
+  "review": "All 515 source/target pairs read in two complete bounded batches (260 and 255). All 14 special-scene decisions checked against target context. Seven corrections restore research wording, singular narrator address, least-I-can-do meaning, Abyss concepts and the opening dream callback. All choice identities and original outcome logic retained.",
+  "snapshotTargetSha256": "9838cbaebc0a1ca3ffeba38747f8768784f7f0785ff773be6a0f3090b2dd081a",
+  "snapshotDecisionsSha256": "0b8bda0ad379e20943905b4cc33c841ea2863004898f7a5f645cde0e7b7a742f",
+  "ordinaryRowAbsent": "local/m.json:L0031",
+  "correctionDelta": "evidence/pl/cycle-001/correction-delta.json",
+  "limits": [
+    "Original-font character coverage only; full layout and native acceptance pending.",
+    "Independent review pending."
+  ]
+}

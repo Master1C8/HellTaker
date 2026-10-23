@@ -1,0 +1,44 @@
+[
+  {
+    "id": "local/10_az.json:L0011",
+    "before": "A moje badania ledwie musnęły powierzchnię. Dołączysz dziś do moich studiów?",
+    "after": "A moje badania ledwie musnęły powierzchnię. Chcesz dziś dołączyć do moich badań?",
+    "reason": "Use badania for the ongoing research invitation; studia misleadingly suggested joining a degree course."
+  },
+  {
+    "id": "local/10_ed.json:L0011",
+    "before": "Opowiedziana wam przez starą, dobrą Beelzebub.",
+    "after": "Opowiedziana ci przez starą, dobrą Beelzebub.",
+    "reason": "Keep the narrator addressing one listener consistently with surrounding ty/ci and the uncertain Helltaker identity."
+  },
+  {
+    "id": "local/11_1.json:L0036",
+    "before": "Opowiedziana wam przez starą, dobrą Beelzebub.",
+    "after": "Opowiedziana ci przez starą, dobrą Beelzebub.",
+    "reason": "Repair the repeated narrator line to the same singular addressee, including the secret-ending identity questions."
+  },
+  {
+    "id": "local/10_lu.json:L0006",
+    "before": "Nie ma o czym mówić. Tyle mogę zrobić.",
+    "after": "Nie ma o czym mówić. To najmniej, co mogę zrobić.",
+    "reason": "Restore least I can do; Tyle mogę zrobić could imply this is all she can do."
+  },
+  {
+    "id": "local/11_1.json:L0004",
+    "before": "Raczej je czujesz, niż widzisz. Wzrok przestał mieć znaczenie.",
+    "after": "Raczej je czujesz, niż widzisz. Samo pojęcie wzroku już nie istnieje.",
+    "reason": "Restore disappearance of the concept of sight, rather than merely saying sight no longer matters."
+  },
+  {
+    "id": "local/11_1.json:L0006",
+    "before": "Ale nie umierasz. Śmierć też przestała mieć znaczenie.",
+    "after": "Ale nie umierasz. Samo pojęcie śmierci też już nie istnieje.",
+    "reason": "Restore the matching disappearance of the concept of death and retain the explicit inability to die."
+  },
+  {
+    "id": "localHM/hm_0.json:L0004",
+    "before": "Pewnego dnia bohater budzi się ze snu.",
+    "after": "Pewnego dnia bohater budzi się z marzeniem.",
+    "reason": "Restore the opening dream callback to local/m1 L12 and the following nightmare reversal; ze snu instead meant waking from sleep."
+  }
+]

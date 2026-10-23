@@ -1,0 +1,32 @@
+{
+  "locale": "pl",
+  "status": "515-record special-scene preparation; no full semantic or release acceptance",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "glossarySha256": "26ce6a693af7db212e4bd5a8b2fc3a40300819518165cd845af4783cbbdfc003",
+  "translationSha256": "840bc41eeee305685e0a72b39104f5a14b012638cb45b3fb67980e7cd4990dd6",
+  "wordingSha256": "87fb18e9659d59c23e7c456ccddc8a69c6ca6b7cee51e443c86be677dd7ad4fb",
+  "records": 515,
+  "requiredRecords": 516,
+  "coveredCases": 14,
+  "ordinaryRowDeferred": "local/m.json:L0031",
+  "authoring": "All Polish wording directly authored by the assigned model from canonical English and approved Polish glossary. Scripts transferred explicit wording and validated it; no external translation service or model.",
+  "wordingValidation": "515 exact scoped IDs and source hashes; compiler validates protected controls/numbers and framing; no protected or excluded record authored. Earlier batch content preserved during later application.",
+  "negativeBuild": {
+    "reason": "Translation must cover every visible source ID",
+    "outputCreated": false
+  },
+  "pending": [
+    "Full author semantic pass and all-case decision acceptance",
+    "Independent diff review",
+    "Corpus resources, installation and native/platform acceptance",
+    "Final packaging"
+  ],
+  "usage": {
+    "phase": "Polish preparation",
+    "inputTokens": null,
+    "cachedInputTokens": null,
+    "outputTokens": null,
+    "reasoningTokens": null,
+    "note": "Phase-specific request telemetry unavailable; no estimates substituted."
+  }
+}

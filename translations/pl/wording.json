@@ -165,7 +165,7 @@
       "1": "Wolisz zacząć od początku?",
       "2": "Czy mam przejść do dalszej części opowieści?",
       "3": "Zaczyna się tak jak większość opowieści.",
-      "4": "Pewnego dnia bohater budzi się ze snu.",
+      "4": "Pewnego dnia bohater budzi się z marzeniem.",
       "5": "Lecz jest to gorączkowy koszmar.",
       "6": "Jego ciało i umysł nie należą już do niego."
     },
@@ -358,7 +358,7 @@
       "8": "To, co robiłam...",
       "9": "Mogłabym napisać o tym znakomitą pracę, ale nikt by mi nie uwierzył. To zbyt surrealistyczne.",
       "10": "Och...",
-      "11": "A moje badania ledwie musnęły powierzchnię. Dołączysz dziś do moich studiów?",
+      "11": "A moje badania ledwie musnęły powierzchnię. Chcesz dziś dołączyć do moich badań?",
       "12": "Za dużo się uczysz. Jedz naleśniki."
     },
     "local/10_ce.json": {
@@ -377,7 +377,7 @@
       "8": "Och, dziękujemy. Ale nadal mamy pytania.",
       "9": "...",
       "10": "I taka była historia Helltakera.",
-      "11": "Opowiedziana wam przez starą, dobrą Beelzebub.",
+      "11": "Opowiedziana ci przez starą, dobrą Beelzebub.",
       "12": "Dość niemądra opowiastka, wiem.",
       "13": "Szczerze mówiąc... wręcz odrażająca.",
       "14": "Okropna historia o okropnych ludziach.",
@@ -403,7 +403,7 @@
       "3": "Widzę, że kolejna porcja naleśników gotowa.",
       "4": "I są taaakie dobre...",
       "5": "Dzięki za pomoc.",
-      "6": "Nie ma o czym mówić. Tyle mogę zrobić.",
+      "6": "Nie ma o czym mówić. To najmniej, co mogę zrobić.",
       "7": "Ale muszę przyznać, że nadal nie wiem, jak za każdym razem udaje ci się zrobić je idealnie cienkie.",
       "8": "I to, jak obracasz je w powietrzu. Muszą w tym być jakieś czary.",
       "9": "Doświadczenie.",
@@ -477,9 +477,9 @@
     "local/11_1.json": {
       "2": "Otacza cię pustka.",
       "3": "Odcienie mroku, o których istnieniu nie miałeś pojęcia.",
-      "4": "Raczej je czujesz, niż widzisz. Wzrok przestał mieć znaczenie.",
+      "4": "Raczej je czujesz, niż widzisz. Samo pojęcie wzroku już nie istnieje.",
       "5": "Nagle dopadają cię choroby. Wszystkie znane człowiekowi.",
-      "6": "Ale nie umierasz. Śmierć też przestała mieć znaczenie.",
+      "6": "Ale nie umierasz. Samo pojęcie śmierci też już nie istnieje.",
       "7": "Słyszysz brzęczenie. Wokół ciebie roją się tysiące much.",
       "8": "Potem uderza cię mdląca fala. Słodki zapach przytłacza. Jest nie do zniesienia...",
       "9": "Lecz przez nadchodzące lata nauczysz się go kochać.",
@@ -509,7 +509,7 @@
       "33": "To najlepszy dzień mojego życia.",
       "34": "...",
       "35": "I taka była historia Helltakera.",
-      "36": "Opowiedziana wam przez starą, dobrą Beelzebub.",
+      "36": "Opowiedziana ci przez starą, dobrą Beelzebub.",
       "37": "Wybacz, że na końcu... wplotłam w nią samą siebie.",
       "38": "Wiem, wiem... To nie miała być opowieść o mnie. Ale nie mogłam się powstrzymać.",
       "39": "Pewnie masz pytania. Czy to naprawdę się wydarzyło? Gdzie teraz jest Helltaker?",
@@ -522,7 +522,8 @@
       "46": "KONIEC"
     },
     "local/m.json": {
-      "34": "Fragment rytuału. Bez wątpienia zakazana wiedza."
+      "34": "Fragment rytuału. Bez wątpienia zakazana wiedza.",
+      "31": "Dzięki za grę!"
     },
     "local/m1.json": {
       "2": "Witaj, maleńki. Nie zwracaj na mnie uwagi.",
