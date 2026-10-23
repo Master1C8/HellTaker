@@ -1,0 +1,36 @@
+{
+  "locale": "es",
+  "status": "515 special-scene rows authored; full semantic audit and ordinary-row gate pending",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "inputs": {
+    "resources/source.json": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
+    "resources/dialogue-scope.json": "dc6a109e74929b7cad94ff7a111ecfe617177249275278828adf370268ada1d0",
+    "resources/special-scenes.json": "4fbc7a1477592f442c3d602ee89dab65110c795cd8a734b21b197eff8ac74b60",
+    "data/games/helltaker/locales/es.json": "1cbbc9fd0c7a68706979073cd289e66a4cc6ff4cab5081a92fd6971a00815ccf",
+    "translations/es/translation.json": "024d13f6b6414ad955a1fde179f020f2c0f7071b61a47f1528ca5e9e071137f0",
+    "evidence/feasibility-matrix.json": "f896aceb74393aef6322ec75ce2be656f91cd9d6212f4708b984988f768461ae"
+  },
+  "requiredRecords": 516,
+  "authoredRecords": 515,
+  "ordinaryRowIntentionallyDeferred": "local/m.json:L0031",
+  "structuralPreflight": "passed: source identity, glossary hash, stable IDs, numbers, controls, header framing and unchanged reasons",
+  "scopeCheck": "Exactly the 515 special-scene rows; zero excluded/protected source IDs translated. No native/game files written.",
+  "boundedPreparationRead": "First 167 source/target pairs read; this is not a complete semantic audit. Remaining complete pass required.",
+  "reviewNotes": [
+    {
+      "sourceIds": [
+        "localHM/hm_5.json:L0006"
+      ],
+      "issue": "Review de los ángeles: wording must state that the student herself is an angel, not merely affiliated with angels. Collect correction with the full pass."
+    },
+    {
+      "sourceIds": [
+        "local/m1.json:L0016",
+        "local/m1.json:L0017"
+      ],
+      "issue": "Review punctuation and lower-case speech attribution across the joined native narration node. Collect correction with the full pass."
+    }
+  ],
+  "fontCoverage": "evidence/es/preparation-001/font-coverage.json",
+  "next": "Complete one full semantic pass, apply the entire findings batch and generate immutable independent-review closure; then pass the special gate and author the ordinary thanks row."
+}
