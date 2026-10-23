@@ -862,3 +862,12 @@ full-corpus, font-359, wrapping or other-script acceptance. One earlier attempt
 rejected input after losing focus. All five recorded task processes ended, and
 the preview's 258 native files and 47 tables were verified restored. The original
 installation was independently verified unchanged.
+
+`evidence/itemized-runtime-review-01/review.json` extends bounded native display
+and menu-continuation evidence to Persian and Hebrew. The reviewed two-line
+samples retain ZWNJ/niqqud, digits and Latin run order without visible clipping.
+The Hebrew sans donor remains diagnostic, not final style approval. Exact
+font/pack/frame bindings now guard both openings and sample continuations.
+Five completed runs restored the preview; original and preview hashes match
+their respective 258-native-file and 47-table baselines. Hindi/Thai native QA,
+font-359 small UI, wrapping and full-corpus acceptance remain open.

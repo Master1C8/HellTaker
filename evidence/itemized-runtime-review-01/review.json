@@ -1,0 +1,85 @@
+{
+  "status": "bounded Persian and Hebrew two-line display and continuation passed",
+  "runs": [
+    {
+      "directory": "evidence/itemized-dialogue-01-fa",
+      "pid": 88816,
+      "processAbsent": true,
+      "restoration": "passed",
+      "pack": "/Users/antonkrutov/Desktop/HellTaker/build/itemized-clusters-fa-01/pack",
+      "fontPatchSha256": "6924065ef2631e929df16fca82acacaa54f79a8ecee3ee76e546ffbb0c5515cc",
+      "frames": {
+        "after-advance.png": "00e7d15a2250940ef4c663e0e2db9af5e5e7c771b087563a517af939e0d3adeb",
+        "native-window.png": "e5c92929589ce2f418b4f847bb1a126c37c195b1b95b4a4232a73de3fafb0fc6"
+      }
+    },
+    {
+      "directory": "evidence/itemized-continuation-01-fa",
+      "pid": 89267,
+      "processAbsent": true,
+      "restoration": "passed",
+      "pack": "/Users/antonkrutov/Desktop/HellTaker/build/itemized-clusters-fa-01/pack",
+      "fontPatchSha256": "6924065ef2631e929df16fca82acacaa54f79a8ecee3ee76e546ffbb0c5515cc",
+      "frames": {
+        "sample-menu.png": "e525b8389e445a445ff0b83a34d90a3628eb3d59ca699deafe1008854b99731e",
+        "after-advance.png": "bfb12d3608d940e6d557bc406ee179ca854909f2bdc9727448d2e7bc5e42ee9b",
+        "native-window.png": "c2da789dcb6e78a8687c8c306487cd53654e9d52a2506732bb5bf4d1657c6817"
+      }
+    },
+    {
+      "directory": "evidence/itemized-opening-01-he",
+      "pid": 89653,
+      "processAbsent": true,
+      "restoration": "passed",
+      "pack": "/Users/antonkrutov/Desktop/HellTaker/build/itemized-clusters-he-01/pack",
+      "fontPatchSha256": "60936ad3f8fd0c3ddd18d0b376b0356afe83e91cef47f1878f23fe04020746ca",
+      "frames": {
+        "native-window.png": "0064380039f5f26470a8977a7973194776decb09f63aa701cb04f7886d7dc17f"
+      }
+    },
+    {
+      "directory": "evidence/itemized-dialogue-01-he",
+      "pid": 89837,
+      "processAbsent": true,
+      "restoration": "passed",
+      "pack": "/Users/antonkrutov/Desktop/HellTaker/build/itemized-clusters-he-01/pack",
+      "fontPatchSha256": "60936ad3f8fd0c3ddd18d0b376b0356afe83e91cef47f1878f23fe04020746ca",
+      "frames": {
+        "after-advance.png": "bba820da0d8cee0f86b672daee159ae53df2090960b462c81ef53077c71e5aba",
+        "native-window.png": "2f1563efc68142d1e4af9d073a45d1fbf5258b4373a4988d71334d40233409ef"
+      }
+    },
+    {
+      "directory": "evidence/itemized-continuation-01-he",
+      "pid": 90062,
+      "processAbsent": true,
+      "restoration": "passed",
+      "pack": "/Users/antonkrutov/Desktop/HellTaker/build/itemized-clusters-he-01/pack",
+      "fontPatchSha256": "60936ad3f8fd0c3ddd18d0b376b0356afe83e91cef47f1878f23fe04020746ca",
+      "frames": {
+        "sample-menu.png": "d37b9c0dd3b8f596263251a784139238d5b37568f95046ea90888d01626eb4db",
+        "after-advance.png": "7c4efe9e7f59cc8e1c8b10abb41c82350bc5809d12a39eda77610245448003a0",
+        "native-window.png": "3ecb1ffece825f537c2c58a3bf59051eecac4131933477871695f89e8868b70f"
+      }
+    }
+  ],
+  "visualReview": {
+    "fa": "Two Persian lines visible without clipping/overlap; ZWNJ word separation, Persian digits and unreversed Latin fragments retained. One guarded Return reaches all three English menu options.",
+    "he": "Two Hebrew lines visible with niqqud; Hebrew direction and Latin/digit order retained. One guarded Return reaches all three English menu options. Diagnostic sans font styling is not final artistic approval.",
+    "frames": "Reviewed complete dialogue and menu frames, without cropping or notification removal."
+  },
+  "preservation": {
+    "originalNativeFiles": 258,
+    "originalTables": 47,
+    "previewNativeFiles": 258,
+    "previewTables": 47,
+    "allHashesMatch": true,
+    "texturesChanged": false
+  },
+  "limits": [
+    "Synthetic font-358 regular body at size 36 only; not full locale coverage.",
+    "No wrapping, rich-text, bold, font-359 small UI or full-corpus acceptance.",
+    "Hindi and Thai native samples remain untested."
+  ],
+  "next": "Verify Hindi and Thai display/continuation, then actual font-359 UI and row-preserving wrapping."
+}

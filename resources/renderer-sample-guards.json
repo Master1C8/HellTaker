@@ -186,6 +186,56 @@
         ]
       ],
       "scope": "Reviewed two-line Arabic/Latin/digit sample; one Return must reach the menu. Bounded synthetic display only."
+    },
+    "fa": {
+      "locale": "fa",
+      "status": "visually-reviewed",
+      "stateKey": "sample-dialogue",
+      "packFingerprint": "f3fad046c56e7276c209ae5dcd8573a17de0e42ed5b732468a94d9604dc03663",
+      "fontPatchSha256": "6924065ef2631e929df16fca82acacaa54f79a8ecee3ee76e546ffbb0c5515cc",
+      "m1Sha256": "457219b32a16f626d20bc106a438d35cf0c6f1fb3ef73d0967ece3baa07f0795",
+      "referenceFrame": "evidence/itemized-dialogue-01-fa/after-advance.png",
+      "referenceSha256": "00e7d15a2250940ef4c663e0e2db9af5e5e7c771b087563a517af939e0d3adeb",
+      "crops": [
+        [
+          480,
+          545,
+          800,
+          580
+        ],
+        [
+          480,
+          580,
+          795,
+          665
+        ]
+      ],
+      "scope": "Reviewed two-line Persian ZWNJ/digit/Latin sample; continuation requires menu verification."
+    },
+    "he": {
+      "locale": "he",
+      "status": "visually-reviewed",
+      "stateKey": "sample-dialogue",
+      "packFingerprint": "84ae6efc8a5f4497d6c8b119e672fa4def8e4c576c018cbc8973a205ac703300",
+      "fontPatchSha256": "60936ad3f8fd0c3ddd18d0b376b0356afe83e91cef47f1878f23fe04020746ca",
+      "m1Sha256": "dd571d0988bf82aa8040f0b3c17dd8c9c0363bbc5d97bf086fd930cf4a71d770",
+      "referenceFrame": "evidence/itemized-dialogue-01-he/after-advance.png",
+      "referenceSha256": "bba820da0d8cee0f86b672daee159ae53df2090960b462c81ef53077c71e5aba",
+      "crops": [
+        [
+          480,
+          545,
+          800,
+          580
+        ],
+        [
+          480,
+          580,
+          795,
+          650
+        ]
+      ],
+      "scope": "Reviewed two-line Hebrew niqqud/digit/Latin sample; continuation requires menu verification."
     }
   },
   "openings": {
@@ -207,6 +257,44 @@
         ]
       ],
       "scope": "Unchanged English continuation prompt from reviewed opening capture with identical synchronized font bytes/metrics. The first line is outside the guard crop. Bound to the exact dialogue diagnostic pack."
+    },
+    "fa": {
+      "locale": "fa",
+      "status": "visually-reviewed",
+      "stateKey": "opening-prompt",
+      "packFingerprint": "f3fad046c56e7276c209ae5dcd8573a17de0e42ed5b732468a94d9604dc03663",
+      "fontPatchSha256": "6924065ef2631e929df16fca82acacaa54f79a8ecee3ee76e546ffbb0c5515cc",
+      "m1Sha256": "457219b32a16f626d20bc106a438d35cf0c6f1fb3ef73d0967ece3baa07f0795",
+      "referenceFrame": "evidence/shaped-clusters-runtime-05-fa-metrics/native-window.png",
+      "referenceSha256": "3700446ec705bbee2285d17d8a94594bbbf3ec3850594766fbbc689ffa9a024c",
+      "crops": [
+        [
+          480,
+          628,
+          802,
+          657
+        ]
+      ],
+      "scope": "Unchanged English continuation prompt, reviewed with identical Persian font bytes and synchronized metrics. First line excluded; exact diagnostic dialogue pack bound."
+    },
+    "he": {
+      "locale": "he",
+      "status": "visually-reviewed",
+      "stateKey": "opening-prompt",
+      "packFingerprint": "84ae6efc8a5f4497d6c8b119e672fa4def8e4c576c018cbc8973a205ac703300",
+      "fontPatchSha256": "60936ad3f8fd0c3ddd18d0b376b0356afe83e91cef47f1878f23fe04020746ca",
+      "m1Sha256": "dd571d0988bf82aa8040f0b3c17dd8c9c0363bbc5d97bf086fd930cf4a71d770",
+      "referenceFrame": "evidence/itemized-opening-01-he/native-window.png",
+      "referenceSha256": "0064380039f5f26470a8977a7973194776decb09f63aa701cb04f7886d7dc17f",
+      "crops": [
+        [
+          420,
+          580,
+          850,
+          645
+        ]
+      ],
+      "scope": "Both unchanged English opening lines reviewed with the exact Hebrew candidate font and pack."
     }
   }
 }
