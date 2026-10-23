@@ -10,6 +10,10 @@ import uharfbuzz as hb
 from .display_shaping import IcuBidi, shape_runs, LOCALES, PARAGRAPH_SEPARATORS
 
 
+class LayoutOverflow(ValueError):
+    """Valid logical text cannot fit the supplied display budget."""
+
+
 @dataclass(frozen=True)
 class LayoutBudget:
     width_px: float
@@ -122,13 +126,48 @@ def layout_block(records, font_bytes, locale, budget):
                 if candidates:
                     paths[start] = min(candidates, key=lambda item: (len(item[0]), -item[1]))[0]
             if 0 not in paths:
-                raise ValueError('No legal line fits width/ink-height budget: ' + record['id'])
+                raise LayoutOverflow('No legal line fits width/ink-height budget: ' + record['id'])
             lines.extend(paths[0])
         if len(lines) * budget.line_height_px > budget.height_px:
-            raise ValueError('Composed dialogue exceeds height budget at record: ' + record['id'])
+            raise LayoutOverflow('Composed dialogue exceeds height budget at record: ' + record['id'])
     return {'status': 'static-budget-passed; native renderer unverified', 'locale': locale,
             'records': records, 'lines': lines, 'budget': vars(budget),
             'usedHeightPx': len(lines) * budget.line_height_px,
             'limits': ['Explicit line-cell budget; actual native baseline/metrics must be bound separately.',
                        'Trailing spaces preserved and measured conservatively.',
                        'Caller must bind this layout to native consumers; this module grants no runtime acceptance.']}
+
+
+def fit_block(records, font_bytes, locale, budgets, *, max_lines):
+    """Select the largest supplied size that fits every record and native slot.
+
+    Callers supply measured, consumer-bound budgets and a readability floor by
+    enumerating permitted sizes. No binary search or monotonic shaping assumption
+    is used. Only geometric overflow is retried; malformed text/font failures
+    propagate. Native rendering must still verify the resulting encoded carrier.
+    """
+    budgets = list(budgets)
+    if not budgets or type(max_lines) is not int or max_lines < 1:
+        raise ValueError('Explicit nonempty budgets and positive integer max_lines required')
+    for budget in budgets:
+        budget.validate()
+    sizes = [b.font_size_px for b in budgets]
+    if sizes != sorted(set(sizes), reverse=True):
+        raise ValueError('Candidate font sizes must be unique and strictly descending')
+    if len({(b.width_px, b.height_px) for b in budgets}) != 1:
+        raise ValueError('Candidate budgets must share the same consumer rectangle')
+    attempts = []
+    for budget in budgets:
+        try:
+            result = layout_block(records, font_bytes, locale, budget)
+            if len(result['lines']) > max_lines:
+                raise LayoutOverflow(f"Native explicit line limit exceeded: {len(result['lines'])} > {max_lines}")
+        except LayoutOverflow as error:
+            attempts.append({'fontSizePx': budget.font_size_px, 'status': 'rejected', 'reason': str(error)})
+            continue
+        attempts.append({'fontSizePx': budget.font_size_px, 'status': 'selected'})
+        result['fitting'] = {'attempts': attempts, 'maxLines': max_lines,
+                             'allowedSizes': sizes,
+                             'scope': 'Largest fitting supplied size; no native acceptance or readability approval.'}
+        return result
+    raise LayoutOverflow('No permitted size fits the complete block: ' + repr(attempts))

@@ -940,3 +940,17 @@ authored-translation validation still rejects unreviewed markup changes. The hel
 rejects noninteger/out-of-range sizes and nested markup. This controlled result is
 not an automatic fitting policy, final readability approval, or proof of complex-script
 line reordering. Those remain required before the shared renderer gate can pass.
+
+`display_layout.fit_block` now checks explicitly supplied sizes from largest to
+smallest against the complete ordered records, rectangle, line height and native
+explicit-line count. It retries only typed geometric overflow; invalid text,
+unsupported scripts and font failures propagate. The caller must supply consumer-bound
+metrics and permitted sizes; there is no implicit minimum-size or readability policy.
+Twelve layout/shaping tests include a real Arabic two-record case where size 36
+exceeds the native slot count and size 30 preserves both full records, plus rejection
+of a too-large-only candidate list. `evidence/shaped-fitting-plan-01` applies the same
+planner to three repetitions of each existing mixed-script sample plus its tail.
+Arabic/Persian/Hebrew/Hindi have static two-line plans at 33/34/31/29 respectively;
+Thai has no permitted fit at 36 through 28 and is rejected without lost text.
+These use provisional donor line metrics, not rebuilt native fonts: baking,
+resource integration and actual long complex-script rendering remain pending.

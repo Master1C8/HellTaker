@@ -2,7 +2,8 @@ import unittest
 from unittest.mock import patch
 from tests import test_display_shaping as fixtures
 from helltaker_localization.display_shaping import IcuBidi
-from helltaker_localization.display_layout import LayoutBudget, layout_block, line_breaks
+from helltaker_localization.display_layout import LayoutBudget, LayoutOverflow, layout_block, line_breaks, fit_block, measure
+from helltaker_localization.display_shaping import shape_runs
 
 
 class DisplayLayoutTests(unittest.TestCase):
@@ -69,6 +70,31 @@ class DisplayLayoutTests(unittest.TestCase):
             layout_block([{'id': 'a', 'text': 'A'}] * 2, self.font, 'ar', LayoutBudget(130, 80, 40, 24))
         with self.assertRaisesRegex(ValueError, 'height budget at record: blank'):
             layout_block([{'id': 'a', 'text': 'A'}, {'id': 'blank', 'text': ''}], self.font, 'ar', LayoutBudget(130, 40, 40, 24))
+
+    def test_fit_uses_whole_block_and_native_slot_limit(self):
+        text = 'العربية ١٢٣ Helltaker العربية ٤٥٦ Helltaker'
+        width = measure(shape_runs(text, self.font, 'ar'), self.font, 30)['widthPx'] * 1.01
+        records = [{'id': 'long', 'text': text}, {'id': 'tail', 'text': 'END'}]
+        budgets = [LayoutBudget(width, 400, size * 2, size) for size in (36, 30, 28)]
+        result = fit_block(records, self.font, 'ar', budgets, max_lines=2)
+        self.assertEqual(result['budget']['font_size_px'], 30)
+        self.assertEqual([x['sourceId'] for x in result['lines']], ['long', 'tail'])
+        self.assertEqual([x['logical'] for x in result['lines']], [text, 'END'])
+        self.assertIn('explicit line limit', result['fitting']['attempts'][0]['reason'])
+        with self.assertRaisesRegex(LayoutOverflow, 'No permitted size fits'):
+            fit_block(records, self.font, 'ar', budgets[:1], max_lines=2)
+
+    def test_fit_rejects_bad_configuration_and_does_not_hide_text_errors(self):
+        records = [{'id': 'a', 'text': 'A'}]
+        budget = LayoutBudget(300, 120, 60, 30)
+        for budgets, limit, reason in [([], 2, 'nonempty'), ([budget], True, 'integer'),
+                ([budget, budget], 2, 'strictly descending'),
+                ([LayoutBudget(301, 120, 60, 36), budget], 2, 'same consumer')]:
+            with self.assertRaisesRegex(ValueError, reason):
+                fit_block(records, self.font, 'ar', budgets, max_lines=limit)
+        with self.assertRaisesRegex(ValueError, 'paragraph separator') as raised:
+            fit_block([{'id': 'a', 'text': 'A\nB'}], self.font, 'ar', [budget], max_lines=2)
+        self.assertNotIsInstance(raised.exception, LayoutOverflow)
 
 
 if __name__ == '__main__':
