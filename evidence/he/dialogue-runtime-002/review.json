@@ -1,0 +1,16 @@
+{
+  "status": "configuration readiness false negative; no rendering acceptance",
+  "candidateSha256": "6f0d9aa08c02134695f14136798e9a3d9cdcfae5bdf1de4853d4a0c3d16609f5",
+  "pid": 82972,
+  "processExitCode": -15,
+  "failure": "After one Play AXPress, Unity exposed no AX windows, while the task-owned Helltaker game window was present in the captured native window inventory.",
+  "inputActions": "One Play AXPress returned -25204; no repeat or keyboard action. Native game window appeared; no screenshot acceptance.",
+  "restoration": "passed",
+  "allPayloadFilesRestored": true,
+  "correction": "Reconcile readiness using exact PID/title native game window and absence of the configuration window. Subsequent inputs still require reviewed fresh screenshots.",
+  "evidence": {
+    "state.json": "565f8aaeacd3136cadc6d600284e51c4f3c7f51eaf7f5141d33a2eb7505b4273",
+    "configuration-stderr.txt": "900264ada7f119e377726b907842b69391d128b2fee7dd6f2ebf6eeac31bd930",
+    "failure-windows.txt": "0c4c71e0ea507ca3e2bf3e97c5ecda13ee40b93270fc2ccdba8a952b685f86d0"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "status": "partial native visual acceptance; process exited normally before remaining checks",
+  "candidateSha256": "6f0d9aa08c02134695f14136798e9a3d9cdcfae5bdf1de4853d4a0c3d16609f5",
+  "acceptedFrames": {
+    "opening-ready.png": {
+      "sha256": "9359284761c09ed614630788291855df696a432f5141b33042446397ea6f9485",
+      "sourceIds": [
+        "local/m1.json:L0020",
+        "local/m1.json:L0021"
+      ],
+      "review": "Both Hebrew opening rows readable, complete and unclipped; embedded ENTER or A token has correct ordering."
+    },
+    "current-01.png": {
+      "sha256": "bedd6247f73f4e5901185dcfb9e87f5d1e87c2c1348f80fcf8c2f66b2e7e5115",
+      "sourceIds": [
+        "local/1.json:L0001",
+        "local/1.json:L0002",
+        "local/1.json:L0003"
+      ],
+      "review": "Pandemonica Hebrew title with Latin proper name and both dialogue rows match the corpus, readable and unclipped; native bold header verified for this frame."
+    }
+  },
+  "scriptedInput": "One guarded Return from reviewed opening; no other automated keyboard action. Play AXPress performed once at startup.",
+  "unattributedStateChanges": "Later capture showed fullscreen level I, then Pandemonica dialogue, beyond the single scripted Return. Do not attribute unrecorded navigation to the harness or claim the intervening screens/branches were verified.",
+  "processExitCode": 0,
+  "restoration": "All 76 candidate files restored; independently checked 258 native baseline files and 47 tables.",
+  "startupRepairAcceptance": "Bounded AppKit registration and native window-server postcondition successfully reached the captured game. No repeated Play input.",
+  "pending": [
+    "Story choices",
+    "Remaining speaker headers and scaled/bold body cases",
+    "Further Helltaker, Examtaker and special-scene progression",
+    "Independent review and final package/platform acceptance"
+  ],
+  "runtimeSources": {
+    "probe_start_configuration.swift": "54bb27deb9d0c64c4e5ddd99344e5f6b5d59214c658b755bd20a90e3eefab566",
+    "review_session.py": "aa6c88ead959061e99cb3ff16d9f47177d98722d95002ae9c435eda0750bc2ce",
+    "dialogue_corpus_runtime.py": "76b51947f15c4ac2729e21f9f3caf933ee9f63534613de1a2e4c18e6d3ae05ac",
+    "run_guarded_renderer_probe.py": "aa8218f1ba261b9fe3b9a17eabd0f9e9b3d545d806c0f5776fea5e983fd3e1aa",
+    "probe_advance_opening.swift": "4ba5b193a49c7c9e09c40098ddb0527bba6c639882e8a904574ffc5c6da2854b",
+    "composed_bundle_runtime.py": "270d3f0d2753a38ebad5ea6621565abdb343d2352aaeeb9c140d6c78acaa2480"
+  }
+}

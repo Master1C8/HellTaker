@@ -1,0 +1,16 @@
+{
+  "status": "native startup failed before input or capture; no rendering acceptance",
+  "candidateSha256": "6f0d9aa08c02134695f14136798e9a3d9cdcfae5bdf1de4853d4a0c3d16609f5",
+  "pid": 82713,
+  "processExitCode": -15,
+  "failure": "AppKit registration absent when configuration helper queried the live Unity process. Stack sample shows NSApplication/display initialization.",
+  "inputActions": "None; configuration helper stopped before activation or AXPress.",
+  "restoration": "passed",
+  "payloadRestoration": true,
+  "next": "Use bounded registration wait sharing the existing configuration deadline; preserve exact executable/window checks.",
+  "evidence": {
+    "run/state.json": "26f3751580e47e0e78ebbfbeb0c253a9cab77a812f3ac788ec3473a52cf09a10",
+    "run/configuration-stderr.txt": "f5453b070b29e2e10d1a63a8f640a34e87803ef60a6bdb30dd62642009e8e521",
+    "run/failure-stack.txt": "8a672bf06ad336dbf572b2e1d6a6a0bc6708444ec8eda0fafdd1ca9eed6e6571"
+  }
+}

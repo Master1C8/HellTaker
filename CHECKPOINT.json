@@ -1193,7 +1193,7 @@
     "russianRuntimeEvidence": "evidence/ru/dialogue-runtime-001/review.json",
     "russianRuntimeStatus": "Opening and Beelzebub title/body plus one advance accepted. Guard rejected second input after unexpected change to chapter selection; cause unknown. All preview assets restored and process stopped. Remaining scene/choice/bold/scaled-row checks pending.",
     "hebrew": {
-      "status": "full scoped native candidate built; reproducibility and handled installation/restoration verified; independent review and native acceptance pending",
+      "status": "full scoped native candidate; opening and Pandemonica header/body accepted; remaining native checks and independent review pending",
       "authoredRecords": 516,
       "requiredRecords": 516,
       "wording": "translations/he/wording.json",
@@ -1215,7 +1215,7 @@
         "domestic-epilogue",
         "recruitment-choice-consequences"
       ],
-      "next": "Verify the actual Hebrew candidate in native dialogue, names and choices; complete independent diff review and target-platform acceptance.",
+      "next": "Continue other locale authoring; finish Hebrew story-choice/scaled/bold/special-scene and platform acceptance plus independent review.",
       "tests": "All 516 IDs and 70 preserved rows passed; 3 compiler regressions passed; closure byte-identical across hash seeds and refuses overwrite.",
       "scopedDraft": "translations/he/dialogue-translation.json",
       "draftPack": "build/he-dialogue-draft-002",
@@ -1224,7 +1224,9 @@
       "independentReviewClosure": "evidence/he/cycle-001/closure-v2/manifest.json",
       "nativeCandidate": "build/he-dialogue-native-001",
       "resourceEvidence": "evidence/he/dialogue-native-001.json",
-      "installationEvidence": "evidence/he/dialogue-installation-001/report.json"
+      "installationEvidence": "evidence/he/dialogue-installation-001/report.json",
+      "runtimeEvidence": "evidence/he/dialogue-runtime-003/review.json",
+      "runtimeStatus": "Opening and Pandemonica header/body passed actual visual review. One scripted Return; additional navigation was not controlled or verified. Game exited normally; all 258 native files and 47 tables restored."
     }
   }
 }

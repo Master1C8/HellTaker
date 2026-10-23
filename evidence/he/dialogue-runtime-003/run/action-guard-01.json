@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "pid": 83570,
+  "stateKey": "review-return",
+  "referenceSha256": "9359284761c09ed614630788291855df696a432f5141b33042446397ea6f9485",
+  "frameSha256": "7ad4833c9013a5653ec61df2cfa68315a90b5a7572d3ed81f0e3abcee846fdb9",
+  "observedState": "Hebrew opening prompt, both complete rows readable with preserved ENTER or A token; advance to narrator introduction.",
+  "verticalAlignment": 0,
+  "cropErrors": [
+    0.0
+  ]
+}

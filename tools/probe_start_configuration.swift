@@ -12,7 +12,16 @@ func attribute(_ element: AXUIElement, _ name: CFString) -> CFTypeRef? {
     return result
 }
 let app = AXUIElementCreateApplication(pid)
-guard let running = NSRunningApplication(processIdentifier: pid) else {
+// Unity can be alive in Mono initialization before AppKit registers it.
+// Share the existing configuration deadline; do not extend the input window
+// or treat a live process without a verified app identity as actionable.
+let configurationDeadline = Date().addingTimeInterval(20)
+var registered = NSRunningApplication(processIdentifier: pid)
+while registered == nil && Date() < configurationDeadline {
+    _ = RunLoop.main.run(mode: .default, before: Date().addingTimeInterval(0.1))
+    registered = NSRunningApplication(processIdentifier: pid)
+}
+guard let running = registered else {
     FileHandle.standardError.write(Data("Task-owned PID is not registered with AppKit: \(pid)\n".utf8))
     exit(2)
 }
@@ -25,7 +34,7 @@ guard running.executableURL?.standardizedFileURL.path == expectedExecutable else
 let activated = running.activate(options: [])
 FileHandle.standardError.write(Data("Configuration app activation requested: \(activated), PID \(pid)\n".utf8))
 // Startup latency varies. Poll the exact semantic window without sending input.
-let deadline = Date().addingTimeInterval(20)
+let deadline = configurationDeadline
 func hasNativeWindow(_ title: String) -> Bool {
     guard let rows = CGWindowListCopyWindowInfo([.optionAll, .excludeDesktopElements], kCGNullWindowID) as? [[String: Any]] else { return false }
     let matches = rows.filter {
@@ -79,10 +88,13 @@ repeat {
     let windows = attribute(app, kAXWindowsAttribute as CFString) as? [AXUIElement] ?? []
     observedTitles = windows.map { attribute($0, kAXTitleAttribute as CFString) as? String ?? "<untitled>" }
     gameWindows = windows.filter { attribute($0, kAXTitleAttribute as CFString) as? String == "Helltaker" }
-    if gameWindows.count == 1 && hasNativeWindow("Helltaker") { break }
+    // Unity may stop exposing AX windows while its native game window exists.
+    // The exact PID/title and absence of its configuration window establish
+    // readiness; later screenshot guards still precede every keyboard action.
+    if hasNativeWindow("Helltaker") && !hasNativeWindow("Helltaker Configuration") { break }
     RunLoop.main.run(until: Date().addingTimeInterval(0.1))
 } while Date() < launchDeadline
-guard gameWindows.count == 1 && hasNativeWindow("Helltaker") else {
+guard hasNativeWindow("Helltaker") && !hasNativeWindow("Helltaker Configuration") else {
     FileHandle.standardError.write(Data("Play! postcondition missing; AX result \(pressResult.rawValue), windows: \(observedTitles)\n".utf8))
     exit(2)
 }
