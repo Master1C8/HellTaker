@@ -311,6 +311,31 @@
         ]
       ],
       "scope": "Reviewed long fitted Arabic sample, all three mixed-script groups and complete marked tail. One Return must reach menu."
+    },
+    "he-fit-long-02": {
+      "locale": "he",
+      "status": "visually-reviewed",
+      "stateKey": "sample-dialogue",
+      "packFingerprint": "5907caf2d132051626bb95718f83fe3f355a9e1b9dc814b98bab85ef078f6d36",
+      "fontPatchSha256": "2f03e3a0f32a877ad66912d223c5142415908d12faf17d483c81ae139baa27d1",
+      "m1Sha256": "6334d398a6d924fa8708a4f32cf54bd3382c8613d320d397de1a47e75e90b77e",
+      "referenceFrame": "evidence/fitted-long-he-dialogue-02/after-advance.png",
+      "referenceSha256": "d83918851cb859e8ade57e6f4e743d5c97f59af108f67fe2c4432e8912dc6bdd",
+      "crops": [
+        [
+          480,
+          545,
+          800,
+          580
+        ],
+        [
+          325,
+          585,
+          960,
+          646
+        ]
+      ],
+      "scope": "Complete three-group Hebrew mixed sample plus full END 678 tail; one guarded Return and next-state review."
     }
   },
   "openings": {

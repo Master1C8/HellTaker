@@ -138,7 +138,7 @@ def layout_block(records, font_bytes, locale, budget):
                        'Caller must bind this layout to native consumers; this module grants no runtime acceptance.']}
 
 
-def fit_block(records, font_bytes, locale, budgets, *, max_lines):
+def fit_block(records, font_bytes, locale, budgets, *, max_lines, validate_layout=None):
     """Select the largest supplied size that fits every record and native slot.
 
     Callers supply measured, consumer-bound budgets and a readability floor by
@@ -162,6 +162,8 @@ def fit_block(records, font_bytes, locale, budgets, *, max_lines):
             result = layout_block(records, font_bytes, locale, budget)
             if len(result['lines']) > max_lines:
                 raise LayoutOverflow(f"Native explicit line limit exceeded: {len(result['lines'])} > {max_lines}")
+            if validate_layout is not None:
+                validate_layout(result)
         except LayoutOverflow as error:
             attempts.append({'fontSizePx': budget.font_size_px, 'status': 'rejected', 'reason': str(error)})
             continue

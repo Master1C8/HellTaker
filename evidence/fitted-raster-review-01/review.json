@@ -1,0 +1,107 @@
+{
+  "status": "Hebrew raster-bound repair verified; other current-recipe locale runs pending",
+  "runs": [
+    {
+      "run": "fitted-long-fa-opening-01",
+      "pid": 22027,
+      "processAbsent": true,
+      "restoration": "passed",
+      "fontSha256": "644f1fbb7481be1a12251a4f0d3cd1e93bedf50f9a0ad963eac1ef26ea8c60b6",
+      "frames": {
+        "native-window.png": "1a7924f869b7d2aa144acea3a739c599ac10ad678f0031b460093da90c49b9a7"
+      }
+    },
+    {
+      "run": "fitted-long-he-dialogue-01",
+      "pid": 22104,
+      "processAbsent": true,
+      "restoration": "passed",
+      "fontSha256": "c07091d12d29b88f72306b3eb3eddd4ad784e24438a631ceacf0312b0845cec5",
+      "frames": {
+        "after-advance.png": "ee1bc8654fd2e800cba51c1465e94a4e8ecaf8811f0f5ecf39e36c324d134940",
+        "native-window.png": "76b6b02c4a18779ca857b3eb06a2461ef8e701b2ca83e41a43d9a14ef55660f5"
+      }
+    },
+    {
+      "run": "fitted-long-hi-dialogue-01",
+      "pid": 22180,
+      "processAbsent": true,
+      "restoration": "passed",
+      "fontSha256": "7b12c90ad9b48f223061fc8872f23e7dd449ed038e471a5d4de25d2af68de95a",
+      "frames": {
+        "after-advance.png": "ed0c2310fc5354d1c722894f3c2e3d09ad4eb0af2360db0f1c939853ca7f1e0b",
+        "native-window.png": "96ab36fbee269d9bd9024467830224df78dc1cf0ff7678a85c0650f7ba6e7818"
+      }
+    },
+    {
+      "run": "fitted-long-th-dialogue-01",
+      "pid": 22258,
+      "processAbsent": true,
+      "restoration": "passed",
+      "fontSha256": "88eb83da31de062c77a3846ebfa2a41970fc5be3bf6614739344d62032f7224b",
+      "frames": {
+        "after-advance.png": "3fe485f013ad268d6ee7b2c5ed91c84a7bb6e1fe8f7636a72fe16babbd53969f",
+        "native-window.png": "76c5030545dd1d60e674be8829aaf1d8f43159c7772959e5b2da923c2a2b48af"
+      }
+    },
+    {
+      "run": "fitted-long-he-dialogue-02",
+      "pid": 23235,
+      "processAbsent": true,
+      "restoration": "passed",
+      "fontSha256": "2f03e3a0f32a877ad66912d223c5142415908d12faf17d483c81ae139baa27d1",
+      "frames": {
+        "after-advance.png": "d83918851cb859e8ade57e6f4e743d5c97f59af108f67fe2c4432e8912dc6bdd",
+        "native-window.png": "f388b710e13ae8accd978321724ca851f9304f5942b3e37f4921a596ea201750"
+      }
+    },
+    {
+      "run": "fitted-long-he-continuation-02",
+      "pid": 23487,
+      "processAbsent": true,
+      "restoration": "passed",
+      "fontSha256": "2f03e3a0f32a877ad66912d223c5142415908d12faf17d483c81ae139baa27d1",
+      "frames": {
+        "sample-menu.png": "2b9840aa072798aa5efe250d241a5ec4f01f6ba23f41e4f706cf55cd612511be",
+        "after-advance.png": "eda1e4985f99db2c06d8dfa07bf392809dbef41d8cb05f9541a7c286bb9ea81c",
+        "native-window.png": "5348cd60e621d6d2f7b23fcbd8bb006b4ae697bf75a6dacb89a306f8393555dd"
+      }
+    }
+  ],
+  "findings": {
+    "he31": "FAILED: first record wraps its final Hebrew letter to a second visual line; trailing record disappears. Exact planned width 959.853 fits 960 mathematically, but native output does not.",
+    "he30": "PASS: complete three-group first record and END 678 Hebrew tail visible on two lines; Latin words/digits retain order. Guarded Return reaches menu. Full final frames clean.",
+    "hi29": "Complete diagnostic block visible before the raster-bound recipe change; continuation not run.",
+    "th25": "Complete diagnostic block visible with explicit minimum 24 before raster-bound recipe change; continuation not run. Smaller size remains a diagnostic, not a global readability policy.",
+    "fa34": "Only unchanged English opening captured; no long-dialogue acceptance."
+  },
+  "repair": "Use actual requested ink plus original target cell for height; bound each baked advance and ink extent with integer-pixel outward rounding before accepting a candidate. This conservative bound does not claim Unity uses ceil exactly. Hebrew size31 bound=990 rejects; size30 fits and passes native review.",
+  "validation": {
+    "testsPassed": 29,
+    "originalNativeFiles": 258,
+    "originalTables": 47,
+    "previewNativeFiles": 258,
+    "previewTables": 47,
+    "allHashesMatch": true,
+    "nativeContinuationsVerified": [
+      "he30"
+    ],
+    "finalHebrewBuilderPayloadMatchesNativeTest": true
+  },
+  "attempts": [
+    "After actual-ink height budgeting, Thai minimum28 still rejected the complete block before any output. Width at28 was 1038.688 for a 960 field. Explicit minimum24 selected25 before the raster guard.",
+    "Updated static tests now select Thai24 under the conservative raster bound; this new candidate has no native screenshot yet.",
+    "Hebrew31 capture rejected visually, then shared rounding-bound mechanism selected30; no content was removed."
+  ],
+  "remaining": [
+    "Rebuild and verify remaining long-script candidates with the final raster-bound recipe, including continuation.",
+    "Explicit splitting of a single long logical record, font359, corpus-wide fitting and final readability approval.",
+    "Full translations, editorial acceptance and packaged deliverables remain incomplete."
+  ],
+  "scope": "No new game translations, texture/engine edits, original installation or save changes.",
+  "finalRecipes": {
+    "tools/build_shaped_dialogue_probe.py": "8c4a35e62a423d4a293cb5f6cf892bd2370cfd5c72ca0bdb1872387b42da50a6",
+    "helltaker_localization/display_layout.py": "2a2934e9a3b9483bc978a825b7f8d5d6ff0db9de1c8b6803bc26df5529681d74",
+    "helltaker_localization/display_baking.py": "4fa117db6dcad137ea73e70a9cb4dc964b1fe26de61033c6659116fd2fc42d55"
+  }
+}

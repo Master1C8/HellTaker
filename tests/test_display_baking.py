@@ -6,10 +6,25 @@ from pathlib import Path
 import UnityPy
 from fontTools.ttLib import TTFont
 from helltaker_localization import core
-from helltaker_localization.display_baking import bake_clusters, ClusterPool
+from helltaker_localization.display_baking import bake_clusters, ClusterPool, raster_width_bound
 
 
 class ClusterBakingTests(unittest.TestCase):
+    def test_raster_bound_covers_mixed_rounding_and_late_negative_bearing(self):
+        from itertools import product
+        import math
+        parts = [{'advance': 15, 'bounds': [0, -2, 15, 5]},
+                 {'advance': 15, 'bounds': [-30, -2, 10, 5]},
+                 {'advance': 15, 'bounds': [0, -2, 30, 5]}]
+        bound = raster_width_bound(parts, 10, 1)
+        for rounding in product((math.floor, math.ceil), repeat=len(parts)):
+            cursor = left = right = 0
+            for part, round_advance in zip(parts, rounding):
+                left = min(left, cursor + math.floor(part['bounds'][0] / 10))
+                right = max(right, cursor + math.ceil(part['bounds'][2] / 10))
+                cursor += round_advance(part['advance'] / 10)
+            self.assertLessEqual(max(cursor, right) - left, bound)
+
     @classmethod
     def setUpClass(cls):
         # Read the untouched original, independent of any temporary probe run.

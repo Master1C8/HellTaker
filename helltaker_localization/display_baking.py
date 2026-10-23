@@ -6,6 +6,22 @@ from fontTools.pens.transformPen import TransformPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 
 
+def raster_width_bound(parts, units_per_em, native_size):
+    """Conservative integer-pixel advances, including bearings and ink bounds.
+
+    Unity's dynamic glyph metrics may round each advance independently. This
+    bound covers floor/nearest/ceil rounding; it is not an inferred exact rule.
+    """
+    scale = native_size / units_per_em
+    minimum_cursor = maximum_cursor = left = right = 0
+    for part in parts:
+        left = min(left, minimum_cursor + math.floor(part['bounds'][0] * scale))
+        right = max(right, maximum_cursor + math.ceil(part['bounds'][2] * scale))
+        minimum_cursor += math.floor(part['advance'] * scale)
+        maximum_cursor += math.ceil(part['advance'] * scale)
+    return max(maximum_cursor, right) - left
+
+
 class ClusterPool:
     """Deterministic per-font reuse by serialized outline and advance, not text.
 

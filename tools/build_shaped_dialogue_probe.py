@@ -11,7 +11,8 @@ from fontTools.pens.recordingPen import DecomposingRecordingPen, RecordingPen
 from fontTools.pens.transformPen import TransformPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from helltaker_localization import core
-from helltaker_localization.display_layout import LayoutBudget, layout_block, fit_block
+from helltaker_localization.display_layout import LayoutBudget, LayoutOverflow, layout_block, fit_block, measure
+from helltaker_localization.display_shaping import shape_runs
 from tools.inventory_unity_assets import ui_text
 
 SAMPLES = {
@@ -33,10 +34,12 @@ def outlines(font):
     return result
 
 
-def build(locale, output, clusters=False, reuse_clusters=False, fit_long=False):
+def build(locale, output, clusters=False, reuse_clusters=False, fit_long=False, minimum_size=28):
     core.require(locale in SAMPLES, 'Explicit supported shaping probe locale required')
     core.require(not reuse_clusters or clusters, 'Cluster reuse requires cluster baking')
     core.require(not fit_long or clusters, 'Long fitting requires cluster baking')
+    core.require(type(minimum_size) is int and 24 <= minimum_size <= 36, 'Diagnostic minimum size must be 24 through 36')
+    core.require(fit_long or minimum_size == 28, 'Custom minimum size requires long fitting')
     output = Path(output)
     core.require(not output.exists(), 'Output already exists')
     root = Path('/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data')
@@ -79,10 +82,31 @@ def build(locale, output, clusters=False, reuse_clusters=False, fit_long=False):
     fitting = None
     if fit_long:
         records[0]['text'] = ' '.join([records[0]['text']] * 3)
-        ratio = (donor['hhea'].ascent - donor['hhea'].descent + donor['hhea'].lineGap) / donor['head'].unitsPerEm
+        # Budget the actual requested glyphs, not unrelated extrema in the
+        # donor's full repertoire. Preserve the original target cell metrics.
+        # Line-specific shaping and saved outlines are checked again below.
+        shaped_records = [shape_runs(r['text'], donor_bytes, locale) for r in records]
+        budgets = []
+        unit_scale = target['head'].unitsPerEm / field['fontSize']
+        for size in range(36, minimum_size - 1, -1):
+            ink = [measure(r, donor_bytes, size)['inkBoundsPx'] for r in shaped_records]
+            ascent = max(original_vertical['ascent'], *(math.ceil(b[3] * unit_scale) for b in ink))
+            descent = min(original_vertical['descent'], *(math.floor(b[1] * unit_scale) for b in ink))
+            line_height = (ascent - descent + original_vertical['lineGap']) / unit_scale * spacing
+            budgets.append(LayoutBudget(width, height, line_height, size))
+        def validate_raster(layout):
+            from helltaker_localization.display_baking import bake_clusters, ClusterPool, raster_width_bound
+            temporary = TTFont(BytesIO(target_bytes))
+            pool = ClusterPool(temporary)
+            for line in layout['lines']:
+                parts = bake_clusters(temporary, donor, line, 0xE100, field['fontSize'], pool,
+                                      display_scale=layout['budget']['font_size_px'] / field['fontSize'])
+                bound = raster_width_bound(parts, temporary['head'].unitsPerEm, field['fontSize'])
+                if bound > width:
+                    raise LayoutOverflow(f"Native raster advance bound exceeds width: {bound} > {width}")
         fitting = fit_block(records, donor_bytes, locale,
-                            [LayoutBudget(width, height, ratio * size, size) for size in range(36, 27, -1)],
-                            max_lines=2)
+                            budgets, max_lines=2, validate_layout=validate_raster)
+        fitting['metricBasis'] = 'Original target cell plus outward-rounded ink of complete requested records; final baked lines revalidated.'
         shaping_size = fitting['budget']['font_size_px']
     # Only width is provisional. Final height is checked after native glyph bounds
     # determine the expanded shared font metrics. Never emit a provisional pack.
@@ -279,9 +303,11 @@ if __name__ == '__main__':
     parser.add_argument('--clusters', action='store_true', help='Bake positioned clusters instead of whole-line glyphs')
     parser.add_argument('--reuse-clusters', action='store_true', help='Reuse exact serialized cluster outlines and metrics')
     parser.add_argument('--fit-long', action='store_true', help='Fit three repetitions of the first sample plus its complete tail')
+    parser.add_argument('--minimum-size', type=int, choices=range(24, 37), default=28,
+                        help='Explicit diagnostic floor for --fit-long; not a final readability policy')
     parser.add_argument('--opening-line', type=int, choices=(0, 1), default=0)
     args = parser.parse_args()
-    if args.opening_from and args.fit_long:
-        parser.error('--fit-long cannot be mixed with --opening-from')
-    result = opening_from_dialogue(args.locale, args.opening_from, args.output, args.opening_line) if args.opening_from else build(args.locale, args.output, args.clusters, args.reuse_clusters, args.fit_long)
+    if args.opening_from and (args.fit_long or args.minimum_size != 28):
+        parser.error('Fitting options cannot be mixed with --opening-from')
+    result = opening_from_dialogue(args.locale, args.opening_from, args.output, args.opening_line) if args.opening_from else build(args.locale, args.output, args.clusters, args.reuse_clusters, args.fit_long, args.minimum_size)
     print(json.dumps(result))

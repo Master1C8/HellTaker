@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "pid": 23487,
+  "stateKey": "sample-dialogue",
+  "locale": "he",
+  "packFingerprint": "5907caf2d132051626bb95718f83fe3f355a9e1b9dc814b98bab85ef078f6d36",
+  "fontPatchSha256": "2f03e3a0f32a877ad66912d223c5142415908d12faf17d483c81ae139baa27d1",
+  "referenceSha256": "d83918851cb859e8ade57e6f4e743d5c97f59af108f67fe2c4432e8912dc6bdd",
+  "frameSha256": "eda1e4985f99db2c06d8dfa07bf392809dbef41d8cb05f9541a7c286bb9ea81c",
+  "cropErrors": [
+    0.0,
+    0.0
+  ],
+  "action": "One Return; next-state verification required"
+}

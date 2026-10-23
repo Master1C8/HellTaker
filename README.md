@@ -971,3 +971,18 @@ swaps. Named guard variants retain their canonical locale and exact payload bind
 The menu has full-frame visual acceptance; an older cross-font pixel template
 was rejected and is not credited as automated acceptance. Other long complex-script
 samples, split-record reassembly and final readability/corpus checks remain pending.
+
+`evidence/fitted-raster-review-01` records an important counterexample: Hebrew at
+effective size 31 had measured width 959.853 in a 960-unit field, yet the native
+renderer wrapped the final letter and clipped the trailing record. The fitter now
+checks an outward-rounded per-cluster raster advance/ink bound before accepting a
+size. This bounds floor/nearest/ceil pixel rounding rather than asserting Unity's
+exact rounding rule. Size 31 has bound 990 and is rejected; size 30 displays the
+complete block and advances to the menu. The height estimate now uses requested
+ink plus original target metrics, with final baked geometry checked again.
+Twenty-nine focused tests include mixed-rounding bounds, the real Hebrew regression and explicit Thai
+floor rejection. `--minimum-size` permits a declared diagnostic floor (24–36),
+not a universal readability policy. Hindi29 and Thai25 captures from before the
+raster-bound change show complete blocks but no continuation; Persian34 has only
+an opening capture. They are not acceptance of the latest recipe. Remaining
+long-script candidates must be rebuilt and checked against the new bound.
