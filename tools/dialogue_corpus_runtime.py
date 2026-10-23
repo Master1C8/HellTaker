@@ -18,7 +18,15 @@ def verify(candidate):
         if path.name == 'layout.json':
             plans.append(path.parent)
     shaped = report.get('locale') == 'he' and 'compilation' in report
-    if shaped:
+    original_font = report.get('locale') == 'fr' and report.get('adapter') == 'original-font-latin-v1'
+    if original_font:
+        from tools.build_original_font_dialogue import build as build_original_font
+        layout_name, pack_name = report['layoutPlan'], report['tablePack']
+        core.require(layout_name in report['inputs'] and pack_name + '/pack.json' in report['inputs'],
+                     'Original-font layout and pack must be bound inputs')
+        original_layout = core.checked_path(core.PROJECT, layout_name)
+        original_pack = core.checked_path(core.PROJECT, pack_name)
+    elif shaped:
         from tools.build_shaped_dialogue_corpus import build as build_shaped
         corpora = [core.checked_path(core.PROJECT, name) for name in report['inputs']
                    if Path(name).name == 'dialogue-translation.json']
@@ -29,7 +37,9 @@ def verify(candidate):
         core.require(len(plans) == 1, 'Expected one complete layout plan')
     with tempfile.TemporaryDirectory(dir=core.PROJECT / 'build') as directory:
         rebuilt = Path(directory) / 'verified'
-        if shaped:
+        if original_font:
+            build_original_font(original_layout, original_pack, rebuilt)
+        elif shaped:
             build_shaped(corpora[0], packs[0], rebuilt)
         else:
             build(plans[0], rebuilt)

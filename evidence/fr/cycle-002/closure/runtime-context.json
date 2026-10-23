@@ -1,0 +1,83 @@
+{
+  "nodes": {
+    "level6:810:dialogueArray[1]": {
+      "talkText": [
+        -1
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [
+        2,
+        3
+      ],
+      "outcome": [
+        4,
+        2
+      ]
+    },
+    "level6:810:dialogueArray[2]": {
+      "talkText": [
+        4,
+        5
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        3
+      ]
+    },
+    "level6:810:dialogueArray[3]": {
+      "talkText": [
+        6
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 618
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        5
+      ]
+    }
+  },
+  "note": "Nontranslatable original node fields, including outcomes; never counted as translation IDs.",
+  "sharedResource": "Font 358 and full dialogue layout must be rebuilt and verified for the final target corpus."
+}

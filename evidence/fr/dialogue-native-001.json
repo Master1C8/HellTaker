@@ -1,0 +1,38 @@
+{
+  "status": "static resources and handled installation/restoration passed; not release accepted",
+  "candidate": "build/fr-dialogue-native-001",
+  "candidateSha256": "139b71e61773cbe2d35e9f2d6b2d0c4b919c480f66b2a1f0fc5d373608d87ea1",
+  "draftPack": "build/fr-dialogue-draft-002",
+  "layout": "build/fr-dialogue-layout-002.json",
+  "counts": {
+    "dialogueRecords": 516,
+    "tables": 47,
+    "scenes": 28,
+    "remappedBodyNodes": 402,
+    "preservedNodes": 19
+  },
+  "bodySizes": {
+    "36": 391,
+    "34": 5,
+    "32": 2,
+    "30": 4
+  },
+  "fontChanged": false,
+  "installation": "evidence/fr/dialogue-installation-001/report.json",
+  "tests": {
+    "layoutAndShaping": 14,
+    "sharedCompiler": 5,
+    "candidateTampering": 2
+  },
+  "baselineReadback": {
+    "nativeFiles": 258,
+    "tables": 47,
+    "gameRunning": false
+  },
+  "pending": [
+    "Independent editorial review (275-record closure retains prior corrections)",
+    "Native headers, choices, bold, scaled dialogue and progression",
+    "Established target-platform acceptance and final installable release"
+  ],
+  "sharedRecipeImpact": "Adding French to display_shaping.LOCALES changes a pinned recipe hash. Earlier Russian/Hebrew intermediate candidates require regeneration before current verifier reuse. Their existing payloads and captured runtime evidence are unchanged; no runtime regression asserted."
+}

@@ -1,0 +1,1351 @@
+{
+  "status": "static-budget-passed; native renderer unverified",
+  "locale": "fr",
+  "records": [
+    {
+      "id": "local/6.json:L0005",
+      "text": "Tu en trouveras peu ici. Heureusement, je connais un meilleur endroit."
+    },
+    {
+      "id": "local/6.json:L0006",
+      "text": "Prends ma main, s’il te plaît."
+    }
+  ],
+  "lines": [
+    {
+      "sourceId": "local/6.json:L0005",
+      "logical": "Tu en trouveras peu ici. Heureusement, je connais un meilleur endroit.",
+      "startUtf16": 0,
+      "endUtf16": 70,
+      "shaped": {
+        "logical": "Tu en trouveras peu ici. Heureusement, je connais un meilleur endroit.",
+        "locale": "fr",
+        "baseDirection": "ltr",
+        "fontSha256": "e9dcb2b502a53610381e2c55b2b5e334ba7ebb3a11da6210ab772f8ab814d21e",
+        "unitsPerEm": 1024,
+        "versions": {
+          "icu": [
+            78,
+            1,
+            0,
+            0
+          ],
+          "unicode": [
+            17,
+            0,
+            0,
+            0
+          ]
+        },
+        "runsInVisualOrder": [
+          {
+            "startUtf16": 0,
+            "endUtf16": 70,
+            "logical": "Tu en trouveras peu ici. Heureusement, je connais un meilleur endroit.",
+            "direction": "ltr",
+            "script": "Latn",
+            "glyphs": [
+              {
+                "glyphId": 184,
+                "sourceClusterUtf16": 0,
+                "advance": [
+                  568,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 428,
+                "sourceClusterUtf16": 1,
+                "advance": [
+                  554,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 625,
+                "sourceClusterUtf16": 2,
+                "advance": [
+                  194,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 280,
+                "sourceClusterUtf16": 3,
+                "advance": [
+                  458,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 351,
+                "sourceClusterUtf16": 4,
+                "advance": [
+                  562,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 625,
+                "sourceClusterUtf16": 5,
+                "advance": [
+                  194,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 420,
+                "sourceClusterUtf16": 6,
+                "advance": [
+                  349,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 400,
+                "sourceClusterUtf16": 7,
+                "advance": [
+                  354,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 362,
+                "sourceClusterUtf16": 8,
+                "advance": [
+                  516,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 428,
+                "sourceClusterUtf16": 9,
+                "advance": [
+                  554,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 451,
+                "sourceClusterUtf16": 10,
+                "advance": [
+                  468,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 280,
+                "sourceClusterUtf16": 11,
+                "advance": [
+                  458,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 400,
+                "sourceClusterUtf16": 12,
+                "advance": [
+                  358,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 237,
+                "sourceClusterUtf16": 13,
+                "advance": [
+                  480,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 408,
+                "sourceClusterUtf16": 14,
+                "advance": [
+                  405,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 625,
+                "sourceClusterUtf16": 15,
+                "advance": [
+                  194,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 397,
+                "sourceClusterUtf16": 16,
+                "advance": [
+                  545,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 280,
+                "sourceClusterUtf16": 17,
+                "advance": [
+                  458,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 428,
+                "sourceClusterUtf16": 18,
+                "advance": [
+                  554,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 625,
+                "sourceClusterUtf16": 19,
+                "advance": [
+                  194,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 317,
+                "sourceClusterUtf16": 20,
+                "advance": [
+                  277,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 266,
+                "sourceClusterUtf16": 21,
+                "advance": [
+                  436,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 317,
+                "sourceClusterUtf16": 22,
+                "advance": [
+                  277,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 577,
+                "sourceClusterUtf16": 23,
+                "advance": [
+                  250,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 625,
+                "sourceClusterUtf16": 24,
+                "advance": [
+                  194,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 76,
+                "sourceClusterUtf16": 25,
+                "advance": [
+                  680,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 280,
+                "sourceClusterUtf16": 26,
+                "advance": [
+                  458,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 428,
+                "sourceClusterUtf16": 27,
+                "advance": [
+                  554,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 400,
+                "sourceClusterUtf16": 28,
+                "advance": [
+                  354,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 280,
+                "sourceClusterUtf16": 29,
+                "advance": [
+                  458,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 428,
+                "sourceClusterUtf16": 30,
+                "advance": [
+                  554,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 408,
+                "sourceClusterUtf16": 31,
+                "advance": [
+                  405,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 280,
+                "sourceClusterUtf16": 32,
+                "advance": [
+                  458,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 349,
+                "sourceClusterUtf16": 33,
+                "advance": [
+                  836,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 280,
+                "sourceClusterUtf16": 34,
+                "advance": [
+                  458,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 351,
+                "sourceClusterUtf16": 35,
+                "advance": [
+                  562,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 420,
+                "sourceClusterUtf16": 36,
+                "advance": [
+                  349,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 578,
+                "sourceClusterUtf16": 37,
+                "advance": [
+                  250,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 625,
+                "sourceClusterUtf16": 38,
+                "advance": [
+                  194,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 334,
+                "sourceClusterUtf16": 39,
+                "advance": [
+                  263,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 280,
+                "sourceClusterUtf16": 40,
+                "advance": [
+                  458,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 625,
+                "sourceClusterUtf16": 41,
+                "advance": [
+                  194,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 266,
+                "sourceClusterUtf16": 42,
+                "advance": [
+                  431,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 362,
+                "sourceClusterUtf16": 43,
+                "advance": [
+                  516,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 351,
+                "sourceClusterUtf16": 44,
+                "advance": [
+                  562,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 351,
+                "sourceClusterUtf16": 45,
+                "advance": [
+                  562,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 237,
+                "sourceClusterUtf16": 46,
+                "advance": [
+                  480,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 317,
+                "sourceClusterUtf16": 47,
+                "advance": [
+                  277,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 408,
+                "sourceClusterUtf16": 48,
+                "advance": [
+                  405,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 625,
+                "sourceClusterUtf16": 49,
+                "advance": [
+                  194,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 428,
+                "sourceClusterUtf16": 50,
+                "advance": [
+                  554,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 351,
+                "sourceClusterUtf16": 51,
+                "advance": [
+                  562,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 625,
+                "sourceClusterUtf16": 52,
+                "advance": [
+                  194,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 349,
+                "sourceClusterUtf16": 53,
+                "advance": [
+                  836,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 280,
+                "sourceClusterUtf16": 54,
+                "advance": [
+                  458,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 317,
+                "sourceClusterUtf16": 55,
+                "advance": [
+                  277,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 340,
+                "sourceClusterUtf16": 56,
+                "advance": [
+                  277,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 340,
+                "sourceClusterUtf16": 57,
+                "advance": [
+                  277,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 280,
+                "sourceClusterUtf16": 58,
+                "advance": [
+                  458,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 428,
+                "sourceClusterUtf16": 59,
+                "advance": [
+                  554,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 400,
+                "sourceClusterUtf16": 60,
+                "advance": [
+                  378,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 625,
+                "sourceClusterUtf16": 61,
+                "advance": [
+                  194,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 280,
+                "sourceClusterUtf16": 62,
+                "advance": [
+                  458,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 351,
+                "sourceClusterUtf16": 63,
+                "advance": [
+                  562,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 273,
+                "sourceClusterUtf16": 64,
+                "advance": [
+                  545,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 400,
+                "sourceClusterUtf16": 65,
+                "advance": [
+                  354,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 362,
+                "sourceClusterUtf16": 66,
+                "advance": [
+                  516,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 317,
+                "sourceClusterUtf16": 67,
+                "advance": [
+                  277,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 420,
+                "sourceClusterUtf16": 68,
+                "advance": [
+                  349,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 577,
+                "sourceClusterUtf16": 69,
+                "advance": [
+                  250,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          }
+        ],
+        "status": "static-directional-shaping-only; layout and runtime pending"
+      },
+      "widthPx": 909.15625,
+      "inkHeightPx": 28.90625,
+      "inkBoundsPx": [
+        0.0,
+        -7.1875,
+        907.5625,
+        21.71875
+      ],
+      "advancePx": 909.15625
+    },
+    {
+      "sourceId": "local/6.json:L0006",
+      "logical": "Prends ma main, s’il te plaît.",
+      "startUtf16": 0,
+      "endUtf16": 30,
+      "shaped": {
+        "logical": "Prends ma main, s’il te plaît.",
+        "locale": "fr",
+        "baseDirection": "ltr",
+        "fontSha256": "e9dcb2b502a53610381e2c55b2b5e334ba7ebb3a11da6210ab772f8ab814d21e",
+        "unitsPerEm": 1024,
+        "versions": {
+          "icu": [
+            78,
+            1,
+            0,
+            0
+          ],
+          "unicode": [
+            17,
+            0,
+            0,
+            0
+          ]
+        },
+        "runsInVisualOrder": [
+          {
+            "startUtf16": 0,
+            "endUtf16": 30,
+            "logical": "Prends ma main, s’il te plaît.",
+            "direction": "ltr",
+            "script": "Latn",
+            "glyphs": [
+              {
+                "glyphId": 160,
+                "sourceClusterUtf16": 0,
+                "advance": [
+                  529,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 400,
+                "sourceClusterUtf16": 1,
+                "advance": [
+                  354,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 280,
+                "sourceClusterUtf16": 2,
+                "advance": [
+                  458,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 351,
+                "sourceClusterUtf16": 3,
+                "advance": [
+                  562,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 273,
+                "sourceClusterUtf16": 4,
+                "advance": [
+                  545,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 408,
+                "sourceClusterUtf16": 5,
+                "advance": [
+                  405,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 625,
+                "sourceClusterUtf16": 6,
+                "advance": [
+                  194,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 349,
+                "sourceClusterUtf16": 7,
+                "advance": [
+                  836,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 237,
+                "sourceClusterUtf16": 8,
+                "advance": [
+                  480,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 625,
+                "sourceClusterUtf16": 9,
+                "advance": [
+                  194,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 349,
+                "sourceClusterUtf16": 10,
+                "advance": [
+                  836,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 237,
+                "sourceClusterUtf16": 11,
+                "advance": [
+                  480,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 317,
+                "sourceClusterUtf16": 12,
+                "advance": [
+                  277,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 351,
+                "sourceClusterUtf16": 13,
+                "advance": [
+                  562,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 578,
+                "sourceClusterUtf16": 14,
+                "advance": [
+                  250,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 625,
+                "sourceClusterUtf16": 15,
+                "advance": [
+                  194,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 408,
+                "sourceClusterUtf16": 16,
+                "advance": [
+                  405,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 613,
+                "sourceClusterUtf16": 17,
+                "advance": [
+                  260,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 317,
+                "sourceClusterUtf16": 18,
+                "advance": [
+                  277,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 340,
+                "sourceClusterUtf16": 19,
+                "advance": [
+                  277,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 625,
+                "sourceClusterUtf16": 20,
+                "advance": [
+                  194,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 420,
+                "sourceClusterUtf16": 21,
+                "advance": [
+                  340,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 280,
+                "sourceClusterUtf16": 22,
+                "advance": [
+                  458,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 625,
+                "sourceClusterUtf16": 23,
+                "advance": [
+                  194,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 397,
+                "sourceClusterUtf16": 24,
+                "advance": [
+                  545,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 340,
+                "sourceClusterUtf16": 25,
+                "advance": [
+                  277,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 237,
+                "sourceClusterUtf16": 26,
+                "advance": [
+                  480,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 321,
+                "sourceClusterUtf16": 27,
+                "advance": [
+                  277,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 420,
+                "sourceClusterUtf16": 28,
+                "advance": [
+                  349,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "glyphId": 577,
+                "sourceClusterUtf16": 29,
+                "advance": [
+                  250,
+                  0
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          }
+        ],
+        "status": "static-directional-shaping-only; layout and runtime pending"
+      },
+      "widthPx": 366.84375,
+      "inkHeightPx": 28.6875,
+      "inkBoundsPx": [
+        0.0,
+        -6.875,
+        365.25,
+        21.8125
+      ],
+      "advancePx": 366.84375
+    }
+  ],
+  "budget": {
+    "width_px": 960,
+    "height_px": 120,
+    "line_height_px": 60,
+    "font_size_px": 32
+  },
+  "usedHeightPx": 120,
+  "limits": [
+    "Explicit line-cell budget; actual native baseline/metrics must be bound separately.",
+    "Trailing spaces preserved and measured conservatively.",
+    "Caller must bind this layout to native consumers; this module grants no runtime acceptance."
+  ],
+  "fitting": {
+    "attempts": [
+      {
+        "fontSizePx": 36,
+        "status": "rejected",
+        "reason": "Composed dialogue exceeds height budget at record: local/6.json:L0006"
+      },
+      {
+        "fontSizePx": 34,
+        "status": "rejected",
+        "reason": "Composed dialogue exceeds height budget at record: local/6.json:L0006"
+      },
+      {
+        "fontSizePx": 32,
+        "status": "selected"
+      }
+    ],
+    "maxLines": 2,
+    "allowedSizes": [
+      36,
+      34,
+      32,
+      30,
+      28
+    ],
+    "scope": "Largest fitting supplied size; no native acceptance or readability approval."
+  }
+}

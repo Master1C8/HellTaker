@@ -1,0 +1,36 @@
+import unittest
+from pathlib import Path
+import UnityPy
+from helltaker_localization import core
+from helltaker_localization.display_shaping import shape_runs
+from helltaker_localization.display_layout import LayoutBudget, fit_block
+
+
+class FrenchDialogueLayoutTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        path=Path('/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data/sharedassets0.assets')
+        raw=path.read_bytes()
+        if core.sha(raw)!=core.read_json(core.PROJECT/'evidence/unity-discovery-v2/source-files.json')['sharedassets0.assets']['sha256']:
+            raise ValueError('Original font baseline changed')
+        asset=next(o.assets_file for o in UnityPy.load(raw).objects)
+        cls.font=bytes(asset.objects[358].read_typetree()['m_FontData'])
+
+    def test_french_accents_ligature_and_controls_keep_logical_spans(self):
+        text='« Œuvre, café et crêpes ? » Appuyez sur [ENTER or A].'
+        shaped=shape_runs(text,self.font,'fr')
+        self.assertEqual(shaped['baseDirection'],'ltr')
+        self.assertEqual(''.join(r['logical'] for r in shaped['runsInVisualOrder']),text)
+        self.assertTrue(all(g['glyphId']>0 for r in shaped['runsInVisualOrder'] for g in r['glyphs']))
+        result=fit_block([{'id':'quote','text':text}],self.font,'fr',
+                         [LayoutBudget(960,120,60,36)],max_lines=2)
+        self.assertEqual(''.join(r['logical'] for r in result['lines']),text)
+        self.assertEqual(result['lines'][0]['startUtf16'],0)
+        self.assertEqual(result['lines'][-1]['endUtf16'],len(text.encode('utf-16-le'))//2)
+
+    def test_french_configuration_does_not_accept_a_cyrillic_fallback(self):
+        shape_runs('Salut',self.font,'fr')
+        with self.assertRaisesRegex(ValueError,'Unsupported script'):
+            shape_runs('Привет',self.font,'fr')
+        with self.assertRaisesRegex(ValueError,'Unsupported shaping locale'):
+            shape_runs('Salut',self.font,'unknown')

@@ -7,7 +7,7 @@
     "resources/dialogue-scope.json": "dc6a109e74929b7cad94ff7a111ecfe617177249275278828adf370268ada1d0",
     "resources/special-scenes.json": "4fbc7a1477592f442c3d602ee89dab65110c795cd8a734b21b197eff8ac74b60",
     "data/games/helltaker/locales/fr.json": "152f0df28dcfbd561de486894e4ff1ed1c39f5371f27b6fb88000d21682b5813",
-    "translations/fr/translation.json": "89e4f3461652cd7766e6c881db7b662dce23e368db3eb9d628089db7f0d79e1f",
+    "translations/fr/translation.json": "f60bab125668d51d13629b4e08583ffe712bb34558f442c8ab14a22b384f3889",
     "evidence/fr/cycle-001/font-preflight.json": "f78a45197ff7fdb4d755d16ce4f1773d5b68f2adbac6e23d6c6060900cc100f8"
   },
   "gateRecordCount": 515,
@@ -537,7 +537,7 @@
         "local/6.json:L0002": "25f7e3f96b624e2c59515ba0c3d5d0b4bf262857fb1a63c4a61d0833baea1b3c",
         "local/6.json:L0003": "6d5ac838f7c1c417eb50353679b1743f06be2ee0dc20d5df20373cffa399e24d",
         "local/6.json:L0004": "b4cd9af8e9de70d3f4a1ef17c90680dba898acde60b90ce28e429f345852307b",
-        "local/6.json:L0005": "6afabb78e0f18dc472546f0175a26617f8c239a470663a2e83874a272a8f8125",
+        "local/6.json:L0005": "379e53428acbc04bfdffa722aa7efb66f3ea4f52467965b36b6e9a5db66e075d",
         "local/6.json:L0006": "b68e4f2b7d6ee9fd39a1b9979bbcb4a10458a1744bc0207bbf92311e643c23ff",
         "local/6.json:L0007": "76b84a26975042c7ddcc518887e16a7d63464ef4c71e67946450af1d9ef77d78",
         "local/6.json:L0008": "24cb124d49b2c893e4e2ea9151400480173dd046d2ce169202497c54c2ec1d5a",
@@ -796,7 +796,7 @@
         "local/6.json:L0002": "25f7e3f96b624e2c59515ba0c3d5d0b4bf262857fb1a63c4a61d0833baea1b3c",
         "local/6.json:L0003": "6d5ac838f7c1c417eb50353679b1743f06be2ee0dc20d5df20373cffa399e24d",
         "local/6.json:L0004": "b4cd9af8e9de70d3f4a1ef17c90680dba898acde60b90ce28e429f345852307b",
-        "local/6.json:L0005": "6afabb78e0f18dc472546f0175a26617f8c239a470663a2e83874a272a8f8125",
+        "local/6.json:L0005": "379e53428acbc04bfdffa722aa7efb66f3ea4f52467965b36b6e9a5db66e075d",
         "local/6.json:L0006": "b68e4f2b7d6ee9fd39a1b9979bbcb4a10458a1744bc0207bbf92311e643c23ff",
         "local/6.json:L0007": "76b84a26975042c7ddcc518887e16a7d63464ef4c71e67946450af1d9ef77d78",
         "local/6.json:L0008": "24cb124d49b2c893e4e2ea9151400480173dd046d2ce169202497c54c2ec1d5a",
@@ -858,5 +858,6 @@
     "Full-corpus resources and layout",
     "Installable final package and target-platform progression acceptance"
   ],
-  "pretranslationGate": "evidence/fr/cycle-001/special-gate.json"
+  "pretranslationGate": "evidence/fr/cycle-001/special-gate.json",
+  "resourceFitDelta": "evidence/fr/cycle-002/findings.json"
 }

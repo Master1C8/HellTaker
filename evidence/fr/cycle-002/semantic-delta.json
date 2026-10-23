@@ -1,0 +1,11 @@
+{
+  "status": "author-reviewed resource-fit correction; independent review pending",
+  "changedSourceIds": [
+    "local/6.json:L0005"
+  ],
+  "reason": "Preserves few angels, the lucky opportunity and a better place; removes redundant phrasing to fit two rows at size 32 without lowering the size floor. Paired hand-request line remains unchanged.",
+  "unchangedRecords": 515,
+  "closure": "evidence/fr/cycle-002/closure/manifest.json",
+  "priorAudit": "evidence/fr/cycle-001/semantic-review.json",
+  "independentReview": "Not performed; prior eight corrections remain included in the 275-record review context."
+}
