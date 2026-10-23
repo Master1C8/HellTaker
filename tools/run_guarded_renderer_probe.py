@@ -9,7 +9,8 @@ ap.add_argument('--capture-backend',choices=['oculix','native-window'],default='
 ap.add_argument('--probe-pack',type=Path,default=ROOT/'evidence/renderer-probe-01/pack')
 ap.add_argument('--font-patch',type=Path)
 ap.add_argument('--composed-bundle',type=Path,help='Verified Russian draft bundle; applies all payload files temporarily')
-ap.add_argument('--dialogue-pair',type=Path,help='Verified appended-row opening scene/table diagnostic; capture only')
+ap.add_argument('--dialogue-pair',type=Path,help='Verified appended-row opening diagnostic; optional bound single advance')
+ap.add_argument('--dialogue-pair-guard',help='Reviewed pair opening guard; required for one advance')
 ap.add_argument('--test-failure-after-dialogue-write',action='store_true')
 ap.add_argument('--test-failure-after-bundle-writes',type=int,help='Inject failure after this many bundle writes; never launches')
 ap.add_argument('--advance-once',action='store_true')
@@ -33,8 +34,10 @@ ap.add_argument('--test-failure-after-table',action='store_true',help='Exercise 
 ap.add_argument('--start-from-configuration',action='store_true');args=ap.parse_args()
 if args.composed_bundle and (args.font_patch or args.phase1_repair or args.secret_path_repair):
     raise ValueError('Composed bundle cannot be mixed with individual native layers')
-if args.dialogue_pair and (args.composed_bundle or args.font_patch or args.phase1_repair or args.secret_path_repair or args.advance_once or args.capture_backend!='native-window'):
-    raise ValueError('Dialogue pair requires isolated native capture without other layers or progression')
+if args.dialogue_pair and (args.composed_bundle or args.font_patch or args.phase1_repair or args.secret_path_repair or args.advance_to_main_menu or args.advance_reviewed_sample or args.opening_reviewed_sample or args.capture_backend!='native-window' or args.initial_screen!='opening-prompt' or (args.advance_once and not args.dialogue_pair_guard)):
+    raise ValueError('Dialogue pair requires isolated native capture and its reviewed guard for one advance')
+if args.dialogue_pair_guard and (not args.dialogue_pair or not args.advance_once):
+    raise ValueError('Pair guard requires a dialogue pair and one advance')
 if args.test_failure_after_dialogue_write and not args.dialogue_pair:
     raise ValueError('Dialogue failure injection requires a dialogue pair')
 if args.opening_reviewed_sample and (not args.advance_once or not args.font_patch or args.composed_bundle or args.advance_to_main_menu or args.opening_reference_locale!='en' or args.initial_screen!='opening-prompt' or args.capture_backend!='native-window'):
@@ -104,7 +107,13 @@ if args.font_patch:
     if sha(font_original)!=patch['sourceSha256'] or sha(font_payload)!=patch['patchSha256']:raise RuntimeError('Font patch hash mismatch')
     (run/'original-sharedassets0.assets').write_bytes(font_original)
     state['fontPatch']={'sourceSha256':sha(font_original),'patchSha256':sha(font_payload),'restoration':'pending'}
-sample_binding=opening_binding=None
+sample_binding=opening_binding=pair_binding=None
+if args.dialogue_pair_guard:
+    from tools.probe_dialogue_pair_guard import binding as bind_pair, inspect as inspect_pair
+    pair_binding=bind_pair(args.dialogue_pair_guard,pair_verification)
+    state['dialoguePairGuard']=pair_binding
+    state['recipes']['probe_dialogue_pair_guard.py']=sha((ROOT/'tools/probe_dialogue_pair_guard.py').read_bytes())
+    state['pairGuardRegistrySha256']=sha((ROOT/'resources/dialogue-pair-guards.json').read_bytes())
 if args.opening_reviewed_sample:
     from tools.probe_sample_guard import binding, inspect as inspect_sample
     opening_binding=binding(args.opening_reviewed_sample,args.probe_pack,args.font_patch,'opening-prompt')
@@ -199,7 +208,9 @@ try:
                     initial_screen=detect_russian_entry(run/'native-window.png')
                 state['detectedInitialScreen']=initial_screen
                 if initial_screen=='opening-prompt':
-                    if opening_binding:
+                    if pair_binding:
+                        guard=json.dumps(inspect_pair(run/'native-window.png',proc.pid,pair_binding,runtime))
+                    elif opening_binding:
                         guard=json.dumps(inspect_sample(run/'native-window.png',proc.pid,opening_binding,runtime))
                     else:
                         guard=subprocess.check_output(['/Users/antonkrutov/Desktop/This is police/.venv-localization/bin/python',str(ROOT/'tools/probe_opening_guard.py'),str(run/'native-window.png'),'--pid',str(proc.pid),'--reference-locale',args.opening_reference_locale],text=True,timeout=10)

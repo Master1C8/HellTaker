@@ -1,0 +1,38 @@
+{
+  "compiled-opening-01": {
+    "status": "visually-reviewed",
+    "stateKey": "opening-prompt",
+    "sceneSha256": "589dea10e7edc443ded17181a27b6405b39df81cff0ffa5da45db9696e95ec2b",
+    "tableSha256": "ada87c6365ac2be008baa279676e92138fca5ddca76cc8b71649374d89271b88",
+    "fontAssetSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+    "referenceFrame": "evidence/dialogue-opening-runtime-01/native-window.png",
+    "referenceSha256": "b6932f25da06664b686d345fbdc52d238285b22da811fac8cb5171307df0681a",
+    "crops": [
+      [
+        475,
+        580,
+        810,
+        645
+      ]
+    ],
+    "scope": "Reviewed compiled opening marker and unchanged ENTER/A prompt; only one Return, next-state review required."
+  },
+  "long-source-size30-01": {
+    "status": "visually-reviewed",
+    "stateKey": "opening-prompt",
+    "sceneSha256": "589dea10e7edc443ded17181a27b6405b39df81cff0ffa5da45db9696e95ec2b",
+    "tableSha256": "b271d2bd8ccde88c1b2b7533989acc719cecb8885d2dcdcb398380826147369f",
+    "fontAssetSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+    "referenceFrame": "evidence/dialogue-long-30-runtime-01/native-window.png",
+    "referenceSha256": "1b2692a1c4a4572fff0901688395a9354265ee3e63405328340e0b4697903cfd",
+    "crops": [
+      [
+        310,
+        580,
+        970,
+        660
+      ]
+    ],
+    "scope": "Full original long sentence plus original continuation prompt, all three visual lines reviewed. One Return only; verify following introduction and default size."
+  }
+}

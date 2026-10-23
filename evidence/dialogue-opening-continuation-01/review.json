@@ -1,0 +1,30 @@
+{
+  "status": "appended-row opening continuation verified",
+  "run": "evidence/dialogue-opening-continuation-01",
+  "pid": 8900,
+  "processAbsent": true,
+  "visualReview": "Compiled opening marker and intact prompt displayed; one guarded Return reached the original Beelzebub introduction with both original dialogue lines. Full frames clean and reviewed.",
+  "frames": {
+    "after-advance.png": "29161615bdc5895ca4b37f355e5a8cb661b8c3c2f7071d3ffa711b1de50dfd81",
+    "native-window.png": "cf8de4568c6239dff0ddd228f0e7e5a184fb28c44a5a4ce4ffbf41c79eb1a4e9"
+  },
+  "guard": "Exact table, scene, font asset and reviewed pixels required before the existing PID/foreground-bound Return helper.",
+  "validation": {
+    "testsPassed": 13,
+    "negativeGuards": [
+      "Changed scene binding rejected",
+      "Changed installed table rejected",
+      "Changed prompt pixels rejected with explicit image-mismatch reason"
+    ],
+    "originalNativeFiles": 258,
+    "originalTables": 47,
+    "previewNativeFiles": 258,
+    "previewTables": 47,
+    "allHashesMatch": true
+  },
+  "limits": [
+    "One opening-to-introduction transition only; not full scene or branch coverage.",
+    "No measured long-line fitting or shaped PUA encoding in this pair.",
+    "No textures, engine, original installation or authored translation changes."
+  ]
+}

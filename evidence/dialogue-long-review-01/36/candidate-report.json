@@ -1,0 +1,24 @@
+{
+  "status": "static paired carrier/scene verified; native runtime untested",
+  "scene": "level0",
+  "table": "local/m1.json",
+  "sourceSceneSha256": "bab7d65cd7fcec18f622738dc378488d640b14629c1f5cc881fb82f7938ed4d8",
+  "compiledSceneSha256": "589dea10e7edc443ded17181a27b6405b39df81cff0ffa5da45db9696e95ec2b",
+  "compiledTableSha256": "675e1f2df1a2768ce0c5986f2436dda461a775e8885756a7f3f00680387bb897",
+  "changedObjects": [
+    414
+  ],
+  "verifiedObjects": 489,
+  "inputs": {
+    "/Users/antonkrutov/Desktop/HellTaker/build/dialogue-long-36-01/plan/review.json": "fb38d4e379108ecff24bb9c0139904e9b335e3929d3ec9c87b85fe3526dd8aa7",
+    "/Users/antonkrutov/Desktop/HellTaker/evidence/unity-discovery-v2/game-fields.json": "203b52d61dae116f516a292bdb83e669bb71dfdf5d9ceedd3fa7c07f234332b8",
+    "/Users/antonkrutov/Desktop/HellTaker/evidence/scene-fields-v2/objects.json": "820dde366944785b34a7ba5eaca0349e882afa40c33a3b883e08106224380f9c",
+    "/Users/antonkrutov/Desktop/HellTaker/tools/build_dialogue_scene_plan.py": "e35d9886b0101e5350e2b606896578168882365f2dfa8da04bce3ba72378eada",
+    "/Users/antonkrutov/Desktop/HellTaker/helltaker_localization/dialogue_scene.py": "7b5fdc4ef205f272c6da223cd5e9844425f51c8cc109f5aeed2df1db786f5357"
+  },
+  "limits": [
+    "Diagnostic source-English split only; no measured layout or shaped glyph encoding.",
+    "The scene and table must be applied together with rollback; no installer is implemented here.",
+    "Original installation, textures, engine and translations unchanged."
+  ]
+}

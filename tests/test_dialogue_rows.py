@@ -36,6 +36,23 @@ class DialogueRowTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Incomplete logical'):
             self.run_plan(block)
 
+    def test_generated_size_preserves_logical_text_and_rejects_unsafe_inputs(self):
+        block = copy.deepcopy(self.block)
+        block['displayFontSize'] = 30
+        payload, report = self.run_plan(block)
+        self.assertEqual([r[0] for r in core.split_table(payload)[3:]],
+                         ['<size=30>Alpha </size>', '<size=30>Beta</size>'])
+        self.assertEqual(''.join(r['logical'] for r in report['remaps'][0]['lines']), 'Alpha Beta')
+        for size in (27, 37, True, 30.0, '30'):
+            block['displayFontSize'] = size
+            with self.assertRaisesRegex(ValueError, 'Diagnostic font size'):
+                self.run_plan(block)
+        block['displayFontSize'] = 30
+        block['records'][0]['text'] = 'Alpha <eta'
+        block['lines'][1]['logical'] = '<eta'
+        with self.assertRaisesRegex(ValueError, 'plain logical text'):
+            self.run_plan(block)
+
     def test_unterminated_source_gets_boundary_without_shifting_original_rows(self):
         self.table = self.table[:-4]  # Remove final UTF-16LE CRLF only.
         original = core.split_table(self.table)

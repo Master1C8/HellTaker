@@ -1,0 +1,76 @@
+{
+  "status": "controlled native long-block sizing and continuation verified; general compiler incomplete",
+  "sourceId": "local/11_1.json:L0026",
+  "sentence": "Why yes, I've built it myself. You'd be surprised what kind of stuff can be made from the very fabric of darkness.",
+  "observed": {
+    "36": "Full sentence wraps onto two lines, following original continuation prompt absent. Reproduces composed-block clipping.",
+    "30": "Same complete sentence and original prompt visible on three lines. Size tags interpreted, no literal markup. Full frame clean.",
+    "continuation": "Exact-input and reviewed-pixel guarded Return reaches original Beelzebub introduction, both lines visible at ordinary size; full frame clean."
+  },
+  "runs": [
+    {
+      "run": "dialogue-long-36-runtime-01",
+      "pid": 13694,
+      "restoration": "passed",
+      "processAbsent": true,
+      "files": {
+        "native-window-windows.json": "3035f928ee22caec858cff05a6f5514849603d719bb235d75c9b3bc69982ccc9",
+        "state.json": "36e3f5f6e40455bf7bd25bd05bc57a08db833172ff9bb3588f3bb2d665e7d408",
+        "capture.json": "d47d7d6b4a1ee591ebd20951cded60678f0e59323e15d61b9bb71fd234a1f58c",
+        "windows.json": "3035f928ee22caec858cff05a6f5514849603d719bb235d75c9b3bc69982ccc9",
+        "native-window.png": "643097a3de307eb78f023608f60fac123b586f2aea7ef8a4f90ed8c51110b620"
+      }
+    },
+    {
+      "run": "dialogue-long-30-runtime-01",
+      "pid": 13934,
+      "restoration": "passed",
+      "processAbsent": true,
+      "files": {
+        "native-window-windows.json": "82af57779e41d6a86de92566ed3999ed8c72c781b08af7e62052831993505173",
+        "state.json": "de90cd7a4d8f86642c9eae9b0d0e4acd5d87114e14b3d5283a8c93be2d56d72e",
+        "capture.json": "65adb1e378cd1493d7d7075be71979168be9c637d94dc7f13daead1ab635a790",
+        "windows.json": "82af57779e41d6a86de92566ed3999ed8c72c781b08af7e62052831993505173",
+        "native-window.png": "1b2692a1c4a4572fff0901688395a9354265ee3e63405328340e0b4697903cfd"
+      }
+    },
+    {
+      "run": "dialogue-long-30-continuation-01",
+      "pid": 14370,
+      "restoration": "passed",
+      "processAbsent": true,
+      "files": {
+        "native-window-windows.json": "27e03969b0e81620d56d390b0ca68a7cc0d93bc0ddd39aca7ceb48fc0c773c25",
+        "state.json": "9c7bae9396dd2e4f2e318ba945ea3fcd35245be64f539177ad3e394145de008b",
+        "advance-action.json": "556f847ac9abee16d153d0c5df7667e4640994d7cef8287d3e5028fd4262eebc",
+        "capture.json": "cb7ed83efdfd7495665bebc5682601efa48ea087152fbfb203473305a558fee3",
+        "opening-guard.json": "9ffd55e9d46e6792619b423e473dbfe8409e544b6e4e46aafd4dccfd88dab2f2",
+        "windows.json": "27e03969b0e81620d56d390b0ca68a7cc0d93bc0ddd39aca7ceb48fc0c773c25",
+        "after-advance.png": "e57081d98ba0d046bfba8f00619b8c8c84aebf064b4a22c85605c63f051a2f12",
+        "after-advance-windows.json": "27e03969b0e81620d56d390b0ca68a7cc0d93bc0ddd39aca7ceb48fc0c773c25",
+        "native-window.png": "2443064cf946ed589ae0b76acbbb13ccf17b1ab38160e4200dd7a72373698084"
+      }
+    }
+  ],
+  "validation": {
+    "testsPassed": 14,
+    "originalNativeFiles": 258,
+    "originalTables": 47,
+    "previewNativeFiles": 258,
+    "previewTables": 47,
+    "allHashesMatch": true,
+    "followingDialogueTextPixelsEqualUnmodifiedIntroduction": true
+  },
+  "recipes": {
+    "tools/build_dialogue_long_probe.py": "d526333db5e6a74970469bd834582c708c24dd77b2fc2f6816b4b366ef5dbc5f",
+    "helltaker_localization/dialogue_rows.py": "56d1ea90add050d5dca1fe51d1c2d16aedf5442ca1d3d7efa705e15cb98d65c4",
+    "tools/run_guarded_renderer_probe.py": "c00c658caaf5d9aba49ea7432f3f2988377241c209fa0da37a19e7a048c7d318",
+    "tools/probe_dialogue_pair_guard.py": "0a7cd983c9ad28031361dcfb8ab71e393f1ca2076f8fe0d107263492f83194e8"
+  },
+  "limits": [
+    "English source sentence in diagnostic opening route, not its original story scene.",
+    "Fixed size comparison, not automatic measured fitting or final readability approval.",
+    "Native automatic Latin wrapping does not establish explicit shaped line breaks or line-specific bidi for complex scripts.",
+    "No new translations, texture edits, engine edits, publication, or original installation changes."
+  ]
+}

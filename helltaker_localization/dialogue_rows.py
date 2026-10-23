@@ -19,6 +19,9 @@ def append_display_rows(table, expected_sha256, blocks):
     additions, remaps = [], []
     for block in blocks:
         indices, records, lines = block['indices'], block['records'], block['lines']
+        size = block.get('displayFontSize')
+        core.require(size is None or (type(size) is int and 28 <= size <= 36),
+                     'Diagnostic font size must be an integer from 28 through 36')
         core.require(1 <= len(indices) <= 2 and len(indices) == len(records), 'Expected one or two original speech slots')
         core.require(all(type(i) is int and 0 <= i < len(original) for i in indices), 'Invalid speech index or choice sentinel')
         core.require([original[i][0] for i in indices] == block['expectedSourceRows'], 'Original speech values changed')
@@ -39,14 +42,19 @@ def append_display_rows(table, expected_sha256, blocks):
                 core.require(end > start or not raw, 'Unexpected empty span')
                 logical = raw[2 * start:2 * end].decode('utf-16-le')
                 core.require(line['logical'] == logical, 'Line text differs from logical span')
+                if size is not None:
+                    core.require('<' not in logical and '>' not in logical,
+                                 'Sized diagnostic requires plain logical text')
                 core.require(not any(c in logical for c in '\r\n\x00\v\f\u0085\u2028\u2029'),
                              'Embedded row delimiter in display line')
                 offset, cursor, consumed = end, cursor + 1, consumed + 1
             core.require(consumed > 0 and offset == len(raw) // 2, 'Incomplete logical record coverage')
         core.require(cursor == len(lines), 'Unexpected or reordered source record')
         new_indices = list(range(len(original) + len(additions), len(original) + len(additions) + len(lines)))
-        additions.extend((line['logical'], '\r\n') for line in lines)
+        additions.extend(((f"<size={size}>" + line['logical'] + '</size>')
+                          if size is not None else line['logical'], '\r\n') for line in lines)
         remaps.append({'nodeId': block['nodeId'], 'expectedIndices': indices, 'compiledIndices': new_indices,
+                       'displayFontSize': size,
                        'sourceIds': [record['id'] for record in records], 'lines': [
                            {key: line[key] for key in ('sourceId', 'startUtf16', 'endUtf16', 'logical')} for line in lines]})
     payload = core.join_table(carrier_prefix + additions)

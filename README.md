@@ -915,10 +915,28 @@ two application tests.
 
 `tools/build_dialogue_opening_probe.py` produces a recognizable appended-row
 opening pair. The guarded runner's `--dialogue-pair` path accepts only the opening
-scene/table, rejects other layers and progression, and restores both resources.
+scene/table, rejects other layers, and restores both resources. One Return is
+allowed only with a reviewed `--dialogue-pair-guard` bound to the exact scene,
+table, font asset and screenshot pixels.
 `evidence/dialogue-opening-review-01` records a real capture: appended rows 23/24
 display `COMPILED FIRST LINE` above the intact ENTER/A prompt. The runner's own
 between-write failure injection launches no game and restores both files; all
 12 focused tests pass. Original and preview baselines were verified afterward.
-This proves native appended-row dispatch and the existing two-slot newline, not
-measured long-line wrapping, shaped encoding or continuation on the new path.
+`evidence/dialogue-opening-continuation-01` additionally verifies that one guarded
+Return reaches the original Beelzebub introduction. This proves native appended-row
+dispatch and continuation, not measured long-line wrapping or shaped encoding.
+
+`tools/build_dialogue_long_probe.py` compares the complete original 114-character
+sentence `local/11_1.json:L0026` plus the original ENTER/A prompt in the opening
+route. At the original size 36, the sentence wraps and the prompt disappears.
+At size 30, generated `<size=30>` wrappers let native automatic wrapping display
+the entire sentence and prompt on three visible lines. Logical text and original
+table rows remain unchanged. `evidence/dialogue-long-review-01/review.json` records
+the controlled comparison and guarded continuation; the following introduction's
+text pixels exactly match the original-size introduction. All 14 focused tests
+pass and all original/preview native and table hashes match their baselines.
+Size markup is confined to diagnostic compiled rows;
+authored-translation validation still rejects unreviewed markup changes. The helper
+rejects noninteger/out-of-range sizes and nested markup. This controlled result is
+not an automatic fitting policy, final readability approval, or proof of complex-script
+line reordering. Those remain required before the shared renderer gate can pass.

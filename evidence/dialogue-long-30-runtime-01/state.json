@@ -1,0 +1,77 @@
+{
+  "status": "capture-pending-review",
+  "beforeSha256": "493499f7af63166f080cb0a778485bd8bb2498ed80973f1a2e5846cdb5dbab36",
+  "probeSha256": "b271d2bd8ccde88c1b2b7533989acc719cecb8885d2dcdcb398380826147369f",
+  "probePack": null,
+  "target": "/Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/local/m1.json",
+  "backup": "/Users/antonkrutov/Desktop/HellTaker/evidence/dialogue-long-30-runtime-01/original-m1.bin",
+  "restoration": "passed",
+  "dialoguePair": {
+    "path": "/Users/antonkrutov/Desktop/HellTaker/build/dialogue-long-30-01/candidate",
+    "verification": {
+      "status": "static paired carrier/scene verified; native runtime untested",
+      "scene": "level0",
+      "table": "local/m1.json",
+      "sourceSceneSha256": "bab7d65cd7fcec18f622738dc378488d640b14629c1f5cc881fb82f7938ed4d8",
+      "compiledSceneSha256": "589dea10e7edc443ded17181a27b6405b39df81cff0ffa5da45db9696e95ec2b",
+      "compiledTableSha256": "b271d2bd8ccde88c1b2b7533989acc719cecb8885d2dcdcb398380826147369f",
+      "changedObjects": [
+        414
+      ],
+      "verifiedObjects": 489,
+      "inputs": {
+        "/Users/antonkrutov/Desktop/HellTaker/build/dialogue-long-30-01/plan/review.json": "e4d9dadda6b96a950abf48157aa613f5d3e2e7b1c6da3db7cbee368676ae19f3",
+        "/Users/antonkrutov/Desktop/HellTaker/evidence/unity-discovery-v2/game-fields.json": "203b52d61dae116f516a292bdb83e669bb71dfdf5d9ceedd3fa7c07f234332b8",
+        "/Users/antonkrutov/Desktop/HellTaker/evidence/scene-fields-v2/objects.json": "820dde366944785b34a7ba5eaca0349e882afa40c33a3b883e08106224380f9c",
+        "/Users/antonkrutov/Desktop/HellTaker/tools/build_dialogue_scene_plan.py": "e35d9886b0101e5350e2b606896578168882365f2dfa8da04bce3ba72378eada",
+        "/Users/antonkrutov/Desktop/HellTaker/helltaker_localization/dialogue_scene.py": "7b5fdc4ef205f272c6da223cd5e9844425f51c8cc109f5aeed2df1db786f5357"
+      },
+      "limits": [
+        "Diagnostic source-English split only; no measured layout or shaped glyph encoding.",
+        "The scene and table must be applied together with rollback; no installer is implemented here.",
+        "Original installation, textures, engine and translations unchanged."
+      ]
+    },
+    "files": {
+      "helltaker_osx.app/Contents/Resources/Data/level0": {
+        "beforeSha256": "bab7d65cd7fcec18f622738dc378488d640b14629c1f5cc881fb82f7938ed4d8",
+        "candidateSha256": "589dea10e7edc443ded17181a27b6405b39df81cff0ffa5da45db9696e95ec2b",
+        "restoration": "passed"
+      },
+      "local/m1.json": {
+        "beforeSha256": "493499f7af63166f080cb0a778485bd8bb2498ed80973f1a2e5846cdb5dbab36",
+        "candidateSha256": "b271d2bd8ccde88c1b2b7533989acc719cecb8885d2dcdcb398380826147369f",
+        "restoration": "passed"
+      }
+    },
+    "installedPayloadVerified": true
+  },
+  "arguments": [
+    "--output",
+    "evidence/dialogue-long-30-runtime-01",
+    "--dialogue-pair",
+    "build/dialogue-long-30-01/candidate",
+    "--capture-backend",
+    "native-window",
+    "--start-from-configuration"
+  ],
+  "recipes": {
+    "run_guarded_renderer_probe.py": "c00c658caaf5d9aba49ea7432f3f2988377241c209fa0da37a19e7a048c7d318",
+    "probe_advance_opening.swift": "1e4e1b097873f801c712ee5cf9cfe4d5383e32699da3ef4b36d51c7e1840bec5",
+    "probe_start_configuration.swift": "8abe2cca4166dcd89b8b746efbef95f2a9bb8690c3b7101b12545f4d57856e8b",
+    "probe_window_inventory.swift": "91a2af2d4e23aad5ccc52aeaf3903595828210657c100836fb3204dbacebb5ba",
+    "probe_opening_guard.py": "cb1ca5adfe0cd7d6dfaec69ad4848d79b4137b91f2fca56e4bd0c366076e24ff",
+    "probe_menu_guard.py": "062991bff1c88ba0838ed42fb020147024b2934eb2dd8fde4d335883f0d04871",
+    "probe_chapter_guard.py": "041dce0257ff1ec045f0c8d77119e97978d3fbc4d945bff175361041e159d588",
+    "probe_examtaker_intro_guard.py": "68d43c306ffee8134fd6bc2a928bb31c4a8b13d952a639e35b8112624fecaedb",
+    "probe_phase1_guard.py": "9ab2d7f6d645d67aa3ea873cd0be089424a1486440b6f28daef0424cb94112b8",
+    "dialogue_scene_runtime.py": "b4f1c66cc2937905af741b8b866585e2614c98516400f7b8df976866da702f95",
+    "build_dialogue_scene_plan.py": "e35d9886b0101e5350e2b606896578168882365f2dfa8da04bce3ba72378eada",
+    "composed_bundle_runtime.py": "8227f7ebdec7142a3680629bb8bc5c3572f7b84b972739e5e6f4cdc2f5554546"
+  },
+  "originalRepairs": [],
+  "pid": 13934,
+  "captureBackend": "native-window",
+  "captureExitCode": 0,
+  "processExitCode": -15
+}
