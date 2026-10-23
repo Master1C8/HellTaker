@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "pid": 10683,
+  "stateKey": "review-return",
+  "referenceSha256": "7cbedb2f58da8246231da7b83542bc4c061cf6e6c7c53c1f5e2bacf976c59ce4",
+  "frameSha256": "34c718fc8e95e8f272f2633374b4453b2178f0091124d91e0beecd226abfe288",
+  "observedState": "Reviewed complete Turkish void prompt and protected input token",
+  "verticalAlignment": 0,
+  "cropErrors": [
+    0.0
+  ]
+}

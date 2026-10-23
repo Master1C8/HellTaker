@@ -1,0 +1,89 @@
+{
+  "locale": "tr",
+  "status": "partial native acceptance; full release pending",
+  "candidate": "build/tr-dialogue-native-001",
+  "candidateSha256": "33b9d3febe5d9b46f17061f3792cdd6e3faa48fbd3feb5f1aa6bd9ff9f32ca16",
+  "pid": 10683,
+  "processExitCode": 0,
+  "runnerExitCode": 1,
+  "shutdown": "Foreground guard rejected command 12; runner exited with failure after preview restoration. Exact process confirmed absent.",
+  "visualReview": {
+    "status": "pass for listed frames only",
+    "frames": [
+      {
+        "file": "evidence/tr/dialogue-runtime-001/run/native-window.png",
+        "sha256": "7cbedb2f58da8246231da7b83542bc4c061cf6e6c7c53c1f5e2bacf976c59ce4",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0020",
+          "local/m1.json:L0021"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/tr/dialogue-runtime-001/run/after-01.png",
+        "sha256": "ac96fb6611f62c3579a6d2a13cb9cf95982e20e0282365c0d32cc262a104a94b",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0001",
+          "local/m1.json:L0002",
+          "local/m1.json:L0003"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/tr/dialogue-runtime-001/run/after-11.png",
+        "sha256": "ce7805cd398ba2f482c0185f4cb16e65c1bdd6c6b3f86976da60c3910a13b27f",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/4.json:L0001",
+          "local/4.json:L0002",
+          "local/4.json:L0003",
+          "local/4.json:L0004",
+          "local/4.json:L0005"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      }
+    ],
+    "uniqueSourceIds": [
+      "local/4.json:L0001",
+      "local/4.json:L0002",
+      "local/4.json:L0003",
+      "local/4.json:L0004",
+      "local/4.json:L0005",
+      "local/m1.json:L0001",
+      "local/m1.json:L0002",
+      "local/m1.json:L0003",
+      "local/m1.json:L0020",
+      "local/m1.json:L0021"
+    ],
+    "uniqueSourceIdCount": 10
+  },
+  "completedGuardedKeyCount": 11,
+  "rejectedCommand": 12,
+  "route": "Chapter Select to IV; built-in Skip Puzzle; Malina greeting and both choices reached; choice-result progression unverified.",
+  "malinaSize30Regression": "after-11 shows complete local/4.json:L0002 and L0003 in two rows at size 30 and both choices without clipping. No successful-response capture exists.",
+  "captureMethod": "Native exact-PID window-ID capture. Existing fallback for documented Oculix cursor startup incompatibility.",
+  "restoration": {
+    "status": "passed",
+    "independentlyVerifiedBaselineFiles": 305,
+    "processAbsent": true,
+    "saveProtection": "Runner read-only sandbox allowed only Unity log writes."
+  },
+  "limitations": [
+    "Author visual review, not independent editorial review.",
+    "Full opening narration, other recruitment scenes, hints, death branches, Examtaker, endings and other platforms unverified.",
+    "Menus used only for navigation; no menu localization acceptance.",
+    "Puzzle solving not tested.",
+    "The delayed after-11 capture already contains choices; the extra transition is not attributed to an additional authorized key. Command 12 was rejected by the foreground guard; no repeated input was submitted."
+  ]
+}

@@ -1561,8 +1561,8 @@
       "authoredRecords": 516,
       "address": "Familiar singular sen for most dialogue and narrator listener. Professional Pandemonica and Lucy-to-Loremaster use polite siz forms; domestic Pandemonica uses familiar forms. Turkish grammar remains gender-neutral; preserve canonical identities and collective Cerberus.",
       "editorial": "All 515 preparation pairs read; ten consolidated corrections; 14 special-scene decisions accepted by author; ordinary thanks row authored afterward. Independent 366-record closure pending.",
-      "resources": "All 402 body blocks fit; body size counts: {'36': 400, '32': 1, '30': 1}. Original font retained. Actual body, header, choice and bold rendering remain unverified.",
-      "runtime": "not-run",
+      "resources": "All 402 body blocks fit: 400 at size 36, one at 32 and one at 30. Original font retained. Malina size-30 greeting and both choices passed bounded native review. Pandemonica size-32 spike advice and remaining native consumers/progression still require acceptance.",
+      "runtime": "Partial native acceptance: 10 source IDs in 3 reviewed frames, 11 completed guarded keys. Initial narrator introduction and Chapter IV size-30 Malina greeting and both choices were readable. Command 12 failed foreground guard; choice-result progression unverified. Remaining scenes/platforms pending.",
       "next": "Complete independent review and artifact-bound native/platform acceptance; continue remaining locale authoring.",
       "wording": "translations/tr/wording.json",
       "compiledDraft": "translations/tr/dialogue-translation.json",
@@ -1572,7 +1572,9 @@
       "draftFingerprint": "a5c7099a5a4042570cbe1e4a029e6f2558250f3a897efaef1bf069014626e191",
       "nativeCandidate": "build/tr-dialogue-native-001",
       "resourceEvidence": "evidence/tr/dialogue-native-001.json",
-      "installationEvidence": "evidence/tr/dialogue-installation-001/report.json"
+      "installationEvidence": "evidence/tr/dialogue-installation-001/report.json",
+      "runtimeEvidence": "evidence/tr/dialogue-runtime-001/review.json",
+      "feasibility": "Full-corpus resources and reversible installation passed; bounded native dialogue acceptance recorded."
     }
   }
 }

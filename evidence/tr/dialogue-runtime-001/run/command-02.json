@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-01.png",
+  "sha256": "ac96fb6611f62c3579a6d2a13cb9cf95982e20e0282365c0d32cc262a104a94b",
+  "crops": [
+    [
+      400,
+      545,
+      880,
+      640
+    ]
+  ],
+  "observedState": "Reviewed Turkish Beelzebub title and complete introduction",
+  "verticalTolerance": 0
+}

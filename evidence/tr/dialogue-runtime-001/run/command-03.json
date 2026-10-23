@@ -1,0 +1,15 @@
+{
+  "action": "down",
+  "reference": "after-02.png",
+  "sha256": "c50fa1b9a1290bfc74802d0406b1951482336fadf61ac492206b99d6dfcf7db0",
+  "crops": [
+    [
+      320,
+      595,
+      960,
+      700
+    ]
+  ],
+  "observedState": "Main menu New Game selected; navigating to Chapter Select",
+  "verticalTolerance": 0
+}

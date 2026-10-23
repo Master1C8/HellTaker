@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "native-window.png",
+  "sha256": "7cbedb2f58da8246231da7b83542bc4c061cf6e6c7c53c1f5e2bacf976c59ce4",
+  "crops": [
+    [
+      420,
+      580,
+      860,
+      640
+    ]
+  ],
+  "observedState": "Reviewed complete Turkish void prompt and protected input token",
+  "verticalTolerance": 0
+}
