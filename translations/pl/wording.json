@@ -1,0 +1,178 @@
+{
+  "locale": "pl",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "glossarySha256": "26ce6a693af7db212e4bd5a8b2fc3a40300819518165cd845af4783cbbdfc003",
+  "headers": {
+    "•  Pandemonica, the Tired Demon  •": "•  Pandemonica, Zmęczona Demonka  •",
+    "•  Azazel, the Curious Angel  •": "•  Azazel, Ciekawski Anioł  •",
+    "•  Helltaker  •": "•  Helltaker  •",
+    "•  Cerberus, the Triple Demon  •": "•  Cerberus, Potrójna Demonka  •",
+    "•  Police  •": "•  Policja  •",
+    "•  Justice, the Awesome Demon  •": "•  Justice, Odjazdowa Demonka  •",
+    "•  Lucifer, the CEO of Hell  •": "•  Lucifer, Dyrektorka Generalna Piekła  •",
+    "•  Malina, the Sour Demon  •": "•  Malina, Zgorzkniała Demonka  •",
+    "•  Modeus, the Lustful Demon  •": "•  Modeus, Lubieżna Demonka  •",
+    "•  Pandemonica, the Sadistic Demon  •": "•  Pandemonica, Sadystyczna Demonka  •",
+    "•  Judgement, the High Prosecutor  •": "•  Judgement, Najwyższa Prokuratorka  •",
+    "•  Zdrada, the Bitch Demon  •": "•  Zdrada, Demonka-Suka  •",
+    "•  Beelzebub, The Great Fly  •": "•  Beelzebub, Wielka Mucha  •",
+    "•  ???  •": "•  ???  •",
+    "•  Ancient Inscription  •": "•  Pradawna Inskrypcja  •",
+    "•  Loremaster, the Science Demon  •": "•  Loremaster, Demonka Nauki  •",
+    "•  Lucifer, the Maid Demon  •": "•  Lucifer, Demonka Pokojówka  •",
+    "•  Subject 67  •": "•  Obiekt 67  •",
+    "•  Justice, the Apple Pie Demon  •": "•  Justice, Demonka Szarlotki  •"
+  },
+  "shared": {},
+  "files": {
+    "local/1.json": {
+      "2": "Pandemonica, Piekielna Obsługa Klienta.",
+      "3": "Czym mogę panu służyć?",
+      "4": "U mnie coś wymyślimy.",
+      "5": "Może to ja mógłbym służyć TOBIE?",
+      "6": "Myślał pan, że wyjdzie z Piekła żywy? Co za urojenia.",
+      "7": "Ujęła twoją twarz w dłonie i skręciła ci kark z zawodową delikatnością.",
+      "8": "Miło, że pan proponuje. Naprawdę przydałaby mi się kawa.",
+      "9": "Bez niej nie jestem sobą."
+    },
+    "local/1h.json": {
+      "2": "Szukasz porady, lecz nie masz kogo zapytać.",
+      "3": "Nie znalazłeś jeszcze żadnych uroczych demonek.",
+      "4": "A choćbym była nie wiem jak urocza, jestem tylko narratorką.",
+      "5": "Znajdź panny godne haremu, a będziesz mógł zamęczać je pytaniami do woli."
+    },
+    "local/2.json": {
+      "2": "Ty i ja. Teraz.",
+      "3": "Zgoda. Bez pytań.",
+      "4": "Nie mam czasu. Zbieram dziewczyny.",
+      "5": "Zawsze tak mówią... i zawsze próbują uciec.",
+      "6": "Na wszelki wypadek muszę ci połamać kolana.",
+      "7": "Wyciągnęła młot. Nie zapowiadało się to ładnie.",
+      "8": "Harem demonek? Biedny głupcze... Rozerwą cię na strzępy, a ja MUSZĘ to zobaczyć."
+    },
+    "local/2h.json": {
+      "2": "Skoro podróżujemy razem, równie dobrze mogę wykonywać swoją pracę.",
+      "3": "Zauważył pan, ile siły woli pochłania zwiedzanie Piekła? Tutaj, gdy siła woli się kończy, pan umiera.",
+      "4": "Chodzenie po kolcach pochłania dwa razy więcej siły woli.",
+      "5": "Sztuka polega na tym, by spędzać na kolcach jak najmniej czasu.",
+      "6": "Dziękujemy za skorzystanie z Piekielnej Obsługi Klienta.",
+      "7": "Jak ocenia pan zadowolenie z udzielonej pomocy w skali od 1 do 10?",
+      "8": "Dziękujemy za opinię. Jesteśmy do usług.",
+      "9": "Ojej... Jeszcze nigdy nie dostałam dziesiątki..."
+    },
+    "local/3.json": {
+      "2": "Jesteś człowiekiem? Prawdziwym człowiekiem? Prosimy, zabierz nas ze sobą.",
+      "3": "Zgoda. Bez pytań.",
+      "4": "Robi się zbyt łatwo. Mam pytania.",
+      "5": "Tak! Nareszcie! Czas zdeprawować świat śmiertelników!",
+      "6": "Potrzebujemy człowieka, żeby przekroczyć bramę Piekła. Nie musisz jednak być w jednym kawałku.",
+      "7": "Rzuciły się na ciebie jak wściekłe psy. Z psimi odgłosami włącznie. Było to tak urocze, że dostałeś zawału."
+    },
+    "local/3h.json": {
+      "3": "Porada? Proste. Pomiń wszystkie zagadki, zbierz wszystkie suki i zajmijmy się tym, do czego służy harem.",
+      "4": "Proszę wybaczyć Modeus. Większość demonów jest taka jak ona. Żądzę grzechu mamy we krwi, trudno ją poskromić.",
+      "5": "A co do zagadki... Proszę nie tracić zbyt wiele czasu na kopanie tych nieumarłych niewolników, a wszystko pójdzie dobrze."
+    },
+    "local/4.json": {
+      "2": "Świetnie, kolejni bezmózdzy idioci... Twojej paskudnej gęby jeszcze nie widziałam.",
+      "3": "W co ty pogrywasz?",
+      "4": "Chętnie bym z tobą pograł.",
+      "5": "Cudowne uczucie. Proszę, obrażaj mnie dalej.",
+      "6": "Że co... w gry wideo? Jasne, czemu nie. Byle pasowały ci turowe gry strategiczne.",
+      "7": "Fantastycznie. Mam szczęście do kolejnych zboczonych masochistów.",
+      "8": "Zamachnęła się i z twojego rozszarpanego gardła trysnęła fontanna krwi."
+    },
+    "local/4h.json": {
+      "3": "Nie wygląda pan na kogoś, kto potrzebuje tu pomocy.",
+      "4": "A może chciał pan tylko porozmawiać?",
+      "5": "Hej, czujesz to? Pomarańcza, jagody i... wódka?",
+      "6": "Nie ma wątpliwości. To musi być Malina.",
+      "7": "Udaje niedostępną, ale może ją rozgryziesz.",
+      "8": "Wtedy wszyscy razem spędzimy czas i będzie FAJNIE!"
+    },
+    "local/5.json": {
+      "2": "Siema. Słyszałam o twoim haremie. Wchodzę w to.",
+      "3": "Czekaj. Coś czuję, że tego pożałuję.",
+      "4": "To już właściwie nie harem. Gramy tylko w turowe gry strategiczne.",
+      "5": "Ja pierdolę. Pozwól, że skrócę twoje męki.",
+      "6": "Obraz zaczął ci się rozmywać. Ostatnie, co dostrzegłeś, to nóż wbity po rękojeść między twoje żebra.",
+      "7": "Trudno, i tak idę z tobą. No dalej, spróbuj mnie powstrzymać."
+    },
+    "local/5h.json": {
+      "3": "Co? Nigdy nie grałeś w rytmiczne dungeon crawlery?",
+      "4": "Jeśli rytm kolców ci nie pasuje, pokop trochę kamieni, aż zacznie pasować.",
+      "5": "Śmierdzi tu dymem. Zdrada musi być blisko.",
+      "6": "O nie... Tylko nie to..."
+    },
+    "local/6.json": {
+      "2": "Wielkie nieba! Co żywy człowiek robi w Piekle? Niezwykłe.",
+      "3": "Szukam demonek.",
+      "4": "Szukam aniołów.",
+      "5": "Niewielu tu znajdziesz. Na szczęście znam lepsze miejsce.",
+      "6": "Proszę, chwyć mnie za rękę.",
+      "7": "Kto by pomyślał, że kłamstwo zaprowadzi cię do nieba.",
+      "8": "Pożegnaj się jednak ze swoim haremem demonek.",
+      "9": "Och, ty też? Niech zgadnę, praca o Współczesnym Grzechu? A może Demonologia? Powinniśmy połączyć siły."
+    },
+    "local/6h.json": {
+      "4": "Nie licz na mnie, jeśli chodzi o podpowiedzi do zagadek. Nie jestem nerdem.",
+      "5": "Może idź się zabić na jakichś kolcach. Będzie zabawnie.",
+      "6": "Moja siostra zawsze taka jest. Nie wierzę, że ją zaprosiłeś...",
+      "7": "No właśnie. Co ci strzeliło do głowy, stary?",
+      "8": "Ale dobrze, że zaprosiłeś Malinkę.",
+      "9": "Za dużo czasu spędza sama, grając w najbardziej nerdowskie gry, jakie w życiu widziałam.",
+      "10": "Możesz się łaskawie zamknąć?",
+      "11": "Wiesz, jak ją to podnieca?",
+      "12": "Kiedyś, jak ona...",
+      "13": "Zabij jedną z nas. Mnie albo ją. Proszę. Szybko.",
+      "14": "*ZABIJ OBIE*",
+      "15": "*ZABIJ SIĘ*",
+      "16": "Proszę dać im spokój. Z czasem pan przywyknie.",
+      "17": "Co ty wyprawiasz? Hej! Cze-",
+      "18": "Miałeś dość. Postanowiłeś posłuchać rady Zdrady i zabiłeś się na kolcach."
+    },
+    "local/7.json": {
+      "2": "Ej, rozwiązałeś tę zagadkę? Ale odjazd!",
+      "3": "Trochę się namęczyłem. Dołączysz do mojego haremu?",
+      "4": "Po prostu pominąłem ją w menu. Dołączysz do mojego haremu?",
+      "5": "Nie musisz pytać. Nie przepuściłabym żadnej imprezy.",
+      "6": "Sama bym dokładnie tak zrobiła.",
+      "7": "Jasne, chodźmy. Im nas więcej, tym weselej, co?"
+    },
+    "local/7h.json": {
+      "3": "Ta wygląda na trudną. Znalezienie idealnej kolejności ruchów może wymagać trochę prób.",
+      "4": "Proszę się nie spieszyć. Panna Modeus dzieli się ze mną swoim mocno wypaczonym poglądem na miłość.",
+      "5": "...może dojść do przemocy, więc umiar jest ważny. Ludzie umierają, jeśli kochasz ich za mocno.",
+      "6": "Fascynujące. Proszę, rozwiń tę myśl. Chcę poznać wszystkie szczegóły."
+    },
+    "local/8.json": {
+      "2": "Nareszcie się spotykamy. Przeszedłeś wszystkie moje próby i dowiodłeś, że jesteś godzien.",
+      "3": "Oddaj mi swoją duszę, a uczynię cię moim najcenniejszym niewolnikiem.",
+      "4": "Tak, moja królowo!",
+      "5": "Nie, dziękuję. Ale możesz dołączyć do mojego haremu.",
+      "6": "Cóż za gorliwa duszyczka...",
+      "7": "Gdy uklęknąłeś, pocałowała cię w czoło, a twoje życie rozpłynęło się bez śladu.",
+      "8": "Co próbujesz osiągnąć? Myślisz, że podporządkujesz demony swojej woli?",
+      "9": "Nazywaj mnie panem. I pytaj o pozwolenie, zanim się odezwiesz.",
+      "10": "Mogę zaoferować kawę, turowe gry strategiczne i czekoladowe naleśniki.",
+      "11": "Widzę, że muszę ci pokazać, gdzie twoje miejsce.",
+      "12": "Wykonała gest dłonią, a cała twoja krew zamieniła się w ocet. Trudno opisać to uczucie.",
+      "13": "Naprawdę? To wszystko? Przychodzisz tu i próbujesz mnie przekupić naleśnikami?",
+      "14": "Masz szczęście, że mam słabość do naleśników.",
+      "15": "Chyba mnie przekonałeś. Ten twój harem może się jednak okazać zabawny."
+    }
+  },
+  "unchangedReasons": {
+    "local/10_az.json:L0002": "Canonical proper name retained under the approved Polish glossary.",
+    "local/10_ce.json:L0002": "Canonical proper name retained under the approved Polish glossary.",
+    "local/10_ed.json:L0002": "Canonical proper name retained under the approved Polish glossary.",
+    "local/10_ju.json:L0002": "Canonical proper name retained under the approved Polish glossary.",
+    "local/10_lu.json:L0002": "Canonical proper name retained under the approved Polish glossary.",
+    "local/10_ma.json:L0002": "Canonical proper name retained under the approved Polish glossary.",
+    "local/10_mo.json:L0002": "Canonical proper name retained under the approved Polish glossary.",
+    "local/10_pm.json:L0003": "Canonical proper name retained under the approved Polish glossary.",
+    "local/10_xx.json:L0002": "Canonical proper name retained under the approved Polish glossary.",
+    "local/10_zd.json:L0002": "Canonical proper name retained under the approved Polish glossary.",
+    "local/11.json:L0004": "Canonical proper name retained under the approved Polish glossary."
+  }
+}
