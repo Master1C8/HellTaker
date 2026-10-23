@@ -61,7 +61,7 @@
       "9": "Wow... Non avevo mai preso un dieci..."
     },
     "local/3.json": {
-      "2": "Sei un umano? Un vero umano? Ti prego, portaci con te.",
+      "2": "Sei un umano? Un vero umano? Ti preghiamo, portaci con te.",
       "3": "Affare fatto. Niente domande.",
       "4": "Sta diventando troppo facile. Ho delle domande.",
       "5": "Sì! Finalmente! È ora di corrompere il mondo mortale!",
@@ -70,7 +70,7 @@
     },
     "local/3h.json": {
       "3": "Un consiglio? Facile. Salta tutti gli enigmi, raduna tutte le troie e passiamo alle vere attività da harem.",
-      "4": "Perdoni Modeus. Quasi tutti i demoni sono come lei. La brama di peccare è nel nostro sangue, è difficile contenerla.",
+      "4": "Perdoni Modeus. La maggior parte dei demoni è come lei. La brama di peccare è nel nostro sangue, è difficile contenerla.",
       "5": "Quanto all’enigma... Cerchi di non perdere troppo tempo a prendere a calci quegli schiavi non morti e se la caverà."
     },
     "local/4.json": {
@@ -539,7 +539,8 @@
       "46": "FINE"
     },
     "local/m.json": {
-      "34": "Frammento di un rituale. Sapere proibito, senza dubbio."
+      "34": "Frammento di un rituale. Sapere proibito, senza dubbio.",
+      "31": "Grazie per aver giocato!"
     }
   },
   "unchangedReasons": {

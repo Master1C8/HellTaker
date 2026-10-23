@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "locale": "it",
-  "status": "pretranslation gate pending complete semantic review",
+  "status": "author pretranslation gate passed; independent review pending",
   "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
   "inputs": {
     "resources/source.json": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
     "resources/dialogue-scope.json": "dc6a109e74929b7cad94ff7a111ecfe617177249275278828adf370268ada1d0",
     "resources/special-scenes.json": "4fbc7a1477592f442c3d602ee89dab65110c795cd8a734b21b197eff8ac74b60",
     "data/games/helltaker/locales/it.json": "7dfe89447887789cda1d56f6a471237c77586a40adfb94526be3d2a010ffac8d",
-    "translations/it/translation.json": "f51adc7efd25c7e0d6f494494abb05d1b04357d571523bff42610e3a985f8d7b"
+    "translations/it/translation.json": "6a1dd55203d77f7807e4894b18d9f3f368d9669f0ba6bf9a98444ba8d833a673"
   },
   "gateRecordCount": 515,
   "cases": {
     "subject-666": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Keep Soggetto 66, lotto sperimentale 6, Tre sei, death of 66 and correction to Soggetto 67. Preserve Soggetto non-66 and anonymous labels until the source reveal.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -68,7 +68,7 @@
       }
     },
     "sin-chain-labels": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Keep ego, avidità, lussuria and disperazione in order, uppercase threats and Macchina del Peccato. Punishment is postponed, not cancelled. Excluded Latin phase labels unchanged.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -127,7 +127,7 @@
       }
     },
     "romance-inversion": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Romantic comedy and a normal date are perversity to Modeus; loving too much literally kills. Keep her direct proposal, knee threat and recruitment response distinct.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -159,7 +159,7 @@
       }
     },
     "skip-meta": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Keep menu skipping references and distinct UCCIDILE ENTRAMBE / UCCIDITI options. Original branch identities, including anomalous source outcome, remain untouched.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -202,7 +202,7 @@
       }
     },
     "abyss-ritual": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Preserve false Re dell’Inferno offer, portale di esilio senza ritorno, confinement, lack of madness, darkness, isolation, delayed form reveal, interrupted titles and unreliable narration. Ritual inputs unchanged.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -304,7 +304,7 @@
       }
     },
     "maid-callback": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Justice suggests fare la cameriera per gioco; Lucifer later is la Demone Cameriera and wants her crown back. Preserve ownership direction and offer to enslave Lucifer.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -341,7 +341,7 @@
       }
     },
     "justice-name": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Justice remains a proper name. Preserve la Demone Fantastica and la Demone delle Torte di Mele; Parli del diavolo contrasts with benedizione.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -372,7 +372,7 @@
       }
     },
     "service-and-coffee": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Professional Pandemonica uses lei, domestic Pandemonica tu. Preserve serving direction, rating 1 to 10, first ten, tired/sadistic change, broken fingers, exact 5:15pm and espresso doppio.",
       "positive": "Offering to serve leads to coffee; rating ten retains the surprised response; coffee changes the persona.",
       "negative": "Reject swapped service roles, altered rating range or a softened threat that removes the reversal.",
@@ -412,7 +412,7 @@
       }
     },
     "gaming-double-meaning": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "A che gioco stai giocando / giocare con te resolves into strategia a turni. Preserve masochistic choice and lethal rejection. Necropoli remains a faction. Rhythm advice uses kicking rocks and spuntoni.",
       "positive": "The play-together choice reaches the strategy-game response; asking for insults reaches the original fatal branch.",
       "negative": "Reject a translation that removes the flirtation, turns strategies into a sexual activity, or changes spike timing advice.",
@@ -476,7 +476,7 @@
       }
     },
     "angel-self-deception": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Azazel/Loremaster remain female despite grammatical angelo. Preserve research curiosity, student past, disguise claim, missing halo, hesitation and denial without premature revelation.",
       "positive": "Looking for angels retains the heaven/departure result; Loremaster interrupts her own halo realization.",
       "negative": "Reject explicit confirmation that the disguise story is true or an explanatory addition revealing the fall before the source does.",
@@ -548,7 +548,7 @@
       }
     },
     "pancake-and-pie-bargain": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Distinguish crêpe, crêpe al cioccolato and torte di mele. Preserve reward, refusal to surrender Lucy, we-to-Lucy blame shift and Justice producing another pie.",
       "positive": "Food offer persuades Lucifer; the promised pies have been eaten and Justice supplies a fresh pie.",
       "negative": "Reject giving away Lucy, treating pancakes and apple pies as interchangeable, or assigning the eating to Subject 67.",
@@ -615,7 +615,7 @@
       }
     },
     "blindness-and-shades": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Justice explicitly says sono cieca; 10 dollari wager does not prove Helltaker has laser vision. Preserve his evasion and the sunglasses question.",
       "positive": "Justice explains her own shades and asks him about his; his reply remains evasive.",
       "negative": "Reject attributing blindness to Helltaker or confirming he has laser vision.",
@@ -636,7 +636,7 @@
       }
     },
     "domestic-epilogue": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Preserve domestic food routine with threats, sexual humor and profanity. Cerberus receives plural voi; police are women and retain questions. Apri remains ending choice.",
       "positive": "Open remains the ending branch; pancakes do not erase the police questions.",
       "negative": "Reject changing who caused the trouble, turning the punishment invitation into fear, or exchanging open and do-not-open outcomes.",
@@ -692,7 +692,7 @@
       }
     },
     "recruitment-choice-consequences": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Keep each displayed choice distinct from its consequence, including polite choices causing death. Preserve collective Cerberus, speaker identities and action direction.",
       "positive": "Each original choice index still resolves to the same ordered outcome and complete response group.",
       "negative": "Reject swapping choices, removing lethal consequences, or rewriting a deceptive label to describe its result.",
@@ -716,7 +716,7 @@
         "local/2.json:L0007": "585cabdfcb652888d5c6c1185716c5e4fb98e65a1feef3261118949c001dbef0",
         "local/2.json:L0008": "9d2d9244975d0e41a6b59ed15a4690b3caa64c40dbf94870f736e7f093afb7d0",
         "local/3.json:L0001": "3a83973f1077d0bb157b8e10784467c20a0f1e3a1345818685379a92d1654898",
-        "local/3.json:L0002": "4438bc2471b574f4ef26de0e9083c593f2a0372f19c9359b2a8c393dd428dd92",
+        "local/3.json:L0002": "0f1a29720b4fabc6bfbf9f7e4e18d2b12b1cb268ff1a65e37de7a45bd6c6755a",
         "local/3.json:L0003": "0fd5fc8134072e13de4db676836d8cebe1b977ef46a05684427d6dfaea6431bb",
         "local/3.json:L0004": "24274447a750cf798b395a18ec30166b6f930442ec3771f94b82919a3fd0dfad",
         "local/3.json:L0005": "a96c7fbfee20fd9d59dd685128e802b455d1d3f07de4fde4e8b5c6e785508922",
@@ -725,7 +725,7 @@
         "local/3h.json:L0001": "13f1794ac0e03df37ae51e1188d5007486e9dfe8a18a8c9ffec1aa55aab86b87",
         "local/3h.json:L0002": "ea1a3deca4bc9d12f188c831724e4a1add66bd06aac3dc62a3a7bb3f829112f6",
         "local/3h.json:L0003": "d806735dc78daeff229dd22acb2cb4cadf0f54f2e772f93183daa478a9ee7b43",
-        "local/3h.json:L0004": "bc8b7386be24488310b2cb87905e59ad079b1ee9fcacb9f730a8dc6428f8c74e",
+        "local/3h.json:L0004": "177ed65d2160416d81141ad998d869d7031b6089c7d00178d4b05882329c502c",
         "local/3h.json:L0005": "824b533de6f0a5361572843173af64f118628e024d834c0f283d3fb1c8ca6587",
         "local/4.json:L0001": "fc8335e62eef74844a4c93ebe328e9b7d8e9365b9aea09b62dcf27f08c0c35d1",
         "local/4.json:L0002": "bdf3c1e5ca865f4d86744943d1a84a4167857e53cd349f8a59c79f103468379a",
@@ -799,11 +799,11 @@
   },
   "address": "Familiar singular tu; plural voi for Cerberus. Professional Pandemonica and police use lei; domestic Pandemonica tu. Lucy uses respectful lei to Loremaster. Narrator uses courteous tu. Grammatical angelo does not change female referents.",
   "technical": "Logical Unicode, original stable IDs and branch/ritual identity. Static original-font cmap checked separately; final corpus layout and actual Italian runtime remain unverified.",
-  "pretranslationGate": "needs-review",
+  "pretranslationGate": "passed-author-review",
   "pending": [
-    "Full author semantic pass and all-case decision acceptance",
     "Independent diff review",
     "Corpus resources, installation and native/platform acceptance",
     "Final packaging"
-  ]
+  ],
+  "pretranslationEvidence": "evidence/it/cycle-001/special-gate-proof.json"
 }

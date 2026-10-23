@@ -1348,23 +1348,28 @@
     "italian": {
       "locale": "it",
       "processBinding": "processBinding",
-      "stage": "translate-edit: all special-scene records prepared; full semantic pass and ordinary-row gate pending",
+      "stage": "Author semantic review complete; independent diff review and resources pending",
       "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
       "inventorySha256": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
       "glossarySha256": "7dfe89447887789cda1d56f6a471237c77586a40adfb94526be3d2a010ffac8d",
       "feasibilityMatrix": "evidence/feasibility-matrix.json",
       "feasibility": "Italian sample and current corpus static cmap passed; native sample/full-corpus unverified. Bounded special-scene preparation continues within active all-locale goal; no runtime acceptance.",
       "requiredRecords": 516,
-      "authoredRecords": 515,
+      "authoredRecords": 516,
       "address": "Familiar singular tu; plural voi for Cerberus. Professional Pandemonica and police use lei; domestic Pandemonica tu. Lucy uses respectful lei to Loremaster. Narrator uses courteous tu. Grammatical angelo does not change female referents.",
-      "editorial": "Full author semantic review pending; no independent acceptance.",
+      "editorial": "Full 515-record semantic pass, two corrections, saved special-scene gate, then ordinary thanks row. Immutable 190-record independent-review closure pending.",
       "resources": "All 82 authored characters covered by original font 358 cmap; no corpus layout/native acceptance.",
       "runtime": "not-run",
-      "next": "Read all 515 English/Italian pairs, collect consolidated corrections, pass special-scene decisions, then author ordinary thanks row.",
+      "next": "Build corpus-bound original-font layout/native resources, complete independent review and native/platform acceptance.",
       "wording": "translations/it/wording.json",
       "compiledDraft": "translations/it/translation.json",
       "specialDecisions": "translations/it/dialogue-decisions.json",
-      "evidence": "evidence/it/preparation-001/report.json"
+      "evidence": "evidence/it/preparation-001/report.json",
+      "scopedDraft": "translations/it/dialogue-translation.json",
+      "draftPack": "build/it-dialogue-draft-001",
+      "audit": "evidence/it/cycle-001/semantic-review.json",
+      "validation": "evidence/it/cycle-001/validation.json",
+      "independentReviewClosure": "evidence/it/cycle-001/closure/manifest.json"
     }
   }
 }

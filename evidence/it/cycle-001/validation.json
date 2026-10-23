@@ -1,0 +1,17 @@
+{
+  "locale": "it",
+  "status": "passed static draft validation; not release acceptance",
+  "packFingerprint": "b1203b06c2886bdcc301025c13be7507f227aa59776bd1e663f926d9792d53bf",
+  "files": 47,
+  "authoredRowsMatched": 516,
+  "excludedAndProtectedRowsUnchanged": 70,
+  "physicalLineEndingsUnchanged": 586,
+  "correctionBatch": "Both proposed target changes compile together; unchanged target rows preserved exactly.",
+  "pending": [
+    "Corpus layout and native resources",
+    "Independent review",
+    "Installation/restoration",
+    "Native dialogue/platform acceptance",
+    "Final packaging"
+  ]
+}

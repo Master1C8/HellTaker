@@ -1,0 +1,4171 @@
+[
+  {
+    "id": "local/1.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
+    "target": "•  Pandemonica, la Demone Stanca  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level1:639",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level1:684:dialogueArray[0]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Pandemonica, la Demone Stanca  •"
+  },
+  {
+    "id": "local/1.json:L0004",
+    "source": "We can figure something out at my place.",
+    "sourceSha256": "aad3aa2a288b9eab1f355f2e79d14f8beb86d765e225967dd263ff608725a0cb",
+    "target": "Potremo inventarci qualcosa a casa mia.",
+    "runtimeBindings": [
+      {
+        "renderer": "level1:636",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level1:684:dialogueArray[1]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Potremo inventarci qualcosa a casa mia."
+  },
+  {
+    "id": "local/1.json:L0005",
+    "source": "Maybe I can serve YOU instead?",
+    "sourceSha256": "e866600768e02c4cb4a517d38ee6bd193d6327b18097e0ce096069820ad85060",
+    "target": "E se invece fossi io a servire LEI?",
+    "runtimeBindings": [
+      {
+        "renderer": "level1:699",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level1:684:dialogueArray[1]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "E se invece fossi io a servire LEI?"
+  },
+  {
+    "id": "local/1.json:L0007",
+    "source": "She took your face in her hands and snapped your neck with professional gentleness.",
+    "sourceSha256": "58d58a2492afba177999c6976db1ed01c0c42d6363aea3095a33c956c0b47569",
+    "target": "Ti prese il viso tra le mani e ti spezzò il collo con professionale delicatezza.",
+    "runtimeBindings": [
+      {
+        "renderer": "level1:697",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level1:684:dialogueArray[3]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Ti prese il viso tra le mani e ti spezzò il collo con professionale delicatezza."
+  },
+  {
+    "id": "local/10_az.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "sourceSha256": "66796fb503394d7ce16796c986e2c671f75a522f3256f1a35c014efb0950fee5",
+    "target": "•  Azazel, l’Angelo Curioso  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1706:dialogueArray[1]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1706:dialogueArray[3]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1706:dialogueArray[8]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Azazel, l’Angelo Curioso  •"
+  },
+  {
+    "id": "local/10_az.json:L0002",
+    "source": "•  Helltaker  •",
+    "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+    "target": "•  Helltaker  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1706:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1706:dialogueArray[2]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1706:dialogueArray[7]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1706:dialogueArray[9]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_ce.json:L0001",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "sourceSha256": "00ed2262e522a61dde8c332c331a6c7f3b93e0ae4c1884d7fd5574e22b9d76a7",
+    "target": "•  Cerberus, la Triplice Demone  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1699:dialogueArray[1]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1699:dialogueArray[3]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1699:dialogueArray[5]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Cerberus, la Triplice Demone  •"
+  },
+  {
+    "id": "local/10_ce.json:L0002",
+    "source": "•  Helltaker  •",
+    "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+    "target": "•  Helltaker  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1699:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1699:dialogueArray[2]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1699:dialogueArray[4]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_ce.json:L0005",
+    "source": "Harrasing neighbors again? What did you do? ",
+    "sourceSha256": "0ae94c6211b57de0b11b341290e9ad185baa3d583f5295429e546649d4c2fd32",
+    "target": "Avete di nuovo molestato i vicini? Che avete fatto?",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1753",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level16:1699:dialogueArray[2]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Avete di nuovo molestato i vicini? Che avete fatto?"
+  },
+  {
+    "id": "local/10_ed.json:L0001",
+    "source": "•  Police  •",
+    "sourceSha256": "d904cf7387b140fdd36223447fe71659a371375f4ce340e8ebfabe754b076c4d",
+    "target": "•  Polizia  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1702:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1702:dialogueArray[4]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Polizia  •"
+  },
+  {
+    "id": "local/10_ed.json:L0002",
+    "source": "•  Helltaker  •",
+    "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+    "target": "•  Helltaker  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1702:dialogueArray[3]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_ed.json:L0004",
+    "source": "Open. (end of the game)",
+    "sourceSha256": "ffb5ea94f1976a6e35a0efccfafe00ac92e9b0cc1fc700d40e0f3662c5ff6ce6",
+    "target": "Apri. (fine del gioco)",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1603",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level16:1702:dialogueArray[1]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Apri. (fine del gioco)"
+  },
+  {
+    "id": "local/10_ed.json:L0005",
+    "source": "Don't open.",
+    "sourceSha256": "2f9137f488719e51e9f0330f6cc2cf7c4da3ef691160b33df56cd24af34c6789",
+    "target": "Non aprire.",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1755",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level16:1702:dialogueArray[1]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Non aprire."
+  },
+  {
+    "id": "local/10_ed.json:L0006",
+    "source": "We know you're in there! Open the door NOW!",
+    "sourceSha256": "c430cb61ba16fe739590a120de8c101708cd1160f50bf8d9aa52dbdb7856fbcd",
+    "target": "Sappiamo che è lì dentro! Apra la porta, SUBITO!",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1753",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level16:1702:dialogueArray[2]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Sappiamo che è lì dentro! Apra la porta, SUBITO!"
+  },
+  {
+    "id": "local/10_ju.json:L0001",
+    "source": "•  Justice, the Awesome Demon  •",
+    "sourceSha256": "22e81fee9070fde08341208b431acd4c3771c84ed02edc043f3d0fe98d9f637f",
+    "target": "•  Justice, la Demone Fantastica  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1705:dialogueArray[1]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1705:dialogueArray[3]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1705:dialogueArray[5]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1705:dialogueArray[6]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1705:dialogueArray[8]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1705:dialogueArray[9]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Justice, la Demone Fantastica  •"
+  },
+  {
+    "id": "local/10_ju.json:L0002",
+    "source": "•  Helltaker  •",
+    "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+    "target": "•  Helltaker  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1705:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1705:dialogueArray[2]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1705:dialogueArray[4]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1705:dialogueArray[7]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_ju.json:L0008",
+    "source": "Oh, me? It's 'cause I'm blind.",
+    "sourceSha256": "f610170a91fa7ee1a31493a0cb7b42cd4920a094c82c6aba04c369c7d927f705",
+    "target": "Oh, io? È perché sono cieca.",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1753",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level16:1705:dialogueArray[5]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Oh, io? È perché sono cieca."
+  },
+  {
+    "id": "local/10_ju.json:L0012",
+    "source": "I'm losing 10 bucks if you don't have laser vision.",
+    "sourceSha256": "ac7b7978d6b6c8e72a487f1ee7eebcf40bffe7f64f437eab0856cf32af03ea80",
+    "target": "Perdo 10 dollari se non hai la vista laser.",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1753",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level16:1705:dialogueArray[9]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Perdo 10 dollari se non hai la vista laser."
+  },
+  {
+    "id": "local/10_lu.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "sourceSha256": "57855d38f7817a8f3975d71fbc53646c2e0a5f627e551c5b52217e0905676d5a",
+    "target": "•  Lucifer, l’Amministratrice Delegata dell’Inferno  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1694:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1694:dialogueArray[3]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1694:dialogueArray[7]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Lucifer, l’Amministratrice Delegata dell’Inferno  •"
+  },
+  {
+    "id": "local/10_lu.json:L0002",
+    "source": "•  Helltaker  •",
+    "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+    "target": "•  Helltaker  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1694:dialogueArray[2]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1694:dialogueArray[6]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_ma.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "sourceSha256": "5630a01ef7694916b2c20e2ddda97facd3b9479ea7f24913c188bf2a503d02cd",
+    "target": "•  Malina, la Demone Scontrosa  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1703:dialogueArray[1]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1703:dialogueArray[4]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Malina, la Demone Scontrosa  •"
+  },
+  {
+    "id": "local/10_ma.json:L0002",
+    "source": "•  Helltaker  •",
+    "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+    "target": "•  Helltaker  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1703:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1703:dialogueArray[3]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_mo.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "sourceSha256": "0231071cea08ade7b4999f8b5c4859ff28b0fe2193e905ffbd1c517a4eea79d7",
+    "target": "•  Modeus, la Demone Lussuriosa  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1700:dialogueArray[1]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1700:dialogueArray[3]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1700:dialogueArray[6]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Modeus, la Demone Lussuriosa  •"
+  },
+  {
+    "id": "local/10_mo.json:L0002",
+    "source": "•  Helltaker  •",
+    "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+    "target": "•  Helltaker  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1700:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1700:dialogueArray[2]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1700:dialogueArray[5]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_mo.json:L0006",
+    "source": "Never heard of this \"romance\" stuff before. It's the kinkiest thing I've ever seen.",
+    "sourceSha256": "a1dcee613b8a8d92b5cdaf4d3d6aabc968b763f7b04cedf8bdb6ca903e5936e4",
+    "target": "Mai sentito parlare prima di questa roba «romantica». È la cosa più perversa che abbia mai visto.",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1753",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level16:1700:dialogueArray[3]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Mai sentito parlare prima di questa roba «romantica». È la cosa più perversa che abbia mai visto."
+  },
+  {
+    "id": "local/10_mo.json:L0009",
+    "source": "I've always known you were a perverted degenerate.",
+    "sourceSha256": "305ea6f45da68d2bc247efa9e9a8670c87af719b500291dda2bb216be5da8c2b",
+    "target": "L’ho sempre saputo che eri un depravato pervertito.",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1753",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level16:1700:dialogueArray[6]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "L’ho sempre saputo che eri un depravato pervertito."
+  },
+  {
+    "id": "local/10_pm.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
+    "target": "•  Pandemonica, la Demone Stanca  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1704:dialogueArray[1]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Pandemonica, la Demone Stanca  •"
+  },
+  {
+    "id": "local/10_pm.json:L0002",
+    "source": "•  Pandemonica, the Sadistic Demon  •",
+    "sourceSha256": "5597d68506f824fb41980ad87ddb83341efcd97ad468ba8b29c4374f5423f615",
+    "target": "•  Pandemonica, la Demone Sadica  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1704:dialogueArray[3]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1704:dialogueArray[5]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1704:dialogueArray[8]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1704:dialogueArray[10]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Pandemonica, la Demone Sadica  •"
+  },
+  {
+    "id": "local/10_pm.json:L0003",
+    "source": "•  Helltaker  •",
+    "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+    "target": "•  Helltaker  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1704:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1704:dialogueArray[4]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1704:dialogueArray[7]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1704:dialogueArray[9]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_pm.json:L0009",
+    "source": "Keep it up and you might still survive the day with no fingers broken.",
+    "sourceSha256": "d26401429194ac58fb851342b3359ab98b99e818cb8a07c639932f6e76bd8f82",
+    "target": "Continua così e potresti arrivare a fine giornata senza nessun dito rotto.",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1753",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level16:1704:dialogueArray[6]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Continua così e potresti arrivare a fine giornata senza nessun dito rotto."
+  },
+  {
+    "id": "local/10_pm.json:L0012",
+    "source": "Next one at 5:15pm, double espresso, yes?",
+    "sourceSha256": "ad5c70253af6ad8bd01b7d1deb02f1d3dfbf82bde2ed165898d4952d5c45d620",
+    "target": "Il prossimo alle 5:15pm, espresso doppio, giusto?",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1753",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level16:1704:dialogueArray[9]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Il prossimo alle 5:15pm, espresso doppio, giusto?"
+  },
+  {
+    "id": "local/10_xx.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "sourceSha256": "9ce213c81c49b5ab171e293933b663c99c4969d547d8ce37a4861f3abfee4c44",
+    "target": "•  Judgement, l’Alta Procuratrice  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1701:dialogueArray[1]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1701:dialogueArray[3]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Judgement, l’Alta Procuratrice  •"
+  },
+  {
+    "id": "local/10_xx.json:L0002",
+    "source": "•  Helltaker  •",
+    "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+    "target": "•  Helltaker  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1701:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1701:dialogueArray[2]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_zd.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "sourceSha256": "197dd1bafd203ab587553642f5146ecd19552f213fd63daf20a0e3fbbb6e84b8",
+    "target": "•  Zdrada, la Demone Stronza  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1698:dialogueArray[1]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1698:dialogueArray[3]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1698:dialogueArray[5]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Zdrada, la Demone Stronza  •"
+  },
+  {
+    "id": "local/10_zd.json:L0002",
+    "source": "•  Helltaker  •",
+    "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+    "target": "•  Helltaker  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1698:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1698:dialogueArray[2]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1698:dialogueArray[4]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_zd.json:L0007",
+    "source": "You'd enjoy that, wouldn't you?",
+    "sourceSha256": "019a50c9315924393aee623bb24d64e45f4c603a3092a874dfe9b17505a9056e",
+    "target": "Ti piacerebbe, vero?",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1753",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level16:1698:dialogueArray[4]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Ti piacerebbe, vero?"
+  },
+  {
+    "id": "local/11.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "sourceSha256": "57855d38f7817a8f3975d71fbc53646c2e0a5f627e551c5b52217e0905676d5a",
+    "target": "•  Lucifer, l’Amministratrice Delegata dell’Inferno  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1697:dialogueArray[5]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1697:dialogueArray[7]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1697:dialogueArray[10]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1697:dialogueArray[14]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1697:dialogueArray[17]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1697:dialogueArray[19]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Lucifer, l’Amministratrice Delegata dell’Inferno  •"
+  },
+  {
+    "id": "local/11.json:L0002",
+    "source": "•  Justice, the Awesome Demon  •",
+    "sourceSha256": "22e81fee9070fde08341208b431acd4c3771c84ed02edc043f3d0fe98d9f637f",
+    "target": "•  Justice, la Demone Fantastica  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1697:dialogueArray[13]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Justice, la Demone Fantastica  •"
+  },
+  {
+    "id": "local/11.json:L0003",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "sourceSha256": "229555ec5959ab0efc5188c56ce487a42db263d50e6a810bfd42143191384d1c",
+    "target": "•  Beelzebub, La Grande Mosca  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1697:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1697:dialogueArray[6]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1697:dialogueArray[8]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1697:dialogueArray[15]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1697:dialogueArray[18]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Beelzebub, La Grande Mosca  •"
+  },
+  {
+    "id": "local/11.json:L0004",
+    "source": "•  Helltaker  •",
+    "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+    "target": "•  Helltaker  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1697:dialogueArray[9]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Helltaker  •"
+  },
+  {
+    "id": "local/11.json:L0010",
+    "source": "Hey. Is this a one-way banishment portal?",
+    "sourceSha256": "ada73b396ae5b6a2c7c81465926eed4db4103ee46d000cbc384b57d74b6f72c2",
+    "target": "Ehi. Questo è un portale di esilio senza ritorno?",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1753",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level16:1697:dialogueArray[5]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Ehi. Questo è un portale di esilio senza ritorno?"
+  },
+  {
+    "id": "local/11.json:L0019",
+    "source": "If you step through the portal, your soul will get imprisoned too. Only madness waits for you there.",
+    "sourceSha256": "789b03b160fbb14c41660750b3d1a60b7177be952618d5a098f074fa5b6bb31f",
+    "target": "Se attraversi il portale, anche la tua anima rimarrà imprigionata. Lì ti aspetta solo la follia.",
+    "runtimeBindings": [
+      {
+        "renderer": "level16:1753",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level16:1697:dialogueArray[14]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Se attraversi il portale, anche la tua anima rimarrà imprigionata. Lì ti aspetta solo la follia."
+  },
+  {
+    "id": "local/11_1.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "sourceSha256": "229555ec5959ab0efc5188c56ce487a42db263d50e6a810bfd42143191384d1c",
+    "target": "•  Beelzebub, La Grande Mosca  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level17:403",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level17:413:dialogueArray[8]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level17:403",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level17:413:dialogueArray[19]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level17:403",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level17:413:dialogueArray[24]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level17:403",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level17:413:dialogueArray[25]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Beelzebub, La Grande Mosca  •"
+  },
+  {
+    "id": "local/11_1.json:L0019",
+    "source": "I have many names. The Sovereign of Pestilence, The Warden of Decay, The Mistress of the Flies, The...",
+    "sourceSha256": "b70cafdaf5c8c8f1a0070ad5f8e348eae7fa6082d820da4be6bda13139d3ab90",
+    "target": "Ho molti nomi. La Sovrana della Pestilenza, La Custode della Decomposizione, La Signora delle Mosche, La...",
+    "runtimeBindings": [
+      {
+        "renderer": "level17:454",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level17:413:dialogueArray[17]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Ho molti nomi. La Sovrana della Pestilenza, La Custode della Decomposizione, La Signora delle Mosche, La..."
+  },
+  {
+    "id": "local/11_1.json:L0021",
+    "source": "Here. I think you will find this form a little more comfortable to converse with.",
+    "sourceSha256": "8437169de1fa37fa909c79f13265e86e231fbdc98f70c03ea0c450b6f34e738c",
+    "target": "Ecco. Credo che troverai un po’ più piacevole conversare con questa forma.",
+    "runtimeBindings": [
+      {
+        "renderer": "level17:454",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level17:413:dialogueArray[19]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Ecco. Credo che troverai un po’ più piacevole conversare con questa forma."
+  },
+  {
+    "id": "local/11_1.json:L0023",
+    "source": "...also known as The Mistress of the Flies and The Queen Crimson. Pleased to meet your acquaintance.",
+    "sourceSha256": "6e041e2c8d413bbece24ca3a807cdaa0f097f059a6a3e2ccf4595754c7bb5454",
+    "target": "...nota anche come La Signora delle Mosche e La Regina Cremisi. Lietissima di fare la tua conoscenza.",
+    "runtimeBindings": [
+      {
+        "renderer": "level17:454",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level17:413:dialogueArray[21]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "...nota anche come La Signora delle Mosche e La Regina Cremisi. Lietissima di fare la tua conoscenza."
+  },
+  {
+    "id": "local/11_1.json:L0030",
+    "source": "Chocolate pancakes.",
+    "sourceSha256": "b02821546d6d58126095a5e022aea78f8314d7a313f4acc3c4fae96154aa8c67",
+    "target": "Crêpe al cioccolato.",
+    "runtimeBindings": [
+      {
+        "renderer": "level17:397",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level17:413:dialogueArray[27]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Crêpe al cioccolato."
+  },
+  {
+    "id": "local/11_1.json:L0031",
+    "source": "Chocolate pancakes.",
+    "sourceSha256": "b02821546d6d58126095a5e022aea78f8314d7a313f4acc3c4fae96154aa8c67",
+    "target": "Crêpe al cioccolato.",
+    "runtimeBindings": [
+      {
+        "renderer": "level17:457",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level17:413:dialogueArray[27]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Crêpe al cioccolato."
+  },
+  {
+    "id": "local/11_1.json:L0039",
+    "source": "You may have questions, I assume. Had this really happened? Where is the Helltaker now?",
+    "sourceSha256": "6568d372190ab582b1da478c0682b597421b0e3a4123d9f5265196095f5e09d9",
+    "target": "Immagino che tu abbia delle domande. È successo davvero? Dov’è l’Helltaker adesso?",
+    "runtimeBindings": [
+      {
+        "renderer": "level17:454",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level17:413:dialogueArray[35]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Immagino che tu abbia delle domande. È successo davvero? Dov’è l’Helltaker adesso?"
+  },
+  {
+    "id": "local/11_1.json:L0040",
+    "source": "Maybe YOU are the Helltaker?",
+    "sourceSha256": "fd37e132676afa1cfaf471ccb8b961fc393298a3dbe9bcd9e3abebd683cec79e",
+    "target": "Forse SEI TU l’Helltaker?",
+    "runtimeBindings": [
+      {
+        "renderer": "level17:454",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level17:413:dialogueArray[36]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Forse SEI TU l’Helltaker?"
+  },
+  {
+    "id": "local/11_1.json:L0041",
+    "source": "You just forgot after all those years in the Abyss.",
+    "sourceSha256": "0d4d5ddc92ef4be60ea8c541adbc8e31915170a4ecd21d9f7f4e3048fc2cbae2",
+    "target": "Te ne sei solo dimenticato dopo tutti quegli anni nell’Abisso.",
+    "runtimeBindings": [
+      {
+        "renderer": "level17:454",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level17:413:dialogueArray[36]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Te ne sei solo dimenticato dopo tutti quegli anni nell’Abisso."
+  },
+  {
+    "id": "local/11_1.json:L0042",
+    "source": "Or maybe YOU don't even exist?",
+    "sourceSha256": "eeb467ee8ecbf0106cb649a06727769df46b653fcfc9a911637cba9e5ab940ad",
+    "target": "O forse TU non esisti nemmeno?",
+    "runtimeBindings": [
+      {
+        "renderer": "level17:454",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level17:413:dialogueArray[37]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "O forse TU non esisti nemmeno?"
+  },
+  {
+    "id": "local/11_1.json:L0043",
+    "source": "And I'm just a poor old fly talking to herself.",
+    "sourceSha256": "b7425202292e26ee5d557526458b6f4f3614805f3aaee4bbcd692c5b26f57138",
+    "target": "E io sono solo una povera vecchia mosca che parla da sola.",
+    "runtimeBindings": [
+      {
+        "renderer": "level17:454",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level17:413:dialogueArray[37]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "E io sono solo una povera vecchia mosca che parla da sola."
+  },
+  {
+    "id": "local/1h.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "sourceSha256": "229555ec5959ab0efc5188c56ce487a42db263d50e6a810bfd42143191384d1c",
+    "target": "•  Beelzebub, La Grande Mosca  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level1:639",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level1:683:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level16:1606",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level16:1693:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level22:1127",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level22:1164:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level23:1029",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level23:1062:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level24:1238",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level24:1274:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level25:1047",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level25:1079:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level26:1648",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level26:1698:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level8:951",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level8:1020:dialogueArray[0]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Beelzebub, La Grande Mosca  •"
+  },
+  {
+    "id": "local/2.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "sourceSha256": "0231071cea08ade7b4999f8b5c4859ff28b0fe2193e905ffbd1c517a4eea79d7",
+    "target": "•  Modeus, la Demone Lussuriosa  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level2:662",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level2:706:dialogueArray[0]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Modeus, la Demone Lussuriosa  •"
+  },
+  {
+    "id": "local/2.json:L0003",
+    "source": "Deal. No questions asked.",
+    "sourceSha256": "5ff1974960888cb130a45000e54c9dd192a5c52d18694ffc040335f67d68b788",
+    "target": "Affare fatto. Niente domande.",
+    "runtimeBindings": [
+      {
+        "renderer": "level2:658",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level2:706:dialogueArray[1]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Affare fatto. Niente domande."
+  },
+  {
+    "id": "local/2.json:L0004",
+    "source": "No time. Busy gathering girls.",
+    "sourceSha256": "9ed2a75ace7106aa36f9e4de9fc4b1598dc2ec83e41f68d73ae760c41e5f0ad8",
+    "target": "Non ho tempo. Sto radunando ragazze.",
+    "runtimeBindings": [
+      {
+        "renderer": "level2:721",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level2:706:dialogueArray[1]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Non ho tempo. Sto radunando ragazze."
+  },
+  {
+    "id": "local/2h.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
+    "target": "•  Pandemonica, la Demone Stanca  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level2:662",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level2:705:dialogueArray[0]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Pandemonica, la Demone Stanca  •"
+  },
+  {
+    "id": "local/2h.json:L0007",
+    "source": "How would you rate your overall satisfaction with provided help, on a scale from 1 to 10?",
+    "sourceSha256": "1fae1106b6999f7fda8049661e9698a957efe08117a948533ccade17913d372b",
+    "target": "Quanto si ritiene soddisfatto dell’aiuto ricevuto, su una scala da 1 a 10?",
+    "runtimeBindings": [
+      {
+        "renderer": "level2:719",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level2:705:dialogueArray[4]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Quanto si ritiene soddisfatto dell’aiuto ricevuto, su una scala da 1 a 10?"
+  },
+  {
+    "id": "local/3.json:L0001",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "sourceSha256": "00ed2262e522a61dde8c332c331a6c7f3b93e0ae4c1884d7fd5574e22b9d76a7",
+    "target": "•  Cerberus, la Triplice Demone  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level3:791",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level3:840:dialogueArray[0]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Cerberus, la Triplice Demone  •"
+  },
+  {
+    "id": "local/3.json:L0002",
+    "source": "Are you a human? A real human? Please, take us with you.",
+    "sourceSha256": "7aed48cf66efc5d67ae8c13766b2278985195227c8877f987df007f6a2446764",
+    "target": "Sei un umano? Un vero umano? Ti preghiamo, portaci con te.",
+    "runtimeBindings": [
+      {
+        "renderer": "level3:858",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level3:840:dialogueArray[0]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Sei un umano? Un vero umano? Ti prego, portaci con te."
+  },
+  {
+    "id": "local/3.json:L0003",
+    "source": "Deal. No questions asked.",
+    "sourceSha256": "5ff1974960888cb130a45000e54c9dd192a5c52d18694ffc040335f67d68b788",
+    "target": "Affare fatto. Niente domande.",
+    "runtimeBindings": [
+      {
+        "renderer": "level3:788",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level3:840:dialogueArray[1]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Affare fatto. Niente domande."
+  },
+  {
+    "id": "local/3.json:L0004",
+    "source": "This is getting too easy. I have questions.",
+    "sourceSha256": "2a2831ca2212dfb71d2f2a733dc24c08d87f29d0a74d774c40af06c1103ed99e",
+    "target": "Sta diventando troppo facile. Ho delle domande.",
+    "runtimeBindings": [
+      {
+        "renderer": "level3:860",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level3:840:dialogueArray[1]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Sta diventando troppo facile. Ho delle domande."
+  },
+  {
+    "id": "local/3.json:L0005",
+    "source": "Yes! At last! It's time to corrupt the mortal realm!",
+    "sourceSha256": "da26cb9459c39a2ab250b512294b2355219efcf87aa756f13c05ecc0f5233b80",
+    "target": "Sì! Finalmente! È ora di corrompere il mondo mortale!",
+    "runtimeBindings": [
+      {
+        "renderer": "level3:858",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level3:840:dialogueArray[4]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Sì! Finalmente! È ora di corrompere il mondo mortale!"
+  },
+  {
+    "id": "local/3.json:L0006",
+    "source": "We need a human to cross the hell's gate. You don't have to be in one piece, though.",
+    "sourceSha256": "642ce141d6364eba0f0c57d84f56047204f5050556314be56347e5a434cea3d3",
+    "target": "Ci serve un umano per attraversare la porta dell’Inferno. Non serve che sia tutto intero, però.",
+    "runtimeBindings": [
+      {
+        "renderer": "level3:858",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level3:840:dialogueArray[2]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Ci serve un umano per attraversare la porta dell’Inferno. Non serve che sia tutto intero, però."
+  },
+  {
+    "id": "local/3.json:L0007",
+    "source": "They jumped you like rabid dogs. Canine sounds included. The cuteness of it all gave you a heart attack.",
+    "sourceSha256": "880556fa389b23656262a03b2264e83bf56a02759cbf0f235df1d4431a538567",
+    "target": "Ti saltarono addosso come cani rabbiosi, abbaiando e tutto il resto. Erano così adorabili che ti venne un infarto.",
+    "runtimeBindings": [
+      {
+        "renderer": "level3:858",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level3:840:dialogueArray[3]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Ti saltarono addosso come cani rabbiosi, abbaiando e tutto il resto. Erano così adorabili che ti venne un infarto."
+  },
+  {
+    "id": "local/3h.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "sourceSha256": "0231071cea08ade7b4999f8b5c4859ff28b0fe2193e905ffbd1c517a4eea79d7",
+    "target": "•  Modeus, la Demone Lussuriosa  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level3:791",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level3:839:dialogueArray[0]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Modeus, la Demone Lussuriosa  •"
+  },
+  {
+    "id": "local/3h.json:L0002",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
+    "target": "•  Pandemonica, la Demone Stanca  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level3:791",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level3:839:dialogueArray[1]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Pandemonica, la Demone Stanca  •"
+  },
+  {
+    "id": "local/3h.json:L0003",
+    "source": "Advice? Easy. Skip all the puzzles, gather all the bitches and let's engage in proper harem activities.",
+    "sourceSha256": "4f5608e92e85544f83d62e0a7b9bebff4328e25b8c4f20a3c66027caed878b72",
+    "target": "Un consiglio? Facile. Salta tutti gli enigmi, raduna tutte le troie e passiamo alle vere attività da harem.",
+    "runtimeBindings": [
+      {
+        "renderer": "level3:858",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level3:839:dialogueArray[0]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Un consiglio? Facile. Salta tutti gli enigmi, raduna tutte le troie e passiamo alle vere attività da harem."
+  },
+  {
+    "id": "local/3h.json:L0004",
+    "source": "Please, forgive Modeus. Most demons are like her. Lust for sin is in our blood, hard to keep it in check.",
+    "sourceSha256": "ec33b8ee9d40bb81a6ef495a998b909138c688ceb75e024725fa306f5d9c10ae",
+    "target": "Perdoni Modeus. La maggior parte dei demoni è come lei. La brama di peccare è nel nostro sangue, è difficile contenerla.",
+    "runtimeBindings": [
+      {
+        "renderer": "level3:858",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level3:839:dialogueArray[1]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Perdoni Modeus. Quasi tutti i demoni sono come lei. La brama di peccare è nel nostro sangue, è difficile contenerla."
+  },
+  {
+    "id": "local/3h.json:L0005",
+    "source": "As for the puzzle... Try to not spend too much time kicking around those undead slaves and you should be fine.",
+    "sourceSha256": "7656336eaad51729df645452654dfef215e052587d29a9521c1f85599985f1c8",
+    "target": "Quanto all’enigma... Cerchi di non perdere troppo tempo a prendere a calci quegli schiavi non morti e se la caverà.",
+    "runtimeBindings": [
+      {
+        "renderer": "level3:858",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level3:839:dialogueArray[2]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Quanto all’enigma... Cerchi di non perdere troppo tempo a prendere a calci quegli schiavi non morti e se la caverà."
+  },
+  {
+    "id": "local/4.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "sourceSha256": "5630a01ef7694916b2c20e2ddda97facd3b9479ea7f24913c188bf2a503d02cd",
+    "target": "•  Malina, la Demone Scontrosa  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level4:645",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level4:691:dialogueArray[0]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Malina, la Demone Scontrosa  •"
+  },
+  {
+    "id": "local/4.json:L0004",
+    "source": "I'd sure love to play with you.",
+    "sourceSha256": "41ecc9a8645bfc3f4710b0827cc4dce9c30331ce34c06c1fb3cf10821b55123a",
+    "target": "Mi piacerebbe proprio giocare con te.",
+    "runtimeBindings": [
+      {
+        "renderer": "level4:642",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level4:691:dialogueArray[1]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Mi piacerebbe proprio giocare con te."
+  },
+  {
+    "id": "local/4.json:L0005",
+    "source": "This is delicious. Please, insult me more.",
+    "sourceSha256": "7e537cfe9a2f17454191c4f31be3680f33defb5d4d35475a80e67fc6647d160e",
+    "target": "È una delizia. Ti prego, insultami ancora.",
+    "runtimeBindings": [
+      {
+        "renderer": "level4:708",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level4:691:dialogueArray[1]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "È una delizia. Ti prego, insultami ancora."
+  },
+  {
+    "id": "local/4h.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
+    "target": "•  Pandemonica, la Demone Stanca  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level4:645",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level4:690:dialogueArray[0]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Pandemonica, la Demone Stanca  •"
+  },
+  {
+    "id": "local/4h.json:L0002",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "sourceSha256": "00ed2262e522a61dde8c332c331a6c7f3b93e0ae4c1884d7fd5574e22b9d76a7",
+    "target": "•  Cerberus, la Triplice Demone  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level4:645",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level4:690:dialogueArray[1]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Cerberus, la Triplice Demone  •"
+  },
+  {
+    "id": "local/5.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "sourceSha256": "197dd1bafd203ab587553642f5146ecd19552f213fd63daf20a0e3fbbb6e84b8",
+    "target": "•  Zdrada, la Demone Stronza  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level5:670",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level5:714:dialogueArray[0]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Zdrada, la Demone Stronza  •"
+  },
+  {
+    "id": "local/5.json:L0003",
+    "source": "Wait. I have a feeling I'll regret it.",
+    "sourceSha256": "61dce5264e81117a64d8798d4ebd2be20fccb9c2a31335459a9b0dc4f9160ed3",
+    "target": "Aspetta. Ho la sensazione che me ne pentirò.",
+    "runtimeBindings": [
+      {
+        "renderer": "level5:667",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level5:714:dialogueArray[1]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Aspetta. Ho la sensazione che me ne pentirò."
+  },
+  {
+    "id": "local/5.json:L0004",
+    "source": "It's not really a harem anymore. We just play turn based strategies.",
+    "sourceSha256": "86ffafc9e04cce73089c65882de0260798e85a72f4928573fe1af27bd1f89f86",
+    "target": "Ormai non è più un vero harem. Giochiamo solo a strategici a turni.",
+    "runtimeBindings": [
+      {
+        "renderer": "level5:737",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level5:714:dialogueArray[1]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Ormai non è più un vero harem. Giochiamo solo a strategici a turni."
+  },
+  {
+    "id": "local/5h.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "sourceSha256": "5630a01ef7694916b2c20e2ddda97facd3b9479ea7f24913c188bf2a503d02cd",
+    "target": "•  Malina, la Demone Scontrosa  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level5:670",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level5:713:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level5:670",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level5:713:dialogueArray[3]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Malina, la Demone Scontrosa  •"
+  },
+  {
+    "id": "local/5h.json:L0002",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "sourceSha256": "00ed2262e522a61dde8c332c331a6c7f3b93e0ae4c1884d7fd5574e22b9d76a7",
+    "target": "•  Cerberus, la Triplice Demone  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level5:670",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level5:713:dialogueArray[2]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Cerberus, la Triplice Demone  •"
+  },
+  {
+    "id": "local/6.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "sourceSha256": "66796fb503394d7ce16796c986e2c671f75a522f3256f1a35c014efb0950fee5",
+    "target": "•  Azazel, l’Angelo Curioso  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level6:754",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level6:810:dialogueArray[0]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Azazel, l’Angelo Curioso  •"
+  },
+  {
+    "id": "local/6.json:L0003",
+    "source": "Looking for demons.",
+    "sourceSha256": "3107657d25f4829f9f8c9014e112ae70a87da117dcdc19f5bff1fc89884d3f47",
+    "target": "Cerco demoni.",
+    "runtimeBindings": [
+      {
+        "renderer": "level6:751",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level6:810:dialogueArray[1]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Cerco demoni."
+  },
+  {
+    "id": "local/6.json:L0004",
+    "source": "Looking for angels.",
+    "sourceSha256": "bbe618e50d3eb4d4d2435dbac3789fcd700013bfa3e4f31012741b1b41814fbc",
+    "target": "Cerco angeli.",
+    "runtimeBindings": [
+      {
+        "renderer": "level6:828",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level6:810:dialogueArray[1]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Cerco angeli."
+  },
+  {
+    "id": "local/6.json:L0006",
+    "source": "Please, hold my hand.",
+    "sourceSha256": "9e1958a9d9ef7a5f64f7507e0f679d69275adeb8ca450d22d9bc67d58f19583f",
+    "target": "Su, prendimi la mano.",
+    "runtimeBindings": [
+      {
+        "renderer": "level6:826",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level6:810:dialogueArray[2]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Su, prendimi la mano."
+  },
+  {
+    "id": "local/6.json:L0007",
+    "source": "Who would've guessed that lying will get you into heaven.",
+    "sourceSha256": "61caf9d9d6917542f0c7c97be7ff69b5ffa26f67c58e751c6819a333ae55be03",
+    "target": "Chi l’avrebbe detto che mentire ti avrebbe portato in paradiso.",
+    "runtimeBindings": [
+      {
+        "renderer": "level6:826",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level6:810:dialogueArray[3]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Chi l’avrebbe detto che mentire ti avrebbe portato in paradiso."
+  },
+  {
+    "id": "local/6h.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "sourceSha256": "197dd1bafd203ab587553642f5146ecd19552f213fd63daf20a0e3fbbb6e84b8",
+    "target": "•  Zdrada, la Demone Stronza  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level6:754",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level6:808:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level6:754",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level6:808:dialogueArray[3]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level6:754",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level6:808:dialogueArray[6]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Zdrada, la Demone Stronza  •"
+  },
+  {
+    "id": "local/6h.json:L0002",
+    "source": "•  Malina, the Sour Demon  •",
+    "sourceSha256": "5630a01ef7694916b2c20e2ddda97facd3b9479ea7f24913c188bf2a503d02cd",
+    "target": "•  Malina, la Demone Scontrosa  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level6:754",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level6:808:dialogueArray[2]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level6:754",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level6:808:dialogueArray[5]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level6:754",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level6:808:dialogueArray[7]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Malina, la Demone Scontrosa  •"
+  },
+  {
+    "id": "local/6h.json:L0003",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
+    "target": "•  Pandemonica, la Demone Stanca  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level6:754",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level6:808:dialogueArray[9]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level6:754",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level6:808:dialogueArray[10]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Pandemonica, la Demone Stanca  •"
+  },
+  {
+    "id": "local/6h.json:L0006",
+    "source": "My sister's always like that. I can't believe you invited her...",
+    "sourceSha256": "a42f11e433cd9588285720e51168f72b46ef2509c81b952ab5db61f1a59298d0",
+    "target": "Mia sorella fa sempre così. Non ci credo che l’hai invitata...",
+    "runtimeBindings": [
+      {
+        "renderer": "level6:826",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level6:808:dialogueArray[2]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Mia sorella fa sempre così. Non ci credo che l’hai invitata..."
+  },
+  {
+    "id": "local/6h.json:L0010",
+    "source": "Can you please shut up?",
+    "sourceSha256": "4d3b0f0199ebf2eeb4d0c7286776044744722feffd02400e13060977e6c4bde0",
+    "target": "La vuoi chiudere quella bocca?",
+    "runtimeBindings": [
+      {
+        "renderer": "level6:826",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level6:808:dialogueArray[5]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "La vuoi chiudere quella bocca?"
+  },
+  {
+    "id": "local/6h.json:L0013",
+    "source": "Kill one of us. Me or her. Please. Fast.",
+    "sourceSha256": "2a9b0869b8871163ceaca56ad6e8f7fff6888f61da93fadb20ab44e1e900195c",
+    "target": "Uccidi una di noi. Me o lei. Ti prego. In fretta.",
+    "runtimeBindings": [
+      {
+        "renderer": "level6:826",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level6:808:dialogueArray[7]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Uccidi una di noi. Me o lei. Ti prego. In fretta."
+  },
+  {
+    "id": "local/6h.json:L0014",
+    "source": "*KILL THEM BOTH*",
+    "sourceSha256": "259c0334cdc4f851e3ca839520d7f921f1f576172e39e85cb89d950098bf4e22",
+    "target": "*UCCIDILE ENTRAMBE*",
+    "runtimeBindings": [
+      {
+        "renderer": "level6:751",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level6:808:dialogueArray[8]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "*UCCIDILE ENTRAMBE*"
+  },
+  {
+    "id": "local/6h.json:L0015",
+    "source": "*KILL YOURSELF*",
+    "sourceSha256": "eb59bd8c347c2aed3090878de6f8cc84af0458f9295db132ed04a427bf7ce460",
+    "target": "*UCCIDITI*",
+    "runtimeBindings": [
+      {
+        "renderer": "level6:828",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level6:808:dialogueArray[8]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "*UCCIDITI*"
+  },
+  {
+    "id": "local/6h.json:L0018",
+    "source": "You had enough. You decided to follow Zdrada's advice and killed yourself on the spikes.",
+    "sourceSha256": "16c5a3225ea69147d6b64da342c7f901fd9c0e65078803ce46db3e4ebde64f14",
+    "target": "Ne avevi abbastanza. Decidesti di seguire il consiglio di Zdrada e ti uccidesti sugli spuntoni.",
+    "runtimeBindings": [
+      {
+        "renderer": "level6:826",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level6:808:dialogueArray[11]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Ne avevi abbastanza. Decidesti di seguire il consiglio di Zdrada e ti uccidesti sugli spuntoni."
+  },
+  {
+    "id": "local/7.json:L0001",
+    "source": "•  Justice, the Awesome Demon  •",
+    "sourceSha256": "22e81fee9070fde08341208b431acd4c3771c84ed02edc043f3d0fe98d9f637f",
+    "target": "•  Justice, la Demone Fantastica  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level7:702",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level7:750:dialogueArray[0]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Justice, la Demone Fantastica  •"
+  },
+  {
+    "id": "local/7.json:L0003",
+    "source": "It took some work. Wanna join my harem?",
+    "sourceSha256": "c82ed67e3036c6fe65fca2cbaaef65d580f6a8b6f27ff6436e59355518347635",
+    "target": "È stato impegnativo. Vuoi unirti al mio harem?",
+    "runtimeBindings": [
+      {
+        "renderer": "level7:699",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level7:750:dialogueArray[1]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "È stato impegnativo. Vuoi unirti al mio harem?"
+  },
+  {
+    "id": "local/7.json:L0004",
+    "source": "I just skipped it in the menu. Wanna join my harem?",
+    "sourceSha256": "695b7b3e09174e2a3e292262920c8a0afe8625610fdcda8f566249928cc84b48",
+    "target": "L’ho solo saltato dal menu. Vuoi unirti al mio harem?",
+    "runtimeBindings": [
+      {
+        "renderer": "level7:769",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level7:750:dialogueArray[1]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "L’ho solo saltato dal menu. Vuoi unirti al mio harem?"
+  },
+  {
+    "id": "local/7h.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "sourceSha256": "66796fb503394d7ce16796c986e2c671f75a522f3256f1a35c014efb0950fee5",
+    "target": "•  Azazel, l’Angelo Curioso  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level7:702",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level7:749:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level7:702",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level7:749:dialogueArray[3]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Azazel, l’Angelo Curioso  •"
+  },
+  {
+    "id": "local/7h.json:L0002",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "sourceSha256": "0231071cea08ade7b4999f8b5c4859ff28b0fe2193e905ffbd1c517a4eea79d7",
+    "target": "•  Modeus, la Demone Lussuriosa  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level7:702",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level7:749:dialogueArray[2]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Modeus, la Demone Lussuriosa  •"
+  },
+  {
+    "id": "local/7h.json:L0004",
+    "source": "Please, take your time. Miss Modeus here is sharing with me her considerably warped view on love.",
+    "sourceSha256": "40279b5c0774071e1f7b4db50f877d30d38d3cbd26dbd35a2c7bf4f1e114ba8f",
+    "target": "Fa’ pure con calma. La signorina Modeus mi sta illustrando la sua visione piuttosto distorta dell’amore.",
+    "runtimeBindings": [
+      {
+        "renderer": "level7:767",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level7:749:dialogueArray[1]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Fa’ pure con calma. La signorina Modeus mi sta illustrando la sua visione piuttosto distorta dell’amore."
+  },
+  {
+    "id": "local/7h.json:L0005",
+    "source": "...things can get violent, so moderation is important. People die if you love them too much.",
+    "sourceSha256": "fa0f8e7be35bc8f468b7470af3882450725f17ca8c2ac2d3dde22ee00199b13b",
+    "target": "...può finire in violenza, quindi la moderazione è importante. Le persone muoiono se le ami troppo.",
+    "runtimeBindings": [
+      {
+        "renderer": "level7:767",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level7:749:dialogueArray[2]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "...può finire in violenza, quindi la moderazione è importante. Le persone muoiono se le ami troppo."
+  },
+  {
+    "id": "local/8.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "sourceSha256": "57855d38f7817a8f3975d71fbc53646c2e0a5f627e551c5b52217e0905676d5a",
+    "target": "•  Lucifer, l’Amministratrice Delegata dell’Inferno  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level8:951",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level8:1021:dialogueArray[0]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Lucifer, l’Amministratrice Delegata dell’Inferno  •"
+  },
+  {
+    "id": "local/8.json:L0004",
+    "source": "Yes my queen!",
+    "sourceSha256": "d664085555d5d315b61f43833fb1f6254cca546dd03f41ccc3dcb584adc0b64e",
+    "target": "Sì, mia regina!",
+    "runtimeBindings": [
+      {
+        "renderer": "level8:948",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level8:1021:dialogueArray[2]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Sì, mia regina!"
+  },
+  {
+    "id": "local/8.json:L0005",
+    "source": "No, thanks. But you can join my harem.",
+    "sourceSha256": "ac17068a633ba4a9c9a368540f18849b641dcbac0c63ba350ff02fa2cddf1231",
+    "target": "No, grazie. Ma puoi unirti al mio harem.",
+    "runtimeBindings": [
+      {
+        "renderer": "level8:1040",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level8:1021:dialogueArray[2]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "No, grazie. Ma puoi unirti al mio harem."
+  },
+  {
+    "id": "local/8.json:L0009",
+    "source": "Call me master. And ask for permission before you speak.",
+    "sourceSha256": "0532e19ab3a85d439ca383e3d755e5ed07b5d24bf2cc611ada7f93ec771089b7",
+    "target": "Chiamami padrone. E chiedi il permesso prima di parlare.",
+    "runtimeBindings": [
+      {
+        "renderer": "level8:948",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level8:1021:dialogueArray[6]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Chiamami padrone. E chiedi il permesso prima di parlare."
+  },
+  {
+    "id": "local/8.json:L0010",
+    "source": "I can offer coffee, turn based strategies and chocolate pancakes.",
+    "sourceSha256": "7adefc789f9a70e67d9978a21bfe82bb281b6eefbecd4c9021459895482c685f",
+    "target": "Posso offrire caffè, strategici a turni e crêpe al cioccolato.",
+    "runtimeBindings": [
+      {
+        "renderer": "level8:1040",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level8:1021:dialogueArray[6]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Posso offrire caffè, strategici a turni e crêpe al cioccolato."
+  },
+  {
+    "id": "local/9.json:L0001",
+    "source": "•  ???  •",
+    "sourceSha256": "442764854e30d2e856479d5a984d366e93952839a80368b05e5dffe5f724f43a",
+    "target": "•  ???  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level10:373",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level10:383:dialogueArray[1]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level10:373",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level10:383:dialogueArray[2]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level9:763",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level9:822:dialogueArray[0]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  ???  •"
+  },
+  {
+    "id": "local/9.json:L0002",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "sourceSha256": "9ce213c81c49b5ab171e293933b663c99c4969d547d8ce37a4861f3abfee4c44",
+    "target": "•  Judgement, l’Alta Procuratrice  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level10:373",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level10:383:dialogueArray[3]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Judgement, l’Alta Procuratrice  •"
+  },
+  {
+    "id": "local/9_1.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "sourceSha256": "9ce213c81c49b5ab171e293933b663c99c4969d547d8ce37a4861f3abfee4c44",
+    "target": "•  Judgement, l’Alta Procuratrice  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level11:4103",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level11:4144:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level11:4103",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level11:4144:dialogueArray[4]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level11:4103",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level11:4144:dialogueArray[6]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Judgement, l’Alta Procuratrice  •"
+  },
+  {
+    "id": "local/9_1.json:L0002",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
+    "target": "•  Pandemonica, la Demone Stanca  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level11:4103",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level11:4144:dialogueArray[3]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Pandemonica, la Demone Stanca  •"
+  },
+  {
+    "id": "local/9_1.json:L0003",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "sourceSha256": "00ed2262e522a61dde8c332c331a6c7f3b93e0ae4c1884d7fd5574e22b9d76a7",
+    "target": "•  Cerberus, la Triplice Demone  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level11:4103",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level11:4144:dialogueArray[2]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Cerberus, la Triplice Demone  •"
+  },
+  {
+    "id": "local/9_1.json:L0004",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "sourceSha256": "57855d38f7817a8f3975d71fbc53646c2e0a5f627e551c5b52217e0905676d5a",
+    "target": "•  Lucifer, l’Amministratrice Delegata dell’Inferno  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level11:4103",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level11:4144:dialogueArray[5]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Lucifer, l’Amministratrice Delegata dell’Inferno  •"
+  },
+  {
+    "id": "local/9_2.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "sourceSha256": "9ce213c81c49b5ab171e293933b663c99c4969d547d8ce37a4861f3abfee4c44",
+    "target": "•  Judgement, l’Alta Procuratrice  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level12:4101",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level12:4139:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level12:4101",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level12:4139:dialogueArray[3]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Judgement, l’Alta Procuratrice  •"
+  },
+  {
+    "id": "local/9_2.json:L0002",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "sourceSha256": "57855d38f7817a8f3975d71fbc53646c2e0a5f627e551c5b52217e0905676d5a",
+    "target": "•  Lucifer, l’Amministratrice Delegata dell’Inferno  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level12:4101",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level12:4139:dialogueArray[2]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level12:4101",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level12:4139:dialogueArray[6]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Lucifer, l’Amministratrice Delegata dell’Inferno  •"
+  },
+  {
+    "id": "local/9_2.json:L0003",
+    "source": "•  Justice, the Awesome Demon  •",
+    "sourceSha256": "22e81fee9070fde08341208b431acd4c3771c84ed02edc043f3d0fe98d9f637f",
+    "target": "•  Justice, la Demone Fantastica  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level12:4101",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level12:4139:dialogueArray[4]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Justice, la Demone Fantastica  •"
+  },
+  {
+    "id": "local/9_2.json:L0004",
+    "source": "•  Azazel, the Curious Angel  •",
+    "sourceSha256": "66796fb503394d7ce16796c986e2c671f75a522f3256f1a35c014efb0950fee5",
+    "target": "•  Azazel, l’Angelo Curioso  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level12:4101",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level12:4139:dialogueArray[5]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Azazel, l’Angelo Curioso  •"
+  },
+  {
+    "id": "local/9_2.json:L0006",
+    "source": "YOUR EGO. YOUR GREED. YOUR LUST. YOU ARE YOUR OWN TORTURER.",
+    "sourceSha256": "f6c629cdb70cc27be52701a8108e22c17af8d09c28f55615e09389f0093ee01d",
+    "target": "IL TUO EGO. LA TUA AVIDITÀ. LA TUA LUSSURIA. SEI IL CARNEFICE DI TE STESSO.",
+    "runtimeBindings": [
+      {
+        "renderer": "level12:4265",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level12:4139:dialogueArray[1]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "IL TUO EGO. LA TUA AVIDITÀ. LA TUA LUSSURIA. SEI IL CARNEFICE DI TE STESSO."
+  },
+  {
+    "id": "local/9_3.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "sourceSha256": "9ce213c81c49b5ab171e293933b663c99c4969d547d8ce37a4861f3abfee4c44",
+    "target": "•  Judgement, l’Alta Procuratrice  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level13:4101",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level13:4139:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level13:4101",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level13:4139:dialogueArray[1]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level13:4101",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level13:4139:dialogueArray[2]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level13:4101",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level13:4139:dialogueArray[6]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level13:4101",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level13:4139:dialogueArray[11]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Judgement, l’Alta Procuratrice  •"
+  },
+  {
+    "id": "local/9_3.json:L0002",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "sourceSha256": "0231071cea08ade7b4999f8b5c4859ff28b0fe2193e905ffbd1c517a4eea79d7",
+    "target": "•  Modeus, la Demone Lussuriosa  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level13:4101",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level13:4139:dialogueArray[5]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Modeus, la Demone Lussuriosa  •"
+  },
+  {
+    "id": "local/9_3.json:L0003",
+    "source": "•  Malina, the Sour Demon  •",
+    "sourceSha256": "5630a01ef7694916b2c20e2ddda97facd3b9479ea7f24913c188bf2a503d02cd",
+    "target": "•  Malina, la Demone Scontrosa  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level13:4101",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level13:4139:dialogueArray[4]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Malina, la Demone Scontrosa  •"
+  },
+  {
+    "id": "local/9_3.json:L0004",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "sourceSha256": "197dd1bafd203ab587553642f5146ecd19552f213fd63daf20a0e3fbbb6e84b8",
+    "target": "•  Zdrada, la Demone Stronza  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level13:4101",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level13:4139:dialogueArray[3]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Zdrada, la Demone Stronza  •"
+  },
+  {
+    "id": "local/9_3.json:L0009",
+    "source": "Knowing my luck, he played Necropolis anyway.",
+    "sourceSha256": "ee7540604577dd06ed06ef0be9bee4e40a077f0794f1b55935d2b5cb81b4e350",
+    "target": "Con la fortuna che ho, tanto giocava con Necropoli.",
+    "runtimeBindings": [
+      {
+        "renderer": "level13:4265",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level13:4139:dialogueArray[4]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Con la fortuna che ho, tanto giocava con Necropoli."
+  },
+  {
+    "id": "local/9_3.json:L0012",
+    "source": "I love how you did your hair.",
+    "sourceSha256": "3791b251dc3f81a867ed9b0189a919a67a813153571e1162d0b47dc42c408ab7",
+    "target": "Adoro come ti sei sistemata i capelli.",
+    "runtimeBindings": [
+      {
+        "renderer": "level13:4097",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level13:4139:dialogueArray[7]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Adoro come ti sei sistemata i capelli."
+  },
+  {
+    "id": "local/9_3.json:L0013",
+    "source": "That outfit kills! Ten out of ten!",
+    "sourceSha256": "2ecb8b86c5309b4428a489c45e00e268cfe14cf237d1f7e3bf903a826b54552b",
+    "target": "Quell’abito è da urlo! Dieci su dieci!",
+    "runtimeBindings": [
+      {
+        "renderer": "level13:4269",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level13:4139:dialogueArray[7]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Quell’abito è da urlo! Dieci su dieci!"
+  },
+  {
+    "id": "local/9_3.json:L0015",
+    "source": "I know. That's why I can be honest.",
+    "sourceSha256": "bf7c443e722ed3b12add0f917efe00fe8e8f70bc087be80911b007714a194c5b",
+    "target": "Lo so. È per questo che posso essere sincero.",
+    "runtimeBindings": [
+      {
+        "renderer": "level13:4097",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level13:4139:dialogueArray[9]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Lo so. È per questo che posso essere sincero."
+  },
+  {
+    "id": "local/9_3.json:L0016",
+    "source": "I also really like the claws!",
+    "sourceSha256": "894636865ed08ca031a7c37681f8ce1d9d2cf7dccee1da66592df3444ae07153",
+    "target": "Mi piacciono molto anche gli artigli!",
+    "runtimeBindings": [
+      {
+        "renderer": "level13:4269",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level13:4139:dialogueArray[9]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Mi piacciono molto anche gli artigli!"
+  },
+  {
+    "id": "local/9_4.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "sourceSha256": "9ce213c81c49b5ab171e293933b663c99c4969d547d8ce37a4861f3abfee4c44",
+    "target": "•  Judgement, l’Alta Procuratrice  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level14:4123",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level14:4161:dialogueArray[0]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Judgement, l’Alta Procuratrice  •"
+  },
+  {
+    "id": "local/9_4.json:L0003",
+    "source": "Only thing I regret is not seeking you sooner.",
+    "sourceSha256": "adf63336b4a4210eb2beb2b90a760cfdc73f2f95ec5e71620920ae3b2f9b685c",
+    "target": "L’unica cosa che rimpiango è non averti cercata prima.",
+    "runtimeBindings": [
+      {
+        "renderer": "level14:4119",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level14:4161:dialogueArray[1]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "L’unica cosa che rimpiango è non averti cercata prima."
+  },
+  {
+    "id": "local/9_4.json:L0004",
+    "source": "Being punished by you makes all sins worth it.",
+    "sourceSha256": "b9b4fe10567f43c02badcabbbe1208af593c794f59699e881c56d0927f4950e8",
+    "target": "Essere punito da te vale tutti i peccati commessi.",
+    "runtimeBindings": [
+      {
+        "renderer": "level14:4295",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level14:4161:dialogueArray[1]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Essere punito da te vale tutti i peccati commessi."
+  },
+  {
+    "id": "local/9_4.json:L0006",
+    "source": "But damn, you have amazing eyes.",
+    "sourceSha256": "46c33903af31c4eb3a0565af3ba1f19eb43b5179a82b3f6bc742c9c551b8d69c",
+    "target": "Ma accidenti, hai degli occhi stupendi.",
+    "runtimeBindings": [
+      {
+        "renderer": "level14:4119",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level14:4161:dialogueArray[3]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Ma accidenti, hai degli occhi stupendi."
+  },
+  {
+    "id": "local/9_4.json:L0007",
+    "source": "Did I mention how much I love your hair?",
+    "sourceSha256": "851bd5538d50c074f23a241f3d312d54f044ec4fee0e802cbcad09db6b90560c",
+    "target": "Ti ho già detto quanto adoro i tuoi capelli?",
+    "runtimeBindings": [
+      {
+        "renderer": "level14:4295",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level14:4161:dialogueArray[3]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Ti ho già detto quanto adoro i tuoi capelli?"
+  },
+  {
+    "id": "local/9_4.json:L0008",
+    "source": "Look. I don't really want to do this. But the pacts been sealed. Nothing will prevent your damnation.",
+    "sourceSha256": "5e187606d4bdd2bc2ad5c786ed05217dc661b2da7ada26b595a1e69c7a42a90a",
+    "target": "Senti. Non voglio davvero farlo. Ma il patto è sigillato. Niente potrà impedire la tua dannazione.",
+    "runtimeBindings": [
+      {
+        "renderer": "level14:4291",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level14:4161:dialogueArray[4]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Senti. Non voglio davvero farlo. Ma il patto è sigillato. Niente potrà impedire la tua dannazione."
+  },
+  {
+    "id": "local/9_4.json:L0010",
+    "source": "Our fates are one. I will kill you and you'll suffer. But it does not have to be today...",
+    "sourceSha256": "dfa5c53c015c01cce1e34e4a4ba1a2f410b544bbedd009d64cced8f89bba775e",
+    "target": "I nostri destini sono uniti. Io ti ucciderò e tu soffrirai. Ma non dev’essere per forza oggi...",
+    "runtimeBindings": [
+      {
+        "renderer": "level14:4291",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level14:4161:dialogueArray[6]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "I nostri destini sono uniti. Io ti ucciderò e tu soffrirai. Ma non dev’essere per forza oggi..."
+  },
+  {
+    "id": "local/9_4.json:L0017",
+    "source": "You'd share roof with an immortal avatar of pain, blood-sworn to murder you through torture?",
+    "sourceSha256": "8517488f344b84b1c4aa3411a10e2772c5ec05bd8adac9178f37f80ffbedddee",
+    "target": "Vivresti sotto lo stesso tetto con un’incarnazione immortale del dolore che ha giurato col sangue di torturarti a morte?",
+    "runtimeBindings": [
+      {
+        "renderer": "level14:4291",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level14:4161:dialogueArray[11]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Vivresti sotto lo stesso tetto con un’incarnazione immortale del dolore che ha giurato col sangue di torturarti a morte?"
+  },
+  {
+    "id": "local/9_4.json:L0018",
+    "source": "Wouldn't want it any other way.",
+    "sourceSha256": "4c1fddbf4699fe4250937aa308b5f746fba4542a3f67bd8ee9cfd71a8978e711",
+    "target": "Non vorrei niente di diverso.",
+    "runtimeBindings": [
+      {
+        "renderer": "level14:4119",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level14:4161:dialogueArray[12]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Non vorrei niente di diverso."
+  },
+  {
+    "id": "local/9_4.json:L0019",
+    "source": "Believe me, I have worse in my harem already.",
+    "sourceSha256": "4609e07a923ce6c2bf897df56d8a35cce6d55cf6b5739a2958b8c85a516fe66f",
+    "target": "Credimi, nel mio harem c’è già di peggio.",
+    "runtimeBindings": [
+      {
+        "renderer": "level14:4295",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 30,
+        "origin": "level14:4161:dialogueArray[12]",
+        "role": "choice-label"
+      }
+    ],
+    "before": "Credimi, nel mio harem c’è già di peggio."
+  },
+  {
+    "id": "local/9h.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "sourceSha256": "57855d38f7817a8f3975d71fbc53646c2e0a5f627e551c5b52217e0905676d5a",
+    "target": "•  Lucifer, l’Amministratrice Delegata dell’Inferno  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level9:763",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level9:821:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level9:763",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level9:821:dialogueArray[3]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level9:763",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level9:821:dialogueArray[5]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Lucifer, l’Amministratrice Delegata dell’Inferno  •"
+  },
+  {
+    "id": "local/9h.json:L0002",
+    "source": "•  Justice, the Awesome Demon  •",
+    "sourceSha256": "22e81fee9070fde08341208b431acd4c3771c84ed02edc043f3d0fe98d9f637f",
+    "target": "•  Justice, la Demone Fantastica  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level9:763",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level9:821:dialogueArray[2]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level9:763",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level9:821:dialogueArray[4]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level9:763",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level9:821:dialogueArray[6]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Justice, la Demone Fantastica  •"
+  },
+  {
+    "id": "local/9h.json:L0007",
+    "source": "True. He's the first one to not take the slave offer.",
+    "sourceSha256": "ce9e9d525842e778118206cc5a50e4e06051a0721a8857f2b28e224f948a7214",
+    "target": "Vero. È il primo a non aver accettato di diventare mio schiavo.",
+    "runtimeBindings": [
+      {
+        "renderer": "level9:836",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level9:821:dialogueArray[3]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Vero. È il primo a non aver accettato di diventare mio schiavo."
+  },
+  {
+    "id": "local/9h.json:L0008",
+    "source": "For a second there, I hoped he would give YOU a slave offer.",
+    "sourceSha256": "c57aff131411ed1906eb7238ec01f4bf8cecdfaade0ba7d7a3e2d10a1483d780",
+    "target": "Per un attimo ho sperato che proponesse a TE di diventare sua schiava.",
+    "runtimeBindings": [
+      {
+        "renderer": "level9:836",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level9:821:dialogueArray[4]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Per un attimo ho sperato che proponesse a TE di diventare sua schiava."
+  },
+  {
+    "id": "local/9h.json:L0010",
+    "source": "Oh, come on. I'm sure you'd enjoy some maid roleplay.",
+    "sourceSha256": "e12ab1e92070a4561b552b7bce76d33fdaeff7790f42daa1a8213fbb4c514b25",
+    "target": "Oh, andiamo. Sono sicura che ti piacerebbe fare la cameriera per gioco.",
+    "runtimeBindings": [
+      {
+        "renderer": "level9:836",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level9:821:dialogueArray[6]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Oh, andiamo. Sono sicura che ti piacerebbe fare la cameriera per gioco."
+  },
+  {
+    "id": "local/m.json:L0033",
+    "source": "•  Ancient Inscription  •",
+    "sourceSha256": "7c62ca8f7281455d8853c7a6a534906f26d31800023e09b0704f50a09a69e823",
+    "target": "•  Iscrizione Antica  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level4:645",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level4:692:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level5:670",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level5:715:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level6:754",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level6:809:dialogueArray[0]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Iscrizione Antica  •"
+  },
+  {
+    "id": "local/m1.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "sourceSha256": "229555ec5959ab0efc5188c56ce487a42db263d50e6a810bfd42143191384d1c",
+    "target": "•  Beelzebub, La Grande Mosca  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level0:404",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level0:414:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level0:404",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level0:414:dialogueArray[1]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level0:404",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level0:414:dialogueArray[2]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level0:404",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level0:414:dialogueArray[10]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Beelzebub, La Grande Mosca  •"
+  },
+  {
+    "id": "local/m1.json:L0021",
+    "source": "Press [ENTER or A] to continue.",
+    "sourceSha256": "f41cbd8673a5f2496b5de13450aefed84d6afd3a62e2be780fc73ba8a3716a6e",
+    "target": "Premi [ENTER or A] per continuare.",
+    "runtimeBindings": [
+      {
+        "renderer": "level0:458",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level0:414:dialogueArray[8]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Premi [ENTER or A] per continuare."
+  },
+  {
+    "id": "localHM/hm_1.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+    "target": "•  Loremaster, la Demone della Scienza  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level21:878",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level21:910:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level21:878",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level21:910:dialogueArray[2]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Loremaster, la Demone della Scienza  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "sourceSha256": "f74c7f1b2cc44e9d31a1b0be4696a65dc44b66f85c742824992c442aa3a67306",
+    "target": "•  Lucifer, la Demone Cameriera  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level21:878",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level21:910:dialogueArray[5]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Lucifer, la Demone Cameriera  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0003",
+    "source": "•  ???  •",
+    "sourceSha256": "442764854e30d2e856479d5a984d366e93952839a80368b05e5dffe5f724f43a",
+    "target": "•  ???  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level21:878",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level21:910:dialogueArray[1]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0008",
+    "source": "Begin phase 2, Lucy.",
+    "sourceSha256": "48a0d8deb8642fa6c17f37e81434e184beed0fc3cad5bffd0a73168138ce81c6",
+    "target": "Avvia la fase 2, Lucy.",
+    "runtimeBindings": [
+      {
+        "renderer": "level21:926",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level21:910:dialogueArray[4]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Avvia la fase 2, Lucy."
+  },
+  {
+    "id": "localHM/hm_2.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+    "target": "•  Loremaster, la Demone della Scienza  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level22:1127",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level22:1165:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level22:1127",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level22:1165:dialogueArray[2]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level22:1127",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level22:1165:dialogueArray[5]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level22:1127",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level22:1165:dialogueArray[7]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Loremaster, la Demone della Scienza  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "sourceSha256": "f74c7f1b2cc44e9d31a1b0be4696a65dc44b66f85c742824992c442aa3a67306",
+    "target": "•  Lucifer, la Demone Cameriera  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level22:1127",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level22:1165:dialogueArray[4]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level22:1127",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level22:1165:dialogueArray[6]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Lucifer, la Demone Cameriera  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0003",
+    "source": "•  ???  •",
+    "sourceSha256": "442764854e30d2e856479d5a984d366e93952839a80368b05e5dffe5f724f43a",
+    "target": "•  ???  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level22:1127",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level22:1165:dialogueArray[1]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0006",
+    "source": "According to data, you are Subject 66 of the 6th experimental batch. That's very promising.",
+    "sourceSha256": "d93ae7e3314541172ab8bcb9e3238befe692f4f42d7c6c90d96889999244abcd",
+    "target": "Secondo i dati, sei il Soggetto 66 del lotto sperimentale 6. Molto promettente.",
+    "runtimeBindings": [
+      {
+        "renderer": "level22:1185",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level22:1165:dialogueArray[2]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Secondo i dati, sei il Soggetto 66 del lotto sperimentale 6. Molto promettente."
+  },
+  {
+    "id": "localHM/hm_2.json:L0007",
+    "source": "Triple six. Yes. There is power in such numbers. If anyone can pass my examination, it's you.",
+    "sourceSha256": "954df3b765ade08c20aa15a0ec3b94d8dff0ece8554a1eb0ce3659f164305c4c",
+    "target": "Tre sei. Sì. C’è potere in certi numeri. Se qualcuno può superare il mio esame, quello sei tu.",
+    "runtimeBindings": [
+      {
+        "renderer": "level22:1185",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level22:1165:dialogueArray[3]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Tre sei. Sì. C’è potere in certi numeri. Se qualcuno può superare il mio esame, quello sei tu."
+  },
+  {
+    "id": "localHM/hm_2.json:L0010",
+    "source": "Subject 66 died yesterday. This is Subject 67.",
+    "sourceSha256": "7537bb78e0263178f92c73e245d952ccd45c123513d23800aa1853e31462f949",
+    "target": "Il Soggetto 66 è morto ieri. Questo è il Soggetto 67.",
+    "runtimeBindings": [
+      {
+        "renderer": "level22:1185",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level22:1165:dialogueArray[6]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Il Soggetto 66 è morto ieri. Questo è il Soggetto 67."
+  },
+  {
+    "id": "localHM/hm_3.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+    "target": "•  Loremaster, la Demone della Scienza  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level23:1029",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level23:1063:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level23:1029",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level23:1063:dialogueArray[2]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Loremaster, la Demone della Scienza  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "sourceSha256": "f74c7f1b2cc44e9d31a1b0be4696a65dc44b66f85c742824992c442aa3a67306",
+    "target": "•  Lucifer, la Demone Cameriera  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level23:1029",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level23:1063:dialogueArray[7]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Lucifer, la Demone Cameriera  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0003",
+    "source": "•  Subject 67  •",
+    "sourceSha256": "676081ac3e13a29cd344440710bcb48954501dfe9953846e392b5d6c641af73f",
+    "target": "•  Soggetto 67  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level23:1029",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level23:1063:dialogueArray[1]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Soggetto 67  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0004",
+    "source": "Still alive, Subject not-66?",
+    "sourceSha256": "9b5bb551696791f1d4a016abe3956120a89ea7287b6e49205f7c53840ba713e5",
+    "target": "Ancora vivo, Soggetto non-66?",
+    "runtimeBindings": [
+      {
+        "renderer": "level23:1081",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level23:1063:dialogueArray[0]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Ancora vivo, Soggetto non-66?"
+  },
+  {
+    "id": "localHM/hm_3.json:L0007",
+    "source": "You see, I'm not a real demon. I'm actually an angel.",
+    "sourceSha256": "fafaa1e1c350f108a0c219afd2c2bf55c7cf53c04c209425b66da904e65a6dd0",
+    "target": "Vedi, non sono una vera demone. In realtà sono un angelo.",
+    "runtimeBindings": [
+      {
+        "renderer": "level23:1081",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level23:1063:dialogueArray[3]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Vedi, non sono una vera demone. In realtà sono un angelo."
+  },
+  {
+    "id": "localHM/hm_4.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+    "target": "•  Loremaster, la Demone della Scienza  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level24:1238",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level24:1275:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level24:1238",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level24:1275:dialogueArray[4]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Loremaster, la Demone della Scienza  •"
+  },
+  {
+    "id": "localHM/hm_4.json:L0002",
+    "source": "•  Subject 67  •",
+    "sourceSha256": "676081ac3e13a29cd344440710bcb48954501dfe9953846e392b5d6c641af73f",
+    "target": "•  Soggetto 67  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level24:1238",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level24:1275:dialogueArray[3]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Soggetto 67  •"
+  },
+  {
+    "id": "localHM/hm_4.json:L0008",
+    "source": "I'd show you my halo... If only I knew where have I put it.",
+    "sourceSha256": "8c128762765f747394dc5f00e669180c722f90ad90c899063cd3b6e9e63e774d",
+    "target": "Ti mostrerei la mia aureola... Se solo sapessi dove l’ho messa.",
+    "runtimeBindings": [
+      {
+        "renderer": "level24:1299",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level24:1275:dialogueArray[5]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Ti mostrerei la mia aureola... Se solo sapessi dove l’ho messa."
+  },
+  {
+    "id": "localHM/hm_4.json:L0009",
+    "source": "Wait a moment... Didn't I-",
+    "sourceSha256": "f7eeac29701f36bbbb38a75ed6403b83cc98762519eada92803d914940010c2f",
+    "target": "Aspetta un momento... Non l’avevo-",
+    "runtimeBindings": [
+      {
+        "renderer": "level24:1299",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level24:1275:dialogueArray[6]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Aspetta un momento... Non l’avevo-"
+  },
+  {
+    "id": "localHM/hm_4.json:L0010",
+    "source": "No, no, no! That's impossible. I must have left it in my other coat.",
+    "sourceSha256": "c6d4f07511ac37fb94e6e2d7e184bbf1f86b053dbe63623fe2f8410ef556a59d",
+    "target": "No, no, no! È impossibile. Devo averla lasciata nell’altro camice.",
+    "runtimeBindings": [
+      {
+        "renderer": "level24:1299",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level24:1275:dialogueArray[7]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "No, no, no! È impossibile. Devo averla lasciata nell’altro camice."
+  },
+  {
+    "id": "localHM/hm_5.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+    "target": "•  Loremaster, la Demone della Scienza  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level25:1047",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level25:1080:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level25:1047",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level25:1080:dialogueArray[2]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level25:1047",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level25:1080:dialogueArray[5]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Loremaster, la Demone della Scienza  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "sourceSha256": "f74c7f1b2cc44e9d31a1b0be4696a65dc44b66f85c742824992c442aa3a67306",
+    "target": "•  Lucifer, la Demone Cameriera  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level25:1047",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level25:1080:dialogueArray[4]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Lucifer, la Demone Cameriera  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0003",
+    "source": "•  Subject 67  •",
+    "sourceSha256": "676081ac3e13a29cd344440710bcb48954501dfe9953846e392b5d6c641af73f",
+    "target": "•  Soggetto 67  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level25:1047",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level25:1080:dialogueArray[1]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Soggetto 67  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0004",
+    "source": "Well, I'll be damned! You are pretty good for a non-66 number. This is A+ material so far.",
+    "sourceSha256": "edb5f86dc7936ed77cdbe81b5f75642e801c918882ce7a8e2ec0136b96664bef",
+    "target": "Che io sia dannata! Sei piuttosto bravo per un numero diverso da 66. Finora meriti una A+.",
+    "runtimeBindings": [
+      {
+        "renderer": "level25:1098",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level25:1080:dialogueArray[0]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Che io sia dannata! Sei piuttosto bravo per un numero diverso da 66. Finora meriti una A+."
+  },
+  {
+    "id": "localHM/hm_5.json:L0006",
+    "source": "It almost feels like I'm young again. Naive angel student writing a thesis on modern sin.",
+    "sourceSha256": "d45392e4a55ff88182377b8bc7caad25a2abb49b5d41a61e6ee15cd16eced863",
+    "target": "Mi sembra quasi di essere tornata giovane. Un’ingenua studentessa angelica alle prese con una tesi sul Peccato Moderno.",
+    "runtimeBindings": [
+      {
+        "renderer": "level25:1098",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level25:1080:dialogueArray[2]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Mi sembra quasi di essere tornata giovane. Un’ingenua studentessa angelica alle prese con una tesi sul Peccato Moderno."
+  },
+  {
+    "id": "localHM/hm_5.json:L0008",
+    "source": "Yet, at the sight of anything mildly suggestive, she's still sweating like a thirsty adolescent.",
+    "sourceSha256": "bc20aede03f1c4cee7561bfa9729bb85831fc87db6f53c989167538b398d7e5c",
+    "target": "Eppure, davanti a qualcosa di appena allusivo, suda ancora come un’adolescente in calore.",
+    "runtimeBindings": [
+      {
+        "renderer": "level25:1098",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level25:1080:dialogueArray[4]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Eppure, davanti a qualcosa di appena allusivo, suda ancora come un’adolescente in calore."
+  },
+  {
+    "id": "localHM/hm_6.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+    "target": "•  Loremaster, la Demone della Scienza  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level26:1648",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level26:1699:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level26:1648",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level26:1699:dialogueArray[4]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level26:1648",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level26:1699:dialogueArray[5]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level26:1648",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level26:1699:dialogueArray[8]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level26:1648",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level26:1699:dialogueArray[18]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Loremaster, la Demone della Scienza  •"
+  },
+  {
+    "id": "localHM/hm_6.json:L0002",
+    "source": "•  Subject 67  •",
+    "sourceSha256": "676081ac3e13a29cd344440710bcb48954501dfe9953846e392b5d6c641af73f",
+    "target": "•  Soggetto 67  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level26:1648",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level26:1699:dialogueArray[3]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level26:1648",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level26:1699:dialogueArray[16]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Soggetto 67  •"
+  },
+  {
+    "id": "localHM/hm_6.json:L0006",
+    "source": "I'll take from you everything you hold dear. I think I'll start with your smug little demon maid.",
+    "sourceSha256": "e89b565bd225a21b4df246372d0341c84f5a73b5badbaa0b8b0ec66685897fe2",
+    "target": "Ti porterò via tutto ciò che ti è caro. Credo che comincerò dalla tua demone cameriera tanto compiaciuta.",
+    "runtimeBindings": [
+      {
+        "renderer": "level26:1724",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level26:1699:dialogueArray[3]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Ti porterò via tutto ciò che ti è caro. Credo che comincerò dalla tua demone cameriera tanto compiaciuta."
+  },
+  {
+    "id": "localHM/hm_6.json:L0009",
+    "source": "She's smart, diligent and tries to assassinate me only twice a week.",
+    "sourceSha256": "23da5c6aafb35da364421cda74dc3748c79fefef2b34288a269e8a38f0a0191d",
+    "target": "È intelligente, diligente e cerca di assassinarmi solo due volte a settimana.",
+    "runtimeBindings": [
+      {
+        "renderer": "level26:1724",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level26:1699:dialogueArray[6]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "È intelligente, diligente e cerca di assassinarmi solo due volte a settimana."
+  },
+  {
+    "id": "localHM/hm_7.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+    "target": "•  Loremaster, la Demone della Scienza  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level27:2828",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level27:2887:dialogueArray[0]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level27:2828",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level27:2887:dialogueArray[4]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level27:2828",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level27:2887:dialogueArray[7]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level27:2828",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level27:2887:dialogueArray[9]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level27:2828",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level27:2887:dialogueArray[13]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Loremaster, la Demone della Scienza  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "sourceSha256": "f74c7f1b2cc44e9d31a1b0be4696a65dc44b66f85c742824992c442aa3a67306",
+    "target": "•  Lucifer, la Demone Cameriera  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level27:2828",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level27:2887:dialogueArray[6]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level27:2828",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level27:2887:dialogueArray[10]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Lucifer, la Demone Cameriera  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0003",
+    "source": "•  Justice, the Apple Pie Demon  •",
+    "sourceSha256": "3673e190105964f8f5d94e4e4d3988f94b7aa79f4787f2c2563abb266993e290",
+    "target": "•  Justice, la Demone delle Torte di Mele  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level27:2828",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level27:2887:dialogueArray[8]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level27:2828",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level27:2887:dialogueArray[11]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Justice, la Demone delle Torte di Mele  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0004",
+    "source": "•  Subject 67  •",
+    "sourceSha256": "676081ac3e13a29cd344440710bcb48954501dfe9953846e392b5d6c641af73f",
+    "target": "•  Soggetto 67  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level27:2828",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level27:2887:dialogueArray[3]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level27:2828",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level27:2887:dialogueArray[12]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Soggetto 67  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0009",
+    "source": "Those apple pies I promised you? We got a bit too excited and already ate them.",
+    "sourceSha256": "7ccacc814f81d72a536563a12f1f855bf6239fab43918ca04c2446e8767781b4",
+    "target": "Quelle torte di mele che ti avevo promesso? Ci siamo fatte prendere dall’entusiasmo e le abbiamo già mangiate.",
+    "runtimeBindings": [
+      {
+        "renderer": "level27:3033",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level27:2887:dialogueArray[4]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Quelle torte di mele che ti avevo promesso? Ci siamo fatte prendere dall’entusiasmo e le abbiamo già mangiate."
+  },
+  {
+    "id": "localHM/hm_7.json:L0010",
+    "source": "And when I say \"we\", I mean Lucy.",
+    "sourceSha256": "acf70d928ce2b00a5d19ff84ab5c16416e6877e85300470367721e08883c8218",
+    "target": "E quando dico «noi», intendo Lucy.",
+    "runtimeBindings": [
+      {
+        "renderer": "level27:3033",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level27:2887:dialogueArray[5]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "E quando dico «noi», intendo Lucy."
+  },
+  {
+    "id": "localHM/hm_7.json:L0014",
+    "source": "Speak of the devil. Justice is a blessing that keeps on giving.",
+    "sourceSha256": "f0eb6d07a4029d4ab8005bfcc04e65fe238508e8a1390489453c06fae6249cc1",
+    "target": "Parli del diavolo... Justice è una benedizione inesauribile.",
+    "runtimeBindings": [
+      {
+        "renderer": "level27:3033",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level27:2887:dialogueArray[9]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Parli del diavolo... Justice è una benedizione inesauribile."
+  },
+  {
+    "id": "localHM/hm_7.json:L0017",
+    "source": "I hope you choke on them, you crazy witches!",
+    "sourceSha256": "0ac9e65a25634cee28e0b322413e4c1dec675844caaabe44d0b1eb2e9e354096",
+    "target": "Spero che vi vadano di traverso, streghe pazze!",
+    "runtimeBindings": [
+      {
+        "renderer": "level27:3033",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level27:2887:dialogueArray[12]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Spero che vi vadano di traverso, streghe pazze!"
+  },
+  {
+    "id": "localHM/hm_7.json:L0020",
+    "source": "Subject 67, you are the first healthy and stable example of a new species of demon.",
+    "sourceSha256": "bc4589407a6767224f546d7b824606f5dfc81f17072469a4923bf4e4f4202694",
+    "target": "Soggetto 67, sei il primo esemplare sano e stabile di una nuova specie di demone.",
+    "runtimeBindings": [
+      {
+        "renderer": "level27:3033",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level27:2887:dialogueArray[15]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Soggetto 67, sei il primo esemplare sano e stabile di una nuova specie di demone."
+  },
+  {
+    "id": "localHM/hm_8.json:L0001",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "sourceSha256": "f74c7f1b2cc44e9d31a1b0be4696a65dc44b66f85c742824992c442aa3a67306",
+    "target": "•  Lucifer, la Demone Cameriera  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level28:386",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level28:396:dialogueArray[1]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level28:386",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level28:396:dialogueArray[3]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level28:386",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level28:396:dialogueArray[9]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level28:386",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level28:396:dialogueArray[10]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Lucifer, la Demone Cameriera  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0002",
+    "source": "•  Subject 67  •",
+    "sourceSha256": "676081ac3e13a29cd344440710bcb48954501dfe9953846e392b5d6c641af73f",
+    "target": "•  Soggetto 67  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level28:386",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level28:396:dialogueArray[2]",
+        "role": "speaker-header"
+      },
+      {
+        "renderer": "level28:386",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level28:396:dialogueArray[8]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  Soggetto 67  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0003",
+    "source": "•  ???  •",
+    "sourceSha256": "442764854e30d2e856479d5a984d366e93952839a80368b05e5dffe5f724f43a",
+    "target": "•  ???  •",
+    "runtimeBindings": [
+      {
+        "renderer": "level28:386",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 1,
+        "serializedFontSize": 40,
+        "origin": "level28:396:dialogueArray[0]",
+        "role": "speaker-header"
+      }
+    ],
+    "before": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0006",
+    "source": "Do you find my humiliation amusing, wretched imp?",
+    "sourceSha256": "3e44525d970d1f70ee52f7737c5d96aab6ac75b3a1d098df591b165d29124f55",
+    "target": "Trovi divertente la mia umiliazione, miserabile diavoletta?",
+    "runtimeBindings": [
+      {
+        "renderer": "level28:440",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level28:396:dialogueArray[2]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Trovi divertente la mia umiliazione, miserabile diavoletta?"
+  },
+  {
+    "id": "localHM/hm_8.json:L0008",
+    "source": "Not like you have much choice in how to dress. You're property of our little \"angel\" now.",
+    "sourceSha256": "bdcd57860fe0a481e9f1b09e20224b902eb1ad1943ca0bac5126dbe590cca106",
+    "target": "Non che tu abbia molta scelta su come vestirti. Ora sei proprietà del nostro piccolo «angelo».",
+    "runtimeBindings": [
+      {
+        "renderer": "level28:440",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level28:396:dialogueArray[4]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Non che tu abbia molta scelta su come vestirti. Ora sei proprietà del nostro piccolo «angelo»."
+  },
+  {
+    "id": "localHM/hm_8.json:L0016",
+    "source": "You remind me of a man I once knew.",
+    "sourceSha256": "8a709cea39b2527574eca73e8771c6aabdaf3623e4399b0e652cc12200a1661a",
+    "target": "Mi ricordi un uomo che conoscevo un tempo.",
+    "runtimeBindings": [
+      {
+        "renderer": "level28:440",
+        "font": "sharedassets0.assets:358",
+        "serializedFontStyle": 0,
+        "serializedFontSize": 36,
+        "origin": "level28:396:dialogueArray[14]",
+        "role": "dialogue-body",
+        "runtimeStyleBoundary": "Speaker control 666 writes bold; prior state and rich text must be evaluated before treating serialized style as effective style."
+      }
+    ],
+    "before": "Mi ricordi un uomo che conoscevo un tempo."
+  }
+]

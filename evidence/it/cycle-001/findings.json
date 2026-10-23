@@ -1,0 +1,32 @@
+{
+  "locale": "it",
+  "reviewedRowsSha256": "4fddc76d669a798a8184a0ebb3d8d04721b25a042dfd518b16282d4d316d0ffb",
+  "findings": [
+    {
+      "id": "local/3.json:L0002",
+      "before": "Sei un umano? Un vero umano? Ti prego, portaci con te.",
+      "after": "Sei un umano? Un vero umano? Ti preghiamo, portaci con te.",
+      "reason": "Restore collective Cerberus speaking in plural: Ti prego introduced a singular I absent from the source please. Preserve the human questions and request to take us."
+    },
+    {
+      "id": "local/3h.json:L0004",
+      "before": "Perdoni Modeus. Quasi tutti i demoni sono come lei. La brama di peccare è nel nostro sangue, è difficile contenerla.",
+      "after": "Perdoni Modeus. La maggior parte dei demoni è come lei. La brama di peccare è nel nostro sangue, è difficile contenerla.",
+      "reason": "Restore most demons rather than the stronger almost all demons. Retain professional lei address, shared lust for sin and difficulty controlling it."
+    }
+  ],
+  "conceptContextIds": [
+    "local/3.json:L0001",
+    "local/3.json:L0002",
+    "local/3.json:L0003",
+    "local/3.json:L0004",
+    "local/3.json:L0005",
+    "local/3.json:L0006",
+    "local/3.json:L0007",
+    "local/3h.json:L0001",
+    "local/3h.json:L0002",
+    "local/3h.json:L0003",
+    "local/3h.json:L0004",
+    "local/3h.json:L0005"
+  ]
+}

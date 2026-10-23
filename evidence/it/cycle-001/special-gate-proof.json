@@ -1,0 +1,14 @@
+{
+  "locale": "it",
+  "status": "passed-author-pretranslation-gate; not independent or runtime acceptance",
+  "records": 515,
+  "review": "All 515 source/target pairs read in five bounded batches. All 14 case decisions checked against final wording. Two corrections checked against native speakers, dialogue nodes, neighboring context and the complete collective-address/quantity review.",
+  "snapshotTargetSha256": "93784f72eef7e82f380f1c7c38c3fa6ab190b84a9aa93592a2d9e81a767e49e7",
+  "snapshotDecisionsSha256": "b62414d8bbbe23312566b4f5ca66e2312fb4c2ecac1e4cbd509f114c3a89cbf4",
+  "ordinaryRowAbsent": "local/m.json:L0031",
+  "correctionDelta": "evidence/it/cycle-001/correction-delta.json",
+  "limits": [
+    "Original-font character coverage only; full layout and native acceptance pending.",
+    "Independent review pending."
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "local/3.json:L0002",
+    "before": "Sei un umano? Un vero umano? Ti prego, portaci con te.",
+    "after": "Sei un umano? Un vero umano? Ti preghiamo, portaci con te.",
+    "reason": "Restore collective Cerberus speaking in plural: Ti prego introduced a singular I absent from the source please. Preserve the human questions and request to take us."
+  },
+  {
+    "id": "local/3h.json:L0004",
+    "before": "Perdoni Modeus. Quasi tutti i demoni sono come lei. La brama di peccare è nel nostro sangue, è difficile contenerla.",
+    "after": "Perdoni Modeus. La maggior parte dei demoni è come lei. La brama di peccare è nel nostro sangue, è difficile contenerla.",
+    "reason": "Restore most demons rather than the stronger almost all demons. Retain professional lei address, shared lust for sin and difficulty controlling it."
+  }
+]
