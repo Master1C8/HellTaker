@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "native-window.png",
+  "sha256": "560369d39bb45432eb4276b4ece5a1081f79a0ef7043e9a7218380dae1145897",
+  "crops": [
+    [
+      430,
+      580,
+      850,
+      640
+    ]
+  ],
+  "observedState": "Czech void narration and continue prompt fully readable",
+  "verticalTolerance": 0
+}

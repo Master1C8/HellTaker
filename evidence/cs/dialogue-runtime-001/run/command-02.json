@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-01.png",
+  "sha256": "1d148967e8b953724156928a5067d6f758ef8230e5c6950f3f5b7b2f661c0dfc",
+  "crops": [
+    [
+      400,
+      545,
+      880,
+      640
+    ]
+  ],
+  "observedState": "Czech Beelzebub header and both introduction rows fully visible",
+  "verticalTolerance": 0
+}
