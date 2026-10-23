@@ -1,0 +1,45 @@
+{
+  "locale": "fr",
+  "status": "complete author-reviewed dialogue draft; independent review and native resources/acceptance pending",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "counts": {
+    "authored": 516,
+    "required": 516,
+    "nativeTables": 47,
+    "excludedVisible": 49,
+    "protectedRows": 21,
+    "corrections": 8,
+    "independentClosure": 275
+  },
+  "inputs": {
+    "resources/source.json": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
+    "resources/localization-inventory.json": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
+    "resources/dialogue-scope.json": "dc6a109e74929b7cad94ff7a111ecfe617177249275278828adf370268ada1d0",
+    "data/games/helltaker/locales/fr.json": "152f0df28dcfbd561de486894e4ff1ed1c39f5371f27b6fb88000d21682b5813",
+    "translations/fr/wording.json": "86ec354c6a9f385515a35520e3d0dba364d4b6b66908c2a91e057b6a6697191e",
+    "translations/fr/translation.json": "89e4f3461652cd7766e6c881db7b662dce23e368db3eb9d628089db7f0d79e1f",
+    "translations/fr/dialogue-translation.json": "a522de7b3b209ffeb80020938cb595d33ef31495fd1662a85a59d06c04626c58",
+    "translations/fr/dialogue-decisions.json": "853e031c7db87f52b7389af97f771f5949b2ac74acb850be41cbbdd039d360c6",
+    "evidence/fr/cycle-001/semantic-review.json": "bcc8f0cde503f62d290a1c038fd70abc08b9231423a6be37c045f059d3ba9cfd"
+  },
+  "pack": "build/fr-dialogue-draft-001",
+  "packFingerprint": "5cbd4c7b99328a1416ec7486f37a047de2d12f2ec02c0797a1a52038d3d7fd49",
+  "fontCoverage": {
+    "status": "static cmap passed for all 516 records",
+    "fontObject": 358,
+    "fontAssetSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+    "fontSha256": "e9dcb2b502a53610381e2c55b2b5e334ba7ebb3a11da6210ab772f8ab814d21e",
+    "characters": 92,
+    "missingCodepoints": [],
+    "nativeFrenchAcceptance": false
+  },
+  "tests": {
+    "partialWordingAndScope": 8,
+    "protectedRowsAndEndings": 70
+  },
+  "limits": [
+    "No full-corpus layout or native French progression acceptance",
+    "Independent review and final installation package pending",
+    "Menus/settings/textures unchanged"
+  ]
+}

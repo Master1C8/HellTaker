@@ -1227,6 +1227,27 @@
       "installationEvidence": "evidence/he/dialogue-installation-001/report.json",
       "runtimeEvidence": "evidence/he/dialogue-runtime-003/review.json",
       "runtimeStatus": "Opening and Pandemonica header/body passed actual visual review. One scripted Return; additional navigation was not controlled or verified. Game exited normally; all 258 native files and 47 tables restored."
+    },
+    "french": {
+      "locale": "fr",
+      "processBinding": "processBinding",
+      "stage": "editorial: author semantic pass complete; independent review pending",
+      "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+      "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
+      "glossarySha256": "152f0df28dcfbd561de486894e4ff1ed1c39f5371f27b6fb88000d21682b5813",
+      "requiredRecords": 516,
+      "authoredRecords": 516,
+      "editorial": "515 special records and final ordinary record reviewed; eight corrections applied and rechecked",
+      "resources": "All final-corpus characters covered by original dialogue font 358; layout and native French acceptance pending",
+      "runtime": "not-run for final corpus",
+      "next": "Prepare corpus-bound French layouts/native candidate, obtain independent review and complete installation/platform acceptance.",
+      "wording": "translations/fr/wording.json",
+      "scopedDraft": "translations/fr/dialogue-translation.json",
+      "specialDecisions": "translations/fr/dialogue-decisions.json",
+      "audit": "evidence/fr/cycle-001/semantic-review.json",
+      "independentReviewClosure": "evidence/fr/cycle-001/closure/manifest.json",
+      "draftPack": "build/fr-dialogue-draft-001",
+      "evidence": "evidence/fr/dialogue-draft-001.json"
     }
   }
 }

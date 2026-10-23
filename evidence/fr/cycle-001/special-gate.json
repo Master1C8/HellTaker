@@ -1,0 +1,9 @@
+{
+  "status": "passed-author-pretranslation-decisions",
+  "decisionsSha256": "5bf07aca11b29f3d75bdbac768af0e0de2ca8da34cb2aaa80455a71f2934ae24",
+  "translationSha256": "41830a5162f475a4771f34cfe2cbf396fd5c0589e4d4f875f951e61c6c92540d",
+  "records": 515,
+  "scope": "14 complete target groups reviewed against source; not independent or runtime acceptance",
+  "targetArtifact": "evidence/fr/cycle-001/special-gate-target.json",
+  "decisionArtifact": "evidence/fr/cycle-001/special-gate-decisions.json"
+}

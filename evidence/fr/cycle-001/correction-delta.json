@@ -1,0 +1,50 @@
+[
+  {
+    "id": "local/4h.json:L0008",
+    "after": "Ensuite, on traînera tous ensemble et on va bien S’AMUSER !",
+    "reason": "The proposed gathering includes the male player, so feminine-only toutes incorrectly narrows the group; retain Cerberus plural speech while including everyone.",
+    "before": "Ensuite, on traînera toutes ensemble et on va bien S’AMUSER !"
+  },
+  {
+    "id": "local/6h.json:L0009",
+    "after": "Elle passe trop de temps toute seule sur les jeux vidéo les plus geeks que j’aie jamais vus.",
+    "reason": "Nerdy characterizes geek interests; ringards instead adds an unsupported claim that the games are dated or uncool.",
+    "before": "Elle passe trop de temps toute seule sur les jeux vidéo les plus ringards que j’aie jamais vus."
+  },
+  {
+    "id": "local/8.json:L0003",
+    "after": "Voue-moi ton âme et je ferai de toi mon esclave le plus précieux.",
+    "reason": "Correct the second-person singular imperative of vouer; no s before the object pronoun moi.",
+    "before": "Voues-moi ton âme et je ferai de toi mon esclave le plus précieux."
+  },
+  {
+    "id": "localHM/hm_3.json:L0008",
+    "after": "Mon projet de recherche exigeait que je me déguise en démone et que je grimpe au sommet de la hiérarchie de l’Enfer.",
+    "reason": "Restore the explicit summit of the hierarchy, rather than only climbing it.",
+    "before": "Mon projet de recherche exigeait que je me déguise en démone et que je gravisse la hiérarchie de l’Enfer."
+  },
+  {
+    "id": "localHM/hm_5.json:L0006",
+    "after": "Je me sens presque jeune à nouveau. Une étudiante naïve, un ange qui rédige sa thèse sur le péché moderne.",
+    "reason": "State the literal claimed angel identity; the adjective angélique can instead describe an innocent temperament. The student remains feminine.",
+    "before": "Je me sens presque jeune à nouveau. Une naïve étudiante angélique qui rédige sa thèse sur le péché moderne."
+  },
+  {
+    "id": "localHM/hm_7.json:L0017",
+    "after": "J’espère que vous allez vous étouffer avec, bande de sorcières cinglées !",
+    "reason": "The collective insult addresses one group of witches, requiring singular bande rather than multiple bands.",
+    "before": "J’espère que vous allez vous étouffer avec, bandes de sorcières cinglées !"
+  },
+  {
+    "id": "local/m1.json:L0016",
+    "after": "« Quand il s’agit de démones, aucun prix n’est trop élevé »,",
+    "reason": "The native node joins this quote to the following reporting clause. Use the comma for the French dialogue incise rather than ending the sentence before it.",
+    "before": "« Quand il s’agit de démones, aucun prix n’est trop élevé. »"
+  },
+  {
+    "id": "local/m1.json:L0017",
+    "after": "avez-vous dit en vous aventurant dans les profondeurs de l’Enfer.",
+    "reason": "Continue the quotation's reporting clause across the native newline; a separate capitalized inversion incorrectly reads as a new sentence.",
+    "before": "Avez-vous dit en vous aventurant dans les profondeurs de l’Enfer."
+  }
+]
