@@ -1,0 +1,24 @@
+{
+  "status": "complete corrected Hebrew dialogue draft; independent and runtime acceptance pending",
+  "counts": {
+    "dialogueRecords": 516,
+    "correctedRecords": 8,
+    "preservedRows": 70
+  },
+  "inputs": {
+    "translations/he/wording.json": "f5759db2512d88c1a3c433483e841bb54cab960dd6923c3fa9350e98c37d65dd",
+    "translations/he/translation.json": "ae341552a27570bb2e81b8e9e87d0e8acd61c0eed63a352370934fc72143387d",
+    "translations/he/dialogue-translation.json": "1fd20150d1ffc7550451642b497b61b0ed01c1aa794a3ee7a3c2dea6a88d9289",
+    "translations/he/dialogue-decisions.json": "ef48c6198f56de241ca10a6e846cd3b15dde1d5134d603b8312a3ba885682b13",
+    "evidence/he/cycle-001/semantic-review.json": "643167b48c73a7c636dd49a6eca5148ea17121f9c4fee5b8b2186306e555842e",
+    "resources/dialogue-scope.json": "dc6a109e74929b7cad94ff7a111ecfe617177249275278828adf370268ada1d0"
+  },
+  "pack": "build/he-dialogue-draft-002",
+  "packFingerprint": "bfb7d2fec4cebbbb060d81e8c1f7bf2a92dfd45914e7632c6edde2e63b03ca41",
+  "supersedesCurrentDraft": "evidence/he/dialogue-draft-001.json; retained as historical pre-correction evidence",
+  "pending": [
+    "Independent diff review",
+    "Corpus-bound Hebrew font/shaping/layout and native reinsertion",
+    "Installation/restoration and target-platform native progression acceptance"
+  ]
+}

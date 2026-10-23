@@ -1,0 +1,83 @@
+{
+  "status": "complete author semantic pass; one correction batch proposed",
+  "reviewer": "author; not independent",
+  "reviewedCount": 516,
+  "reviewedRowsSha256": "f861ee1371c87c12684e1faf84ef01df4740fe699c1701eaa17abd09b9856690",
+  "findings": [
+    {
+      "id": "local/10_ed.json:L0011",
+      "source": "Narrated for you by good old Beelzebub.",
+      "before": "סיפרה לכם אותו Beelzebub הישנה והטובה.",
+      "after": "סיפרה לך אותו Beelzebub הזקנה והטובה.",
+      "reason": "The draft uses an object/version adjective for old (הישנה), and plural addressee לכם while the surrounding ending addresses one male listener. Restore the familiar aged narrator and consistent singular address."
+    },
+    {
+      "id": "local/11_1.json:L0036",
+      "source": "Narrated for you by good old Beelzebub.",
+      "before": "סיפרה לכם אותו Beelzebub הישנה והטובה.",
+      "after": "סיפרה לך אותו Beelzebub הזקנה והטובה.",
+      "reason": "Same exact narrator sentence: preserve the familiar aged person and singular listener, not an old object/version and plural audience."
+    },
+    {
+      "id": "local/m1.json:L0003",
+      "source": "It is just I, good old Beelzebub.",
+      "before": "זאת רק אני, Beelzebub הישנה והטובה.",
+      "after": "זאת רק אני, Beelzebub הזקנה והטובה.",
+      "reason": "Good old describes the familiar narrator, not an old object/version; keep the person-compatible adjective and callback."
+    },
+    {
+      "id": "local/11_1.json:L0017",
+      "source": "Since we find ourselves stuck here for the foreseeable future...",
+      "before": "מאחר שאנחנו תקועים כאן בעתיד הנראה לעין...",
+      "after": "מאחר שנישאר תקועים כאן בעתיד הנראה לעין...",
+      "reason": "The draft locates the present stranded state in the future. Express continued future confinement, preserving the foreseeable horizon and unfinished transition."
+    },
+    {
+      "id": "local/2.json:L0007",
+      "source": "She pulled out a sledgehammer. It was not going to be pretty.",
+      "before": "היא שלפה פטיש כבד. זה לא הולך להיות יפה.",
+      "after": "היא שלפה קורנס. זה לא הולך להיות יפה.",
+      "reason": "A sledgehammer is a specific heavy striking tool, not merely an unspecified heavy hammer. Retain its type and the entire following sentence."
+    },
+    {
+      "id": "localHM/hm_1.json:L0004",
+      "source": "Another one's awake! And such a handsome specimen at that.",
+      "before": "עוד אחד התעורר! ואיזה נבדק נאה, אם יורשה לי.",
+      "after": "עוד אחד התעורר! ועוד נבדק נאה כל כך.",
+      "reason": "If I may introduces an unsupported request for permission; at that intensifies the additional attractive-specimen observation."
+    },
+    {
+      "id": "localHM/hm_2.json:L0006",
+      "source": "According to data, you are Subject 66 of the 6th experimental batch. That's very promising.",
+      "before": "לפי הנתונים, אתה נבדק 66 מסדרת הניסויים ה־6. זה מבטיח מאוד.",
+      "after": "לפי הנתונים, אתה נבדק 66 מאצוות הניסוי ה־6. זה מבטיח מאוד.",
+      "reason": "The source assigns the subject to an experimental batch, not a series of experiments. Preserve cohort membership and both numeric values."
+    },
+    {
+      "id": "localHM/hm_4.json:L0009",
+      "source": "Wait a moment... Didn't I-",
+      "before": "רגע אחד... לא...",
+      "after": "רגע אחד... האם אני לא...",
+      "reason": "A bare no drops the interrupted self-question leading into denial. Restore the unfinished question without stating the hidden realization or naming an action."
+    }
+  ],
+  "conceptContextIds": [
+    "local/10_ed.json:L0017",
+    "local/11_1.json:L0043",
+    "local/11.json:L0019",
+    "local/11.json:L0020",
+    "local/11.json:L0021",
+    "local/11_1.json:L0018",
+    "local/2.json:L0006",
+    "localHM/hm_3.json:L0004",
+    "localHM/hm_4.json:L0007",
+    "localHM/hm_4.json:L0008",
+    "localHM/hm_4.json:L0010"
+  ],
+  "resolvedNonfindings": [
+    "The masculine grammatical noun מלאך follows the approved glossary; personal actions and direct feminine addresses remain female. No glossary change.",
+    "Hebrew lacks letter case; source shouting remains imperative/exclamatory without invented tags. Native emphasis remains a resource check.",
+    "Police and Cerberus plural references remain female; negative branching and deliberately equal pancake options are preserved."
+  ],
+  "independentDiffReview": "pending; this author pass does not fulfill independence"
+}

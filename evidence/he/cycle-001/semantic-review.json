@@ -1,0 +1,40 @@
+{
+  "status": "author full semantic pass and correction delta completed; independent acceptance pending",
+  "game": "helltaker",
+  "steamBuildId": "6791993",
+  "sourceLocale": "en",
+  "locale": "he",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "reviewer": "author model; self-review, not independent",
+  "preCorrectionCommit": "fe94490",
+  "reviewedCount": 516,
+  "reviewedRowsSha256": "f861ee1371c87c12684e1faf84ef01df4740fe699c1701eaa17abd09b9856690",
+  "findingsSha256": "bd6edd63f050de4728caee748416a88a4ae5ba99fdafb9799bf46db07b129208",
+  "correctedCount": 8,
+  "coverageMethod": "Read all source/target rows in canonical order with the resolved character roster, special-scene groups and native bindings. Read all eight complete replacements in their actual native speech blocks after one batch application.",
+  "finalInputs": {
+    "translations/he/wording.json": "f5759db2512d88c1a3c433483e841bb54cab960dd6923c3fa9350e98c37d65dd",
+    "translations/he/translation.json": "ae341552a27570bb2e81b8e9e87d0e8acd61c0eed63a352370934fc72143387d",
+    "translations/he/dialogue-translation.json": "1fd20150d1ffc7550451642b497b61b0ed01c1aa794a3ee7a3c2dea6a88d9289",
+    "data/games/helltaker/locales/he.json": "ebf8059a49599bacdf6e1600ad8b3e0ff60af48e534d9cb5458bfb1f496182ca",
+    "resources/dialogue-editorial-regressions.json": "50127287b354110bda1a7396b805f776fa69be4fa3a7e74d7a452e2f9b7d81e3"
+  },
+  "closure": "evidence/he/cycle-001/closure-v2/manifest.json",
+  "closureCount": 356,
+  "closureRegeneration": "Byte-identical normal generation with a different PYTHONHASHSEED; overwrite refused.",
+  "supersededClosure": {
+    "path": "evidence/he/cycle-001/closure",
+    "reason": "Native-context key insertion followed set iteration. Repaired recipe by sorting origins and node indices; closure membership unchanged."
+  },
+  "structural": "516/516 target IDs; 72 glossary IDs and fields match source roster; compilation reproduced; controls and header framing passed; draft pack verified.",
+  "protected": "All 49 excluded visible and 21 protected rows plus every row ending checked exactly in rebuilt pack.",
+  "deltaReview": "All eight complete replacements read in actual native speech blocks; no further author findings. Every other target row retained.",
+  "independentDiffReview": "not-run; independent reviewer required and new delegation has not been authorized.",
+  "runtime": "Final Hebrew corpus not run; synthetic script support is not final acceptance.",
+  "usage": {
+    "inputTokens": "unavailable",
+    "cachedInputTokens": "unavailable",
+    "outputTokens": "unavailable",
+    "note": "Per-request review telemetry unavailable; no estimates."
+  }
+}

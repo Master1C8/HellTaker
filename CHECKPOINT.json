@@ -1193,7 +1193,7 @@
     "russianRuntimeEvidence": "evidence/ru/dialogue-runtime-001/review.json",
     "russianRuntimeStatus": "Opening and Beelzebub title/body plus one advance accepted. Guard rejected second input after unexpected change to chapter selection; cause unknown. All preview assets restored and process stopped. Remaining scene/choice/bold/scaled-row checks pending.",
     "hebrew": {
-      "status": "complete dialogue draft; full semantic/independent review and resources pending",
+      "status": "author semantic audit and 8 corrections complete; independent review and native resources pending",
       "authoredRecords": 516,
       "requiredRecords": 516,
       "wording": "translations/he/wording.json",
@@ -1215,11 +1215,13 @@
         "domestic-epilogue",
         "recruitment-choice-consequences"
       ],
-      "next": "Perform the full Hebrew semantic audit, then build complete corpus-bound RTL resources and native acceptance. Independent review remains required.",
-      "tests": "Draft pack coverage and all 70 protected/excluded rows passed; 3 partial-compiler regressions passed.",
+      "next": "Build corpus-bound Hebrew RTL resources; complete independent diff review and native/platform acceptance.",
+      "tests": "All 516 IDs and 70 preserved rows passed; 3 compiler regressions passed; closure byte-identical across hash seeds and refuses overwrite.",
       "scopedDraft": "translations/he/dialogue-translation.json",
-      "draftPack": "build/he-dialogue-draft-001",
-      "evidence": "evidence/he/dialogue-draft-001.json"
+      "draftPack": "build/he-dialogue-draft-002",
+      "evidence": "evidence/he/dialogue-draft-002.json",
+      "semanticAudit": "evidence/he/cycle-001/semantic-review.json",
+      "independentReviewClosure": "evidence/he/cycle-001/closure-v2/manifest.json"
     }
   }
 }
