@@ -11,7 +11,7 @@ from fontTools.unicodedata import script
 
 LOCALES = {'ar': ('rtl', 'Arab'), 'fa': ('rtl', 'Arab'),
            'he': ('rtl', 'Hebr'), 'hi': ('ltr', 'Deva'), 'th': ('ltr', 'Thai'),
-           'ru': ('ltr', 'Cyrl'), 'fr': ('ltr', 'Latn'), 'es': ('ltr', 'Latn')}
+           'ru': ('ltr', 'Cyrl'), 'fr': ('ltr', 'Latn'), 'es': ('ltr', 'Latn'), 'es-419': ('ltr', 'Latn')}
 
 PARAGRAPH_SEPARATORS = '\n\r\v\f\x85\u2028\u2029\x1c\x1d\x1e'
 

@@ -1,0 +1,38 @@
+{
+  "locale": "es-419",
+  "candidate": "build/es-419-dialogue-native-001",
+  "candidateSha256": "ea141f0703d088d11e6d4937c1eadc07c0c30f07bdeb5bce0daa78405f77bc14",
+  "verifiedFreshRebuild": true,
+  "counts": {
+    "dialogueRecords": 516,
+    "tables": 47,
+    "scenes": 28,
+    "remappedBodyNodes": 402,
+    "preservedNodes": 19
+  },
+  "fontUnchanged": true,
+  "bodySizeCounts": {
+    "36": 400,
+    "30": 1,
+    "34": 1
+  },
+  "pending": [
+    "Independent review",
+    "Full native dialogue and platform acceptance",
+    "Final release packaging"
+  ],
+  "installationEvidence": "evidence/es-419/dialogue-installation-001/report.json",
+  "layoutPlan": "build/es-419-dialogue-layout-002.json",
+  "scopedCorpus": "translations/es-419/dialogue-translation.json",
+  "tests": {
+    "layoutAndShaping": {
+      "command": "PYTHONPATH=.:tests <localization-python> -m unittest test_french_dialogue_layout test_display_shaping test_display_layout",
+      "passed": 15
+    },
+    "candidateTamperRejection": {
+      "passed": 2,
+      "log": "evidence/es-419/dialogue-installation-001/candidate-tests.log"
+    }
+  },
+  "corpusNaming": "The byte-identical scoped corpus was renamed to dialogue-translation.json to satisfy the existing bound-corpus adapter contract; layout 002 binds that canonical path."
+}

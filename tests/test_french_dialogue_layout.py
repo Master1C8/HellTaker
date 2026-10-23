@@ -36,14 +36,16 @@ class FrenchDialogueLayoutTests(unittest.TestCase):
             shape_runs('Salut',self.font,'unknown')
 
     def test_spanish_inverted_punctuation_and_accents_keep_spans(self):
-        text='¿Dónde está el ángel? ¡Aquí! Pulse [ENTER or A].'
-        shaped=shape_runs(text,self.font,'es')
-        self.assertEqual(shaped['baseDirection'],'ltr')
-        self.assertEqual(''.join(r['logical'] for r in shaped['runsInVisualOrder']),text)
-        self.assertTrue(all(g['glyphId']>0 for r in shaped['runsInVisualOrder'] for g in r['glyphs']))
-        result=fit_block([{'id':'spanish','text':text}],self.font,'es',
-                         [LayoutBudget(960,120,60,36)],max_lines=2)
-        self.assertEqual(''.join(r['logical'] for r in result['lines']),text)
-        self.assertEqual(result['lines'][-1]['endUtf16'],len(text.encode('utf-16-le'))//2)
-        with self.assertRaisesRegex(ValueError,'Unsupported script'):
-            shape_runs('Привет',self.font,'es')
+        for locale in ('es', 'es-419'):
+            with self.subTest(locale=locale):
+                text='¿Dónde está el ángel? ¡Aquí! Pulse [ENTER or A].'
+                shaped=shape_runs(text,self.font,locale)
+                self.assertEqual(shaped['baseDirection'],'ltr')
+                self.assertEqual(''.join(r['logical'] for r in shaped['runsInVisualOrder']),text)
+                self.assertTrue(all(g['glyphId']>0 for r in shaped['runsInVisualOrder'] for g in r['glyphs']))
+                result=fit_block([{'id':'spanish','text':text}],self.font,locale,
+                                 [LayoutBudget(960,120,60,36)],max_lines=2)
+                self.assertEqual(''.join(r['logical'] for r in result['lines']),text)
+                self.assertEqual(result['lines'][-1]['endUtf16'],len(text.encode('utf-16-le'))//2)
+                with self.assertRaisesRegex(ValueError,'Unsupported script'):
+                    shape_runs('Привет',self.font,locale)
