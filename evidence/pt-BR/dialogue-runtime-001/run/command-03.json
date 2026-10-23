@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-02.png",
+  "sha256": "72389198b87331e9fd5be9239cc4749cf90692a866682eda389c190f0e6dfd29",
+  "crops": [
+    [
+      320,
+      590,
+      960,
+      650
+    ]
+  ],
+  "observedState": "NEW GAME selected, navigation only",
+  "verticalTolerance": 0
+}

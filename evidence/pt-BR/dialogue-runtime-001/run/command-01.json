@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "native-window.png",
+  "sha256": "5a5648d61413591cb69704837047f9e20e6fd44e9e66a4a6fb038e545f487ba5",
+  "crops": [
+    [
+      440,
+      580,
+      850,
+      640
+    ]
+  ],
+  "observedState": "Opening void and continue prompt, complete Portuguese text",
+  "verticalTolerance": 0
+}

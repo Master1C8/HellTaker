@@ -1,0 +1,21 @@
+{
+  "action": "escape",
+  "reference": "after-09.png",
+  "sha256": "3861f0a5c2adfcb9714907b30eb79b8fc565f9271d29926dd19829acf3874bc5",
+  "crops": [
+    [
+      85,
+      570,
+      190,
+      650
+    ],
+    [
+      1120,
+      570,
+      1165,
+      650
+    ]
+  ],
+  "observedState": "Chapter I board and 23 will visible; opening completed",
+  "verticalTolerance": 0
+}

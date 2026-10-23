@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-05.png",
+  "sha256": "ab589ae0727e7eadb6faa5df9629af43771a8878a0b84d992d872e5df5d12118",
+  "crops": [
+    [
+      415,
+      580,
+      865,
+      615
+    ]
+  ],
+  "observedState": "Narrator acceptance complete and readable",
+  "verticalTolerance": 0
+}
