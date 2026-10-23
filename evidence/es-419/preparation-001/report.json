@@ -1,0 +1,22 @@
+{
+  "locale": "es-419",
+  "status": "515 special-scene records prepared; full semantic audit pending",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "glossarySha256": "6d2031041fc0e9fa0703cfafdf2465017c8a56310f364b8fc8e7430870f9c6ce",
+  "translationSha256": "09180f96f8967830312721788468a02ca86ea2423398be5e6efc9d80c00a3ed0",
+  "authoredRecords": 515,
+  "requiredRecords": 516,
+  "explicitRegionalRows": 84,
+  "cases": 14,
+  "structuralChecks": "Passed stable source IDs, glossary binding, controls/numbers/header framing, unchanged reasons and exactly the special-scene record set. No excluded/protected IDs translated.",
+  "negativeCheck": "Incomplete preparation rejected by the pack builder before creating output.",
+  "regionalTermSweep": "No inherited crepes/tartas/pinchos/puzles or listed peninsular plural forms remain; this lexical sweep is not semantic review.",
+  "fontCoverage": "evidence/es-419/preparation-001/font-coverage.json",
+  "ordinaryRowDeferred": "local/m.json:L0031",
+  "pending": [
+    "Full locale-specific author semantic review and consolidated corrections",
+    "Independent diff review",
+    "Corpus resources, installation, native/platform acceptance and final release"
+  ],
+  "scope": "No game launch, source/glossary edits, menu translation or publication."
+}
