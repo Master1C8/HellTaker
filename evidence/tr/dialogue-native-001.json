@@ -1,0 +1,24 @@
+{
+  "locale": "tr",
+  "candidate": "build/tr-dialogue-native-001",
+  "candidateSha256": "33b9d3febe5d9b46f17061f3792cdd6e3faa48fbd3feb5f1aa6bd9ff9f32ca16",
+  "verifiedFreshRebuild": true,
+  "counts": {
+    "dialogueRecords": 516,
+    "tables": 47,
+    "scenes": 28,
+    "remappedBodyNodes": 402,
+    "preservedNodes": 19
+  },
+  "fontUnchanged": true,
+  "bodySizeCounts": {
+    "36": 400,
+    "32": 1,
+    "30": 1
+  },
+  "pending": [
+    "Independent review",
+    "Full native dialogue and platform acceptance",
+    "Final release packaging"
+  ]
+}

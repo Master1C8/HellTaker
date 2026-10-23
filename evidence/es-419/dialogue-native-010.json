@@ -1,0 +1,27 @@
+{
+  "locale": "es-419",
+  "candidate": "build/es-419-dialogue-native-010",
+  "candidateSha256": "f2b475644bda53c0806396d683ad8c5a8ececce8fda3eeaaf6dc8a1582a889dd",
+  "verifiedFreshRebuild": true,
+  "counts": {
+    "dialogueRecords": 516,
+    "tables": 47,
+    "scenes": 28,
+    "remappedBodyNodes": 402,
+    "preservedNodes": 19
+  },
+  "fontUnchanged": true,
+  "bodySizeCounts": {
+    "36": 400,
+    "30": 1,
+    "34": 1
+  },
+  "pending": [
+    "Independent review",
+    "Full native dialogue and platform acceptance",
+    "Final release packaging"
+  ],
+  "previousCandidate": "build/es-419-dialogue-native-009",
+  "identicalPayloadFiles": 75,
+  "reuse": "Prior installation and bounded native evidence applies to identical payload bytes only; no additional scene or platform acceptance."
+}

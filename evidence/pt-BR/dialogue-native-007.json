@@ -1,0 +1,27 @@
+{
+  "locale": "pt-BR",
+  "candidate": "build/pt-BR-dialogue-native-007",
+  "candidateSha256": "a88c521ae8a79c10d5fb2557161e14f3cb68abb81f56264a669a858cc4bfbbed",
+  "verifiedFreshRebuild": true,
+  "counts": {
+    "dialogueRecords": 516,
+    "tables": 47,
+    "scenes": 28,
+    "remappedBodyNodes": 402,
+    "preservedNodes": 19
+  },
+  "fontUnchanged": true,
+  "bodySizeCounts": {
+    "36": 400,
+    "32": 1,
+    "34": 1
+  },
+  "pending": [
+    "Independent review",
+    "Full native dialogue and platform acceptance",
+    "Final release packaging"
+  ],
+  "previousCandidate": "build/pt-BR-dialogue-native-006",
+  "identicalPayloadFiles": 75,
+  "reuse": "Prior installation and bounded native evidence applies to identical payload bytes only; no additional scene or platform acceptance."
+}

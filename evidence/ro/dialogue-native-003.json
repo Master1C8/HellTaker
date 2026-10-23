@@ -1,0 +1,27 @@
+{
+  "locale": "ro",
+  "candidate": "build/ro-dialogue-native-003",
+  "candidateSha256": "818a3a615a9ea2ba6b593d249f84ed3a850f37f0f118c7177f58e1da8956121a",
+  "verifiedFreshRebuild": true,
+  "counts": {
+    "dialogueRecords": 516,
+    "tables": 47,
+    "scenes": 28,
+    "remappedBodyNodes": 402,
+    "preservedNodes": 19
+  },
+  "fontUnchanged": true,
+  "bodySizeCounts": {
+    "36": 399,
+    "34": 2,
+    "32": 1
+  },
+  "pending": [
+    "Independent review",
+    "Full native dialogue and platform acceptance",
+    "Final release packaging"
+  ],
+  "previousCandidate": "build/ro-dialogue-native-002",
+  "identicalPayloadFiles": 75,
+  "reuse": "Prior installation and bounded native evidence applies to identical payload bytes only; no additional scene or platform acceptance."
+}
