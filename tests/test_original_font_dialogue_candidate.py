@@ -10,7 +10,7 @@ from tools.dialogue_corpus_runtime import verify
 class OriginalFontDialogueCandidateTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        candidate_name=os.environ.get('HELLTAKER_ORIGINAL_FONT_TEST_CANDIDATE','fr-dialogue-native-010')
+        candidate_name=os.environ.get('HELLTAKER_ORIGINAL_FONT_TEST_CANDIDATE','fr-dialogue-native-011')
         cls.candidate=core.PROJECT/'build'/candidate_name
         if not cls.candidate.exists():
             raise unittest.SkipTest('Build the selected original-font native candidate for artifact integration checks')

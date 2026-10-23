@@ -1,0 +1,26 @@
+{
+  "locale": "cs",
+  "candidate": "build/cs-dialogue-native-003",
+  "candidateSha256": "d3690e28b1d26f0d07fafaf2449528201e2c0ea8265e8073e9ca09c4eee76f48",
+  "verifiedFreshRebuild": true,
+  "counts": {
+    "dialogueRecords": 516,
+    "tables": 47,
+    "scenes": 28,
+    "remappedBodyNodes": 402,
+    "preservedNodes": 19
+  },
+  "fontUnchanged": true,
+  "bodySizeCounts": {
+    "36": 401,
+    "32": 1
+  },
+  "pending": [
+    "Independent review",
+    "Full native dialogue and platform acceptance",
+    "Final release packaging"
+  ],
+  "previousCandidate": "build/cs-dialogue-native-002",
+  "identicalPayloadFiles": 75,
+  "reuse": "Prior installation and bounded native evidence applies to identical payload bytes only; no additional scene or platform acceptance."
+}

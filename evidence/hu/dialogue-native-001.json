@@ -1,0 +1,23 @@
+{
+  "locale": "hu",
+  "candidate": "build/hu-dialogue-native-001",
+  "candidateSha256": "37a891f21494b618bbec3ab1b1e11145ca2917a9f166e086325d65bc777dbf92",
+  "verifiedFreshRebuild": true,
+  "counts": {
+    "dialogueRecords": 516,
+    "tables": 47,
+    "scenes": 28,
+    "remappedBodyNodes": 402,
+    "preservedNodes": 19
+  },
+  "fontUnchanged": true,
+  "bodySizeCounts": {
+    "36": 401,
+    "32": 1
+  },
+  "pending": [
+    "Independent review",
+    "Full native dialogue and platform acceptance",
+    "Final release packaging"
+  ]
+}
