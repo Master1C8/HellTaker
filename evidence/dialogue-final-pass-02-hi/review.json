@@ -1,0 +1,12 @@
+{
+  "status": "passed-bounded-dialogue-composition-and-continuation",
+  "locale": "hi",
+  "visualReview": "Two complete Hindi rows; prebase vowels and conjuncts visible; Devanagari digits and Latin Helltaker/END retain order; no clipping, missing glyphs or notifications.",
+  "continuation": "One guarded Return reaches Beelzebub introduction with both original body lines and speaker header intact.",
+  "candidate": "build/dialogue-entry-repair-01/hi/candidate",
+  "restoration": "passed",
+  "frames": {
+    "native-window.png": "14de344db5c47142a65de484a7d804bf02c9134424598d583eaa3daf7b0106b7",
+    "after-01.png": "3b8a5a945ad5367563f7a54f8b177904164a375047377948c63316945cf1aa3e"
+  }
+}

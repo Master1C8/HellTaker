@@ -1,0 +1,12 @@
+{
+  "status": "passed-bounded-dialogue-composition-and-continuation",
+  "locale": "ar",
+  "visualReview": "Two complete Arabic rows; joining and marks visible, Latin Helltaker/END and number runs retain order, no clipping, missing glyphs or notification overlays.",
+  "continuation": "One guarded Return reaches Beelzebub introduction with both original body lines and speaker header intact.",
+  "candidate": "build/dialogue-entry-repair-01/ar/candidate",
+  "restoration": "passed",
+  "frames": {
+    "native-window.png": "3ed17bdc3ba4bd6ae9f90ff4f9769abe7cc7916240d331626e62d7bc963be4a5",
+    "after-01.png": "bd81e66d5831ce197b0a0c83ace45f1cea1eee84c5a76b5ea0d49625bb887428"
+  }
+}

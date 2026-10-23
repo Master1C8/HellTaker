@@ -937,7 +937,7 @@
     "textureChanges": false,
     "ownerReply": "Да, разработать обработчик по плану",
     "implementationEvidence": "evidence/display-shaping-foundation-01/report.json",
-    "remaining": "Native review of new candidates and combined Arabic/Persian dialogue when task-owned foreground can be verified. Complete font roles, layout consumers and corpus integration before new translation.",
+    "remaining": "Prepared five-script dialogue composition and continuation passed; final translated-corpus integration and applicable speaker/choice validation remain separate. Menus/settings excluded by owner.",
     "layoutEvidence": "evidence/display-layout-foundation-01/report.json",
     "layoutStatus": "Static Arabic/Persian paragraph-aware layout and whole-block budget checks passed; native renderer unverified."
   },
@@ -1070,9 +1070,9 @@
   },
   "dialogueOnlyCloseout": {
     "date": "2026-10-23",
-    "ownerDecision": "Dialogue only; menus/settings excluded; no new font experiments. Owner confirmed the proposed bounded focus session on 2026-10-23; session ended on first mismatch as stated. Background repair completed.",
-    "status": "Static trigger-entry repair passed; live combined dialogue acceptance not passed",
-    "evidence": "evidence/dialogue-entry-repair-01/verification.json",
+    "ownerDecision": "Dialogue only; menus/settings excluded; no new font experiments. Owner explicitly authorized focus as needed to finish on 2026-10-23, superseding the earlier single-session restriction for this task.",
+    "status": "passed-dialogue-rendering-milestone",
+    "evidence": "evidence/dialogue-composition-acceptance-01/report.json",
     "tests": {
       "status": "passed",
       "count": 168,
@@ -1092,16 +1092,13 @@
       "New font candidates or rendering experiments",
       "Texture modification"
     ],
-    "remainingLiveChecks": [
-      "For each of the five existing candidates: inspect both compiled dialogue rows at native size for complete text, joining/marks, direction, mixed numbers and clipping.",
-      "After the reviewed frame: one guarded Return; confirm the original Beelzebub introduction, then close the task-owned preview and verify restoration."
-    ],
+    "remainingLiveChecks": [],
     "focusEstimate": {
       "minutes": "10–15",
       "maximumPlannedMinutes": 15,
       "launches": 5,
       "inputsPerLaunch": 1,
-      "policy": "One bounded pass after renewed explicit authorization. Stop on first failure; no automatic retry or experiment. Estimate covers these five dialogue-body candidates only."
+      "policy": "Historical estimate; superseded by explicit task-scoped focus authorization. Five corrected candidates completed successfully."
     },
     "laterCorpusGates": [
       "Final translated dialogue is not available for all locales; no claim of final corpus coverage or release readiness.",
@@ -1109,7 +1106,7 @@
       "Production pack/installer integration and crash recovery remain distinct from this diagnostic three-file composition, which restores on handled failures only."
     ],
     "gameLaunchedThisTurn": true,
-    "validation": "Entry repair verified by native scene read-back, preservation of subsequent introduction and negative wrong-route control. Earlier 168-test suite is pre-repair; 12 affected tests rerun. Rebuild verification recorded separately.",
+    "validation": "All five corrected candidates visually accepted at native capture size; two complete rows and one guarded semantic continuation each. All 258 native files and 47 tables match original and preview baselines; all task-owned game PIDs absent.",
     "liveAttempt": {
       "review": "evidence/dialogue-final-pass-01-ar/review.json",
       "result": "failed: patched node0 but real trigger enters node8",
@@ -1127,6 +1124,20 @@
       "seconds": 7.86,
       "status": "passed",
       "log": "evidence/dialogue-entry-repair-01/tests.log"
+    },
+    "completedLiveChecks": {
+      "locales": [
+        "ar",
+        "fa",
+        "he",
+        "hi",
+        "th"
+      ],
+      "reviewedFrames": 10,
+      "guardedKeyPairs": 5,
+      "continuation": "Original Beelzebub introduction in all five cases",
+      "restoration": "passed",
+      "captureDirectories": "evidence/dialogue-final-pass-02-<locale>"
     }
   }
 }

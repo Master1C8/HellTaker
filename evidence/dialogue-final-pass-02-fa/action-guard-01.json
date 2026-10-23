@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "pid": 69004,
+  "stateKey": "review-return",
+  "referenceSha256": "7c28d3e375755b4db2877146f0843e13101e672cabac2c30aa124e4a1ac45f5a",
+  "frameSha256": "427593fce1525c35511104da0c84e2ae63ac00a7aa0545db49f67f6992804f9c",
+  "observedState": "Complete Persian two-row sample, ZWNJ separation and joined letters visible, mixed Latin and Persian digit runs ordered, no clipping or notification overlay.",
+  "verticalAlignment": 0,
+  "cropErrors": [
+    0.0
+  ]
+}

@@ -21,8 +21,17 @@ English opening visible. The builder now derives its entry from the shared
 `trigger_entries` rule and the scene's chapter field. Native rebuilding rejects
 an alias to another node, even when that node's source indices are valid.
 Regression: decoded output must replace node 8's `[19,20]`, retain its outcome
-`[0]`, and preserve node 0's `[1,2]`. This is a static route repair; the corrected
-combined candidates still need native rendering and continuation acceptance.
+`[0]`, and preserve node 0's `[1,2]`.
+
+The corrected combined candidates now pass native rendering and continuation for
+Arabic, Persian, Hebrew, Hindi and Thai. See
+`evidence/dialogue-composition-acceptance-01/report.json`: ten inspected frames,
+both prepared rows visible in each script, one guarded Return per locale reaching
+the original Beelzebub introduction, exact payload binding and complete restoration.
+The owner authorized focus as needed to complete these checks, superseding the
+earlier single-session limit for this task. No new fonts or menu experiments were
+needed. This closes the prepared dialogue-rendering milestone; final translated
+corpus, localized speaker/choice content, installation and release remain separate.
 
 The current native Unity UI.Text path has recorded shaping/direction failures for
 Arabic, Persian, Hebrew and Hindi. Thai has a readable short baseline but no

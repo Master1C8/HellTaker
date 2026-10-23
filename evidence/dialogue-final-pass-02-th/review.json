@@ -1,0 +1,12 @@
+{
+  "status": "passed-bounded-dialogue-composition-and-continuation",
+  "locale": "th",
+  "visualReview": "Both Thai rows complete; upper/lower marks and spaces visible; Thai digits and Helltaker/END ordered; no clipping, missing glyphs or notification overlay.",
+  "continuation": "One guarded Return reaches Beelzebub introduction with both original body lines and speaker header intact.",
+  "candidate": "build/dialogue-entry-repair-01/th/candidate",
+  "restoration": "passed",
+  "frames": {
+    "native-window.png": "a7d08fe6aee8d6d3f8ccabd78e2ecaceb33cb76c3e110b1b363d895171fd2436",
+    "after-01.png": "050197310c2f7cd1ec2c8d65ac1869af5433bae6a00348f28f16d88a0bf4da68"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": "passed-bounded-dialogue-composition-and-continuation",
+  "locale": "fa",
+  "visualReview": "Two complete Persian rows; ZWNJ and joining preserved; Latin Helltaker/END and Persian digits ordered; no clipping or notification overlay.",
+  "continuation": "One guarded Return reaches Beelzebub introduction with both original body lines and speaker header intact.",
+  "candidate": "build/dialogue-entry-repair-01/fa/candidate",
+  "restoration": "passed",
+  "frames": {
+    "native-window.png": "7c28d3e375755b4db2877146f0843e13101e672cabac2c30aa124e4a1ac45f5a",
+    "after-01.png": "ae106f3b64fc5cd7eccd41d1ee1be2e10d39a543c4c3b12746bd4d1960601d1c"
+  }
+}

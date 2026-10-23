@@ -1,0 +1,96 @@
+{
+  "status": "capture-pending-review",
+  "beforeSha256": "493499f7af63166f080cb0a778485bd8bb2498ed80973f1a2e5846cdb5dbab36",
+  "probeSha256": "d2499de17a3bfca946e4bd538583f14d2ec3a9b28e413743b8238ccf08d4c72b",
+  "probePack": null,
+  "target": "/Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/local/m1.json",
+  "backup": "/Users/antonkrutov/Desktop/HellTaker/evidence/dialogue-final-pass-02-th/original-m1.bin",
+  "restoration": "passed",
+  "dialoguePair": {
+    "path": "/Users/antonkrutov/Desktop/HellTaker/build/dialogue-entry-repair-01/th/candidate",
+    "verification": {
+      "status": "static paired carrier/scene verified; native runtime untested",
+      "scene": "level0",
+      "table": "local/m1.json",
+      "sourceSceneSha256": "bab7d65cd7fcec18f622738dc378488d640b14629c1f5cc881fb82f7938ed4d8",
+      "compiledSceneSha256": "589dea10e7edc443ded17181a27b6405b39df81cff0ffa5da45db9696e95ec2b",
+      "compiledTableSha256": "d2499de17a3bfca946e4bd538583f14d2ec3a9b28e413743b8238ccf08d4c72b",
+      "changedObjects": [
+        414
+      ],
+      "verifiedObjects": 489,
+      "inputs": {
+        "/Users/antonkrutov/Desktop/HellTaker/build/dialogue-entry-repair-01/th/plan/review.json": "a49c2131c061c32a74e346d101372e30be09fd7a35f704c576fe0c62c6f7f172",
+        "/Users/antonkrutov/Desktop/HellTaker/evidence/unity-discovery-v2/game-fields.json": "203b52d61dae116f516a292bdb83e669bb71dfdf5d9ceedd3fa7c07f234332b8",
+        "/Users/antonkrutov/Desktop/HellTaker/evidence/scene-fields-v2/objects.json": "820dde366944785b34a7ba5eaca0349e882afa40c33a3b883e08106224380f9c",
+        "/Users/antonkrutov/Desktop/HellTaker/tools/build_dialogue_scene_plan.py": "7f90774252075f16943ec3f6afaa2ca0aaf1878a4af407f91f87e0b58a8cc84b",
+        "/Users/antonkrutov/Desktop/HellTaker/helltaker_localization/dialogue_scene.py": "7b5fdc4ef205f272c6da223cd5e9844425f51c8cc109f5aeed2df1db786f5357",
+        "/Users/antonkrutov/Desktop/HellTaker/build/dialogue-entry-repair-01/th/plan/font-asset.bin": "2414d71b00b326456c3f210c4cbd1c5e3bb21ec18e09eaa4247167acf05735b2"
+      },
+      "limits": [
+        "Static shaped carrier/scene/font composition only; native rendering and progression unverified.",
+        "All three files must be applied with rollback; per-file replacement is not crash-atomic.",
+        "Original installation, textures, engine and authored translations unchanged."
+      ],
+      "fontAsset": {
+        "asset": "sharedassets0.assets",
+        "sha256": "2414d71b00b326456c3f210c4cbd1c5e3bb21ec18e09eaa4247167acf05735b2",
+        "fontSha256": "3650b4abb472ba888f1feaad953a79b5ceff91ceb373f505f98e06c15d3ca2ca"
+      }
+    },
+    "files": {
+      "helltaker_osx.app/Contents/Resources/Data/level0": {
+        "beforeSha256": "bab7d65cd7fcec18f622738dc378488d640b14629c1f5cc881fb82f7938ed4d8",
+        "candidateSha256": "589dea10e7edc443ded17181a27b6405b39df81cff0ffa5da45db9696e95ec2b",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/sharedassets0.assets": {
+        "beforeSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+        "candidateSha256": "2414d71b00b326456c3f210c4cbd1c5e3bb21ec18e09eaa4247167acf05735b2",
+        "restoration": "passed"
+      },
+      "local/m1.json": {
+        "beforeSha256": "493499f7af63166f080cb0a778485bd8bb2498ed80973f1a2e5846cdb5dbab36",
+        "candidateSha256": "d2499de17a3bfca946e4bd538583f14d2ec3a9b28e413743b8238ccf08d4c72b",
+        "restoration": "passed"
+      }
+    },
+    "installedPayloadVerified": true
+  },
+  "arguments": [
+    "--allow-foreground",
+    "--review-session",
+    "--output",
+    "evidence/dialogue-final-pass-02-th",
+    "--capture-backend",
+    "native-window",
+    "--dialogue-pair",
+    "build/dialogue-entry-repair-01/th/candidate",
+    "--start-from-configuration"
+  ],
+  "recipes": {
+    "run_guarded_renderer_probe.py": "aa8218f1ba261b9fe3b9a17eabd0f9e9b3d545d806c0f5776fea5e983fd3e1aa",
+    "probe_advance_opening.swift": "4ba5b193a49c7c9e09c40098ddb0527bba6c639882e8a904574ffc5c6da2854b",
+    "probe_start_configuration.swift": "db03347781b84d496687f6ef34f4805438cea312a1bcd29c0260320026a7b367",
+    "probe_window_inventory.swift": "91a2af2d4e23aad5ccc52aeaf3903595828210657c100836fb3204dbacebb5ba",
+    "probe_opening_guard.py": "cb1ca5adfe0cd7d6dfaec69ad4848d79b4137b91f2fca56e4bd0c366076e24ff",
+    "probe_menu_guard.py": "062991bff1c88ba0838ed42fb020147024b2934eb2dd8fde4d335883f0d04871",
+    "probe_chapter_guard.py": "041dce0257ff1ec045f0c8d77119e97978d3fbc4d945bff175361041e159d588",
+    "probe_examtaker_intro_guard.py": "68d43c306ffee8134fd6bc2a928bb31c4a8b13d952a639e35b8112624fecaedb",
+    "probe_phase1_guard.py": "9ab2d7f6d645d67aa3ea873cd0be089424a1486440b6f28daef0424cb94112b8",
+    "dialogue_scene_runtime.py": "2982216d771b30cccba4f0f8005dda5502d242643d6fd756830f1817e9d8cbf3",
+    "build_dialogue_scene_plan.py": "7f90774252075f16943ec3f6afaa2ca0aaf1878a4af407f91f87e0b58a8cc84b",
+    "composed_bundle_runtime.py": "8227f7ebdec7142a3680629bb8bc5c3572f7b84b972739e5e6f4cdc2f5554546",
+    "review_session.py": "aa6c88ead959061e99cb3ff16d9f47177d98722d95002ae9c435eda0750bc2ce"
+  },
+  "originalRepairs": [],
+  "inputHelper": {
+    "sourceSha256": "4ba5b193a49c7c9e09c40098ddb0527bba6c639882e8a904574ffc5c6da2854b",
+    "executableSha256": "139e20d74aa18c66582890101418bf4e70fb566efd716a3dd40ad2d86551c480",
+    "mode": "one immutable compiled helper per run"
+  },
+  "pid": 69507,
+  "captureBackend": "native-window",
+  "captureExitCode": 0,
+  "processExitCode": -15
+}

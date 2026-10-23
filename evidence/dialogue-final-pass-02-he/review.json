@@ -1,0 +1,12 @@
+{
+  "status": "passed-bounded-dialogue-composition-and-continuation",
+  "locale": "he",
+  "visualReview": "Both Hebrew rows complete; marks visible; Latin Helltaker/END and 123/45/678 retain order; no missing glyphs, clipping or notifications.",
+  "continuation": "One guarded Return reaches Beelzebub introduction with both original body lines and speaker header intact.",
+  "candidate": "build/dialogue-entry-repair-01/he/candidate",
+  "restoration": "passed",
+  "frames": {
+    "native-window.png": "e337467832e262bb987c6472ddc35e60629ee3902910f7634cd3a6104c496837",
+    "after-01.png": "442a64b0d04f4e11eca07df5216bdba38b069886143f7548c16df16819115f7e"
+  }
+}

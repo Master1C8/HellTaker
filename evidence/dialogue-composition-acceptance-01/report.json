@@ -1,0 +1,120 @@
+{
+  "status": "passed-dialogue-rendering-milestone",
+  "date": "2026-10-23",
+  "scope": "Five prepared synthetic dialogue body candidates: complete split-row display plus one semantic continuation each. Menus/settings excluded by owner.",
+  "authorization": "Owner explicitly authorized taking focus as needed to finish; supersedes earlier single-session stop restriction for this task.",
+  "locales": {
+    "ar": {
+      "visualReview": "passed",
+      "continuation": "passed: Beelzebub introduction after one guarded Return",
+      "review": "evidence/dialogue-final-pass-02-ar/review.json",
+      "reviewSha256": "262f1b93d76721d27092c31c8af6daa313f6499b2cb486d50a92dcc014e6dab1",
+      "stateSha256": "ea31030a1555afbc6dda957f9b06ceefe087420d21a981321256700dc38a4ef0",
+      "frames": {
+        "native-window.png": "3ed17bdc3ba4bd6ae9f90ff4f9769abe7cc7916240d331626e62d7bc963be4a5",
+        "after-01.png": "bd81e66d5831ce197b0a0c83ace45f1cea1eee84c5a76b5ea0d49625bb887428"
+      },
+      "candidate": "build/dialogue-entry-repair-01/ar/candidate",
+      "sceneSha256": "589dea10e7edc443ded17181a27b6405b39df81cff0ffa5da45db9696e95ec2b",
+      "tableSha256": "632d8c92f0a5a171b80953a82598d01a8289bc1ff10e757801915c473becfc8b",
+      "fontAssetSha256": "8596a4e0adfaf7aa489b7c276fa85f41544118d2646a1b7356ccbd4de7a1972d",
+      "restoration": "passed",
+      "pid": 68841
+    },
+    "fa": {
+      "visualReview": "passed",
+      "continuation": "passed: Beelzebub introduction after one guarded Return",
+      "review": "evidence/dialogue-final-pass-02-fa/review.json",
+      "reviewSha256": "ed6a9659aa3cea40714a8f20d5b65ca3450ae6c5d6e97f6b1151d33b5b69c3bc",
+      "stateSha256": "94feb252602f0b0d07b3f66c356cec1d38e199526e8e16e598f02bdb69abc4a6",
+      "frames": {
+        "native-window.png": "7c28d3e375755b4db2877146f0843e13101e672cabac2c30aa124e4a1ac45f5a",
+        "after-01.png": "ae106f3b64fc5cd7eccd41d1ee1be2e10d39a543c4c3b12746bd4d1960601d1c"
+      },
+      "candidate": "build/dialogue-entry-repair-01/fa/candidate",
+      "sceneSha256": "589dea10e7edc443ded17181a27b6405b39df81cff0ffa5da45db9696e95ec2b",
+      "tableSha256": "61870eed39ea8140d6cfd409194f759bdb222fc2a103860f4de500fbf4c5e0e8",
+      "fontAssetSha256": "9b4cb9eb49324a546219667a4285fca22270b1d62993c77b884cbf866017255f",
+      "restoration": "passed",
+      "pid": 69004
+    },
+    "he": {
+      "visualReview": "passed",
+      "continuation": "passed: Beelzebub introduction after one guarded Return",
+      "review": "evidence/dialogue-final-pass-02-he/review.json",
+      "reviewSha256": "1a57f268d307ac71aa9bb9c03a61c2b6f28d8c1b75cc1283662880b0ca82f357",
+      "stateSha256": "107bf2bd5576fe8cd8e6891792d5c1ffba572520755256f881f36b0344793852",
+      "frames": {
+        "native-window.png": "e337467832e262bb987c6472ddc35e60629ee3902910f7634cd3a6104c496837",
+        "after-01.png": "442a64b0d04f4e11eca07df5216bdba38b069886143f7548c16df16819115f7e"
+      },
+      "candidate": "build/dialogue-entry-repair-01/he/candidate",
+      "sceneSha256": "589dea10e7edc443ded17181a27b6405b39df81cff0ffa5da45db9696e95ec2b",
+      "tableSha256": "6c3d09e22cbb74f443ddca1f04f3ea83050f92a3d5a2db6db76f12dfb57dddfe",
+      "fontAssetSha256": "8e6f21220a64d9c99d9e5377083e26766e4a15121ad2cdf92bf618da5614f542",
+      "restoration": "passed",
+      "pid": 69287
+    },
+    "hi": {
+      "visualReview": "passed",
+      "continuation": "passed: Beelzebub introduction after one guarded Return",
+      "review": "evidence/dialogue-final-pass-02-hi/review.json",
+      "reviewSha256": "100ef776353857a0e4e99e9420ee545987498d2dcadc86720a62b6ac5fc176cf",
+      "stateSha256": "af00dbfdb61a883ecdfeda4ff3fbbe23d44f73797cfd3318ddb4a67099717aa5",
+      "frames": {
+        "native-window.png": "14de344db5c47142a65de484a7d804bf02c9134424598d583eaa3daf7b0106b7",
+        "after-01.png": "3b8a5a945ad5367563f7a54f8b177904164a375047377948c63316945cf1aa3e"
+      },
+      "candidate": "build/dialogue-entry-repair-01/hi/candidate",
+      "sceneSha256": "589dea10e7edc443ded17181a27b6405b39df81cff0ffa5da45db9696e95ec2b",
+      "tableSha256": "d72497f95fe1874aa9efdf9a40329fa10cac87afb66a283e97814e0565648bb2",
+      "fontAssetSha256": "23a5231f0a7ac818b03009a614cfa24b2c43bab3a8a3f24d27db46ead0606f9c",
+      "restoration": "passed",
+      "pid": 69409
+    },
+    "th": {
+      "visualReview": "passed",
+      "continuation": "passed: Beelzebub introduction after one guarded Return",
+      "review": "evidence/dialogue-final-pass-02-th/review.json",
+      "reviewSha256": "360a31981c49afa7e20637e1d414f454a7569416d78eafb32f2af06e845d53da",
+      "stateSha256": "fdac6d911ca5c3ddd37857df7d6a35cf85fc9ecce77b6d908f4373c386698035",
+      "frames": {
+        "native-window.png": "a7d08fe6aee8d6d3f8ccabd78e2ecaceb33cb76c3e110b1b363d895171fd2436",
+        "after-01.png": "050197310c2f7cd1ec2c8d65ac1869af5433bae6a00348f28f16d88a0bf4da68"
+      },
+      "candidate": "build/dialogue-entry-repair-01/th/candidate",
+      "sceneSha256": "589dea10e7edc443ded17181a27b6405b39df81cff0ffa5da45db9696e95ec2b",
+      "tableSha256": "d2499de17a3bfca946e4bd538583f14d2ec3a9b28e413743b8238ccf08d4c72b",
+      "fontAssetSha256": "2414d71b00b326456c3f210c4cbd1c5e3bb21ec18e09eaa4247167acf05735b2",
+      "restoration": "passed",
+      "pid": 69507
+    }
+  },
+  "restoration": {
+    "status": "passed",
+    "nativeFilesPerInstallation": 258,
+    "originalTables": 47,
+    "previewTables": 47,
+    "allTaskPidsAbsent": true
+  },
+  "tests": {
+    "beforeRouteRepair": "168 passed",
+    "affectedAfterRouteRepair": "12 passed",
+    "logs": {
+      "evidence/dialogue-background-closeout-01/tests.log": "cded36144c5d7a4026a061951e1fe10d1be53bb5d6e63a24236d53ad72917e00",
+      "evidence/dialogue-entry-repair-01/tests.log": "956118c117e7fcf5fafc50bd8d22aeb215f6028553b2556fd874e33c13916e43"
+    },
+    "noSourceChangeSinceTests": true
+  },
+  "runtimeSourceSnapshots": {
+    "run_guarded_renderer_probe.py": "aa8218f1ba261b9fe3b9a17eabd0f9e9b3d545d806c0f5776fea5e983fd3e1aa",
+    "probe_advance_opening.swift": "4ba5b193a49c7c9e09c40098ddb0527bba6c639882e8a904574ffc5c6da2854b",
+    "review_session.py": "aa6c88ead959061e99cb3ff16d9f47177d98722d95002ae9c435eda0750bc2ce"
+  },
+  "limitations": [
+    "Not full translated-corpus, speaker-name/choice localization or release acceptance.",
+    "No Windows runtime acceptance.",
+    "Three-file replacement has handled-failure rollback, not crash-atomicity."
+  ],
+  "codeCommit": "2c35ea157f9d6f9aeebc9489737a7892ab57760e"
+}

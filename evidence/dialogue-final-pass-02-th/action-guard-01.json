@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "pid": 69507,
+  "stateKey": "review-return",
+  "referenceSha256": "a7d08fe6aee8d6d3f8ccabd78e2ecaceb33cb76c3e110b1b363d895171fd2436",
+  "frameSha256": "aab96e18dc1e22c1a0129c6cd99acc5b88e64861e46e212cfb7e7aa33435b716",
+  "observedState": "Both Thai rows complete, upper/lower marks visible without clipping, Thai digits and Helltaker/END ordered; no notification overlays.",
+  "verticalAlignment": 0,
+  "cropErrors": [
+    0.0
+  ]
+}

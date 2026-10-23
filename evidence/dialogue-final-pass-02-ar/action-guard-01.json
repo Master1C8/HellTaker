@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "pid": 68841,
+  "stateKey": "review-return",
+  "referenceSha256": "3ed17bdc3ba4bd6ae9f90ff4f9769abe7cc7916240d331626e62d7bc963be4a5",
+  "frameSha256": "1732e7fe23a567a9a4871f0e3c47f025525ef61f79e641d00d94f7ace09cf06b",
+  "observedState": "Both complete Arabic compiled dialogue rows visible; mixed Helltaker, END and number runs retain order; no clipping or notification overlay.",
+  "verticalAlignment": 0,
+  "cropErrors": [
+    0.0
+  ]
+}
