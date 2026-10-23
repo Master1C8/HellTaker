@@ -12,7 +12,7 @@ from tools.build_shaped_dialogue_probe import SAMPLES
 from tools.build_dialogue_scene_plan import build
 
 
-def create(locale,output):
+def create(locale,output,opening=False):
     output=Path(output).resolve()
     core.require(locale in SAMPLES,'Explicit supported shaped-carrier locale required')
     core.require(not output.exists() and core.PROJECT/'build' in output.parents,'Choose a new project build output')
@@ -36,6 +36,14 @@ def create(locale,output):
     budgets={block['nodeId']:[LayoutBudget(960,120,60,size) for size in (36,34,32,30,28,26,24)]}
     carrier,font,plan=compile_carrier(original,core.sha(original),[block],target,donor,locale,budgets)
     core.require(len(plan['remaps'][0]['lines'])==2,'Diagnostic must exercise one logical record split over two rows')
+    if opening:
+        # Diagnostic entry alias: show the same compiled logical record in the
+        # first speech node, whose two original source slots remain in the table.
+        # This bypasses menu navigation, not the native two-slot renderer.
+        plan['remaps'][0]['nodeId']='level0:414:dialogueArray[0]'
+        plan['remaps'][0]['expectedIndices']=[1,2]
+        plan['diagnosticEntryAlias']={'from':'level0:414:dialogueArray[2]',
+            'to':'level0:414:dialogueArray[0]','reason':'Isolate native shaped rendering and one-step continuation from menu automation'}
     metrics=plan['fontMetrics'];scale=tree['m_FontSize']/TTFont(BytesIO(font))['head'].unitsPerEm
     family='VN Compiled '+locale
     tree.update(m_FontData=list(font),m_Name=family,m_FontNames=[family],m_Ascent=metrics['ascent']*scale,
@@ -51,5 +59,5 @@ def create(locale,output):
     return build(directory,output/'candidate')
 
 if __name__=='__main__':
-    ap=argparse.ArgumentParser();ap.add_argument('--locale',required=True,choices=SAMPLES);ap.add_argument('--output',type=Path,required=True)
-    a=ap.parse_args();print(create(a.locale,a.output))
+    ap=argparse.ArgumentParser();ap.add_argument('--locale',required=True,choices=SAMPLES);ap.add_argument('--output',type=Path,required=True);ap.add_argument('--opening',action='store_true')
+    a=ap.parse_args();print(create(a.locale,a.output,a.opening))

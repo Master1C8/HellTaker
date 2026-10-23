@@ -1,5 +1,19 @@
 # Complex-script rendering decision
 
+## Current scope: dialogue only (October 23, 2026)
+
+The owner excludes menus and settings from this task. Font 359/settings acceptance
+is no longer a completion condition. Preserve previous evidence as history; do not
+resume menu probes or search for more font candidates. Dialogue body, speaker text
+and dialogue choices remain relevant. Original textures remain unchanged.
+
+Finish the existing static compiler and candidate validation in the background.
+Do not launch Unity or send native input without renewed explicit authorization.
+The current closeout and finite live-check plan are in CHECKPOINT.json under
+`dialogueOnlyCloseout`; historical remaining-work lists below are superseded where
+they require menus/settings. Synthetic feasibility is separate from final translated
+corpus coverage and packaged-game acceptance.
+
 The current native Unity UI.Text path has recorded shaping/direction failures for
 Arabic, Persian, Hebrew and Hindi. Thai has a readable short baseline but no
 accepted mark-placement/line-breaking mechanism. None is excluded from the target
