@@ -871,3 +871,12 @@ font/pack/frame bindings now guard both openings and sample continuations.
 Five completed runs restored the preview; original and preview hashes match
 their respective 258-native-file and 47-table baselines. Hindi/Thai native QA,
 font-359 small UI, wrapping and full-corpus acceptance remain open.
+
+`evidence/itemized-runtime-review-02/review.json` adds Hindi and Thai two-line
+native display and menu-continuation checks. Hindi conjuncts/pre-base vowels and
+Thai stacked marks/SARA AM remain visible alongside native digits and Latin
+fragments. Six completed runs restored the preview, with original and preview
+baselines independently verified. All five complex scripts now have bounded
+regular-body sample continuation evidence. This does not close the shared gate:
+native wrapping, font-359 small UI, final styling and full-corpus validation remain
+unverified. Diagnostic sans donors are not final artistic approval.

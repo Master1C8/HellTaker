@@ -1,0 +1,96 @@
+{
+  "status": "bounded Hindi and Thai two-line display and continuation passed",
+  "runs": [
+    {
+      "directory": "evidence/itemized-opening-01-hi",
+      "pid": 91052,
+      "processAbsent": true,
+      "restoration": "passed",
+      "pack": "/Users/antonkrutov/Desktop/HellTaker/build/itemized-clusters-hi-01/pack",
+      "fontPatchSha256": "2704bc5886cc5955557bdd713e562b8aa1489add70a4bd53c828d307d8cb4ac7",
+      "frames": {
+        "native-window.png": "a44021e498d298876b0643d3cf0189f92d05257ecf8bdf5efdd5e8559601f212"
+      }
+    },
+    {
+      "directory": "evidence/itemized-dialogue-01-hi",
+      "pid": 91361,
+      "processAbsent": true,
+      "restoration": "passed",
+      "pack": "/Users/antonkrutov/Desktop/HellTaker/build/itemized-clusters-hi-01/pack",
+      "fontPatchSha256": "2704bc5886cc5955557bdd713e562b8aa1489add70a4bd53c828d307d8cb4ac7",
+      "frames": {
+        "after-advance.png": "ce80fed33c0cbebdfc49877691cfb9ef0b5337e4fd987defd33b45f29361cac9",
+        "native-window.png": "dc5df8173b6875e1146e45bd2eb3172fad40b3f0ac82013918dee70216a7fd60"
+      }
+    },
+    {
+      "directory": "evidence/itemized-continuation-01-hi",
+      "pid": 91934,
+      "processAbsent": true,
+      "restoration": "passed",
+      "pack": "/Users/antonkrutov/Desktop/HellTaker/build/itemized-clusters-hi-01/pack",
+      "fontPatchSha256": "2704bc5886cc5955557bdd713e562b8aa1489add70a4bd53c828d307d8cb4ac7",
+      "frames": {
+        "sample-menu.png": "12e830c0a36870505f0cdb5dff3564874d1e483c8a8a5cef913f3bdb624eca94",
+        "after-advance.png": "8659f6f2b19dd3462e32f14aac15a18aefa7e5845bc0ffc23e6b3265de5b2b93",
+        "native-window.png": "30a29d4cedba8175bfa8982d4cf31d7ddd39acf8297593c2190a4e20d5262254"
+      }
+    },
+    {
+      "directory": "evidence/itemized-opening-01-th",
+      "pid": 92244,
+      "processAbsent": true,
+      "restoration": "passed",
+      "pack": "/Users/antonkrutov/Desktop/HellTaker/build/itemized-clusters-th-01/pack",
+      "fontPatchSha256": "51e50c24d2cdab6b02d145f65d11cfc6388a21f49ac88753a39d18606a93a5db",
+      "frames": {
+        "native-window.png": "10fd442b8b43596cbce0940333120ef69c3853100e5fbf020143347c3a742b24"
+      }
+    },
+    {
+      "directory": "evidence/itemized-dialogue-01-th",
+      "pid": 92490,
+      "processAbsent": true,
+      "restoration": "passed",
+      "pack": "/Users/antonkrutov/Desktop/HellTaker/build/itemized-clusters-th-01/pack",
+      "fontPatchSha256": "51e50c24d2cdab6b02d145f65d11cfc6388a21f49ac88753a39d18606a93a5db",
+      "frames": {
+        "after-advance.png": "0b685ee5490ea0ac6b105d74595919da931173ef61e557601c8889e3c8eb5cbc",
+        "native-window.png": "bef1c2f7f2ef0b23e731ef3a9bb2e4af89235a00e036f08b72cc75f8c40daa78"
+      }
+    },
+    {
+      "directory": "evidence/itemized-continuation-01-th",
+      "pid": 93246,
+      "processAbsent": true,
+      "restoration": "passed",
+      "pack": "/Users/antonkrutov/Desktop/HellTaker/build/itemized-clusters-th-01/pack",
+      "fontPatchSha256": "51e50c24d2cdab6b02d145f65d11cfc6388a21f49ac88753a39d18606a93a5db",
+      "frames": {
+        "sample-menu.png": "55a9dc30c2742282905f37f9037717bda3feb4bc0fafcc28c6a7215de6ad9364",
+        "after-advance.png": "8fedfbad2bf1d81f6530017aa14300da752e58e5d16eb89643e01c9680086fbe",
+        "native-window.png": "aad6000d0c3d675fa5f8b133b25180463e475a49666b6e03b4900aa303e6195b"
+      }
+    }
+  ],
+  "visualReview": {
+    "hi": "Two lines visible, including conjuncts kssa/tra/shra, pre-base i vowels, Devanagari digits and Latin fragments. No visible clipping or line overlap. Guarded Return reaches all three English menu options.",
+    "th": "Two lines visible, including stacked marks, SARA AM, Thai digits and Latin fragments. No visible clipping or line overlap. Guarded Return reaches all three English menu options.",
+    "frames": "Complete dialogue and menu frames reviewed without cropping or notification removal."
+  },
+  "preservation": {
+    "originalNativeFiles": 258,
+    "originalTables": 47,
+    "previewNativeFiles": 258,
+    "previewTables": 47,
+    "allHashesMatch": true,
+    "texturesChanged": false
+  },
+  "limits": [
+    "Synthetic font-358 regular body at size 36 only; diagnostic sans fonts are not final style approval.",
+    "No wrapping, rich-text, bold, font-359 small UI or full-corpus acceptance.",
+    "All five complex-script sample routes now have bounded native display and menu-continuation evidence; this does not close the shared renderer gate."
+  ],
+  "next": "Resolve native wrapping and actual font-359 small UI before resuming game translation."
+}

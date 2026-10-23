@@ -236,6 +236,56 @@
         ]
       ],
       "scope": "Reviewed two-line Hebrew niqqud/digit/Latin sample; continuation requires menu verification."
+    },
+    "hi": {
+      "locale": "hi",
+      "status": "visually-reviewed",
+      "stateKey": "sample-dialogue",
+      "packFingerprint": "dfba3c2db44995805cfe40444b60921aabe4ca1759f13da1ed6a9b5ff8247cc2",
+      "fontPatchSha256": "2704bc5886cc5955557bdd713e562b8aa1489add70a4bd53c828d307d8cb4ac7",
+      "m1Sha256": "5816f9643906cb469e603616cfe6070603d40761d14af5813d8384257b371e27",
+      "referenceFrame": "evidence/itemized-dialogue-01-hi/after-advance.png",
+      "referenceSha256": "ce80fed33c0cbebdfc49877691cfb9ef0b5337e4fd987defd33b45f29361cac9",
+      "crops": [
+        [
+          480,
+          545,
+          800,
+          580
+        ],
+        [
+          480,
+          580,
+          795,
+          650
+        ]
+      ],
+      "scope": "Reviewed two-line Hindi conjunct/pre-base vowel/digit/Latin sample; continuation requires menu verification."
+    },
+    "th": {
+      "locale": "th",
+      "status": "visually-reviewed",
+      "stateKey": "sample-dialogue",
+      "packFingerprint": "2509349e25063a6842603d4051f59be997d3a0c9ec3adf21d4c34552d434c641",
+      "fontPatchSha256": "51e50c24d2cdab6b02d145f65d11cfc6388a21f49ac88753a39d18606a93a5db",
+      "m1Sha256": "5bea26edd2cad08a26d63587d7b544a6a4439b963332ac206d89d0fb1a09c839",
+      "referenceFrame": "evidence/itemized-dialogue-01-th/after-advance.png",
+      "referenceSha256": "0b685ee5490ea0ac6b105d74595919da931173ef61e557601c8889e3c8eb5cbc",
+      "crops": [
+        [
+          480,
+          545,
+          800,
+          580
+        ],
+        [
+          480,
+          580,
+          810,
+          660
+        ]
+      ],
+      "scope": "Reviewed two-line Thai stacked-mark/SARA AM/digit/Latin sample; continuation requires menu verification."
     }
   },
   "openings": {
@@ -295,6 +345,44 @@
         ]
       ],
       "scope": "Both unchanged English opening lines reviewed with the exact Hebrew candidate font and pack."
+    },
+    "hi": {
+      "locale": "hi",
+      "status": "visually-reviewed",
+      "stateKey": "opening-prompt",
+      "packFingerprint": "dfba3c2db44995805cfe40444b60921aabe4ca1759f13da1ed6a9b5ff8247cc2",
+      "fontPatchSha256": "2704bc5886cc5955557bdd713e562b8aa1489add70a4bd53c828d307d8cb4ac7",
+      "m1Sha256": "5816f9643906cb469e603616cfe6070603d40761d14af5813d8384257b371e27",
+      "referenceFrame": "evidence/itemized-opening-01-hi/native-window.png",
+      "referenceSha256": "a44021e498d298876b0643d3cf0189f92d05257ecf8bdf5efdd5e8559601f212",
+      "crops": [
+        [
+          420,
+          580,
+          850,
+          645
+        ]
+      ],
+      "scope": "Both unchanged English opening lines reviewed with exact Hindi candidate font and pack."
+    },
+    "th": {
+      "locale": "th",
+      "status": "visually-reviewed",
+      "stateKey": "opening-prompt",
+      "packFingerprint": "2509349e25063a6842603d4051f59be997d3a0c9ec3adf21d4c34552d434c641",
+      "fontPatchSha256": "51e50c24d2cdab6b02d145f65d11cfc6388a21f49ac88753a39d18606a93a5db",
+      "m1Sha256": "5bea26edd2cad08a26d63587d7b544a6a4439b963332ac206d89d0fb1a09c839",
+      "referenceFrame": "evidence/itemized-opening-01-th/native-window.png",
+      "referenceSha256": "10fd442b8b43596cbce0940333120ef69c3853100e5fbf020143347c3a742b24",
+      "crops": [
+        [
+          420,
+          580,
+          850,
+          650
+        ]
+      ],
+      "scope": "Both unchanged English opening lines reviewed with exact Thai candidate font and pack."
     }
   }
 }

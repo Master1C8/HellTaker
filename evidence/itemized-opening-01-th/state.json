@@ -1,0 +1,41 @@
+{
+  "status": "capture-pending-review",
+  "beforeSha256": "493499f7af63166f080cb0a778485bd8bb2498ed80973f1a2e5846cdb5dbab36",
+  "probeSha256": "5bea26edd2cad08a26d63587d7b544a6a4439b963332ac206d89d0fb1a09c839",
+  "probePack": "/Users/antonkrutov/Desktop/HellTaker/build/itemized-clusters-th-01/pack",
+  "target": "/Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/local/m1.json",
+  "backup": "/Users/antonkrutov/Desktop/HellTaker/evidence/itemized-opening-01-th/original-m1.bin",
+  "restoration": "passed",
+  "arguments": [
+    "--output",
+    "evidence/itemized-opening-01-th",
+    "--probe-pack",
+    "build/itemized-clusters-th-01/pack",
+    "--font-patch",
+    "build/itemized-clusters-th-01",
+    "--capture-backend",
+    "native-window",
+    "--start-from-configuration"
+  ],
+  "recipes": {
+    "run_guarded_renderer_probe.py": "7ff6a8eb19f7d7d06d094e058db763fe0df1459b3d16fba7d277f08f188686d1",
+    "probe_advance_opening.swift": "1e4e1b097873f801c712ee5cf9cfe4d5383e32699da3ef4b36d51c7e1840bec5",
+    "probe_start_configuration.swift": "8abe2cca4166dcd89b8b746efbef95f2a9bb8690c3b7101b12545f4d57856e8b",
+    "probe_window_inventory.swift": "91a2af2d4e23aad5ccc52aeaf3903595828210657c100836fb3204dbacebb5ba",
+    "probe_opening_guard.py": "cb1ca5adfe0cd7d6dfaec69ad4848d79b4137b91f2fca56e4bd0c366076e24ff",
+    "probe_menu_guard.py": "062991bff1c88ba0838ed42fb020147024b2934eb2dd8fde4d335883f0d04871",
+    "probe_chapter_guard.py": "041dce0257ff1ec045f0c8d77119e97978d3fbc4d945bff175361041e159d588",
+    "probe_examtaker_intro_guard.py": "68d43c306ffee8134fd6bc2a928bb31c4a8b13d952a639e35b8112624fecaedb",
+    "probe_phase1_guard.py": "9ab2d7f6d645d67aa3ea873cd0be089424a1486440b6f28daef0424cb94112b8"
+  },
+  "fontPatch": {
+    "sourceSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+    "patchSha256": "51e50c24d2cdab6b02d145f65d11cfc6388a21f49ac88753a39d18606a93a5db",
+    "restoration": "passed"
+  },
+  "originalRepairs": [],
+  "pid": 92244,
+  "captureBackend": "native-window",
+  "captureExitCode": 0,
+  "processExitCode": -15
+}
