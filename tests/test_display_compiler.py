@@ -5,7 +5,7 @@ import unittest
 import UnityPy
 from fontTools.ttLib import TTFont
 from helltaker_localization import core
-from helltaker_localization.display_compiler import compile_carrier
+from helltaker_localization.display_compiler import compile_blocks, compile_carrier
 from helltaker_localization.display_layout import LayoutBudget, LayoutOverflow
 from helltaker_localization.dialogue_rows import append_display_rows
 from tools.build_shaped_dialogue_probe import SAMPLES
@@ -64,6 +64,22 @@ class DisplayCompilerTests(unittest.TestCase):
         changed={**common,'node0':[LayoutBudget(500,height,30,30)]}
         with self.assertRaisesRegex(LayoutOverflow,'Final shared font metrics exceed consumer height: node0'):
             compile_carrier(table,core.sha(table),blocks,self.target,self.arabic,'ar',changed)
+
+    def test_mixed_native_sizes_share_pool_and_check_each_cell(self):
+        blocks=[self.block('ABC','header'),self.block('ABC','choice',1)]
+        sizes={'header':40,'choice':30}
+        budgets={node:[LayoutBudget(500,200,80,size)] for node,size in sizes.items()}
+        args=(blocks,self.target,self.donor('he'),'he',budgets)
+        _,encoded,_,plan=compile_blocks(*args,native_sizes=sizes,
+                                       line_limits=dict.fromkeys(sizes,1))
+        self.assertEqual(encoded['header'],encoded['choice'])
+        self.assertEqual(plan['clusterPool'],{'unique':3,'occurrences':6})
+        # Same outlines rendered at 40 px need a taller native cell than at 30 px.
+        height=plan['finalLineCell']*40/36-0.1
+        changed={**budgets,'header':[LayoutBudget(500,height,30,40)]}
+        with self.assertRaisesRegex(LayoutOverflow,'Final shared font metrics exceed consumer height: header'):
+            compile_blocks(blocks,self.target,self.donor('he'),'he',changed,
+                           native_sizes=sizes,line_limits=dict.fromkeys(sizes,1))
 
     def test_unknown_markup_and_encoded_line_loss_rejected(self):
         table=core.join_table([('source','\r\n')]);block=self.block('<b>العربية</b>')
