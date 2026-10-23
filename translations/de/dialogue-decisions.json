@@ -8,7 +8,7 @@
     "resources/dialogue-scope.json": "dc6a109e74929b7cad94ff7a111ecfe617177249275278828adf370268ada1d0",
     "resources/special-scenes.json": "4fbc7a1477592f442c3d602ee89dab65110c795cd8a734b21b197eff8ac74b60",
     "data/games/helltaker/locales/de.json": "0b9ed052842cc2f059c593fabd61569cc3803cfd0cc898edc90cb286ba77415a",
-    "translations/de/translation.json": "192f22c488eb3136f4f6e9d7673f138a4d7083cbb7a654b3195b169aedae4534"
+    "translations/de/translation.json": "8b592c423ac59c2b82650d429c6724cd209e5af878382f94fa578cfc3a68b6b8"
   },
   "gateRecordCount": 515,
   "cases": {
@@ -427,7 +427,7 @@
         "local/10_ma.json:L0007": "90052867c196a04afff5149b606c6d7b5a961f86a2273c38f8d95634fa396664",
         "local/10_ma.json:L0008": "10c436e2bbb149aa6fbc824eb847870c3a3cbf52babbfda544f9e791bb6dcc51",
         "local/4.json:L0001": "f90b63fa494dbaf35caafe93ea4d8f0c19c2a6524e7b7e2045d3559f9170113e",
-        "local/4.json:L0002": "d528fc8ae373cc9bc3e11bf86829bb8456e355def63a52b66f42d11cd0959b9c",
+        "local/4.json:L0002": "383708829d10563089a02a1a31fee40126b1250933815bf511b27f71f1445561",
         "local/4.json:L0003": "8a867db9fd21888c5d55ad063b79896ff243beaee5ac2bdc6505eaa287f4f2f7",
         "local/4.json:L0004": "86ad3bef93c09e072e448ae1b3b2271c1fcb31f84db4c664debf6f497e9eaed9",
         "local/4.json:L0005": "8afad1648896ab388025a6eabe74962b6588e7cdb219b77d506b04c148067eb4",
@@ -473,7 +473,8 @@
         "local/9_3.json:L0016": "c3536c148b183c91eb6018b98f8bfcd8149e59e4b094d1dd7866ca041a9b2492",
         "local/9_3.json:L0017": "966dc571e5fa72b235b3e5e4218ca688e4fdad84cbbfd03b04e410bb480b1870",
         "local/9_3.json:L0018": "e0179719e2f623794c240fa6c8ef6cecf531ffaae2485112fbeab3dba727e8c7"
-      }
+      },
+      "deltaReview": "evidence/de/cycle-002/semantic-delta.json"
     },
     "angel-self-deception": {
       "status": "author semantic review passed; independent and runtime acceptance pending",
@@ -728,7 +729,7 @@
         "local/3h.json:L0004": "ed2b234d845ec7b72b74d4fd9035ac5f48a566b06e065b9e461cb9cefc17aaf2",
         "local/3h.json:L0005": "9c2949f4b607b0df117e564583325e270e26561fdbe7ab1837ffe5ea939c22db",
         "local/4.json:L0001": "f90b63fa494dbaf35caafe93ea4d8f0c19c2a6524e7b7e2045d3559f9170113e",
-        "local/4.json:L0002": "d528fc8ae373cc9bc3e11bf86829bb8456e355def63a52b66f42d11cd0959b9c",
+        "local/4.json:L0002": "383708829d10563089a02a1a31fee40126b1250933815bf511b27f71f1445561",
         "local/4.json:L0003": "8a867db9fd21888c5d55ad063b79896ff243beaee5ac2bdc6505eaa287f4f2f7",
         "local/4.json:L0004": "86ad3bef93c09e072e448ae1b3b2271c1fcb31f84db4c664debf6f497e9eaed9",
         "local/4.json:L0005": "8afad1648896ab388025a6eabe74962b6588e7cdb219b77d506b04c148067eb4",
@@ -794,7 +795,8 @@
         "local/9_1.json:L0009": "45e9a467766c3d235a1ca34c156a3ac4ab9601a433c43ee09630c3353779b45d",
         "local/9_1.json:L0010": "4fc3e1462394ae2fd44be5819ebd523b13505acef0560681d89e36148ff4c4d4",
         "local/9_1.json:L0011": "9c2cfdd24b66b79e5f94416f67ef47659ede0cb0941fdb9d3cab5d7c19fd154c"
-      }
+      },
+      "deltaReview": "evidence/de/cycle-002/semantic-delta.json"
     }
   },
   "address": "du for familiar singular; ihr for Cerberus; professional Pandemonica Sie, domestic du; narrator Ihr/Euch; deferential Lucy to Loremaster Ihr. Grammatical der Engel never changes Azazel/Loremaster identity.",

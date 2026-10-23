@@ -1,0 +1,28 @@
+{
+  "status": "ready for independent diff review; not independently accepted",
+  "locale": "de",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "changedCount": 1,
+  "closureCount": 197,
+  "inputs": {
+    "resources/source.json": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
+    "translations/de/translation.json": "8b592c423ac59c2b82650d429c6724cd209e5af878382f94fa578cfc3a68b6b8",
+    "evidence/de/cycle-002/before-review-rows.json": "04272fccb156f22934f563928a1dd99d60f8fc2f377f81e95762f68cf7da2e57",
+    "evidence/de/cycle-002/findings.json": "707f505bba615c9212477e09d73e9bf852dfeb7422bededbef6c0b3c93386d35",
+    "resources/dialogue-editorial-regressions.json": "50127287b354110bda1a7396b805f776fa69be4fa3a7e74d7a452e2f9b7d81e3",
+    "evidence/display-consumer-bindings-04.json": "3d9b1dc125fbf66c642d2b9eebd5c39d2d94ebfbf6d2c9402093b3275ab35ba6",
+    "evidence/scene-fields-v2/objects.json": "820dde366944785b34a7ba5eaca0349e882afa40c33a3b883e08106224380f9c",
+    "resources/dialogue-scope.json": "dc6a109e74929b7cad94ff7a111ecfe617177249275278828adf370268ada1d0",
+    "data/games/helltaker/locales/de.json": "0b9ed052842cc2f059c593fabd61569cc3803cfd0cc898edc90cb286ba77415a",
+    "tools/build_dialogue_audit_closure.py": "44d0c3f0c0aa184c3791b11af26e27908d82fa0a94a1e441913fb19fa923cd82"
+  },
+  "files": {
+    "changed-ids.json": "1a8883216bb3970c17bc875cd9df06d625d99a0b9aa80f43a0cdbb324afd9f00",
+    "closure-ids.json": "a40cc72ea3cd5ed57cf2d9302c54bc533b0f2b0e1a9e20e677356acee8b9dd59",
+    "components.json": "80a3a1b1f9678722e3a9d3335247aaffe5b82609d65b130a1a9afc08247cafae",
+    "review-rows.json": "60626c1e51d6e3c27b45dddc1c64e328ac74ed1287131949aefa45db15abb0dc",
+    "runtime-context.json": "ae6a29bd8d29aa49f398ddb0688ba106a636b0fac19e0f50fc75eddfa3f7c3bb"
+  },
+  "serialization": "UTF-8 JSON, LF, final newline",
+  "selector": "Actual changed IDs, recorded concept dependencies, exact source/old/new target repetitions, native outcome predecessors/successors, same native text renderers and mandatory regression selectors."
+}

@@ -1,0 +1,31 @@
+{
+  "locale": "de",
+  "status": "author resource-fit delta reviewed; independent review pending",
+  "changedIds": [
+    "local/4.json:L0002"
+  ],
+  "source": "Great, more braindead idiots... Never seen your ugly face before.",
+  "before": "Toll, noch mehr hirntote Idioten ... Dein hässliches Gesicht habe ich hier noch nie gesehen.",
+  "after": "Toll, noch mehr hirntote Idioten ... Dein hässliches Gesicht ist mir neu.",
+  "nativeJoinedQuestion": {
+    "id": "local/4.json:L0003",
+    "text": "Was spielst du für ein Spiel?"
+  },
+  "review": "Retains sarcastic Great, more braindead idiots, unfamiliar ugly face and ambiguous playing-at question. Subsequent flirtation/masochism choices and their outcomes unchanged.",
+  "affectedCaseDecisionsRechecked": [
+    "gaming-double-meaning",
+    "recruitment-choice-consequences"
+  ],
+  "priorReview": "evidence/de/cycle-001/semantic-review.json",
+  "independentReview": "Cycle-001 closure remains pending; cycle-002 adds the actual delta and its dependencies.",
+  "closureCount": 197,
+  "layoutPreflight": {
+    "fontObject": 358,
+    "size": 32,
+    "maxRows": 2,
+    "width": 960,
+    "height": 120
+  },
+  "tableValidation": "Only the exact changed row differs across all 47 tables; all other values and endings preserved.",
+  "packFingerprint": "fb7d458e499dcbfbe6bceb0211d985b53a1c5b8a43a87c3fea7cc387e50fc565"
+}

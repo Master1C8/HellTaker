@@ -49,3 +49,15 @@ class FrenchDialogueLayoutTests(unittest.TestCase):
                 self.assertEqual(result['lines'][-1]['endUtf16'],len(text.encode('utf-16-le'))//2)
                 with self.assertRaisesRegex(ValueError,'Unsupported script'):
                     shape_runs('Привет',self.font,locale)
+
+    def test_german_umlauts_sharp_s_and_quotes_keep_spans(self):
+        text='„Grüße aus der Hölle“, sagt Ihr. ÄÖÜ äöü ß.'
+        shaped=shape_runs(text,self.font,'de')
+        self.assertEqual(shaped['baseDirection'],'ltr')
+        self.assertEqual(''.join(r['logical'] for r in shaped['runsInVisualOrder']),text)
+        self.assertTrue(all(g['glyphId']>0 for r in shaped['runsInVisualOrder'] for g in r['glyphs']))
+        result=fit_block([{'id':'german','text':text}],self.font,'de',
+                         [LayoutBudget(960,120,60,36)],max_lines=2)
+        self.assertEqual(''.join(r['logical'] for r in result['lines']),text)
+        with self.assertRaisesRegex(ValueError,'Unsupported script'):
+            shape_runs('Привет',self.font,'de')

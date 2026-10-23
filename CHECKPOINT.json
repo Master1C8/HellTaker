@@ -1248,13 +1248,13 @@
       "independentReviewClosure": "evidence/fr/cycle-002/closure/manifest.json",
       "draftPack": "build/fr-dialogue-draft-002",
       "evidence": "evidence/fr/dialogue-draft-001.json",
-      "nativeCandidate": "build/fr-dialogue-native-003",
-      "resourceEvidence": "evidence/fr/dialogue-native-003.json",
+      "nativeCandidate": "build/fr-dialogue-native-004",
+      "resourceEvidence": "evidence/fr/dialogue-native-004.json",
       "installationEvidence": "evidence/fr/dialogue-installation-001/report.json",
       "resourceFitAudit": "evidence/fr/cycle-002/semantic-delta.json",
-      "recipeRefresh": "Shared es-419 locale configuration refreshed; all 75 payload files byte-identical to prior candidate, verified by direct comparison. Prior bounded evidence reused only for identical payloads."
+      "recipeRefresh": "Shared German locale configuration refreshed; all 75 payload files directly compared byte-identical to the prior candidate. Existing bounded evidence reused only for those identical bytes."
     },
-    "sharedRecipeImpact": "French and Spanish now use the shared original-font Latin adapter. French native-002 is a verified refresh with all 75 payload files byte-identical to native-001; prior installation evidence remains applicable to those bytes. Earlier Russian/Hebrew intermediate candidates still require regeneration for current pinned recipe hashes; their existing payloads and captured runtime evidence are unchanged.",
+    "sharedRecipeImpact": "French, Spanish, Latin American Spanish and German use the original-font Latin adapter. Current French/Spanish/es-419 candidates are verified byte-identical refreshes; prior bounded installation/runtime evidence remains applicable to those bytes. Earlier Russian/Hebrew intermediate candidates still require regeneration for current pinned recipe hashes; their existing payloads and captured evidence are unchanged.",
     "spanish": {
       "locale": "es",
       "processBinding": "processBinding",
@@ -1279,12 +1279,12 @@
       "scopedDraft": "translations/es/dialogue-translation.json",
       "audit": "evidence/es/cycle-001/semantic-review.json",
       "independentReviewClosure": "evidence/es/cycle-001/closure/manifest.json",
-      "nativeCandidate": "build/es-dialogue-native-002",
-      "resourceEvidence": "evidence/es/dialogue-native-002.json",
+      "nativeCandidate": "build/es-dialogue-native-003",
+      "resourceEvidence": "evidence/es/dialogue-native-003.json",
       "installationEvidence": "evidence/es/dialogue-installation-001/report.json",
       "runtimeEvidence": "evidence/es/dialogue-runtime-003/review.json",
       "runtimeHelperRepair": "Guarded native Play! click replaces unreliable AXPress; exact executable, foreground PID and AX hit-test required. Native capture bound 30 seconds. Two failed attempts preserved; all three restored.",
-      "recipeRefresh": "Shared es-419 locale configuration refreshed; all 75 payload files byte-identical to prior candidate, verified by direct comparison. Prior bounded evidence reused only for identical payloads."
+      "recipeRefresh": "Shared German locale configuration refreshed; all 75 payload files directly compared byte-identical to the prior candidate. Existing bounded evidence reused only for those identical bytes."
     },
     "latinAmericanSpanish": {
       "locale": "es-419",
@@ -1309,35 +1309,40 @@
       "scopedDraft": "translations/es-419/dialogue-translation.json",
       "draftPack": "build/es-419-dialogue-draft-001",
       "validation": "evidence/es-419/cycle-001/validation.json",
-      "nativeCandidate": "build/es-419-dialogue-native-001",
-      "resourceEvidence": "evidence/es-419/dialogue-native-001.json",
+      "nativeCandidate": "build/es-419-dialogue-native-002",
+      "resourceEvidence": "evidence/es-419/dialogue-native-002.json",
       "installationEvidence": "evidence/es-419/dialogue-installation-001/report.json",
-      "runtimeEvidence": "evidence/es-419/dialogue-runtime-001/review.json"
+      "runtimeEvidence": "evidence/es-419/dialogue-runtime-001/review.json",
+      "recipeRefresh": "Shared German locale configuration refreshed; all 75 payload files directly compared byte-identical to the prior candidate. Existing bounded evidence reused only for those identical bytes."
     },
     "german": {
       "locale": "de",
       "processBinding": "processBinding",
-      "stage": "translate-edit: complete author-reviewed draft; independent review and native resources pending",
+      "stage": "Native candidate built; static resources and handled installation checks passed; independent review and native acceptance pending",
       "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
       "inventorySha256": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
       "glossarySha256": "0b9ed052842cc2f059c593fabd61569cc3803cfd0cc898edc90cb286ba77415a",
       "feasibilityMatrix": "evidence/feasibility-matrix.json",
-      "feasibility": "Static German sample glyph coverage exists; corpus layout and native progression unverified. Bounded special-scene preparation only.",
+      "feasibility": "Full-corpus cmap, shaping/layout, native reinsertion and reversible preview installation passed; actual German gameplay acceptance pending.",
       "requiredRecords": 516,
       "authoredRecords": 516,
       "address": "Informal du; Cerberus plural ihr/wir; professional Pandemonica Sie, domestic du; courtly narrator Ihr/Euch. Female Azazel/Loremaster with grammatical der Engel.",
-      "editorial": "All 515 special records reviewed, six corrections applied with context checks, then final ordinary row. Independent 391-record closure pending.",
-      "resources": "All 77 final characters covered by original font 358 cmap; final-corpus layout/native acceptance pending.",
+      "editorial": "Full author review plus one source-faithful Malina resource-fit correction; cycle-001 independent review remains pending, cycle-002 supersedes the changed row and its dependencies.",
+      "resources": "All 402 body blocks fit: 398 at size 36, three at 34, one at 32. Original font retained. Native header/choice/bold and progression acceptance pending.",
       "runtime": "not-run",
-      "next": "Build corpus-bound German original-font resources, then installation/restoration and native/platform acceptance. Independent review remains required.",
+      "next": "Complete independent review and artifact-bound native/platform acceptance; continue remaining locale authoring.",
       "wording": "translations/de/wording.json",
       "compiledDraft": "translations/de/translation.json",
       "specialDecisions": "translations/de/dialogue-decisions.json",
       "evidence": "evidence/de/cycle-001/semantic-review.json",
       "scopedDraft": "translations/de/dialogue-translation.json",
-      "draftPack": "build/de-dialogue-draft-001",
+      "draftPack": "build/de-dialogue-draft-002",
       "validation": "evidence/de/cycle-001/validation.json",
-      "independentReviewClosure": "evidence/de/cycle-001/closure/manifest.json"
+      "independentReviewClosure": "evidence/de/cycle-002/closure/manifest.json",
+      "nativeCandidate": "build/de-dialogue-native-001",
+      "resourceEvidence": "evidence/de/dialogue-native-001.json",
+      "installationEvidence": "evidence/de/dialogue-installation-001/report.json",
+      "resourceFitAudit": "evidence/de/cycle-002/semantic-delta.json"
     }
   }
 }

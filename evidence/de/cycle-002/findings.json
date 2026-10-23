@@ -1,0 +1,22 @@
+{
+  "locale": "de",
+  "reviewedRowsSha256": "04272fccb156f22934f563928a1dd99d60f8fc2f377f81e95762f68cf7da2e57",
+  "findings": [
+    {
+      "id": "local/4.json:L0002",
+      "before": "Toll, noch mehr hirntote Idioten ... Dein hässliches Gesicht habe ich hier noch nie gesehen.",
+      "after": "Toll, noch mehr hirntote Idioten ... Dein hässliches Gesicht ist mir neu.",
+      "reason": "Whole native greeting/question block exceeded two rows even at size 28. Compact never-seen-your-ugly-face to your-ugly-face-is-new-to-me, preserving the insult, unfamiliarity and preceding braindead-idiots remark; the complete two-record block now fits at size 32."
+    }
+  ],
+  "conceptContextIds": [
+    "local/4.json:L0001",
+    "local/4.json:L0002",
+    "local/4.json:L0003",
+    "local/4.json:L0004",
+    "local/4.json:L0005",
+    "local/4.json:L0006",
+    "local/4.json:L0007",
+    "local/4.json:L0008"
+  ]
+}

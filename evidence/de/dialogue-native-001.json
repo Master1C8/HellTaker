@@ -1,0 +1,49 @@
+{
+  "locale": "de",
+  "candidate": "build/de-dialogue-native-001",
+  "candidateSha256": "1551ca0a40e4f4bdb59cae07cebeea5d2a55bd7c14c2e2ad3e7073ef5dff5fef",
+  "verifiedFreshRebuild": true,
+  "counts": {
+    "dialogueRecords": 516,
+    "tables": 47,
+    "scenes": 28,
+    "remappedBodyNodes": 402,
+    "preservedNodes": 19
+  },
+  "fontUnchanged": true,
+  "bodySizeCounts": {
+    "36": 398,
+    "34": 3,
+    "32": 1
+  },
+  "pending": [
+    "Independent review",
+    "Full native dialogue and platform acceptance",
+    "Final release packaging"
+  ],
+  "layoutPlan": "build/de-dialogue-layout-002.json",
+  "scopedCorpus": "translations/de/dialogue-translation.json",
+  "installationEvidence": "evidence/de/dialogue-installation-001/report.json",
+  "resourceFitAudit": "evidence/de/cycle-002/semantic-delta.json",
+  "failedInitialLayout": {
+    "plan": "build/de-dialogue-layout-001.json",
+    "overflow": {
+      "level4:691:dialogueArray[0]": {
+        "sourceIds": [
+          "local/4.json:L0002",
+          "local/4.json:L0003"
+        ],
+        "reason": "No permitted size fits the complete block: [{'fontSizePx': 36, 'status': 'rejected', 'reason': 'Composed dialogue exceeds height budget at record: local/4.json:L0003'}, {'fontSizePx': 34, 'status': 'rejected', 'reason': 'Composed dialogue exceeds height budget at record: local/4.json:L0003'}, {'fontSizePx': 32, 'status': 'rejected', 'reason': 'Composed dialogue exceeds height budget at record: local/4.json:L0003'}, {'fontSizePx': 30, 'status': 'rejected', 'reason': 'Composed dialogue exceeds height budget at record: local/4.json:L0003'}, {'fontSizePx': 28, 'status': 'rejected', 'reason': 'Composed dialogue exceeds height budget at record: local/4.json:L0003'}]"
+      }
+    }
+  },
+  "layoutTests": {
+    "passed": 16,
+    "log": "evidence/de/dialogue-installation-001/layout-tests.log"
+  },
+  "candidateTests": {
+    "passed": 2,
+    "log": "evidence/de/dialogue-installation-001/candidate-tests.log",
+    "boundary": "Reject a changed payload and a self-declared changed original font through actual candidate rebuild."
+  }
+}
