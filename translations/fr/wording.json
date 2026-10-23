@@ -591,7 +591,32 @@
     "local/m.json": {
       "33": "•  Inscription Ancienne  •",
       "34": "Un fragment de rituel. Un savoir interdit, sans aucun doute.",
-      "31": "Merci d’avoir joué !"
+      "31": "Merci d’avoir joué !",
+      "3": "•  RECOMMENCER [R or RB]  •",
+      "4": "•  CONSEIL DE VIE [L or LB]  •",
+      "5": "•  MENU PAUSE  •",
+      "6": "MUSIQUE",
+      "7": "SON",
+      "8": "MENU PRINCIPAL",
+      "9": "REPRENDRE",
+      "10": "PASSER L’ÉNIGME",
+      "14": "AUCUNE ÉCHAPPATOIRE !",
+      "15": "Muet",
+      "16": "Faible",
+      "17": "Moyen",
+      "18": "Élevé",
+      "19": "I. Chaînes de Superbia",
+      "20": "II. Chaînes d’Avaritia",
+      "21": "III. Chaînes de Luxuria",
+      "22": "IV. Chaînes du Désespoir",
+      "1": "Version française de Helltaker",
+      "24": "Jeu de",
+      "25": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "26": "Conception sonore de",
+      "27": "Patryk Karwat (pkaudio.info)",
+      "28": "Morceaux de musique",
+      "29": "Apropos, Vitality, Epitomize et Luminescent",
+      "30": "de Mittsies (youtube.com/mittsies)"
     },
     "local/m1.json": {
       "1": "•  Beelzebub, La Grande Mouche  •",
@@ -609,7 +634,35 @@
       "19": "J’ai essayé bien des fois. Sans grand succès jusqu’ici.",
       "20": "Vous vous retrouvez entouré de vide.",
       "21": "Appuyez sur [ENTER or A] pour continuer.",
-      "23": "Désirez-vous autre chose ?"
+      "23": "Désirez-vous autre chose ?",
+      "5": "NOUVELLE PARTIE",
+      "6": "CHOIX DU CHAPITRE",
+      "7": "QUITTER"
+    },
+    "local/m2.json": {
+      "1": "Chapitre I - La Démone Fatiguée",
+      "2": "Chapitre II - La Démone Luxurieuse",
+      "3": "Chapitre III - La Triple Démone",
+      "4": "Chapitre IV - La Démone Aigrie",
+      "5": "Chapitre V - La Démone Connasse",
+      "6": "Chapitre VI - L’Ange Curieux",
+      "7": "Chapitre VII - La Démone Géniale",
+      "8": "Chapitre VIII - La PDG de l’Enfer",
+      "9": "Chapitre IX - Judgement",
+      "10": "Chapitre X - Épilogue"
+    },
+    "localHM/hm_m.json": {
+      "1": "Chapitre bonus - Examtaker",
+      "2": "MODE DIEU",
+      "3": "PASSER LA SOUFFRANCE",
+      "4": "Jeu de",
+      "5": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "6": "Conception sonore de",
+      "7": "Patryk Karwat (pkaudio.info)",
+      "8": "Morceaux de musique",
+      "9": "Alchemy, Titanium et Luminescent",
+      "10": "de Mittsies (youtube.com/mittsies)",
+      "13": "Merci d’avoir joué !"
     }
   },
   "unchangedReasons": {

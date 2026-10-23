@@ -1,0 +1,25 @@
+{
+  "locale": "fr",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "152f0df28dcfbd561de486894e4ff1ed1c39f5371f27b6fb88000d21682b5813",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "Chapitre II - La Démone Affamée d’Amour",
+    "•  paus  •": "•  pause  •",
+    "High": "Élevé",
+    "res": "reprendre",
+    "•  REST4RT [R or RB]  •": "•  REDÉM4RRER [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  CONS3IL DE VIE [L or LB]  •",
+    "rest": "passer",
+    "ext": "menu",
+    "mus": "mus.",
+    "snd": "son",
+    "XX. Chains of X": "XX. Chaînes de X"
+  },
+  "decisions": {
+    "initialTitle": "Affamée d’Amour preserves deprivation of affection, distinct from runtime Luxurieuse.",
+    "placeholders": "Consumer-bound res=resume, rest=skip puzzle, ext=main menu. Include all 150 High duplicates; levels agree with volume.",
+    "leet": "REDÉM4RRER substitutes 4 for A in a natural synonym for restart; CONS3IL DE VIE substitutes 3 for E. Controls exact.",
+    "protected": "All 331 protected fields and XX/X markers exact."
+  },
+  "editorial": "Author wording reviewed; independent/native acceptance pending."
+}

@@ -1,0 +1,30 @@
+{
+  "reviewedRowsSha256": "f62358f5686f7c195c7bf64793ad0cae031200373ce41f50b5a32ae2d7ea0147",
+  "findings": [],
+  "conceptContextIds": [],
+  "priorReviewBindings": [
+    {
+      "closureManifest": "evidence/de/cycle-001/closure/manifest.json",
+      "closureManifestSha256": "c7ba1bb81e076acd7a3917dde942cb87b4717a01e1f7fb6dcb3ab94ffa4c07e6",
+      "semanticReview": "evidence/de/cycle-001/semantic-review.json",
+      "semanticReviewSha256": "c59802416cc9307060522164f179cf7e9e746d1b280fd4821bf9feb18f2b405a",
+      "translationSnapshot": "evidence/de/full-text-cycle-001/previous-translation.json",
+      "translationSnapshotSha256": "8b592c423ac59c2b82650d429c6724cd209e5af878382f94fa578cfc3a68b6b8",
+      "semanticBaseSnapshot": "evidence/de/full-text-cycle-001/semantic-base-translation.json",
+      "semanticBaseSnapshotSha256": "192f22c488eb3136f4f6e9d7673f138a4d7083cbb7a654b3195b169aedae4534",
+      "semanticBaseCommit": "f94c7dd751b9a21b1e992f449891c8b6fd62ba3c",
+      "reviewDeltas": [
+        {
+          "closureManifest": "evidence/de/cycle-002/closure/manifest.json",
+          "closureManifestSha256": "9b0a3d5ef1120d37e13cdc8c21a930b88a24cb24625083680031d01854bb801c",
+          "semanticReview": "evidence/de/cycle-002/semantic-delta.json",
+          "semanticReviewSha256": "cfcf1bdd94af297b3836bfcd718118b2da2ede2c5d71bb752fa33ebcf24b60b7",
+          "translationSnapshot": "evidence/de/full-text-cycle-001/previous-translation.json",
+          "translationSnapshotSha256": "8b592c423ac59c2b82650d429c6724cd209e5af878382f94fa578cfc3a68b6b8",
+          "reviewedRows": "evidence/de/cycle-002/before-review-rows.json",
+          "reviewFindings": "evidence/de/cycle-002/findings.json"
+        }
+      ]
+    }
+  ]
+}

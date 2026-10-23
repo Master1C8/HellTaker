@@ -1,0 +1,16 @@
+test_changed_prior_wording_cannot_reuse_review (tests.test_full_text_audit_closure.FullTextAuditClosureTests) ... ok
+test_complete_source_and_new_ui_are_included (tests.test_full_text_audit_closure.FullTextAuditClosureTests) ... ok
+test_legacy_final_artifact_mismatch_rejected_after_resealing_report (tests.test_full_text_audit_closure.FullTextAuditClosureTests) ... ok
+test_legacy_incomplete_delta_rejected_after_resealing_report (tests.test_full_text_audit_closure.FullTextAuditClosureTests) ... ok
+test_legacy_review_proves_complete_delta_and_keeps_pending_ids (tests.test_full_text_audit_closure.FullTextAuditClosureTests) ... ok
+test_omitting_resource_fit_delta_cannot_bless_current_target (tests.test_full_text_audit_closure.FullTextAuditClosureTests) ... ok
+test_prior_review_pending_ids_survive_scope_expansion (tests.test_full_text_audit_closure.FullTextAuditClosureTests) ... ok
+test_resealed_delta_report_must_cover_actual_correction (tests.test_full_text_audit_closure.FullTextAuditClosureTests) ... ok
+test_resealed_delta_report_must_name_actual_predecessor (tests.test_full_text_audit_closure.FullTextAuditClosureTests) ... ok
+test_resource_fit_chain_preserves_both_pending_closures (tests.test_full_text_audit_closure.FullTextAuditClosureTests) ... ok
+test_wrong_reviewed_source_is_rejected_even_with_valid_hash (tests.test_full_text_audit_closure.FullTextAuditClosureTests) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 19.430s
+
+OK

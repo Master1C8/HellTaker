@@ -66,14 +66,25 @@ def build(cycle, locale, output):
             core.require(core.sha(path.read_bytes()) == binding[field], 'Prior review binding changed: ' + field)
         prior, review, snapshot = read(manifest_path), read(review_path), read(snapshot_path)
         snapshot_hash = core.sha(snapshot_path.read_bytes())
+        base_snapshot, base_hash = snapshot, snapshot_hash
+        if binding.get('semanticBaseSnapshot'):
+            base_path = core.checked_path(core.PROJECT, binding['semanticBaseSnapshot'])
+            base_hash = core.sha(base_path.read_bytes())
+            core.require(base_hash == binding['semanticBaseSnapshotSha256'], 'Semantic base snapshot changed')
+            base_snapshot = read(base_path)
         core.require(prior['locale'] == review['locale'] == snapshot['locale'] == locale and
                      prior['sourceFingerprint'] == snapshot['sourceFingerprint'] == source['fingerprint'],
                      'Prior review locale/source mismatch')
         legacy = 'finalTranslationSha256' not in review
         final_hash = (review.get('finalInputs', {}).get(f'translations/{locale}/translation.json')
                       if legacy else review['finalTranslationSha256'])
-        core.require(final_hash == snapshot_hash and
+        core.require(final_hash == base_hash and
                      snapshot['glossarySha256'] == target['glossarySha256'], 'Prior reviewed artifact mismatch')
+        core.require(base_snapshot['locale'] == locale and
+                     base_snapshot['sourceFingerprint'] == source['fingerprint'] and
+                     base_snapshot['glossarySha256'] == target['glossarySha256'] and
+                     set(base_snapshot['translations']) == set(snapshot['translations']), 'Semantic base differs')
+        core.require(not legacy or not binding.get('reviewDeltas'), 'Legacy review delta chain unsupported')
         prior_ids = set(snapshot['translations'])
         if legacy:
             # Older complete reviews bind the full pre-correction rows and exact
@@ -127,7 +138,7 @@ def build(cycle, locale, output):
                          row['text'] == before[key]['target'], 'Prior reviewed wording differs from baseline: ' + key)
         for name, digest in prior['inputs'].items():
             if name == f'translations/{locale}/translation.json':
-                core.require(digest == snapshot_hash, 'Prior closure target version differs')
+                core.require(digest == base_hash, 'Prior closure target version differs')
             else:
                 path = core.checked_path(core.PROJECT, name)
                 core.require(core.sha(path.read_bytes()) == digest, 'Prior closure dependency changed: ' + name)
@@ -140,6 +151,66 @@ def build(cycle, locale, output):
         core.require(len(pending) == len(set(pending)) == prior['closureCount'] and
                      set(pending) <= prior_ids, 'Prior pending closure coverage differs')
         prior_pending.update(pending)
+        previous, previous_hash, previous_review = base_snapshot, base_hash, binding['semanticReview']
+        for delta in binding.get('reviewDeltas', []):
+            delta_paths = {key: core.checked_path(core.PROJECT, delta[key])
+                           for key in ('closureManifest', 'semanticReview', 'translationSnapshot')}
+            for key, path in delta_paths.items():
+                core.require(core.sha(path.read_bytes()) == delta[key + 'Sha256'], 'Review delta binding changed: ' + key)
+            dm, dr, ds = (read(delta_paths[key]) for key in
+                          ('closureManifest', 'semanticReview', 'translationSnapshot'))
+            core.require(dm['locale'] == ds['locale'] == locale and
+                         dm['sourceFingerprint'] == ds['sourceFingerprint'] == source['fingerprint'] and
+                         ds['glossarySha256'] == target['glossarySha256'] and
+                         set(ds['translations']) == prior_ids, 'Review delta source/locale/coverage differs')
+            rp, fp = (core.checked_path(core.PROJECT, delta[key]) for key in ('reviewedRows', 'reviewFindings'))
+            core.require(dm['inputs'].get(delta['reviewedRows']) == core.sha(rp.read_bytes()) and
+                         dm['inputs'].get(delta['reviewFindings']) == core.sha(fp.read_bytes()),
+                         'Review delta evidence changed')
+            rows, df = read(rp), read(fp)
+            row_map = {row['id']: row for row in rows}
+            core.require(len(row_map) == len(rows) and set(row_map) == prior_ids,
+                         'Review delta baseline coverage differs')
+            core.require(all(row['target'] == previous['translations'][key]['text'] and
+                             row['source'] == source['records'][key]['text'] and
+                             row['sourceSha256'] == previous['translations'][key]['sourceSha256'] ==
+                             ds['translations'][key]['sourceSha256'] == source['records'][key]['sourceSha256']
+                             for key, row in row_map.items()), 'Review delta baseline differs')
+            edits = df['findings']
+            changed_delta = {key for key in prior_ids if row_map[key]['target'] != ds['translations'][key]['text']}
+            declared = dr.get('changedIds', dr.get('changedSourceIds', []))
+            core.require(changed_delta == set(declared) == {row['id'] for row in edits} and
+                         len(changed_delta) == len(declared) == len(edits) == dm['changedCount'] and
+                         df['reviewedRowsSha256'] == core.sha(rp.read_bytes()), 'Review delta correction coverage differs')
+            core.require(all(row['before'] == row_map[row['id']]['target'] and
+                             row['after'] == ds['translations'][row['id']]['text'] and
+                             bool(row['reason'].strip()) for row in edits), 'Review delta correction differs')
+            core.require(dr.get('priorReview', dr.get('priorAudit')) == previous_review,
+                         'Review delta predecessor differs')
+            if 'unchangedRecords' in dr:
+                core.require(dr['unchangedRecords'] == len(prior_ids) - len(changed_delta), 'Review delta unchanged count differs')
+            if 'closure' in dr:
+                core.require(dr['closure'] == delta['closureManifest'], 'Review delta closure differs')
+            if 'closureCount' in dr:
+                core.require(dr['closureCount'] == dm['closureCount'], 'Review delta closure count differs')
+            for name, digest in dm['inputs'].items():
+                if name == f'translations/{locale}/translation.json':
+                    core.require(digest == delta['translationSnapshotSha256'], 'Review delta target version differs')
+                else:
+                    path = core.checked_path(core.PROJECT, name)
+                    core.require(core.sha(path.read_bytes()) == digest, 'Review delta dependency changed: ' + name)
+                    paths[name] = digest
+            for name, digest in dm['files'].items():
+                path = core.checked_path(delta_paths['closureManifest'].parent, name)
+                core.require(core.sha(path.read_bytes()) == digest, 'Review delta closure file changed: ' + name)
+                paths[str(path.relative_to(core.PROJECT))] = digest
+            delta_pending = read(delta_paths['closureManifest'].parent / 'closure-ids.json')
+            core.require(len(delta_pending) == len(set(delta_pending)) == dm['closureCount'] and
+                         set(delta_pending) <= prior_ids, 'Review delta pending coverage differs')
+            prior_pending.update(delta_pending)
+            previous, previous_hash, previous_review = ds, delta['translationSnapshotSha256'], delta['semanticReview']
+        core.require(previous_hash == snapshot_hash and previous['translations'] == snapshot['translations'],
+                     'Review delta chain does not reach archived target')
     origins = {row['origin'] for key in changed if key in bindings for row in bindings[key]['runtimeBindings']}
     renderers = {row['renderer'] for key in changed if key in bindings for row in bindings[key]['runtimeBindings']}
     neighbors, context = set(origins), {}

@@ -115,5 +115,57 @@ class FullTextAuditClosureTests(unittest.TestCase):
             build(self.cycle, 'he', self.root / 'negative')
         self.assertFalse((self.root / 'negative').exists())
 
+    def test_resource_fit_chain_preserves_both_pending_closures(self):
+        for locale in ('fr', 'de'):
+            with self.subTest(locale=locale):
+                cycle = core.PROJECT / f'evidence/{locale}/full-text-cycle-001'
+                result = build(cycle, locale, self.root / locale)
+                self.assertEqual(969, result['coverage'])
+                pending = set()
+                for number in ('001', '002'):
+                    pending.update(core.read_json(core.PROJECT /
+                        f'evidence/{locale}/cycle-{number}/closure/closure-ids.json'))
+                components = core.read_json(self.root / locale / 'components.json')
+                self.assertEqual(pending, set(components['pendingPriorReview']))
+
+    def _delta_cycle_copy(self):
+        cycle = core.PROJECT / 'evidence/fr/full-text-cycle-001'
+        build(cycle, 'fr', self.root / 'positive')
+        for name in ('before-review-rows.json', 'findings.json'):
+            shutil.copyfile(cycle / name, self.cycle / name)
+        return core.read_json(self.cycle / 'findings.json')
+
+    def test_omitting_resource_fit_delta_cannot_bless_current_target(self):
+        findings = self._delta_cycle_copy()
+        findings['priorReviewBindings'][0]['reviewDeltas'] = []
+        core.atomic_write(self.cycle / 'findings.json', core.json_bytes(findings))
+        with self.assertRaisesRegex(ValueError, 'Review delta chain does not reach archived target'):
+            build(self.cycle, 'fr', self.root / 'negative')
+        self.assertFalse((self.root / 'negative').exists())
+
+    def _reseal_delta_report(self, findings, field, value):
+        delta = findings['priorReviewBindings'][0]['reviewDeltas'][0]
+        report = core.read_json(core.PROJECT / delta['semanticReview'])
+        report[field] = value
+        path = self.root / 'semantic-delta.json'
+        core.atomic_write(path, core.json_bytes(report))
+        delta['semanticReview'] = str(path.relative_to(core.PROJECT))
+        delta['semanticReviewSha256'] = core.sha(path.read_bytes())
+        core.atomic_write(self.cycle / 'findings.json', core.json_bytes(findings))
+
+    def test_resealed_delta_report_must_cover_actual_correction(self):
+        findings = self._delta_cycle_copy()
+        self._reseal_delta_report(findings, 'changedSourceIds', [])
+        with self.assertRaisesRegex(ValueError, 'Review delta correction coverage differs'):
+            build(self.cycle, 'fr', self.root / 'negative')
+        self.assertFalse((self.root / 'negative').exists())
+
+    def test_resealed_delta_report_must_name_actual_predecessor(self):
+        findings = self._delta_cycle_copy()
+        self._reseal_delta_report(findings, 'priorAudit', 'unrelated-review.json')
+        with self.assertRaisesRegex(ValueError, 'Review delta predecessor differs'):
+            build(self.cycle, 'fr', self.root / 'negative')
+        self.assertFalse((self.root / 'negative').exists())
+
 
 if __name__ == '__main__': unittest.main()

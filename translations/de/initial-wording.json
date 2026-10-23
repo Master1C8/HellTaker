@@ -1,0 +1,25 @@
+{
+  "locale": "de",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "0b9ed052842cc2f059c593fabd61569cc3803cfd0cc898edc90cb286ba77415a",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "Kapitel II - Die Liebeshungrige Dämonin",
+    "•  paus  •": "•  Pause  •",
+    "High": "Hoch",
+    "res": "fortsetzen",
+    "•  REST4RT [R or RB]  •": "•  NEUST4RTEN [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  L3BENSRAT [L or LB]  •",
+    "rest": "überspringen",
+    "ext": "Hauptmenü",
+    "mus": "Mus.",
+    "snd": "Ton",
+    "XX. Chains of X": "XX. Ketten von X"
+  },
+  "decisions": {
+    "initialTitle": "Liebeshungrige preserves deprivation of affection, distinct from runtime Lüsterne.",
+    "placeholders": "Consumer-bound res=resume, rest=skip puzzle, ext=main menu. Include all 150 High duplicates.",
+    "leet": "NEUST4RTEN substitutes 4 for A; L3BENSRAT substitutes 3 for E. Controls exact.",
+    "protected": "All 331 protected fields and XX/X markers exact."
+  },
+  "editorial": "Author wording reviewed; independent/native acceptance pending."
+}

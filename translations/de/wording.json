@@ -241,7 +241,32 @@
     },
     "local/m.json": {
       "34": "Teil eines Rituals. Zweifellos verbotenes Wissen.",
-      "31": "Danke fürs Spielen!"
+      "31": "Danke fürs Spielen!",
+      "3": "•  NEUSTARTEN [R or RB]  •",
+      "4": "•  LEBENSRAT [L or LB]  •",
+      "5": "•  PAUSENMENÜ  •",
+      "6": "MUSIK",
+      "7": "TON",
+      "8": "HAUPTMENÜ",
+      "9": "FORTSETZEN",
+      "10": "RÄTSEL ÜBERSPRINGEN",
+      "14": "ES GIBT KEIN ENTKOMMEN!",
+      "15": "Stumm",
+      "16": "Niedrig",
+      "17": "Mittel",
+      "18": "Hoch",
+      "19": "I. Ketten der Superbia",
+      "20": "II. Ketten der Avaritia",
+      "21": "III. Ketten der Luxuria",
+      "22": "IV. Ketten der Verzweiflung",
+      "1": "Deutsche Version von Helltaker",
+      "24": "Ein Spiel von",
+      "25": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "26": "Sounddesign von",
+      "27": "Patryk Karwat (pkaudio.info)",
+      "28": "Musiktitel",
+      "29": "Apropos, Vitality, Epitomize und Luminescent",
+      "30": "von Mittsies (youtube.com/mittsies)"
     },
     "local/m1.json": {
       "2": "Seid gegrüßt, Kleiner. Beachtet mich gar nicht.",
@@ -258,7 +283,10 @@
       "19": "Ich habe es oft versucht. Bisher ohne großen Erfolg.",
       "20": "Ihr findet Euch von Leere umgeben.",
       "21": "Drückt [ENTER or A], um fortzufahren.",
-      "23": "Wünscht Ihr sonst noch etwas?"
+      "23": "Wünscht Ihr sonst noch etwas?",
+      "5": "NEUES SPIEL",
+      "6": "KAPITELWAHL",
+      "7": "BEENDEN"
     },
     "localHM/hm_0.json": {
       "1": "Wollt Ihr lieber von vorn anfangen?",
@@ -530,6 +558,31 @@
       "43": "Und ich bin nur eine arme alte Fliege, die mit sich selbst spricht.",
       "44": "Hoho. Der Geschichte zuliebe bleiben manche Fragen besser unbeantwortet.",
       "45": "Bis zum nächsten Mal."
+    },
+    "local/m2.json": {
+      "1": "Kapitel I - Die Müde Dämonin",
+      "2": "Kapitel II - Die Lüsterne Dämonin",
+      "3": "Kapitel III - Die Dreifache Dämonin",
+      "4": "Kapitel IV - Die Griesgrämige Dämonin",
+      "5": "Kapitel V - Die Miststück-Dämonin",
+      "6": "Kapitel VI - Der Neugierige Engel",
+      "7": "Kapitel VII - Die Coole Dämonin",
+      "8": "Kapitel VIII - Die Geschäftsführerin der Hölle",
+      "9": "Kapitel IX - Judgement",
+      "10": "Kapitel X - Epilog"
+    },
+    "localHM/hm_m.json": {
+      "1": "Bonuskapitel - Examtaker",
+      "2": "GOTTMODUS",
+      "3": "LEIDEN ÜBERSPRINGEN",
+      "4": "Ein Spiel von",
+      "5": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "6": "Sounddesign von",
+      "7": "Patryk Karwat (pkaudio.info)",
+      "8": "Musiktitel",
+      "9": "Alchemy, Titanium und Luminescent",
+      "10": "von Mittsies (youtube.com/mittsies)",
+      "13": "Danke fürs Spielen!"
     }
   },
   "unchangedReasons": {

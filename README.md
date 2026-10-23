@@ -6,10 +6,10 @@ Draft translation and static builds are authorized with native acceptance pendin
 do not launch or activate the game. Earlier dialogue-only evidence below applies
 only to its pinned subset, not to the newly included interface surfaces.
 
-Current authoring coverage is 14,598 of 29,070 required text occurrences,
-bound in `evidence/all-locales-static-inventory-2026-10-24-007.json`.
+Current authoring coverage is 15,504 of 29,070 required text occurrences,
+bound in `evidence/all-locales-static-inventory-2026-10-24-008.json`.
 Complete 969-occurrence author drafts exist for `ru`, `id`, `zh`, `es`,
-`es-419`, `pt-BR`, `it`, `nl`, `pl`, `cs`, `ro`, `hu`, `tr` and `he`.
+`es-419`, `pt-BR`, `it`, `nl`, `pl`, `cs`, `ro`, `hu`, `tr`, `he`, `fr` and `de`.
 Independent review, full resource
 composition and native acceptance remain separate pending gates.
 
@@ -87,6 +87,15 @@ an archived wording snapshot, complete source coverage, every recorded correctio
 and the identified closure version. The generator rejects resealed reports with
 a different final artifact or an incomplete correction count. Preserve the old
 reports and closures; do not relabel their author reviews as independent.
+
+French and German have complete full-text drafts and verified static table and
+initial-UI components. Each reuses its original 516-row review through an exact
+one-row resource-fit continuation. The original target bytes are archived from
+their verified Git versions. The generator checks every intermediate source and
+target row, correction, predecessor report and dependency before accepting that
+chain. Both pending closure sets survive: 275 French and 403 German dialogue
+IDs, expanded to 728 and 856 rows with the newly included UI. Omitting the
+continuation or resealing an inconsistent delta report fails before output creation.
 
 Protected quantities and Roman chapter markers may adjoin CJK prose without
 invented spaces (`实验体67`, `第II章`). They retain exact values and order; input
