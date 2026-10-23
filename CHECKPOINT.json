@@ -1504,8 +1504,8 @@
       "authoredRecords": 516,
       "address": "Familiar tu for most dialogue and narrator listener. Professional Pandemonica uses polite plural with masculine singular adjectival agreement; domestic tu. Lucy uses polite plural to Loremaster. Female personal agreement, masculine protagonists, collective Cerberus.",
       "editorial": "All 515 preparation pairs read; four consolidated corrections; 14 special-scene decisions accepted by author; ordinary thanks row authored afterward. Independent 239-record closure pending.",
-      "resources": "All 402 body blocks fit; body size counts: {'36': 399, '34': 2, '32': 1}. Original font retained. Actual body, header, choice and bold rendering remain unverified.",
-      "runtime": "not-run",
+      "resources": "All 402 body blocks fit: 399 at size 36, two at 34 and one at 32. Original font retained. Pandemonica size-34 greeting, coffee response and both choices passed bounded native review; size-32 Malina remains unverified. Remaining native consumers and progression still require acceptance.",
+      "runtime": "Partial native acceptance: 21 source IDs in 12 reviewed frames, 18 guarded keys. Narrator introduction, full opening and Chapter I size-34 Pandemonica greeting, both choices and coffee recruitment success passed. Remaining scenes/platforms pending.",
       "next": "Complete independent review and artifact-bound native/platform acceptance; continue remaining locale authoring.",
       "wording": "translations/ro/wording.json",
       "compiledDraft": "translations/ro/dialogue-translation.json",
@@ -1515,7 +1515,9 @@
       "draftFingerprint": "21085d8b0406d91ba585ffbbc959f3fca983d89eb116790a8f06d78fc27350d4",
       "nativeCandidate": "build/ro-dialogue-native-001",
       "resourceEvidence": "evidence/ro/dialogue-native-001.json",
-      "installationEvidence": "evidence/ro/dialogue-installation-001/report.json"
+      "installationEvidence": "evidence/ro/dialogue-installation-001/report.json",
+      "runtimeEvidence": "evidence/ro/dialogue-runtime-001/review.json",
+      "feasibility": "Full-corpus resources and reversible installation passed; bounded native dialogue acceptance recorded."
     }
   }
 }

@@ -1,0 +1,15 @@
+{
+  "action": "down",
+  "reference": "after-12.png",
+  "sha256": "a167dbdabb8d5918ee16541f16902cfcb8bce2518fe428f0e781a623e4e6a746",
+  "crops": [
+    [
+      435,
+      195,
+      845,
+      292
+    ]
+  ],
+  "observedState": "Pause menu Resume selected",
+  "verticalTolerance": 0
+}

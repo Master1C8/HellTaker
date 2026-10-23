@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "ready.png",
+  "sha256": "5e7ecc93bba6d4fd7283f70c5e8ffd1494c0a61ea6cce8abb121ce8440bfc6ba",
+  "crops": [
+    [
+      430,
+      580,
+      850,
+      640
+    ]
+  ],
+  "observedState": "Romanian void prompt fully visible",
+  "verticalTolerance": 0
+}

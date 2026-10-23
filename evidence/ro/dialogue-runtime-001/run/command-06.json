@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-05.png",
+  "sha256": "58aa9e00cebaed35b4fa3731f01617cce6b27560d497ac0226d9358460712899",
+  "crops": [
+    [
+      400,
+      545,
+      880,
+      640
+    ]
+  ],
+  "observedState": "Helltaker story replay narration visible",
+  "verticalTolerance": 0
+}

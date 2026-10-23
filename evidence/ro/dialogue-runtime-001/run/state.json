@@ -1,0 +1,441 @@
+{
+  "status": "capture-pending-review",
+  "beforeSha256": "493499f7af63166f080cb0a778485bd8bb2498ed80973f1a2e5846cdb5dbab36",
+  "probeSha256": "2a1c78531079d662db8e4ae723fdd1f02c94316a06d786873d353bd9dca5e2df",
+  "probePack": null,
+  "target": "/Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/local/m1.json",
+  "backup": "/Users/antonkrutov/Desktop/HellTaker/evidence/ro/dialogue-runtime-001/run/original-m1.bin",
+  "restoration": "passed",
+  "arguments": [
+    "--allow-foreground",
+    "--review-session",
+    "--composed-bundle",
+    "build/ro-dialogue-native-001",
+    "--output",
+    "evidence/ro/dialogue-runtime-001/run",
+    "--capture-backend",
+    "native-window",
+    "--start-from-configuration"
+  ],
+  "composedBundle": {
+    "path": "/Users/antonkrutov/Desktop/HellTaker/build/ro-dialogue-native-001",
+    "verification": {
+      "kind": "draft",
+      "scope": "complete ro dialogue candidate",
+      "candidateSha256": "7dd2aabd6881f0b1c2f811fd0f08aed8d768a0ea5540ca5b9b4ade7f2b51d98f",
+      "verifiedPayloadFiles": 75,
+      "counts": {
+        "dialogueRecords": 516,
+        "tables": 47,
+        "scenes": 28,
+        "remappedBodyNodes": 402,
+        "preservedNodes": 19
+      },
+      "verifierSha256": "762a4834e1ac1c5ac8740835516ef098b7443687a4fcddaed7d7c4d783aebad3",
+      "restorationBoundary": "Per-file atomic writes with rollback on handled failure; not crash-atomic."
+    },
+    "files": {
+      "helltaker_osx.app/Contents/Resources/Data/level0": {
+        "beforeSha256": "bab7d65cd7fcec18f622738dc378488d640b14629c1f5cc881fb82f7938ed4d8",
+        "candidateSha256": "dff50c58e5806445d54e1a12139a699e3a1fa994782b348112b0378dc533694e",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level1": {
+        "beforeSha256": "c88648e8402d124b4602f4ca68c8feab35fdb15c62173cb1b7ef2e45cc4f5173",
+        "candidateSha256": "72fcd6b36b1678e3ae4c0b342257f3f0c6dc5e34b2bce74c80e014f52cf91f5d",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level10": {
+        "beforeSha256": "6b7016b13d05cbcc346a216877b36a1bf3dc2dfc29cd3d44613f95efb0ecfb65",
+        "candidateSha256": "c4ff86d675425ae0afb4e901574e183085bd2da690457c0570432c210ff07ac3",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level11": {
+        "beforeSha256": "ae7845f0d5861a03641fb7cce2121fadbe4d1b73e25e88469529ffc0b996d7d2",
+        "candidateSha256": "0c4a358e95ed100c1bf72803ebabf859a8eeb2662b725e7063375c2f1af1e1d4",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level12": {
+        "beforeSha256": "ee164af6e9b8135902155931d95010aced73dd47136aa1a9dfbbbbe9e77d1d1b",
+        "candidateSha256": "391793a97b585adaff6b1dc2a5e6544e4a644bc746cabfd520d60d974549e04c",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level13": {
+        "beforeSha256": "0b4cf51271d00366ad76b97b233c269e21adaddfc69cb0e8510b5e7e7537c365",
+        "candidateSha256": "3f467bff8bdaf4d300a8419c3701e9fc803249cbccad51a34c1c929e5294942f",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level14": {
+        "beforeSha256": "486e450c30ed0e0c6bf2a408a7da016801da4bb39c59b6f7098bd04f8942ff92",
+        "candidateSha256": "82906d3f3c80cf5522fd5a48919323f331324564b607cd12713bfa608e863190",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level15": {
+        "beforeSha256": "8e99c8bac2dbf74c897c359240fb966f676c90aca8ae7406f8fa4086a72221d1",
+        "candidateSha256": "cb5b8bf317d195bca06b515a82c546f1c53317ebf3aa0df7b2b015cbcc2a806c",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level16": {
+        "beforeSha256": "d674d94c72d48dfbce81100468881e76127f5a4ffb8145057f2d525c652ca010",
+        "candidateSha256": "0cc2949d381c50b3a10388729296809387975195919b75a346134a797a4218ee",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level17": {
+        "beforeSha256": "d092febbd6a13556d04ac652bb7dbcbbbefb43367545b08a29cc4518b1fc2e66",
+        "candidateSha256": "a021c08ca166cc15e53b25548527d8d54ef966d3f9570860fb7fd93f3989207b",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level19": {
+        "beforeSha256": "e2fb0477585ae86faaf45f1ce54cbe7ebd51a3b767e41e3105d3c2b3c3c732d6",
+        "candidateSha256": "f71e5affdc98da3813ca5e577a841a674a02f015f74591a2a0ba03d20900dacb",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level2": {
+        "beforeSha256": "9d9eba0e5ff0040f9db15ab6b831ef930189d00c6dc5cc4c90e8d06db79508bb",
+        "candidateSha256": "105f4c881c22750b5a33c1f2a39f6737c894a48eae92e12a1b0f60f1d30298f1",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level20": {
+        "beforeSha256": "b6a9cb36110e8ca2eab474e53d81414dce286560c96d6f7efc843fff77c39176",
+        "candidateSha256": "32a55dfba2961d8e2899be1c77a5f9aaa38195162d52d3fc11c28fc8db61e8cc",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level21": {
+        "beforeSha256": "977d477dce57a84cc6e79e4340115a7bc6c4afcbb07d919c5ac570c531e0de40",
+        "candidateSha256": "f877d791204732d8554a4e7d1aff68c08527d33d19f528db4e48c41f1b940556",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level22": {
+        "beforeSha256": "678ec25b63c42b0c7b3d77dc6e4e3e92e369334173d264ad8f7d588b90b94d79",
+        "candidateSha256": "531299148361e016dfc3356bf07ffa5cec1e04d3217eefed342d8e0cd3a4cc38",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level23": {
+        "beforeSha256": "6dcd34b5f55f8e58020d1cc563bc7a8e2955d1ca54de1ecc28c0a93b2f06ac3d",
+        "candidateSha256": "6181c43309a4c83d7169ac49913ca4817f5bbf0cecc4ed7230a38447a6c09e2d",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level24": {
+        "beforeSha256": "8ebb0c57e0d38d00a214d2c2316d476e3e0203473132410d6d993db55ee0ba31",
+        "candidateSha256": "e3147dbbd5bc7d76c3a21068cc7ff95db845dc5dfb24b1743ddf92924ef1506d",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level25": {
+        "beforeSha256": "dd83c877b4c56cf2800fc501ed263cc40c46ecf1372a00c4e245b05fe0181e40",
+        "candidateSha256": "d0de48ae4c564ac30c1cef30c1690247794d233b32783bbe27725e8e87249cf1",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level26": {
+        "beforeSha256": "6e03d4d54627616f49330a589984e78875dbf09b51401cfef4486978ec0c4144",
+        "candidateSha256": "090b363262b0dfe8b5b8f4d82d9efb1b8ae7fd0c945763601e37786e7f0bb2ab",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level27": {
+        "beforeSha256": "0bfa5f743051aa0464c91deec3fca6c980c2db3a946ddba808acbcc60e48da3c",
+        "candidateSha256": "3f63162b5c316c9335d5a514fdcfcd3c203d4d15bc2540286303d7ba8ba5382d",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level28": {
+        "beforeSha256": "eb4975a767e4069d39756054ab74d42c2eefafb4d582fdc65a20a02c22fe8e8d",
+        "candidateSha256": "7ea0744d7bb1c7b033d7d1f967d5a017e72859ec100c4eff43abeaf4d289cd0f",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level3": {
+        "beforeSha256": "06f2bb9c004edcbdc27511f6ca2c80ec9376a2a297fe7d38ca65f4d4998a53cb",
+        "candidateSha256": "1a8a29ef265770ac99f7929316dc4a052dc94b3850accf57a530f0921e6d29cd",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level4": {
+        "beforeSha256": "4c2d3ee3fdc70de934c9775363f43fc3fad5597342881913cd253f1d765522c3",
+        "candidateSha256": "4b7b18a43c86002ab1f0e9b93cf37fbc1699ceb7065ffb511bbd3217c578bc37",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level5": {
+        "beforeSha256": "2cc46dce6e4bded7754e5f6447c7bb4de875feb78c22140764740f731bffcf38",
+        "candidateSha256": "2d518104aa600f740d48be23b9f92b7a642cdaca663e3af053a84ad4b2f7b0e5",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level6": {
+        "beforeSha256": "66b0f7701f9e92c7180a240e7b4924a6d467ffe9ae7e728754da85cccf788f1b",
+        "candidateSha256": "0df09a0507f8b0aab4011af7875594375681604df42a7a51a5238234763cb28a",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level7": {
+        "beforeSha256": "f3bb9a563dfed4614f67d84f1fd74ce634728918ee8ce40503689459b9ebac67",
+        "candidateSha256": "822beab0935dbdf93b91de27b3200f866a1dbb289ea8e4592fd439e0df3a32bf",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level8": {
+        "beforeSha256": "20e9208332c40094d5d462099f55cc614377f56bbffdb2debe9940a59d08b4f4",
+        "candidateSha256": "72453b9d3a99f77fbb070891acbf18ff7b24f0ffa6c4b484c46717520489da38",
+        "restoration": "passed"
+      },
+      "helltaker_osx.app/Contents/Resources/Data/level9": {
+        "beforeSha256": "b39f5c5543852d586e368395c15627e395be79ddfde862b418b109df877c3bc2",
+        "candidateSha256": "206b04c13c6e1e83cab5f78d7008777e26abeeedc3e7efc34e3319bb562e9d33",
+        "restoration": "passed"
+      },
+      "local/1.json": {
+        "beforeSha256": "62b6b0a8cfe63136fdaeafcee05e5d5098354b7e21f48d04b8e3c5545af8add7",
+        "candidateSha256": "7331a7e4d13ce41be96f1c33995367fab116bd2b0d584fe9d3e937c38fb2344c",
+        "restoration": "passed"
+      },
+      "local/10.json": {
+        "beforeSha256": "2dc88ee7286e8ecddd88c986b63ab5abe69e1c397643bf53f86eeb6ee6bdfccd",
+        "candidateSha256": "e20dd3cbbfb5a9899fc9e3191441f901cc86f86d29c78b85b89b8863dcd74722",
+        "restoration": "passed"
+      },
+      "local/10_az.json": {
+        "beforeSha256": "2c4940eb97ed34db2aa708dad14132621a41463555ad33c6d7a9e0ca645002e4",
+        "candidateSha256": "77cca129943503ac7033e278452e869ae467a0d59f63fee4276e231f6b74a1fd",
+        "restoration": "passed"
+      },
+      "local/10_ce.json": {
+        "beforeSha256": "03cb71b1940a2157cdabb58c8b3090b72ba0cc22c1ffcddf3b404833426e3a0e",
+        "candidateSha256": "fa1dd938943fe58f4ac24a4bd826fcc5204696574bcbac8f1b93f16f5580f596",
+        "restoration": "passed"
+      },
+      "local/10_ed.json": {
+        "beforeSha256": "f4a1573c3fa56c9a99dcdbdcc0750eff59091840fc121ea464eb3652b042c9ad",
+        "candidateSha256": "fab742bbf261d6e8547d08dba7c7ac2269a9dbea96ee71d9c9051be249c04607",
+        "restoration": "passed"
+      },
+      "local/10_ju.json": {
+        "beforeSha256": "570d6f04531c779f8428759aa70bd0e6eee4448dbbc19fc92063da04b63ea962",
+        "candidateSha256": "93fc9891b1fb75d6c4f88c3e7c9df2005365e485412cbf7bafb2dd70e9b18ff1",
+        "restoration": "passed"
+      },
+      "local/10_lu.json": {
+        "beforeSha256": "ce1756547791770f442b0e675ac4ffcd907c66ba33d60cc4daa59d92182dbe98",
+        "candidateSha256": "927250b0dea332ab2d085405ad94261ff29c2384005d95da38ed30bf282685db",
+        "restoration": "passed"
+      },
+      "local/10_ma.json": {
+        "beforeSha256": "0377e04df2f117c88e68b179b1fb52a233d2e12497575912ac54b93961b9c0c9",
+        "candidateSha256": "f356a7aeb23238c8d32ca8da45392405b4a819a83a3b7b1a5c98b020ab790ab5",
+        "restoration": "passed"
+      },
+      "local/10_mo.json": {
+        "beforeSha256": "ddd5be937bd139dd6dc09f2a154f6019f377de91433279672986f31aad3ea8fe",
+        "candidateSha256": "d5981725fd9da181c05039ba9a48ea3f91c3da74a7c3a151c0a9eba5079fdcaa",
+        "restoration": "passed"
+      },
+      "local/10_pm.json": {
+        "beforeSha256": "d7e61df27fe5c8a89b715a551c6f6a29696407dcdb8ba1c99556eb37eac7e1ef",
+        "candidateSha256": "2ab5630a6c0605d3ea667f8440b344611b580e185cc38de2ec34645f472b9ae1",
+        "restoration": "passed"
+      },
+      "local/10_xx.json": {
+        "beforeSha256": "2900c12f39510aff186421c2739ffab8ed7de58e8b238f28968265fc3b3ea52f",
+        "candidateSha256": "935d2aba415d71fedb7d64f7c66a10e3b8a54eb7b347b70d59e73ff2ee880b86",
+        "restoration": "passed"
+      },
+      "local/10_zd.json": {
+        "beforeSha256": "b16d5fea28d318ecba4424ece590b07871c93f106f01552aba004be8b008648c",
+        "candidateSha256": "9d8ce6896d3bce0335206a30847d690f6640fe35a89879db53ef5fe15aca3d53",
+        "restoration": "passed"
+      },
+      "local/11.json": {
+        "beforeSha256": "a2db815b2fdf4bec87c60c6a6e6e37cecbebba421625f8cdb0b19b59f07708fa",
+        "candidateSha256": "01dc394a2324d42a29f5b12261a98ec229f2a705adec535d39900f2d33d61138",
+        "restoration": "passed"
+      },
+      "local/11_1.json": {
+        "beforeSha256": "1179c09594c9c46cd028e01dc45c25c6787d21f65a2df204f6339cdf91dd0281",
+        "candidateSha256": "f04a303cd2fbbc468da3bc91bd832bedf27da93844f6ad8f23768144560bfe64",
+        "restoration": "passed"
+      },
+      "local/1h.json": {
+        "beforeSha256": "77bc16d00f306e9b3413fb6295f4f3e3971f4132efa1aab9dde2617d4704e012",
+        "candidateSha256": "1adc8dce7616af4bdf1b03c0e5078b0412ca1a1e469142293743409eed9376e1",
+        "restoration": "passed"
+      },
+      "local/2.json": {
+        "beforeSha256": "710b016c8f9ccec8652a53a62a17d15d4bf7b5ef1d7be80863e3906344cff9cc",
+        "candidateSha256": "d5901be80443cf64b7065a9fc4350dc716d6741cb317ef85bb7871c0e58c611b",
+        "restoration": "passed"
+      },
+      "local/2h.json": {
+        "beforeSha256": "191b08fadcd10f3e8235843604433a99727e45513341903065aa69d925109097",
+        "candidateSha256": "58fc7b2dbc02c916376b6fb4835d5ddb51faa4fda1c2f69cb5577f1f4eb8a2ba",
+        "restoration": "passed"
+      },
+      "local/3.json": {
+        "beforeSha256": "7de5b68c63cc4dfff807ae972f80121bb674c143e0d6cf14eb9d33487c78e417",
+        "candidateSha256": "49de2e0eb22d898d6163f5211408c5fa1a2e80ca270d170c373fd2c64d2d5d10",
+        "restoration": "passed"
+      },
+      "local/3h.json": {
+        "beforeSha256": "37ae83b00e9d7c526d7504a72e8536fa3b04e0191d30c35354fa4dc99fa3c3e7",
+        "candidateSha256": "1865b7bca3fdffbc0bc1ee3c50bed736569cbc38fe6553b51e968c2445bd5308",
+        "restoration": "passed"
+      },
+      "local/4.json": {
+        "beforeSha256": "cfee0872ad5e2c1a68f083e64ff96ea003d008573548be4a12bc7b5685aa9142",
+        "candidateSha256": "529b05e60cb38b245390afde2cac4e23cbb0697288b9674e1f45de617d4d96f3",
+        "restoration": "passed"
+      },
+      "local/4h.json": {
+        "beforeSha256": "ebdb76279ba7a1fdcdb8d6e1296f0115ccde49d84f09c2cb9e0d7e167066f6ed",
+        "candidateSha256": "1150a4305f2623741cd4762fd0cdfe9822e237b729bebe7db6176e0c7021aea2",
+        "restoration": "passed"
+      },
+      "local/5.json": {
+        "beforeSha256": "14b9092705b0a8b42b2565e57b33d7b6f273df256ce50588ff7613d3575eb32a",
+        "candidateSha256": "716383d2c36ede5ba49f8479ba00dffc4ab2aa1c92343e792613f6f5793853d2",
+        "restoration": "passed"
+      },
+      "local/5h.json": {
+        "beforeSha256": "931ae5c1d74cf6eeea0bdc6a8aa7e8858a93a3ad8581496eec9bc69106169f05",
+        "candidateSha256": "bfcf2dfd126b1422e4eb78d1c1b5b4293a1d774d8bf0c59eab77efcb11b6513c",
+        "restoration": "passed"
+      },
+      "local/6.json": {
+        "beforeSha256": "636fbc0c10467efd1de4620aee6bf54e22da919868f120571ef48c59b62d0c8d",
+        "candidateSha256": "55c5b93114345f48e2c24effcb977cfd8ed0071d3f78ff6d73449e8362bef31c",
+        "restoration": "passed"
+      },
+      "local/6h.json": {
+        "beforeSha256": "cc76c7fc2dcef96eb47d766af98f4183a85cbd6b47474e03ad1898b59ada0374",
+        "candidateSha256": "1f8e03ca753e74e11521a197781f647cb2b3dfe8cb1bc6d18e052a9292ba42dc",
+        "restoration": "passed"
+      },
+      "local/7.json": {
+        "beforeSha256": "28ef0f8208a2ab224d064b6941463f9120897933a6ef996867e0378515269879",
+        "candidateSha256": "080dd4fef074a1443f137f6caa510169c25e8a3b4d1db149a0942f7227f2e3de",
+        "restoration": "passed"
+      },
+      "local/7h.json": {
+        "beforeSha256": "1dd33915a57971e36866beee97446a2a2d8cb08c95ba09a205f67bbbd3a7ef86",
+        "candidateSha256": "2fb38980e063a9cdcb4eaedceca9125a72d7b8cf2a1c2e974b6735096742f8bd",
+        "restoration": "passed"
+      },
+      "local/8.json": {
+        "beforeSha256": "03e5bed5a6b3cc0147025d98eb3f08bf93c2f1e0c8749f51d48ac322f79cceda",
+        "candidateSha256": "168970a5d6f54da4626499158859f157569b983300b46e8bd2e555f24358db9d",
+        "restoration": "passed"
+      },
+      "local/9.json": {
+        "beforeSha256": "01814c47c7a6f994492cf647e2673197a30c46e8a243bd56a54effb0a6a4c09a",
+        "candidateSha256": "cf253f48e38be818b308064d32d88d1948ea25991bf0135bad420ff822b18347",
+        "restoration": "passed"
+      },
+      "local/9_1.json": {
+        "beforeSha256": "62d6578b4929faae386a542dfe3809ba11fb67733103229a4964b7105430ee91",
+        "candidateSha256": "cf09702e4b1f3b28d7f5f931868cdee3b7a336edab5492239c8b21173e4b77b2",
+        "restoration": "passed"
+      },
+      "local/9_2.json": {
+        "beforeSha256": "0b23067d627fad4babe5e1ef8d4a32757a88c58704b096369980f888fb5a1c80",
+        "candidateSha256": "9f99428822a5194806440fbe17af24d8da2f99a5e8de2ad28fb83f8e48cc938a",
+        "restoration": "passed"
+      },
+      "local/9_3.json": {
+        "beforeSha256": "09d7cb911ea53d420daece059005aed542407f8718f078cc852feb1c8f2942bf",
+        "candidateSha256": "4e09619a32255325406f432b563ed8ade720ebf28ef99eb0d5c36cdf96f16b93",
+        "restoration": "passed"
+      },
+      "local/9_4.json": {
+        "beforeSha256": "8e345d9e031041f38148f05682c3d6d9d1851e9e8234cf2ee2ab70dceb9507c5",
+        "candidateSha256": "29b709c84b93ee892f2281179c9e46973048c3732d9b9f8f28d342c8c219833f",
+        "restoration": "passed"
+      },
+      "local/9h.json": {
+        "beforeSha256": "749ed56bcd461ccd982c088938a9345f6befcfce03ab36069a1d98296632fce0",
+        "candidateSha256": "3d36900117553cba805f300e1d15528ca497f239055614651a12c2c67b452c6d",
+        "restoration": "passed"
+      },
+      "local/m.json": {
+        "beforeSha256": "e66a70dac25f585019c87149c8330c6b0c0707716b37eeb5b8d3c6135cbff7e2",
+        "candidateSha256": "d3515f8e388e8e0db35b1443d4b620058ef32e12684cc6ab48c117f6ef8b4b0a",
+        "restoration": "passed"
+      },
+      "local/m1.json": {
+        "beforeSha256": "493499f7af63166f080cb0a778485bd8bb2498ed80973f1a2e5846cdb5dbab36",
+        "candidateSha256": "2a1c78531079d662db8e4ae723fdd1f02c94316a06d786873d353bd9dca5e2df",
+        "restoration": "passed"
+      },
+      "local/m2.json": {
+        "beforeSha256": "bb0c3ea387b2bda7a44bb136d401852fc612226c6c15a38933f0106c4b28c1c5",
+        "candidateSha256": "d6bcc207901ef2f2eb6b30c69494d2c5025b905b2103f2530443b3a0c9c3b46e",
+        "restoration": "passed"
+      },
+      "localHM/hm_0.json": {
+        "beforeSha256": "eb3aaadaca8c3f67eb3c2ecbdeec549a1ac821bfbc64c9a050c8b87dd9f49e24",
+        "candidateSha256": "086d0a991a75ad343117a95e6f30e278019eff59f7dc76a500ae2d83146eeefb",
+        "restoration": "passed"
+      },
+      "localHM/hm_1.json": {
+        "beforeSha256": "aefdda62cb9b691d4fc0754e048f8a1b39e573d420c13b51df438cf6dd6057a5",
+        "candidateSha256": "d6b27ffdeaeaa3f96bad79e8c972620726259588cd9efc43ba8647a288b17358",
+        "restoration": "passed"
+      },
+      "localHM/hm_2.json": {
+        "beforeSha256": "86dc369776f01c27cc536d61ece08d5d73d5d5d4f38d807a410e5c7b54c4a361",
+        "candidateSha256": "e6eba26895bd72550073bcfc5543176e7ec6fd665e71f55e7f9cf88558790981",
+        "restoration": "passed"
+      },
+      "localHM/hm_3.json": {
+        "beforeSha256": "6d495c62a2517dbd020981c0a06db542e6503ea0b2c6940d55d22d5d17c2b275",
+        "candidateSha256": "927d98ca934460d0b02eb6bfbcbe926076f7a53cff7b6bb1515f7c15fe8349a3",
+        "restoration": "passed"
+      },
+      "localHM/hm_4.json": {
+        "beforeSha256": "99b150c2669c5768ceb7efe692f4d093d6957ba891fd3412c8dfb2f93567b471",
+        "candidateSha256": "af76b7a72eec5266f0855cea12798ed73db20293e6383450b374afd9d116ffff",
+        "restoration": "passed"
+      },
+      "localHM/hm_5.json": {
+        "beforeSha256": "fe6feae30e4065030681d15372152d3bfb2a646d6e61203ac0754fd695f4b04d",
+        "candidateSha256": "d602de1635cadde9ffb53363b5aa02a2b33478393a3e7095013613dffd4b4b44",
+        "restoration": "passed"
+      },
+      "localHM/hm_6.json": {
+        "beforeSha256": "3dbd134ce4f13d19a0eb1ea182d84e3e7fb20719fed723758506dd78f356e940",
+        "candidateSha256": "ca2bc7e59936ed6b48a59197dc7da004e9ddb078afd7b1721f1f9389a79c56d7",
+        "restoration": "passed"
+      },
+      "localHM/hm_7.json": {
+        "beforeSha256": "525a309fba8b889f008d50e052b25456a5ed9881644eb2ac8d41bf0c78ec9ed8",
+        "candidateSha256": "f395cd18fb2ec864f7e2dfe6b4986470f0043c60ff5a620dc841ee05b2052490",
+        "restoration": "passed"
+      },
+      "localHM/hm_8.json": {
+        "beforeSha256": "5938b5340fee97337a17a51c6226b3e9a6453cb1b87c022bdd61e2b970d4566e",
+        "candidateSha256": "9f4f9635aa70eaf1730d4c66eacec7427719ab1dced03cf49fdc74572d3d3112",
+        "restoration": "passed"
+      },
+      "localHM/hm_m.json": {
+        "beforeSha256": "655b4d2d8e95d5913e8eeb3a3164ab550fc4031b9f078f5df2c78f96c4ffa4da",
+        "candidateSha256": "daf12f7acf880615c105a9d5fb9e0875f4f4d518a45bc14f2f3ce3f15e27670b",
+        "restoration": "passed"
+      }
+    },
+    "installedPayloadVerified": true
+  },
+  "recipes": {
+    "run_guarded_renderer_probe.py": "5a1a4bf82a5bf9a259d18a7fa263ab698e6a3386f2adfd7e89a218d0c00631b2",
+    "probe_advance_opening.swift": "4ba5b193a49c7c9e09c40098ddb0527bba6c639882e8a904574ffc5c6da2854b",
+    "probe_start_configuration.swift": "9778dd7a55c94aecb5a15108bdc90770d09a5252cd5b16b9f1e1c57d0f2554dd",
+    "probe_window_inventory.swift": "91a2af2d4e23aad5ccc52aeaf3903595828210657c100836fb3204dbacebb5ba",
+    "probe_opening_guard.py": "cb1ca5adfe0cd7d6dfaec69ad4848d79b4137b91f2fca56e4bd0c366076e24ff",
+    "probe_menu_guard.py": "062991bff1c88ba0838ed42fb020147024b2934eb2dd8fde4d335883f0d04871",
+    "probe_chapter_guard.py": "041dce0257ff1ec045f0c8d77119e97978d3fbc4d945bff175361041e159d588",
+    "probe_examtaker_intro_guard.py": "68d43c306ffee8134fd6bc2a928bb31c4a8b13d952a639e35b8112624fecaedb",
+    "probe_phase1_guard.py": "9ab2d7f6d645d67aa3ea873cd0be089424a1486440b6f28daef0424cb94112b8",
+    "composed_bundle_runtime.py": "270d3f0d2753a38ebad5ea6621565abdb343d2352aaeeb9c140d6c78acaa2480",
+    "compose_native_bundle.py": "c7bc61268984ee73a6a04fb9aec53ca61efea91d4a6a6abf5fd7d686b3cd2fe4",
+    "verify_unity_roundtrip.py": "d29916808fb5f472b48953fa599ff042f1895338f4d356949459ee917c7c777b",
+    "review_session.py": "aa6c88ead959061e99cb3ff16d9f47177d98722d95002ae9c435eda0750bc2ce"
+  },
+  "originalRepairs": [],
+  "inputHelper": {
+    "sourceSha256": "4ba5b193a49c7c9e09c40098ddb0527bba6c639882e8a904574ffc5c6da2854b",
+    "executableSha256": "139e20d74aa18c66582890101418bf4e70fb566efd716a3dd40ad2d86551c480",
+    "mode": "one immutable compiled helper per run"
+  },
+  "pid": 5945,
+  "captureBackend": "native-window",
+  "captureExitCode": 0,
+  "processExitCode": -15
+}
