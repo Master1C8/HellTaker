@@ -61,3 +61,16 @@ class FrenchDialogueLayoutTests(unittest.TestCase):
         self.assertEqual(''.join(r['logical'] for r in result['lines']),text)
         with self.assertRaisesRegex(ValueError,'Unsupported script'):
             shape_runs('Привет',self.font,'de')
+
+    def test_italian_accents_elisions_and_controls_keep_spans(self):
+        text='«Crêpe e caffè all’Inferno?» È già qui. Premi [ENTER or A].'
+        shaped=shape_runs(text,self.font,'it')
+        self.assertEqual(shaped['baseDirection'],'ltr')
+        self.assertEqual(''.join(r['logical'] for r in shaped['runsInVisualOrder']),text)
+        self.assertTrue(all(g['glyphId']>0 for r in shaped['runsInVisualOrder'] for g in r['glyphs']))
+        result=fit_block([{'id':'italian','text':text}],self.font,'it',
+                         [LayoutBudget(960,120,60,36)],max_lines=2)
+        self.assertEqual(''.join(r['logical'] for r in result['lines']),text)
+        self.assertEqual(result['lines'][-1]['endUtf16'],len(text.encode('utf-16-le'))//2)
+        with self.assertRaisesRegex(ValueError,'Unsupported script'):
+            shape_runs('Привет',self.font,'it')

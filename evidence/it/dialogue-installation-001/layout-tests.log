@@ -1,0 +1,22 @@
+test_french_accents_ligature_and_controls_keep_logical_spans (test_french_dialogue_layout.FrenchDialogueLayoutTests) ... ok
+test_french_configuration_does_not_accept_a_cyrillic_fallback (test_french_dialogue_layout.FrenchDialogueLayoutTests) ... ok
+test_german_umlauts_sharp_s_and_quotes_keep_spans (test_french_dialogue_layout.FrenchDialogueLayoutTests) ... ok
+test_italian_accents_elisions_and_controls_keep_spans (test_french_dialogue_layout.FrenchDialogueLayoutTests) ... ok
+test_spanish_inverted_punctuation_and_accents_keep_spans (test_french_dialogue_layout.FrenchDialogueLayoutTests) ... ok
+test_digits_and_latin_keep_order_inside_rtl_paragraph (test_display_shaping.DisplayShapingTests) ... ok
+test_joining_control_retained_and_affects_shaping (test_display_shaping.DisplayShapingTests) ... ok
+test_unsupported_inputs_rejected (test_display_shaping.DisplayShapingTests) ... ok
+test_utf16_offsets_do_not_split_supplementary_characters (test_display_shaping.DisplayShapingTests) ... ok
+test_combined_block_rejects_lost_last_record_with_matching_positive_control (test_display_layout.DisplayLayoutTests) ... ok
+test_fit_rejects_bad_configuration_and_does_not_hide_text_errors (test_display_layout.DisplayLayoutTests) ... ok
+test_fit_uses_whole_block_and_native_slot_limit (test_display_layout.DisplayLayoutTests) ... ok
+test_invalid_budget_duplicate_records_and_empty_line (test_display_layout.DisplayLayoutTests) ... ok
+test_nonmonotonic_candidate_widths_do_not_force_greedy_overflow (test_display_layout.DisplayLayoutTests) ... ok
+test_selected_line_retains_global_utf16_ranges_and_digit_direction (test_display_layout.DisplayLayoutTests) ... ok
+test_unbreakable_word_and_nbsp_are_not_split (test_display_layout.DisplayLayoutTests) ... ok
+test_wrapping_preserves_all_logical_content_and_numeric_order (test_display_layout.DisplayLayoutTests) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.585s
+
+OK
