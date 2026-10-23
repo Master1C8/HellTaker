@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "native-window.png",
+  "sha256": "8315db8f835a2aa3250ee0a8ed063931898c79336ec1cba00c83c76443ea86d8",
+  "crops": [
+    [
+      430,
+      580,
+      850,
+      640
+    ]
+  ],
+  "observedState": "Polish void narration and continue prompt readable",
+  "verticalTolerance": 0
+}

@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-01.png",
+  "sha256": "b802402383e5cb93fcf60cbed71c0db43276dc01c8dd96b9bce152ce602f8354",
+  "crops": [
+    [
+      400,
+      545,
+      880,
+      640
+    ]
+  ],
+  "observedState": "Polish Beelzebub introduction header and two body lines fully visible",
+  "verticalTolerance": 0
+}

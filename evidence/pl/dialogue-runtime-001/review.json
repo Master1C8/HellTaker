@@ -1,0 +1,115 @@
+{
+  "locale": "pl",
+  "status": "partial native acceptance; full release pending",
+  "candidate": "build/pl-dialogue-native-001",
+  "candidateSha256": "bacd185cdc12d4f784ce70d63f1ecd94738b44c6d87129cbcbb5122637f35ae0",
+  "pid": 1892,
+  "processExitCode": -15,
+  "runnerExitCode": 0,
+  "shutdown": "Finish command; task-owned process terminated and restoration completed.",
+  "visualReview": {
+    "status": "pass for listed frames only",
+    "frames": [
+      {
+        "file": "evidence/pl/dialogue-runtime-001/run/native-window.png",
+        "sha256": "8315db8f835a2aa3250ee0a8ed063931898c79336ec1cba00c83c76443ea86d8",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0020",
+          "local/m1.json:L0021"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/pl/dialogue-runtime-001/run/after-01.png",
+        "sha256": "b802402383e5cb93fcf60cbed71c0db43276dc01c8dd96b9bce152ce602f8354",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0001",
+          "local/m1.json:L0002",
+          "local/m1.json:L0003"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/pl/dialogue-runtime-001/run/after-11.png",
+        "sha256": "60c006f4323006ed01a1029f0d20918461a5e52fdd380d519bc18fd71d04b63b",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/4.json:L0001",
+          "local/4.json:L0002",
+          "local/4.json:L0003"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/pl/dialogue-runtime-001/run/after-12.png",
+        "sha256": "0d3833f7bdc99d873614aaa2f77945693282d621ae562e8dfb9f26d7c1011808",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/4.json:L0001",
+          "local/4.json:L0002",
+          "local/4.json:L0003",
+          "local/4.json:L0004",
+          "local/4.json:L0005"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/pl/dialogue-runtime-001/run/after-13.png",
+        "sha256": "377e1c3596e60266f1204cea8f8c87ea33dd249244659b11ca65ea321d916076",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/4.json:L0001",
+          "local/4.json:L0006"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      }
+    ],
+    "uniqueSourceIds": [
+      "local/4.json:L0001",
+      "local/4.json:L0002",
+      "local/4.json:L0003",
+      "local/4.json:L0004",
+      "local/4.json:L0005",
+      "local/4.json:L0006",
+      "local/m1.json:L0001",
+      "local/m1.json:L0002",
+      "local/m1.json:L0003",
+      "local/m1.json:L0020",
+      "local/m1.json:L0021"
+    ],
+    "uniqueSourceIdCount": 11
+  },
+  "guardedKeyCount": 13,
+  "route": "Chapter Select to IV; built-in Skip Puzzle; Malina choice 1 leads to the turn-based strategy response and SUCCESS.",
+  "malinaSize28Regression": "after-11 and after-12 show complete local/4.json:L0002 and L0003 in two rows at the bound size 28, readable without clipping. Both choices fit; after-13 confirms the gaming double meaning and successful recruitment.",
+  "captureMethod": "Native exact-PID window-ID capture. Existing fallback for documented Oculix cursor startup incompatibility.",
+  "restoration": {
+    "status": "passed",
+    "independentlyVerifiedBaselineFiles": 305,
+    "processAbsent": true,
+    "saveProtection": "Runner read-only sandbox allowed only Unity log writes."
+  },
+  "limitations": [
+    "Author visual review, not independent editorial review.",
+    "Full opening narration, other recruitment scenes, hints, death branches, the two size-34 blocks and Examtaker, endings and other platforms unverified.",
+    "Menus used only for navigation; no menu localization acceptance.",
+    "Puzzle solving not tested."
+  ]
+}

@@ -1450,8 +1450,8 @@
       "authoredRecords": 516,
       "address": "Familiar ty with masculine singular protagonist and narrator listener; professional Pandemonica pan, domestic ty. Lucy addresses Loremaster as pani. Female speakers retain feminine agreement; collective Cerberus feminine plural.",
       "editorial": "All 515 preparation pairs read; seven consolidated corrections; 14 special-scene decisions accepted by author; ordinary thanks row authored afterward. Independent 334-record closure pending.",
-      "resources": "All 402 body blocks fit: 399 at size 36, two at 34, one at 28. Original font retained. Actual body, header, choice and bold rendering remain unverified.",
-      "runtime": "not-run",
+      "resources": "All 402 body blocks fit: 399 at size 36, two at 34, one at 28. Original font retained. Malina size-28 greeting and both choices passed bounded native review. Remaining native consumers, two size-34 blocks and progression still require acceptance.",
+      "runtime": "Partial native acceptance: 11 source IDs in 5 reviewed frames, 13 guarded keys. Initial narrator introduction and Chapter IV size-28 Malina greeting, both choices and strategy-game recruitment success passed. Remaining scenes/platforms pending.",
       "next": "Complete independent review and artifact-bound native/platform acceptance; continue remaining locale authoring.",
       "wording": "translations/pl/wording.json",
       "compiledDraft": "translations/pl/dialogue-translation.json",
@@ -1461,7 +1461,9 @@
       "draftFingerprint": "30ce8f9669c0cbb8a31c906f03f9261819f109f383ff325a11e4ac8ce74d5432",
       "nativeCandidate": "build/pl-dialogue-native-001",
       "resourceEvidence": "evidence/pl/dialogue-native-001.json",
-      "installationEvidence": "evidence/pl/dialogue-installation-001/report.json"
+      "installationEvidence": "evidence/pl/dialogue-installation-001/report.json",
+      "runtimeEvidence": "evidence/pl/dialogue-runtime-001/review.json",
+      "feasibility": "Full-corpus resources and reversible installation passed; bounded native dialogue acceptance recorded."
     }
   }
 }

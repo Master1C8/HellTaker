@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-10.png",
+  "sha256": "eaa2e3ef51417442d9ec461522705b9f9be1bb3d280e54c64637421e3d062ec3",
+  "crops": [
+    [
+      435,
+      245,
+      845,
+      295
+    ]
+  ],
+  "observedState": "Pause menu Skip Puzzle selected",
+  "verticalTolerance": 0
+}

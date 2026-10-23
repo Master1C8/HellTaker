@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-11.png",
+  "sha256": "60c006f4323006ed01a1029f0d20918461a5e52fdd380d519bc18fd71d04b63b",
+  "crops": [
+    [
+      325,
+      548,
+      955,
+      642
+    ]
+  ],
+  "observedState": "Polish Malina header and complete two-row greeting readable at size 28 without clipping",
+  "verticalTolerance": 0
+}
