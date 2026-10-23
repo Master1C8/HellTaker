@@ -901,3 +901,14 @@ container read-back. This supersedes the scene-remapping implementation gap abov
 measured layout, shaped encoding, joint runtime rollback and in-game verification
 remain pending. These diagnostic carriers are separate from validated translation
 packs and must not be installed through the ordinary fixed-row pack path.
+
+`tools/dialogue_scene_runtime.py` verifies a diagnostic pair by rebuilding it from
+the bound plan and original assets, then reuses `PreparedSwap` for preview-only
+application. Its context manager restores both files when either application or
+the launch body raises. `evidence/dialogue-pair-rollback-01/review.json` records
+an actual preview failure between writes and a complete-pair positive control;
+both restore every baseline hash. Twelve tests include external-change preservation.
+This closes the handled-exception rollback gap, not native rendering. Independent
+atomic replacements are not a multi-file transaction; a killed process or power
+loss still requires recovery from retained backups. No game was launched in these
+two application tests.

@@ -1,0 +1,59 @@
+{
+  "status": "paired application and rollback verified; native rendering untested",
+  "candidate": "/Users/antonkrutov/Desktop/HellTaker/build/dialogue-scene-plan-02",
+  "receipts": [
+    {
+      "case": "between-writes",
+      "enteredBody": false,
+      "error": "Injected bundle failure between writes",
+      "files": {
+        "helltaker_osx.app/Contents/Resources/Data/level1": {
+          "beforeSha256": "c88648e8402d124b4602f4ca68c8feab35fdb15c62173cb1b7ef2e45cc4f5173",
+          "candidateSha256": "385fd8114b37e21268820db75d92da59c7022fbd77fbacdc3833fa4437c5e2fa",
+          "restoration": "passed"
+        },
+        "local/1.json": {
+          "beforeSha256": "62b6b0a8cfe63136fdaeafcee05e5d5098354b7e21f48d04b8e3c5545af8add7",
+          "candidateSha256": "61bad702c016955801df10f859c879a7fc51ead1381a615b23ed56b4bb488ed6",
+          "restoration": "passed"
+        }
+      }
+    },
+    {
+      "case": "complete-pair",
+      "enteredBody": true,
+      "error": null,
+      "files": {
+        "helltaker_osx.app/Contents/Resources/Data/level1": {
+          "beforeSha256": "c88648e8402d124b4602f4ca68c8feab35fdb15c62173cb1b7ef2e45cc4f5173",
+          "candidateSha256": "385fd8114b37e21268820db75d92da59c7022fbd77fbacdc3833fa4437c5e2fa",
+          "restoration": "passed"
+        },
+        "local/1.json": {
+          "beforeSha256": "62b6b0a8cfe63136fdaeafcee05e5d5098354b7e21f48d04b8e3c5545af8add7",
+          "candidateSha256": "61bad702c016955801df10f859c879a7fc51ead1381a615b23ed56b4bb488ed6",
+          "restoration": "passed"
+        }
+      }
+    }
+  ],
+  "testsPassed": 12,
+  "verification": "Regenerated candidate from bound original scene/table plan and compared exact scene/table bytes before each preparation.",
+  "preservation": {
+    "originalNativeFiles": 258,
+    "originalTables": 47,
+    "previewNativeFiles": 258,
+    "previewTables": 47,
+    "allHashesMatch": true
+  },
+  "limits": [
+    "No game launch or rendering verification.",
+    "Two independent atomic file replacements are not a filesystem transaction; handled exceptions trigger rollback.",
+    "Process kill or power loss between writes requires recovery from retained backups.",
+    "External mutations are preserved and reported as incomplete rollback, not overwritten."
+  ],
+  "recipes": {
+    "tools/dialogue_scene_runtime.py": "b4f1c66cc2937905af741b8b866585e2614c98516400f7b8df976866da702f95",
+    "tools/composed_bundle_runtime.py": "8227f7ebdec7142a3680629bb8bc5c3572f7b84b972739e5e6f4cdc2f5554546"
+  }
+}
