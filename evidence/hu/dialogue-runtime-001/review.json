@@ -1,0 +1,115 @@
+{
+  "locale": "hu",
+  "status": "partial native acceptance; full release pending",
+  "candidate": "build/hu-dialogue-native-001",
+  "candidateSha256": "37a891f21494b618bbec3ab1b1e11145ca2917a9f166e086325d65bc777dbf92",
+  "pid": 8940,
+  "processExitCode": -15,
+  "runnerExitCode": 0,
+  "shutdown": "Finish command; task-owned process terminated and restoration completed.",
+  "visualReview": {
+    "status": "pass for listed frames only",
+    "frames": [
+      {
+        "file": "evidence/hu/dialogue-runtime-001/run/ready.png",
+        "sha256": "04ffe4e01d1bb328dbe92958826149c4b3b9dd0d40e69a75bf4e039902ba2f45",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0020",
+          "local/m1.json:L0021"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/hu/dialogue-runtime-001/run/after-01.png",
+        "sha256": "72d3cd615990a461ef01cc90de95b88ab3f227428917fdfee3d5be588cbd98f0",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0001",
+          "local/m1.json:L0002",
+          "local/m1.json:L0003"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/hu/dialogue-runtime-001/run/after-11.png",
+        "sha256": "a91df32d1433df0cc847d15438acea3606465a96a01009f6706a6f025b6857d1",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/4.json:L0001",
+          "local/4.json:L0002",
+          "local/4.json:L0003"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/hu/dialogue-runtime-001/run/after-12.png",
+        "sha256": "73de1d3ca08933a563235b37f9cac8d326680244d8441e215d9f700293bc74a6",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/4.json:L0001",
+          "local/4.json:L0002",
+          "local/4.json:L0003",
+          "local/4.json:L0004",
+          "local/4.json:L0005"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/hu/dialogue-runtime-001/run/after-13.png",
+        "sha256": "b0564bd510517f43c3ce71726c85635ef80df7bb08fd65913600548bef70c38e",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/4.json:L0001",
+          "local/4.json:L0006"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      }
+    ],
+    "uniqueSourceIds": [
+      "local/4.json:L0001",
+      "local/4.json:L0002",
+      "local/4.json:L0003",
+      "local/4.json:L0004",
+      "local/4.json:L0005",
+      "local/4.json:L0006",
+      "local/m1.json:L0001",
+      "local/m1.json:L0002",
+      "local/m1.json:L0003",
+      "local/m1.json:L0020",
+      "local/m1.json:L0021"
+    ],
+    "uniqueSourceIdCount": 11
+  },
+  "guardedKeyCount": 13,
+  "route": "Chapter Select to IV; built-in Skip Puzzle; Malina choice 1 leads to the turn-based strategy response and SUCCESS.",
+  "malinaSize32Regression": "after-11 and after-12 show complete local/4.json:L0002 and L0003 in two rows at the bound size 32, readable without clipping. Both choices fit; after-13 confirms the gaming double meaning and successful recruitment.",
+  "captureMethod": "Initial native-window.png was a splash and is excluded from acceptance. Fresh ready.png captured the prompt without input. Native exact-PID window-ID capture. Existing fallback for documented Oculix cursor startup incompatibility.",
+  "restoration": {
+    "status": "passed",
+    "independentlyVerifiedBaselineFiles": 305,
+    "processAbsent": true,
+    "saveProtection": "Runner read-only sandbox allowed only Unity log writes."
+  },
+  "limitations": [
+    "Author visual review, not independent editorial review.",
+    "Full opening narration, other recruitment scenes, hints, death branches, Examtaker, endings and other platforms unverified.",
+    "Menus used only for navigation; no menu localization acceptance.",
+    "Puzzle solving not tested."
+  ]
+}

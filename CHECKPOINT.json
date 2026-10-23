@@ -1534,8 +1534,8 @@
       "authoredRecords": 516,
       "address": "Familiar second-person singular for most dialogue and narrator listener. Professional Pandemonica and Lucy-to-Loremaster use polite third-person forms; domestic Pandemonica uses familiar forms. Hungarian grammatical gender remains neutral; preserve canonical identities and collective Cerberus.",
       "editorial": "All 515 preparation pairs read; five consolidated corrections; 14 special-scene decisions accepted by author; ordinary thanks row authored afterward. Independent 329-record closure pending.",
-      "resources": "All 402 body blocks fit; body size counts: {'36': 401, '32': 1}. Original font retained. Actual body, header, choice and bold rendering remain unverified.",
-      "runtime": "not-run",
+      "resources": "All 402 body blocks fit: 401 at size 36, one at 32. Original font retained. Malina size-32 greeting and both choices passed bounded native review. Remaining native consumers and progression still require acceptance.",
+      "runtime": "Partial native acceptance: 11 source IDs in 5 reviewed frames, 13 guarded keys. Initial narrator introduction and Chapter IV size-32 Malina greeting, both choices and strategy-game recruitment success passed. Remaining scenes/platforms pending.",
       "next": "Complete independent review and artifact-bound native/platform acceptance; continue remaining locale authoring.",
       "wording": "translations/hu/wording.json",
       "compiledDraft": "translations/hu/dialogue-translation.json",
@@ -1545,7 +1545,9 @@
       "draftFingerprint": "02d70d95ebbbae3844b0ff6ebebf10a820ecacb0ae1d589335d60f053517a961",
       "nativeCandidate": "build/hu-dialogue-native-001",
       "resourceEvidence": "evidence/hu/dialogue-native-001.json",
-      "installationEvidence": "evidence/hu/dialogue-installation-001/report.json"
+      "installationEvidence": "evidence/hu/dialogue-installation-001/report.json",
+      "runtimeEvidence": "evidence/hu/dialogue-runtime-001/review.json",
+      "feasibility": "Full-corpus resources and reversible installation passed; bounded native dialogue acceptance recorded."
     }
   }
 }

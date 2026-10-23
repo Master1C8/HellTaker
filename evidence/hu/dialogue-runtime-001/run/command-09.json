@@ -1,0 +1,21 @@
+{
+  "action": "escape",
+  "reference": "after-08.png",
+  "sha256": "d11eaf5f5feeb0507f752ac695a9b9b314974f4fc0e9590770b9fef11f926535",
+  "crops": [
+    [
+      85,
+      580,
+      190,
+      650
+    ],
+    [
+      1090,
+      580,
+      1190,
+      650
+    ]
+  ],
+  "observedState": "Chapter IV board with 23 moves",
+  "verticalTolerance": 0
+}

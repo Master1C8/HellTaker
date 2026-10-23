@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "pid": 8940,
+  "stateKey": "review-return",
+  "referenceSha256": "04ffe4e01d1bb328dbe92958826149c4b3b9dd0d40e69a75bf4e039902ba2f45",
+  "frameSha256": "e603fcd56a3195ef93c792f4f7028b58c9a19656c6f59e5162ebeb3e513da5c7",
+  "observedState": "Reviewed Hungarian void prompt, complete text and protected input token",
+  "verticalAlignment": 0,
+  "cropErrors": [
+    0.0
+  ]
+}

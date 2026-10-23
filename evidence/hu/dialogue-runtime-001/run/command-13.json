@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-12.png",
+  "sha256": "73de1d3ca08933a563235b37f9cac8d326680244d8441e215d9f700293bc74a6",
+  "crops": [
+    [
+      320,
+      650,
+      960,
+      750
+    ]
+  ],
+  "observedState": "Both Hungarian choices fully readable; first choice selected",
+  "verticalTolerance": 0
+}

@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "ready.png",
+  "sha256": "04ffe4e01d1bb328dbe92958826149c4b3b9dd0d40e69a75bf4e039902ba2f45",
+  "crops": [
+    [
+      430,
+      580,
+      850,
+      640
+    ]
+  ],
+  "observedState": "Reviewed Hungarian void prompt, complete text and protected input token",
+  "verticalTolerance": 0
+}
