@@ -2,7 +2,7 @@
   "game": "helltaker",
   "sourceLocale": "en",
   "intendedUse": "standard localization (owner-selected in prior visible context)",
-  "scope": "Dialogue-only standard localization of Helltaker and Examtaker for every non-source shared site locale; menus/settings excluded by owner on 2026-10-23; original textures retained.",
+  "scope": "All visible external-table and initial native text in Helltaker and Examtaker for all 30 non-source site locales, including menus/settings. All textures remain original by renewed owner instruction on 2026-10-24.",
   "status": "in-progress",
   "sourceEntries": 72,
   "sourceSha256": "0895b45b301d83a40deed3265a3ef94b7baf9e59dbe4519973bec439f3c59762",
@@ -14,9 +14,9 @@
   "canonicalIntegration": "Local main repository initialized with owner-provided author identity. Initial QA tooling/evidence milestone is committed separately; remaining localization work is not yet integrated or accepted.",
   "publication": "not-run; explicitly prohibited by owner",
   "nextSteps": [
-    "Continue other locale special-scene decisions and dialogue authoring in the background.",
-    "Finish Russian artifact-bound native choice/bold/scaled-body and story progression checks; reconcile the unexpected navigation state before repeating the same input sequence.",
-    "Complete independent reviews, final installation packages and target-platform acceptance for all 30 locales."
+    "Extend existing locale drafts to all 565 external visible IDs and 404 initial native text occurrences, retaining the shared source inventory.",
+    "Complete remaining locale wording, author semantic audits, and corpus-specific static resource builds.",
+    "Keep independent editorial and native/platform acceptance pending where evidence or authorization is unavailable."
   ],
   "supersedes": "The Excel file is a mistaken earlier deliverable and is not the project glossary.",
   "size": {
@@ -179,7 +179,7 @@
       "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
     }
   },
-  "activeWork": "Native initial text roles classified; reconcile initial/runtime wording, complete remaining texture and source-anomaly contracts, then Russian editorial/resource acceptance.",
+  "activeWork": "Complete all visible text including menus/settings; no texture work and no native launches. Owner approved drafts/static builds with runtime acceptance pending.",
   "glossaryLocaleStatus": {
     "status": "passed",
     "source": "en",
@@ -675,7 +675,7 @@
   },
   "textureOwnerOverride": {
     "instruction": "не трогай текстуры",
-    "status": "Preserve all original textures in every locale. No texture localization or image replacement.",
+    "status": "Active: preserve every original texture. Owner renewed exclusion on 2026-10-24 after briefly expanding scope.",
     "policy": "resources/embedded-text-policy.json",
     "embeddedEnglish": "Intentionally retained by owner request, not translated coverage."
   },
@@ -1575,6 +1575,61 @@
       "installationEvidence": "evidence/tr/dialogue-installation-001/report.json",
       "runtimeEvidence": "evidence/tr/dialogue-runtime-001/review.json",
       "feasibility": "Full-corpus resources and reversible installation passed; bounded native dialogue acceptance recorded."
+    }
+  },
+  "currentRequest": {
+    "date": "2026-10-24",
+    "targetLocales": [
+      "zh",
+      "ru",
+      "es",
+      "es-419",
+      "pt-BR",
+      "ja",
+      "de",
+      "ko",
+      "fr",
+      "tr",
+      "pl",
+      "zh-TW",
+      "it",
+      "th",
+      "vi",
+      "id",
+      "uk",
+      "ar",
+      "cs",
+      "hu",
+      "nl",
+      "fa",
+      "ro",
+      "hi",
+      "fil",
+      "el",
+      "bg",
+      "sr",
+      "sw",
+      "he"
+    ],
+    "scope": "All visible text, menus and settings; no texture work.",
+    "runtime": "Owner authorized translation drafts and static builds while leaving in-game acceptance pending. Native launch/foreground authorization not granted.",
+    "workingLanguage": "Russian communication explicitly requested; operational files remain English.",
+    "goal": "Active goal in this chat; historical goal IDs in older fields are provenance only."
+  },
+  "initialUIText": {
+    "scope": "All 404 native display occurrences; all 331 protected values remain exact.",
+    "locales": {
+      "ru": {
+        "authored": 404,
+        "required": 404,
+        "wording": "translations/ru/initial-wording.json",
+        "target": "translations/ru/initial-translation.json",
+        "staticBuild": "build/ru-initial-ui-draft-001",
+        "evidence": "evidence/ru/initial-ui-draft-001.json",
+        "editorial": "author draft; independent review pending",
+        "runtime": "not-run",
+        "release": "not-ready; font/native dialogue composition pending"
+      }
     }
   }
 }

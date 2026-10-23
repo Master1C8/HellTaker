@@ -1,5 +1,20 @@
 # Helltaker localization
 
+Current owner scope (2026-10-24): translate all visible text, including menus and
+settings, for all 30 non-English catalog locales. Preserve every original texture.
+Draft translation and static builds are authorized with native acceptance pending;
+do not launch or activate the game. Earlier dialogue-only evidence below applies
+only to its pinned subset, not to the newly included interface surfaces.
+
+The Russian initial-UI draft covers all 404 display occurrences and preserves all
+331 protected fields. Compile it with `python3 tools/compile_initial_wording.py
+--locale ru --input translations/ru/initial-wording.json --output
+translations/ru/initial-translation.json`. The existing native builder produces
+`build/ru-initial-ui-draft-001`; its bound serialization receipt is
+`evidence/ru/initial-ui-draft-001.json`. It remains separate from the dialogue
+candidate and needs font/resource composition, independent review and native
+acceptance before delivery. No texture or installed game file was modified.
+
 An offline text adapter for the installed Steam English tables from build **6791993**. It exports stable line IDs, validates authored translations, builds native UTF-16 resources, selects a language pack, and restores the exact original files. The game itself is not launched by any command.
 
 The adapter covers both the main game (`local/`) and Examtaker (`localHM/`): **47 files, 586 physical lines, 565 visible-text records and 21 preserved records**. It does not pretend that glossary translations are translated game dialogue.

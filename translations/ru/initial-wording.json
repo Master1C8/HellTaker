@@ -1,0 +1,26 @@
+{
+  "locale": "ru",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "771b5746765482d51d266ad1f3625539e636a000259d123b5f3641c444f50aed",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "Глава II — Демонесса, жаждущая любви",
+    "•  paus  •": "•  пауза  •",
+    "High": "Громко",
+    "res": "прод.",
+    "•  REST4RT [R or RB]  •": "•  З4НОВО [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "rest": "проп.",
+    "ext": "меню",
+    "mus": "муз.",
+    "snd": "звук",
+    "XX. Chains of X": "XX. Цепи X"
+  },
+  "decisions": {
+    "scope": "All 404 classified initial display occurrences, including 90 inactive High duplicates.",
+    "semanticDistinction": "Love-Starved is longing for love; do not replace it with the external runtime Lustful title.",
+    "placeholders": "Retain short initial labels; res=resume, rest=skip puzzle, ext=main menu per the consumer map. Do not interpret rest as restart or ext as exit.",
+    "leet": "Retain the source digit substitution: REST4RT → З4НОВО; LIF3 → ЖИЗН3ННЫЙ. Preserve complete control brackets exactly.",
+    "boss": "Retain XX and X as original placeholders; translate only Chains."
+  },
+  "editorial": "Author first draft and immediate wording review; not independent acceptance."
+}
