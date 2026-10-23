@@ -1354,13 +1354,13 @@
       "inventorySha256": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
       "glossarySha256": "7dfe89447887789cda1d56f6a471237c77586a40adfb94526be3d2a010ffac8d",
       "feasibilityMatrix": "evidence/feasibility-matrix.json",
-      "feasibility": "Full-corpus cmap, shaping/layout, native reinsertion and reversible preview installation passed; actual Italian gameplay acceptance pending.",
+      "feasibility": "Full-corpus resources and reversible installation passed; bounded native dialogue acceptance recorded.",
       "requiredRecords": 516,
       "authoredRecords": 516,
       "address": "Familiar singular tu; plural voi for Cerberus. Professional Pandemonica and police use lei; domestic Pandemonica tu. Lucy uses respectful lei to Loremaster. Narrator uses courteous tu. Grammatical angelo does not change female referents.",
       "editorial": "Full 515-record semantic pass, two corrections, saved special-scene gate, then ordinary thanks row. Immutable 190-record independent-review closure pending.",
       "resources": "All 402 body blocks fit: 399 at size 36, one at 34, one at 32, one at 30. Original font retained. Native header/choice/bold and progression acceptance pending.",
-      "runtime": "not-run",
+      "runtime": "Partial native acceptance: 31 source IDs in 19 reviewed frames, 28 guarded keys. Opening and chapters I–III recruitment success branches passed, including corrected collective Cerberus plea. Remaining scenes/platforms pending.",
       "next": "Complete independent review and artifact-bound native/platform acceptance; continue remaining locale authoring.",
       "wording": "translations/it/wording.json",
       "compiledDraft": "translations/it/translation.json",
@@ -1373,7 +1373,8 @@
       "independentReviewClosure": "evidence/it/cycle-001/closure/manifest.json",
       "nativeCandidate": "build/it-dialogue-native-001",
       "resourceEvidence": "evidence/it/dialogue-native-001.json",
-      "installationEvidence": "evidence/it/dialogue-installation-001/report.json"
+      "installationEvidence": "evidence/it/dialogue-installation-001/report.json",
+      "runtimeEvidence": "evidence/it/dialogue-runtime-001/review.json"
     }
   }
 }

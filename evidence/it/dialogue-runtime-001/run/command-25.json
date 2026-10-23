@@ -1,0 +1,21 @@
+{
+  "action": "down",
+  "reference": "after-24.png",
+  "sha256": "a760a383ba206e31367017521f2283dca2774271ffd2aa510018f46ea1330346",
+  "crops": [
+    [
+      550,
+      140,
+      730,
+      166
+    ],
+    [
+      570,
+      205,
+      710,
+      230
+    ]
+  ],
+  "observedState": "Chapter III pause Resume selected",
+  "verticalTolerance": 0
+}

@@ -1,0 +1,9 @@
+{
+  "locale": "it",
+  "candidate": "build/it-dialogue-native-001",
+  "candidateSha256": "8f78f87f34e5e25b2f9aa7eee396a255279d15736c5a0f518c645c7e9add9611",
+  "scope": "Opening, narration and first recruitment dialogue choices; menus excluded. Partial native acceptance only.",
+  "capture": "Existing native window-ID fallback due to documented Oculix cursor-startup incompatibility.",
+  "saveProtection": "Runner sandbox denies writes except run-local Unity log.",
+  "foregroundAuthorization": "Owner authorized focus as needed in this thread."
+}

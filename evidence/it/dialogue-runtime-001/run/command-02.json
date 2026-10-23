@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-01.png",
+  "sha256": "141296fa73d7d4cf3ec8237e50fdb1aa2dff8b4b8de785256ecc9a67ee03cfeb",
+  "crops": [
+    [
+      445,
+      550,
+      835,
+      640
+    ]
+  ],
+  "observedState": "Beelzebub Italian header and introduction complete",
+  "verticalTolerance": 0
+}

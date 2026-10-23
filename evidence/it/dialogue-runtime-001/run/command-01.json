@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "native-window.png",
+  "sha256": "b0fbc7f14a7436522e08099721557dd872e9d3c6ed71df373b553ba849fe14e8",
+  "crops": [
+    [
+      460,
+      585,
+      820,
+      640
+    ]
+  ],
+  "observedState": "Italian void opening and input prompt fully visible",
+  "verticalTolerance": 0
+}

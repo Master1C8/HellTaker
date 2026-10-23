@@ -1,0 +1,316 @@
+{
+  "locale": "it",
+  "status": "partial native acceptance; full release pending",
+  "candidate": "build/it-dialogue-native-001",
+  "candidateSha256": "8f78f87f34e5e25b2f9aa7eee396a255279d15736c5a0f518c645c7e9add9611",
+  "pid": 96066,
+  "processExitCode": -15,
+  "runnerExitCode": 0,
+  "shutdown": "Normal finish command; task-owned SIGTERM and restoration completed.",
+  "visualReview": {
+    "status": "pass for listed frames only",
+    "frames": [
+      {
+        "file": "evidence/it/dialogue-runtime-001/run/native-window.png",
+        "sha256": "b0fbc7f14a7436522e08099721557dd872e9d3c6ed71df373b553ba849fe14e8",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0020",
+          "local/m1.json:L0021"
+        ],
+        "visualReview": "Readable complete text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/it/dialogue-runtime-001/run/after-01.png",
+        "sha256": "141296fa73d7d4cf3ec8237e50fdb1aa2dff8b4b8de785256ecc9a67ee03cfeb",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0001",
+          "local/m1.json:L0002",
+          "local/m1.json:L0003"
+        ],
+        "visualReview": "Readable complete text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/it/dialogue-runtime-001/run/after-03.png",
+        "sha256": "5f04fe96a2628725491ec50c1f069dd9a17ffbdf3d4545e701b61bc892054c5e",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0001",
+          "local/m1.json:L0009"
+        ],
+        "visualReview": "Readable complete text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/it/dialogue-runtime-001/run/after-04.png",
+        "sha256": "9abf560ae3ae685fccd33aa40dbefb23b786ebdba38f7fd821d4ca5eb5ac3e17",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0010"
+        ],
+        "visualReview": "Readable complete text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/it/dialogue-runtime-001/run/after-05.png",
+        "sha256": "6a5c26b53fa45d9bca7d23d44ac21a902a10fcb36649c443c0c083e64caddc2a",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0011"
+        ],
+        "visualReview": "Readable complete text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/it/dialogue-runtime-001/run/after-06.png",
+        "sha256": "519568f9e6685ebe3dd9a0820e613e30778545ecca93aee01957745ad1deea0b",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0012",
+          "local/m1.json:L0013"
+        ],
+        "visualReview": "Readable complete text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/it/dialogue-runtime-001/run/after-07.png",
+        "sha256": "9cd3b1c890d247b4d698e8a7a2f2d8b4ac048864ea8023dee0de1d6545823e96",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0014",
+          "local/m1.json:L0015"
+        ],
+        "visualReview": "Readable complete text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/it/dialogue-runtime-001/run/after-08.png",
+        "sha256": "669cb8605ea7abcf2fcb359030fcd86c362890d2c67dbc2f674c54fbb8e3c9aa",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0016",
+          "local/m1.json:L0017"
+        ],
+        "visualReview": "Readable complete text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/it/dialogue-runtime-001/run/after-12.png",
+        "sha256": "71f58db271830b19a276b57f9a9b1ddb395acc7bc10b60978246ed3e7e56400a",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/1.json:L0001",
+          "local/1.json:L0002",
+          "local/1.json:L0003"
+        ],
+        "visualReview": "Readable complete text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/it/dialogue-runtime-001/run/after-13.png",
+        "sha256": "801e3f2cec8f7756a7ce4f1fc4cb0ae4036fb7e6e6eeb55311479d185c08e592",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/1.json:L0004",
+          "local/1.json:L0005"
+        ],
+        "visualReview": "Readable complete text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/it/dialogue-runtime-001/run/after-14.png",
+        "sha256": "fba1c93a4a8941ba50506e2934e10b29feb84696f3837dd9a69313cd43bda317",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/1.json:L0004",
+          "local/1.json:L0005"
+        ],
+        "visualReview": "Readable complete text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/it/dialogue-runtime-001/run/after-15.png",
+        "sha256": "0283f44946609f10b120ce4a20f15ba4e6368f4dccabc1220e1a38bada390f4a",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/1.json:L0001",
+          "local/1.json:L0008",
+          "local/1.json:L0009"
+        ],
+        "visualReview": "Readable complete text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/it/dialogue-runtime-001/run/after-19.png",
+        "sha256": "adf230766a160b7080cf31087fe4870d04962f5d574c57d10af6df551e8d2d49",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/2.json:L0001",
+          "local/2.json:L0002"
+        ],
+        "visualReview": "Readable complete text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/it/dialogue-runtime-001/run/after-20.png",
+        "sha256": "acca8cc2b847fb3ed575978e4f67a282d3b899cff20bdca17ac09471868a9cfa",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/2.json:L0001",
+          "local/2.json:L0002",
+          "local/2.json:L0003",
+          "local/2.json:L0004"
+        ],
+        "visualReview": "Readable complete text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/it/dialogue-runtime-001/run/after-21.png",
+        "sha256": "4e5f2277260ec7396924bb7fd48b772d6a1969598c81cb3fd241ce88c1527fee",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/2.json:L0003",
+          "local/2.json:L0004"
+        ],
+        "visualReview": "Readable complete text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/it/dialogue-runtime-001/run/after-22.png",
+        "sha256": "8e7d77950c1912ef5be8ee72ec03310fe80821a6d84845af10d6d0ccea2df614",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/2.json:L0001",
+          "local/2.json:L0008"
+        ],
+        "visualReview": "Readable complete text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/it/dialogue-runtime-001/run/after-26.png",
+        "sha256": "cc0295ac6e1c0cd77889e66daac77c42fbfa87f98742c9e44d7912e510d6314a",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/3.json:L0001",
+          "local/3.json:L0002"
+        ],
+        "visualReview": "Readable complete text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/it/dialogue-runtime-001/run/after-27.png",
+        "sha256": "49390a2b0d044dc6e70b6a3241b2fabe14d02ffeeb297470b380663b11b12f72",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/3.json:L0003",
+          "local/3.json:L0004"
+        ],
+        "visualReview": "Readable complete text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/it/dialogue-runtime-001/run/after-28.png",
+        "sha256": "b8a073177175cfc37f017ff5282e4ee9b866d425549a00a86f5ad1ffc721693d",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/3.json:L0001",
+          "local/3.json:L0005"
+        ],
+        "visualReview": "Readable complete text, no missing glyphs or clipping."
+      }
+    ],
+    "uniqueSourceIds": [
+      "local/1.json:L0001",
+      "local/1.json:L0002",
+      "local/1.json:L0003",
+      "local/1.json:L0004",
+      "local/1.json:L0005",
+      "local/1.json:L0008",
+      "local/1.json:L0009",
+      "local/2.json:L0001",
+      "local/2.json:L0002",
+      "local/2.json:L0003",
+      "local/2.json:L0004",
+      "local/2.json:L0008",
+      "local/3.json:L0001",
+      "local/3.json:L0002",
+      "local/3.json:L0003",
+      "local/3.json:L0004",
+      "local/3.json:L0005",
+      "local/m1.json:L0001",
+      "local/m1.json:L0002",
+      "local/m1.json:L0003",
+      "local/m1.json:L0009",
+      "local/m1.json:L0010",
+      "local/m1.json:L0011",
+      "local/m1.json:L0012",
+      "local/m1.json:L0013",
+      "local/m1.json:L0014",
+      "local/m1.json:L0015",
+      "local/m1.json:L0016",
+      "local/m1.json:L0017",
+      "local/m1.json:L0020",
+      "local/m1.json:L0021"
+    ],
+    "uniqueSourceIdCount": 31
+  },
+  "guardedKeyCount": 28,
+  "route": "New Game; built-in Skip Puzzle in chapters I–III; Pandemonica choice 2, Modeus choice 2, Cerberus choice 1. All three showed SUCCESS.",
+  "cerberusRegression": "after-26: corrected collective plea Ti preghiamo, portaci con te fits cleanly; after-27 choices and after-28 successful recruitment are readable.",
+  "transitionHandling": "after-16 and after-23 captured transitions; separately captured and visually reviewed settled frames before further input. No input issued against moving transition.",
+  "captureMethod": "Native exact-PID window-ID capture. Oculix cursor startup incompatibility previously established.",
+  "restoration": {
+    "status": "passed",
+    "independentlyVerifiedBaselineFiles": 305,
+    "processAbsent": true,
+    "saveProtection": "Runner read-only sandbox allowed only Unity log writes."
+  },
+  "limitations": [
+    "Author visual review, not independent editorial review.",
+    "Remaining scenes, hints, death branches, Examtaker, endings and other platforms unverified.",
+    "Menus used only for navigation; no menu localization acceptance.",
+    "Puzzle solving not tested."
+  ]
+}
