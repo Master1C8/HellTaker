@@ -1,0 +1,14 @@
+[
+  {
+    "id": "local/6h.json:L0007",
+    "before": "Sí. ¿En qué carajo pensabas, amigo?",
+    "after": "Sí. ¿En qué pensabas, amigo?",
+    "reason": "Remove carajo: the English teasing reply contains no profanity; preserve the informal address and rhetorical question."
+  },
+  {
+    "id": "local/9_2.json:L0011",
+    "before": "¡Se supone que soy la puñetera Reina del Infierno! ¿Por qué nadie me hace caso nunca?",
+    "after": "¡Se supone que soy la maldita Reina del Infierno! ¿Por qué nadie me hace caso nunca?",
+    "reason": "Replace Spain-specific puñetera with broadly intelligible Latin American maldita, retaining the source curse and frustrated authority."
+  }
+]

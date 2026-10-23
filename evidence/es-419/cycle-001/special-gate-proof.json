@@ -1,0 +1,10 @@
+{
+  "locale": "es-419",
+  "status": "passed-author-pretranslation-gate; not independent or runtime acceptance",
+  "records": 515,
+  "review": "All 515 English/target pairs read in five bounded batches, including recruitment, hints, boss dialogue, domestic and Abyss endings, and all Examtaker scenes. Two corrections rechecked with their native joined rows and outcomes.",
+  "snapshotTargetSha256": "b361ca3d404482c5d4bb3c24243054eebe2b5012efd7b9c1e6118ca8a71dd5c1",
+  "snapshotDecisionsSha256": "32cd6f7426620e0a4d0326874e2f1b8087325fe3252954d9511ad56a2160d53c",
+  "ordinaryRowAbsent": "local/m.json:L0031",
+  "correctionDelta": "evidence/es-419/cycle-001/correction-delta.json"
+}

@@ -1,0 +1,49 @@
+{
+  "locale": "es-419",
+  "reviewedRowsSha256": "329bc5e019ab6663984e42214b9b0c01ac791514dc00fe4db5145d9b3bd9d559",
+  "findings": [
+    {
+      "id": "local/6h.json:L0007",
+      "before": "Sí. ¿En qué carajo pensabas, amigo?",
+      "after": "Sí. ¿En qué pensabas, amigo?",
+      "reason": "Remove carajo: the English teasing reply contains no profanity; preserve the informal address and rhetorical question."
+    },
+    {
+      "id": "local/9_2.json:L0011",
+      "before": "¡Se supone que soy la puñetera Reina del Infierno! ¿Por qué nadie me hace caso nunca?",
+      "after": "¡Se supone que soy la maldita Reina del Infierno! ¿Por qué nadie me hace caso nunca?",
+      "reason": "Replace Spain-specific puñetera with broadly intelligible Latin American maldita, retaining the source curse and frustrated authority."
+    }
+  ],
+  "conceptContextIds": [
+    "local/6h.json:L0001",
+    "local/6h.json:L0002",
+    "local/6h.json:L0003",
+    "local/6h.json:L0004",
+    "local/6h.json:L0005",
+    "local/6h.json:L0006",
+    "local/6h.json:L0007",
+    "local/6h.json:L0008",
+    "local/6h.json:L0009",
+    "local/6h.json:L0010",
+    "local/6h.json:L0011",
+    "local/6h.json:L0012",
+    "local/6h.json:L0013",
+    "local/6h.json:L0014",
+    "local/6h.json:L0015",
+    "local/6h.json:L0016",
+    "local/6h.json:L0017",
+    "local/6h.json:L0018",
+    "local/9_2.json:L0001",
+    "local/9_2.json:L0002",
+    "local/9_2.json:L0003",
+    "local/9_2.json:L0004",
+    "local/9_2.json:L0005",
+    "local/9_2.json:L0006",
+    "local/9_2.json:L0007",
+    "local/9_2.json:L0008",
+    "local/9_2.json:L0009",
+    "local/9_2.json:L0010",
+    "local/9_2.json:L0011"
+  ]
+}

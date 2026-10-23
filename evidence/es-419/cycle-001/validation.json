@@ -1,0 +1,20 @@
+{
+  "status": "passed static draft validation; not release acceptance",
+  "locale": "es-419",
+  "packFingerprint": "c13f8f8263a8a213c01fec477128ffbbb1ac22f3a8350a972f1686fac9debcab",
+  "files": 47,
+  "authoredRowsMatched": 516,
+  "excludedAndProtectedRowsUnchanged": 70,
+  "physicalLineEndingsUnchanged": 586,
+  "tests": {
+    "command": "PYTHONPATH=.:tests python3 -m unittest test_partial_wording test_dialogue_scope",
+    "passed": 8
+  },
+  "pending": [
+    "Independent review of 205-record closure",
+    "Final corpus layout and native resources",
+    "Installation/restoration checks",
+    "Native dialogue and platform acceptance",
+    "Final installable release"
+  ]
+}
