@@ -1,0 +1,805 @@
+{
+  "schemaVersion": 1,
+  "locale": "tr",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "glossarySha256": "58137658d8448ac00e71d087bb65c24228ac4d047c55779ed46d10434673f82b",
+  "status": "draft",
+  "scope": "Partial authoring batch; cannot build a complete translation pack.",
+  "translations": {
+    "local/1.json:L0001": {
+      "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
+      "text": "•  Pandemonica, Yorgun İblis  •"
+    },
+    "local/1.json:L0002": {
+      "sourceSha256": "b854a46ae078333e8eaa72c38047107525d391da1b9b5ad517333f9450cdb482",
+      "text": "Ben Pandemonica, Cehennem Müşteri Hizmetleri’nden."
+    },
+    "local/1.json:L0003": {
+      "sourceSha256": "b433ef1c7c17f1a097f7136a343dbc838f851ce152c9c308d283e11e287560f6",
+      "text": "Size nasıl hizmet edebilirim?"
+    },
+    "local/1.json:L0004": {
+      "sourceSha256": "aad3aa2a288b9eab1f355f2e79d14f8beb86d765e225967dd263ff608725a0cb",
+      "text": "Benim evde bir şeyler düşünürüz."
+    },
+    "local/1.json:L0005": {
+      "sourceSha256": "e866600768e02c4cb4a517d38ee6bd193d6327b18097e0ce096069820ad85060",
+      "text": "Belki de ben SANA hizmet edebilirim?"
+    },
+    "local/1.json:L0006": {
+      "sourceSha256": "4d0ca771d956931bf555845986587c7b0c458765a9e3d93c2ac4bb34791db83f",
+      "text": "Cehennem’den sağ çıkacağınızı mı sandınız? Ne büyük bir yanılgı."
+    },
+    "local/1.json:L0007": {
+      "sourceSha256": "58d58a2492afba177999c6976db1ed01c0c42d6363aea3095a33c956c0b47569",
+      "text": "Yüzünü avuçlarına aldı ve profesyonel bir nezaketle boynunu kırdı."
+    },
+    "local/1.json:L0008": {
+      "sourceSha256": "0b0fb7d7a69a5026220d54d1276d14f22228f2be0a46dcc74ee117df9d060099",
+      "text": "Teklifiniz çok nazik. Bir kahveye gerçekten ihtiyacım var."
+    },
+    "local/1.json:L0009": {
+      "sourceSha256": "d49d257227b883ed33154ba288368159e072686c8356b5a380e2099de34db8d8",
+      "text": "Kahvesiz kendimde olamıyorum."
+    },
+    "local/10_az.json:L0001": {
+      "sourceSha256": "66796fb503394d7ce16796c986e2c671f75a522f3256f1a35c014efb0950fee5",
+      "text": "•  Azazel, Meraklı Melek  •"
+    },
+    "local/10_az.json:L0002": {
+      "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+      "text": "•  Helltaker  •",
+      "unchangedReason": "Canonical proper name retained under the approved Turkish glossary."
+    },
+    "local/10_ce.json:L0001": {
+      "sourceSha256": "00ed2262e522a61dde8c332c331a6c7f3b93e0ae4c1884d7fd5574e22b9d76a7",
+      "text": "•  Cerberus, Üçlü İblis  •"
+    },
+    "local/10_ce.json:L0002": {
+      "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+      "text": "•  Helltaker  •",
+      "unchangedReason": "Canonical proper name retained under the approved Turkish glossary."
+    },
+    "local/10_ed.json:L0001": {
+      "sourceSha256": "d904cf7387b140fdd36223447fe71659a371375f4ce340e8ebfabe754b076c4d",
+      "text": "•  Polis  •"
+    },
+    "local/10_ed.json:L0002": {
+      "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+      "text": "•  Helltaker  •",
+      "unchangedReason": "Canonical proper name retained under the approved Turkish glossary."
+    },
+    "local/10_ju.json:L0001": {
+      "sourceSha256": "22e81fee9070fde08341208b431acd4c3771c84ed02edc043f3d0fe98d9f637f",
+      "text": "•  Justice, Müthiş İblis  •"
+    },
+    "local/10_ju.json:L0002": {
+      "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+      "text": "•  Helltaker  •",
+      "unchangedReason": "Canonical proper name retained under the approved Turkish glossary."
+    },
+    "local/10_lu.json:L0001": {
+      "sourceSha256": "57855d38f7817a8f3975d71fbc53646c2e0a5f627e551c5b52217e0905676d5a",
+      "text": "•  Lucifer, Cehennem’in CEO’su  •"
+    },
+    "local/10_lu.json:L0002": {
+      "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+      "text": "•  Helltaker  •",
+      "unchangedReason": "Canonical proper name retained under the approved Turkish glossary."
+    },
+    "local/10_ma.json:L0001": {
+      "sourceSha256": "5630a01ef7694916b2c20e2ddda97facd3b9479ea7f24913c188bf2a503d02cd",
+      "text": "•  Malina, Huysuz İblis  •"
+    },
+    "local/10_ma.json:L0002": {
+      "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+      "text": "•  Helltaker  •",
+      "unchangedReason": "Canonical proper name retained under the approved Turkish glossary."
+    },
+    "local/10_mo.json:L0001": {
+      "sourceSha256": "0231071cea08ade7b4999f8b5c4859ff28b0fe2193e905ffbd1c517a4eea79d7",
+      "text": "•  Modeus, Şehvetli İblis  •"
+    },
+    "local/10_mo.json:L0002": {
+      "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+      "text": "•  Helltaker  •",
+      "unchangedReason": "Canonical proper name retained under the approved Turkish glossary."
+    },
+    "local/10_pm.json:L0001": {
+      "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
+      "text": "•  Pandemonica, Yorgun İblis  •"
+    },
+    "local/10_pm.json:L0002": {
+      "sourceSha256": "5597d68506f824fb41980ad87ddb83341efcd97ad468ba8b29c4374f5423f615",
+      "text": "•  Pandemonica, Sadist İblis  •"
+    },
+    "local/10_pm.json:L0003": {
+      "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+      "text": "•  Helltaker  •",
+      "unchangedReason": "Canonical proper name retained under the approved Turkish glossary."
+    },
+    "local/10_xx.json:L0001": {
+      "sourceSha256": "9ce213c81c49b5ab171e293933b663c99c4969d547d8ce37a4861f3abfee4c44",
+      "text": "•  Judgement, Başsavcı  •"
+    },
+    "local/10_xx.json:L0002": {
+      "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+      "text": "•  Helltaker  •",
+      "unchangedReason": "Canonical proper name retained under the approved Turkish glossary."
+    },
+    "local/10_zd.json:L0001": {
+      "sourceSha256": "197dd1bafd203ab587553642f5146ecd19552f213fd63daf20a0e3fbbb6e84b8",
+      "text": "•  Zdrada, Sürtük İblis  •"
+    },
+    "local/10_zd.json:L0002": {
+      "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+      "text": "•  Helltaker  •",
+      "unchangedReason": "Canonical proper name retained under the approved Turkish glossary."
+    },
+    "local/11.json:L0001": {
+      "sourceSha256": "57855d38f7817a8f3975d71fbc53646c2e0a5f627e551c5b52217e0905676d5a",
+      "text": "•  Lucifer, Cehennem’in CEO’su  •"
+    },
+    "local/11.json:L0002": {
+      "sourceSha256": "22e81fee9070fde08341208b431acd4c3771c84ed02edc043f3d0fe98d9f637f",
+      "text": "•  Justice, Müthiş İblis  •"
+    },
+    "local/11.json:L0003": {
+      "sourceSha256": "229555ec5959ab0efc5188c56ce487a42db263d50e6a810bfd42143191384d1c",
+      "text": "•  Beelzebub, Büyük Sinek  •"
+    },
+    "local/11.json:L0004": {
+      "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+      "text": "•  Helltaker  •",
+      "unchangedReason": "Canonical proper name retained under the approved Turkish glossary."
+    },
+    "local/11_1.json:L0001": {
+      "sourceSha256": "229555ec5959ab0efc5188c56ce487a42db263d50e6a810bfd42143191384d1c",
+      "text": "•  Beelzebub, Büyük Sinek  •"
+    },
+    "local/1h.json:L0001": {
+      "sourceSha256": "229555ec5959ab0efc5188c56ce487a42db263d50e6a810bfd42143191384d1c",
+      "text": "•  Beelzebub, Büyük Sinek  •"
+    },
+    "local/1h.json:L0002": {
+      "sourceSha256": "cd2eadcf0ce406fc6c5ff8ec1cc346c3885ebdfb854fbdbdbf2dd7800affb67a",
+      "text": "Tavsiye istiyorsun ama sorabileceğin kimse yok."
+    },
+    "local/1h.json:L0003": {
+      "sourceSha256": "e27de75d538836e01962829b768ef055001c4cf8fb881b9128daaecb5827ea7b",
+      "text": "Henüz hiç sevimli iblis bulamadın."
+    },
+    "local/1h.json:L0004": {
+      "sourceSha256": "513f16e16d014b5ad0bc8cc0bf896ab424638fbf3abfa5d9f5b2852053532138",
+      "text": "Ben ne kadar sevimli olursam olayım, sadece anlatıcıyım."
+    },
+    "local/1h.json:L0005": {
+      "sourceSha256": "de736552a2772123f79361f3ec4561369047322c0c191a36a39f034e262efc89",
+      "text": "Git de haremine layık birkaç genç kız bul. Sonra canın istediği kadar tavsiye isteyip başlarının etini yiyebilirsin."
+    },
+    "local/2.json:L0001": {
+      "sourceSha256": "0231071cea08ade7b4999f8b5c4859ff28b0fe2193e905ffbd1c517a4eea79d7",
+      "text": "•  Modeus, Şehvetli İblis  •"
+    },
+    "local/2.json:L0002": {
+      "sourceSha256": "596615ad2f1e8aab5fff41945b58e8619d8be1618274da1159e249561c558a0e",
+      "text": "Sen ve ben. Şimdi."
+    },
+    "local/2.json:L0003": {
+      "sourceSha256": "5ff1974960888cb130a45000e54c9dd192a5c52d18694ffc040335f67d68b788",
+      "text": "Anlaştık. Soru sormak yok."
+    },
+    "local/2.json:L0004": {
+      "sourceSha256": "9ed2a75ace7106aa36f9e4de9fc4b1598dc2ec83e41f68d73ae760c41e5f0ad8",
+      "text": "Vaktim yok. Kız toplamakla meşgulüm."
+    },
+    "local/2.json:L0005": {
+      "sourceSha256": "1011978343018294b3e61e543cfec958b8c28aa7c47c932f9052364898bd60ec",
+      "text": "Hep böyle derler... ve hep kaçmaya çalışırlar."
+    },
+    "local/2.json:L0006": {
+      "sourceSha256": "07608626e720b51b1183488dc06b76bb4944e9f47aeaa12b95e38ef9f0189775",
+      "text": "Ne olur ne olmaz, dizlerini kırmam gerekecek."
+    },
+    "local/2.json:L0007": {
+      "sourceSha256": "a7ffbfba0b22c2f0ed96bacf611cab28af88bf85b43abda41091305be8d453fd",
+      "text": "Bir balyoz çıkardı. Hiç hoş olmayacaktı."
+    },
+    "local/2.json:L0008": {
+      "sourceSha256": "ad385515957ed597ac6d444b76c25838459bcc4d978e337d1c8cafdf4d18265e",
+      "text": "İblis haremi mi? Seni zavallı aptal... Seni paramparça edecekler ve bunu MUTLAKA görmeliyim."
+    },
+    "local/2h.json:L0001": {
+      "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
+      "text": "•  Pandemonica, Yorgun İblis  •"
+    },
+    "local/2h.json:L0002": {
+      "sourceSha256": "bd357b38aee4412fdf799f88434e127af5175e3b78f8eca8549cf44ca232132e",
+      "text": "Birlikte yolculuk ettiğimize göre işimi yapayım bari."
+    },
+    "local/2h.json:L0003": {
+      "sourceSha256": "fe1b0585c53cc0fafd19f897141ae4d925c1810e22e60096e084b8258423d7d6",
+      "text": "Cehennem’i keşfetmenin ne kadar irade gerektirdiğini fark ettiniz mi? Cehennem’de iradeniz tükenirse ölürsünüz."
+    },
+    "local/2h.json:L0004": {
+      "sourceSha256": "ddbe28f225b3e0eb42727b7b4ecca428ee70bb2dff963ac181b8af9372e25781",
+      "text": "Dikenlerin üzerinde yürümek iki kat irade harcar."
+    },
+    "local/2h.json:L0005": {
+      "sourceSha256": "6c8ce08249da6f8e64e05bae80cba017988be7e800369d9e7c3be3c5cc5df08f",
+      "text": "İşin püf noktası, dikenlerin üzerinde olabildiğince az zaman geçirmek."
+    },
+    "local/2h.json:L0006": {
+      "sourceSha256": "d09195e65bea5d2d49a0c137b38b8737f1d13272f839ae309e4b9137c7eaa674",
+      "text": "Cehennem Müşteri Hizmetleri’ne güvendiğiniz için teşekkür ederiz."
+    },
+    "local/2h.json:L0007": {
+      "sourceSha256": "1fae1106b6999f7fda8049661e9698a957efe08117a948533ccade17913d372b",
+      "text": "Aldığınız yardımdan genel memnuniyetinizi 1 ile 10 arasında nasıl değerlendirirsiniz?"
+    },
+    "local/2h.json:L0008": {
+      "sourceSha256": "84f56770275d58d55ffb031d2144c2ebe63e3737a5ccd841ab4c9f17320e4f03",
+      "text": "Geri bildiriminiz için teşekkürler. Size hizmet etmek için buradayız."
+    },
+    "local/2h.json:L0009": {
+      "sourceSha256": "562be976a1d95039c3ca004467d8ff590123f7ec4d611b09ecbb2027c60ec46e",
+      "text": "Vay... Daha önce hiç on almamıştım..."
+    },
+    "local/3.json:L0001": {
+      "sourceSha256": "00ed2262e522a61dde8c332c331a6c7f3b93e0ae4c1884d7fd5574e22b9d76a7",
+      "text": "•  Cerberus, Üçlü İblis  •"
+    },
+    "local/3.json:L0002": {
+      "sourceSha256": "7aed48cf66efc5d67ae8c13766b2278985195227c8877f987df007f6a2446764",
+      "text": "Sen insan mısın? Gerçek bir insan mı? Lütfen bizi de yanına al."
+    },
+    "local/3.json:L0003": {
+      "sourceSha256": "5ff1974960888cb130a45000e54c9dd192a5c52d18694ffc040335f67d68b788",
+      "text": "Anlaştık. Soru sormak yok."
+    },
+    "local/3.json:L0004": {
+      "sourceSha256": "2a2831ca2212dfb71d2f2a733dc24c08d87f29d0a74d774c40af06c1103ed99e",
+      "text": "Bu iş fazla kolay olmaya başladı. Sorularım var."
+    },
+    "local/3.json:L0005": {
+      "sourceSha256": "da26cb9459c39a2ab250b512294b2355219efcf87aa756f13c05ecc0f5233b80",
+      "text": "Evet! Sonunda! Ölümlüler âlemini yozlaştırma vakti!"
+    },
+    "local/3.json:L0006": {
+      "sourceSha256": "642ce141d6364eba0f0c57d84f56047204f5050556314be56347e5a434cea3d3",
+      "text": "Cehennem kapısından geçmek için bir insana ihtiyacımız var. Ama tek parça olman şart değil."
+    },
+    "local/3.json:L0007": {
+      "sourceSha256": "880556fa389b23656262a03b2264e83bf56a02759cbf0f235df1d4431a538567",
+      "text": "Kuduz köpekler gibi üzerine atladılar. Köpek sesleri de eksik değildi. O kadar sevimlilerdi ki kalp krizi geçirdin."
+    },
+    "local/3h.json:L0001": {
+      "sourceSha256": "0231071cea08ade7b4999f8b5c4859ff28b0fe2193e905ffbd1c517a4eea79d7",
+      "text": "•  Modeus, Şehvetli İblis  •"
+    },
+    "local/3h.json:L0002": {
+      "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
+      "text": "•  Pandemonica, Yorgun İblis  •"
+    },
+    "local/3h.json:L0003": {
+      "sourceSha256": "4f5608e92e85544f83d62e0a7b9bebff4328e25b8c4f20a3c66027caed878b72",
+      "text": "Tavsiye mi? Kolay. Bütün bulmacaları atla, bütün sürtükleri topla da adam gibi harem işlerine girişelim."
+    },
+    "local/3h.json:L0004": {
+      "sourceSha256": "ec33b8ee9d40bb81a6ef495a998b909138c688ceb75e024725fa306f5d9c10ae",
+      "text": "Lütfen Modeus’u mazur görün. İblislerin çoğu onun gibidir. Günaha duyulan şehvet kanımızda var, dizginlemek zor."
+    },
+    "local/3h.json:L0005": {
+      "sourceSha256": "7656336eaad51729df645452654dfef215e052587d29a9521c1f85599985f1c8",
+      "text": "Bulmacaya gelince... O yaşayan ölü köleleri tekmeleyerek fazla vakit harcamayın, gerisi kolay."
+    },
+    "local/4.json:L0001": {
+      "sourceSha256": "5630a01ef7694916b2c20e2ddda97facd3b9479ea7f24913c188bf2a503d02cd",
+      "text": "•  Malina, Huysuz İblis  •"
+    },
+    "local/4.json:L0002": {
+      "sourceSha256": "0b181677d28bd74c0f230d5d33253b14d0d8b02bb66c473230a4a066294f9f5b",
+      "text": "Harika, daha fazla beyinsiz salak... Senin çirkin suratını daha önce görmedim."
+    },
+    "local/4.json:L0003": {
+      "sourceSha256": "0a21bd56be20398e14565c8396672eae7e4ce9bc91e2fb9ce25b02f1e2427f5a",
+      "text": "Ne oyun peşindesin?"
+    },
+    "local/4.json:L0004": {
+      "sourceSha256": "41ecc9a8645bfc3f4710b0827cc4dce9c30331ce34c06c1fb3cf10821b55123a",
+      "text": "Seninle oynamayı çok isterim."
+    },
+    "local/4.json:L0005": {
+      "sourceSha256": "7e537cfe9a2f17454191c4f31be3680f33defb5d4d35475a80e67fc6647d160e",
+      "text": "Bu enfes. Lütfen bana daha çok hakaret et."
+    },
+    "local/4.json:L0006": {
+      "sourceSha256": "f931d98d6def5e3fc2dd716258163b64ae795d44a8f918d314b1f719d89c2c8d",
+      "text": "Yani... video oyunu falan mı? Olur, neden olmasın. Sıra tabanlı strateji oyunları sana uyarsa tabii."
+    },
+    "local/4.json:L0007": {
+      "sourceSha256": "ac6220c3b317d6ff35d1d242fabd04479005e5ef15045ead4623aa1561595165",
+      "text": "Muhteşem. Başka bir mazoşist sapığa rastlamak da benim şansım."
+    },
+    "local/4.json:L0008": {
+      "sourceSha256": "de07cbe052d36de221e463d7d41320c7f18368bba989262d4e78b87934f0e257",
+      "text": "Elini savurdu ve parçalanan boğazından kan fışkırdı."
+    },
+    "local/4h.json:L0001": {
+      "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
+      "text": "•  Pandemonica, Yorgun İblis  •"
+    },
+    "local/4h.json:L0002": {
+      "sourceSha256": "00ed2262e522a61dde8c332c331a6c7f3b93e0ae4c1884d7fd5574e22b9d76a7",
+      "text": "•  Cerberus, Üçlü İblis  •"
+    },
+    "local/4h.json:L0003": {
+      "sourceSha256": "320af431280f13615b9b8d2b33856271aa020a5c3da4ca23a69e035b41395444",
+      "text": "Bunda yardıma ihtiyacınız varmış gibi görünmüyorsunuz."
+    },
+    "local/4h.json:L0004": {
+      "sourceSha256": "54c8eeac922fde1b2f3c7922df7a0ec163ccf4f0552010855fa0d2eda14bb06f",
+      "text": "Yoksa sadece konuşmak mı istediniz?"
+    },
+    "local/4h.json:L0005": {
+      "sourceSha256": "3e613e6bd003dc2994536bd839cfe3cd459513cde11ffe4b64773dbe5263220e",
+      "text": "Hey, şu kokuyu alıyor musun? Portakal, orman meyveleri ve... votka?"
+    },
+    "local/4h.json:L0006": {
+      "sourceSha256": "1e91c2d40567978b48a42201fc46691cfbbe92581b6703c8c5127112e9f4e202",
+      "text": "Hiç şüphe yok. Bu kesin Malina."
+    },
+    "local/4h.json:L0007": {
+      "sourceSha256": "763c0bc16067e0c52c3863f3102ed03348c753f3c5bd25732fb0ea3524e8989d",
+      "text": "Kendini ağırdan satıyor ama belki onu çözersin."
+    },
+    "local/4h.json:L0008": {
+      "sourceSha256": "739095b2aaef1b13edca964fbc9363d661ee6e3c8a8b0c58f575a5db380b5279",
+      "text": "Sonra hep birlikte takılırız ve çok EĞLENCELİ olur!"
+    },
+    "local/5.json:L0001": {
+      "sourceSha256": "197dd1bafd203ab587553642f5146ecd19552f213fd63daf20a0e3fbbb6e84b8",
+      "text": "•  Zdrada, Sürtük İblis  •"
+    },
+    "local/5.json:L0002": {
+      "sourceSha256": "36c7e9209b94f21c8cbcc2b4a6c362aff805e5e8522279a4e87ab24ab419c934",
+      "text": "Selam. Haremini duydum. Ben de varım."
+    },
+    "local/5.json:L0003": {
+      "sourceSha256": "61dce5264e81117a64d8798d4ebd2be20fccb9c2a31335459a9b0dc4f9160ed3",
+      "text": "Dur. Pişman olacağımı hissediyorum."
+    },
+    "local/5.json:L0004": {
+      "sourceSha256": "86ffafc9e04cce73089c65882de0260798e85a72f4928573fe1af27bd1f89f86",
+      "text": "Artık pek harem sayılmaz. Sadece sıra tabanlı strateji oynuyoruz."
+    },
+    "local/5.json:L0005": {
+      "sourceSha256": "021a5f44aea11badcae3b1dddbc15f92855f9696c56148366b9ad0439b860ae7",
+      "text": "Hassiktir. Dur da seni bu sefaletten kurtarayım."
+    },
+    "local/5.json:L0006": {
+      "sourceSha256": "26bb8167a96a802ac699bc1e06b558430ba483a3609280895490e01c29ec0726",
+      "text": "Gözlerin karardı. Fark ettiğin son şey, kaburgalarının arasına sapına kadar gömülmüş bir bıçaktı."
+    },
+    "local/5.json:L0007": {
+      "sourceSha256": "88324ccaf59022223442aee1ac8189e6f89484b4b3f6d82ad07c1971dd28369f",
+      "text": "Çok yazık, yine de geliyorum. Hadi, durdurmayı dene."
+    },
+    "local/5h.json:L0001": {
+      "sourceSha256": "5630a01ef7694916b2c20e2ddda97facd3b9479ea7f24913c188bf2a503d02cd",
+      "text": "•  Malina, Huysuz İblis  •"
+    },
+    "local/5h.json:L0002": {
+      "sourceSha256": "00ed2262e522a61dde8c332c331a6c7f3b93e0ae4c1884d7fd5574e22b9d76a7",
+      "text": "•  Cerberus, Üçlü İblis  •"
+    },
+    "local/5h.json:L0003": {
+      "sourceSha256": "83731caa213b6ad973fa26a24520f470124c6f4cd660ffe743f3a5ed9db301e5",
+      "text": "Ne? Hiç ritim tabanlı zindan keşif oyunu oynamadın mı?"
+    },
+    "local/5h.json:L0004": {
+      "sourceSha256": "4a337227a6ebe46e51a818ccf0cdcb76c2678432e1235d913eaaab2002bae1cc",
+      "text": "Dikenlerin ritmi hoşuna gitmiyorsa istediğin ritme gelene kadar birkaç kayayı tekmele."
+    },
+    "local/5h.json:L0005": {
+      "sourceSha256": "fff2fc986e9582948fccf9258c878f5a4aaef864667c9a425dabe4a8ec8cef46",
+      "text": "Burası duman kokuyor. Zdrada yakınlarda olmalı."
+    },
+    "local/5h.json:L0006": {
+      "sourceSha256": "0e283abc049f855ed6205f02954fd981ad7d497e62a999f7f923a71051a54025",
+      "text": "Olamaz... Lütfen hayır..."
+    },
+    "local/6.json:L0001": {
+      "sourceSha256": "66796fb503394d7ce16796c986e2c671f75a522f3256f1a35c014efb0950fee5",
+      "text": "•  Azazel, Meraklı Melek  •"
+    },
+    "local/6.json:L0002": {
+      "sourceSha256": "57418b9c72512eab10b72e6ba1e956a0b2bfcbae12c2080bdee3209a1594c22b",
+      "text": "Aman Tanrım! Yaşayan bir insanın Cehennem’de ne işi var? Çok sıra dışı."
+    },
+    "local/6.json:L0003": {
+      "sourceSha256": "3107657d25f4829f9f8c9014e112ae70a87da117dcdc19f5bff1fc89884d3f47",
+      "text": "İblis arıyorum."
+    },
+    "local/6.json:L0004": {
+      "sourceSha256": "bbe618e50d3eb4d4d2435dbac3789fcd700013bfa3e4f31012741b1b41814fbc",
+      "text": "Melek arıyorum."
+    },
+    "local/6.json:L0005": {
+      "sourceSha256": "50859f0fdc5702f95a1847066d9856edc3030f6d6acfa10505e368ba3e20f881",
+      "text": "Burada pek bulamazsın. Şansına, daha iyi bir yer biliyorum."
+    },
+    "local/6.json:L0006": {
+      "sourceSha256": "9e1958a9d9ef7a5f64f7507e0f679d69275adeb8ca450d22d9bc67d58f19583f",
+      "text": "Lütfen elimi tut."
+    },
+    "local/6.json:L0007": {
+      "sourceSha256": "61caf9d9d6917542f0c7c97be7ff69b5ffa26f67c58e751c6819a333ae55be03",
+      "text": "Yalan söyleyerek cennete gireceğin kimin aklına gelirdi?"
+    },
+    "local/6.json:L0008": {
+      "sourceSha256": "ca0e68aa4c0ed789ebecdbe5fa12b771bc3e8c68ba55d37e8595d9eb702ae2a7",
+      "text": "Ama iblis haremine veda et."
+    },
+    "local/6.json:L0009": {
+      "sourceSha256": "dd5ed828b18b90b784a214a87129f40e79735cbc6b11215d23c305b3ef2ab4d5",
+      "text": "Sen de mi? Dur tahmin edeyim, Modern Günah üzerine tez mi? Yoksa Demonoloji mi? Güçlerimizi birleştirmeliyiz."
+    },
+    "local/6h.json:L0001": {
+      "sourceSha256": "197dd1bafd203ab587553642f5146ecd19552f213fd63daf20a0e3fbbb6e84b8",
+      "text": "•  Zdrada, Sürtük İblis  •"
+    },
+    "local/6h.json:L0002": {
+      "sourceSha256": "5630a01ef7694916b2c20e2ddda97facd3b9479ea7f24913c188bf2a503d02cd",
+      "text": "•  Malina, Huysuz İblis  •"
+    },
+    "local/6h.json:L0003": {
+      "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
+      "text": "•  Pandemonica, Yorgun İblis  •"
+    },
+    "local/6h.json:L0004": {
+      "sourceSha256": "f8163df74e0bce956f70b006dd70532a6bf23e0cfede9a19a382d516f952d49f",
+      "text": "Bulmaca ipucu için bana bakma. İnek değilim ben."
+    },
+    "local/6h.json:L0005": {
+      "sourceSha256": "a8ee3e7e78e83d617e857844eb0768e576fce49b8283845f9c445966d14c24f7",
+      "text": "Git de kendini dikenlerin üstünde öldür bari. Eğlenceli olur."
+    },
+    "local/6h.json:L0006": {
+      "sourceSha256": "a42f11e433cd9588285720e51168f72b46ef2509c81b952ab5db61f1a59298d0",
+      "text": "Kız kardeşim hep böyledir. Onu davet ettiğine inanamıyorum..."
+    },
+    "local/6h.json:L0007": {
+      "sourceSha256": "baf90dcb81f5b9339d47ed195e162afe462bd44248031b0bc3452a163b930f56",
+      "text": "Aynen. Ne düşünüyordun sen be?"
+    },
+    "local/6h.json:L0008": {
+      "sourceSha256": "cbc6d4e44686c6934a34e9e6b16c42f6fc7fa100c869bcfdf8c6819a1fed0273",
+      "text": "Ama Malinka’yı davet etmene sevindim."
+    },
+    "local/6h.json:L0009": {
+      "sourceSha256": "0cf163a545fcb70b6beb650dc97075682e0a7f44822cca9a37a224fb7e2f03e7",
+      "text": "Hayatımda gördüğüm en inek işi video oyunlarını oynayarak tek başına çok fazla vakit geçiriyor."
+    },
+    "local/6h.json:L0010": {
+      "sourceSha256": "4d3b0f0199ebf2eeb4d0c7286776044744722feffd02400e13060977e6c4bde0",
+      "text": "Kapa çeneni artık, olur mu?"
+    },
+    "local/6h.json:L0011": {
+      "sourceSha256": "88d8500516092efae4990c24a724220204a6a6b55b1ee891f21b49874bd20b64",
+      "text": "Oynarken ne kadar azdığını biliyor musun?"
+    },
+    "local/6h.json:L0012": {
+      "sourceSha256": "5279f4c823b209dd1d09fdec4a6935d0fc9abab4b601bbcd6901aeb5a5df13ad",
+      "text": "Bir keresinde şöyle..."
+    },
+    "local/6h.json:L0013": {
+      "sourceSha256": "2a9b0869b8871163ceaca56ad6e8f7fff6888f61da93fadb20ab44e1e900195c",
+      "text": "İkimizden birini öldür. Beni ya da onu. Lütfen. Çabuk."
+    },
+    "local/6h.json:L0014": {
+      "sourceSha256": "259c0334cdc4f851e3ca839520d7f921f1f576172e39e85cb89d950098bf4e22",
+      "text": "*İKİSİNİ DE ÖLDÜR*"
+    },
+    "local/6h.json:L0015": {
+      "sourceSha256": "eb59bd8c347c2aed3090878de6f8cc84af0458f9295db132ed04a427bf7ce460",
+      "text": "*KENDİNİ ÖLDÜR*"
+    },
+    "local/6h.json:L0016": {
+      "sourceSha256": "88adde82f93fd1ab1e0bb5c6d183a9fc8aa8e68b6515b23bd2533808222863f5",
+      "text": "Bırakın onları. Zamanla alışırsınız."
+    },
+    "local/6h.json:L0017": {
+      "sourceSha256": "2ca30423f53f6f40c79b857801fce1f436f95f46a613a9b2104c011e0a24038e",
+      "text": "Ne yaptığını sanıyorsun? Hey! D-"
+    },
+    "local/6h.json:L0018": {
+      "sourceSha256": "16c5a3225ea69147d6b64da342c7f901fd9c0e65078803ce46db3e4ebde64f14",
+      "text": "Artık yetmişti. Zdrada’nın tavsiyesine uymaya karar verdin ve kendini dikenlerin üstünde öldürdün."
+    },
+    "local/7.json:L0001": {
+      "sourceSha256": "22e81fee9070fde08341208b431acd4c3771c84ed02edc043f3d0fe98d9f637f",
+      "text": "•  Justice, Müthiş İblis  •"
+    },
+    "local/7.json:L0002": {
+      "sourceSha256": "26260123d9987277e3b9053c605ede13bdf09b64263c8c0eb00ea96c0600ab6a",
+      "text": "Hey, o bulmacayı az önce sen mi çözdün? Müthiş!"
+    },
+    "local/7.json:L0003": {
+      "sourceSha256": "c82ed67e3036c6fe65fca2cbaaef65d580f6a8b6f27ff6436e59355518347635",
+      "text": "Biraz uğraştırdı. Haremime katılmak ister misin?"
+    },
+    "local/7.json:L0004": {
+      "sourceSha256": "695b7b3e09174e2a3e292262920c8a0afe8625610fdcda8f566249928cc84b48",
+      "text": "Menüden atladım geçtim. Haremime katılmak ister misin?"
+    },
+    "local/7.json:L0005": {
+      "sourceSha256": "b1fa7495d0a0bd38e8a508b61e57aaeaa223febe77a9a10531939b98aa7c433f",
+      "text": "Bana sormana bile gerek yok. Partileri asla kaçırmam."
+    },
+    "local/7.json:L0006": {
+      "sourceSha256": "772b9486c98b434ed18a1a2170fd165b1875af2a8f7d1d1ac355bf67abb3a2e8",
+      "text": "Tam benim yapacağım bir şey."
+    },
+    "local/7.json:L0007": {
+      "sourceSha256": "cbb40c693500f32f9dcae211958a98d9ffcd8e36146182b6ae960e33f36a6739",
+      "text": "Tabii, gidelim. Ne kadar kalabalık, o kadar eğlenceli, değil mi?"
+    },
+    "local/7h.json:L0001": {
+      "sourceSha256": "66796fb503394d7ce16796c986e2c671f75a522f3256f1a35c014efb0950fee5",
+      "text": "•  Azazel, Meraklı Melek  •"
+    },
+    "local/7h.json:L0002": {
+      "sourceSha256": "0231071cea08ade7b4999f8b5c4859ff28b0fe2193e905ffbd1c517a4eea79d7",
+      "text": "•  Modeus, Şehvetli İblis  •"
+    },
+    "local/7h.json:L0003": {
+      "sourceSha256": "47dc38c9e5310af049f09a0cc807b4916c5dd2ec33bb3af126f50c8dd3581650",
+      "text": "Bu zor görünüyor. Hamlelerin kusursuz sırasını bulmak için biraz deneme gerekebilir."
+    },
+    "local/7h.json:L0004": {
+      "sourceSha256": "40279b5c0774071e1f7b4db50f877d30d38d3cbd26dbd35a2c7bf4f1e114ba8f",
+      "text": "Lütfen acele etme. Bayan Modeus bana aşka dair epey çarpık görüşlerini anlatıyor."
+    },
+    "local/7h.json:L0005": {
+      "sourceSha256": "fa0f8e7be35bc8f468b7470af3882450725f17ca8c2ac2d3dde22ee00199b13b",
+      "text": "...iş şiddete dökülebilir, o yüzden ölçülü olmak önemli. Fazla seversen insanlar ölür."
+    },
+    "local/7h.json:L0006": {
+      "sourceSha256": "d29878a9ab88d42fa79c49fbfaaafffd31504d7f6d5869bd883f1c7d0875ce8d",
+      "text": "Ne kadar ilginç! Lütfen biraz daha anlat. Bütün ayrıntıları bilmek istiyorum."
+    },
+    "local/8.json:L0001": {
+      "sourceSha256": "57855d38f7817a8f3975d71fbc53646c2e0a5f627e551c5b52217e0905676d5a",
+      "text": "•  Lucifer, Cehennem’in CEO’su  •"
+    },
+    "local/8.json:L0002": {
+      "sourceSha256": "9923d71a688a1b82c81b3f45bbfcdaef14e98ab585670a47b1e44055c6aa8008",
+      "text": "Nihayet karşılaştık. Bütün sınavlarımı geçerek değerini kanıtladın."
+    },
+    "local/8.json:L0003": {
+      "sourceSha256": "33f317d29f77226b2a6219c99296a2aa6f5810870084c3031412e4fb57c63b15",
+      "text": "Ruhunu bana ada, seni en kıymetli kölem yapayım."
+    },
+    "local/8.json:L0004": {
+      "sourceSha256": "d664085555d5d315b61f43833fb1f6254cca546dd03f41ccc3dcb584adc0b64e",
+      "text": "Evet, kraliçem!"
+    },
+    "local/8.json:L0005": {
+      "sourceSha256": "ac17068a633ba4a9c9a368540f18849b641dcbac0c63ba350ff02fa2cddf1231",
+      "text": "Hayır, teşekkürler. Ama haremime katılabilirsin."
+    },
+    "local/8.json:L0006": {
+      "sourceSha256": "6cefdb20ddcc4e284bcfe14d7292dd7b02717419f00a35c2a22a7956a4bc1c9a",
+      "text": "Ne hevesli küçük bir ruh..."
+    },
+    "local/8.json:L0007": {
+      "sourceSha256": "835175d740c64f27aa5aecf751691037d933beac7b6cd95f39c43f63ac8e8b7b",
+      "text": "Sen diz çökerken alnına bir öpücük kondurdu ve hayatın eriyip gitti."
+    },
+    "local/8.json:L0008": {
+      "sourceSha256": "b748d61f15875751c686015354d790aeced94d1c7a62a190408ad300ee3395f3",
+      "text": "Neyi başarmaya çalışıyorsun? İblisleri iradene boyun eğdirebileceğini mi sanıyorsun?"
+    },
+    "local/8.json:L0009": {
+      "sourceSha256": "0532e19ab3a85d439ca383e3d755e5ed07b5d24bf2cc611ada7f93ec771089b7",
+      "text": "Bana efendim de. Konuşmadan önce de izin iste."
+    },
+    "local/8.json:L0010": {
+      "sourceSha256": "7adefc789f9a70e67d9978a21bfe82bb281b6eefbecd4c9021459895482c685f",
+      "text": "Kahve, sıra tabanlı strateji oyunları ve çikolatalı krep sunabilirim."
+    },
+    "local/8.json:L0011": {
+      "sourceSha256": "db9b5da9190e5c959d83c7e9b3369838a106a56b1bbbb2fa03c5bed3ab044546",
+      "text": "Görüyorum ki sana haddini bildirmem gerekecek."
+    },
+    "local/8.json:L0012": {
+      "sourceSha256": "fe70310d5e294dd700dfad59b7cb300d2731e997783434e79f5e7d391cb6254c",
+      "text": "Elini oynattı ve bütün kanın sirkeye dönüştü. Hissini tarif etmek zor."
+    },
+    "local/8.json:L0013": {
+      "sourceSha256": "7edcb8ea753eaa5fefdd79c91a1edf14ba6c6e468b3135b269c6f1e61322620d",
+      "text": "Gerçekten mi? Hepsi bu mu? Buraya gelip beni kreple satın almaya mı çalışıyorsun?"
+    },
+    "local/8.json:L0014": {
+      "sourceSha256": "85836e9b543f52132a42cbbeecc52fcb562ae7b2f4be144ca66c8a47b611bdb3",
+      "text": "Şanslısın, kreplere zaafım var."
+    },
+    "local/8.json:L0015": {
+      "sourceSha256": "02ede5a9ddf8404decac46d6b3dad49ae402d4e3ce73ea4debf1b912f461dc66",
+      "text": "Sanırım beni ikna ettin. Şu haremin eğlenceli olabilir aslında."
+    },
+    "local/9.json:L0001": {
+      "sourceSha256": "442764854e30d2e856479d5a984d366e93952839a80368b05e5dffe5f724f43a",
+      "text": "•  ???  •",
+      "unchangedReason": "Anonymous source speaker label; preserve the reveal boundary."
+    },
+    "local/9.json:L0002": {
+      "sourceSha256": "9ce213c81c49b5ab171e293933b663c99c4969d547d8ce37a4861f3abfee4c44",
+      "text": "•  Judgement, Başsavcı  •"
+    },
+    "local/9_1.json:L0001": {
+      "sourceSha256": "9ce213c81c49b5ab171e293933b663c99c4969d547d8ce37a4861f3abfee4c44",
+      "text": "•  Judgement, Başsavcı  •"
+    },
+    "local/9_1.json:L0002": {
+      "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
+      "text": "•  Pandemonica, Yorgun İblis  •"
+    },
+    "local/9_1.json:L0003": {
+      "sourceSha256": "00ed2262e522a61dde8c332c331a6c7f3b93e0ae4c1884d7fd5574e22b9d76a7",
+      "text": "•  Cerberus, Üçlü İblis  •"
+    },
+    "local/9_1.json:L0004": {
+      "sourceSha256": "57855d38f7817a8f3975d71fbc53646c2e0a5f627e551c5b52217e0905676d5a",
+      "text": "•  Lucifer, Cehennem’in CEO’su  •"
+    },
+    "local/9_2.json:L0001": {
+      "sourceSha256": "9ce213c81c49b5ab171e293933b663c99c4969d547d8ce37a4861f3abfee4c44",
+      "text": "•  Judgement, Başsavcı  •"
+    },
+    "local/9_2.json:L0002": {
+      "sourceSha256": "57855d38f7817a8f3975d71fbc53646c2e0a5f627e551c5b52217e0905676d5a",
+      "text": "•  Lucifer, Cehennem’in CEO’su  •"
+    },
+    "local/9_2.json:L0003": {
+      "sourceSha256": "22e81fee9070fde08341208b431acd4c3771c84ed02edc043f3d0fe98d9f637f",
+      "text": "•  Justice, Müthiş İblis  •"
+    },
+    "local/9_2.json:L0004": {
+      "sourceSha256": "66796fb503394d7ce16796c986e2c671f75a522f3256f1a35c014efb0950fee5",
+      "text": "•  Azazel, Meraklı Melek  •"
+    },
+    "local/9_3.json:L0001": {
+      "sourceSha256": "9ce213c81c49b5ab171e293933b663c99c4969d547d8ce37a4861f3abfee4c44",
+      "text": "•  Judgement, Başsavcı  •"
+    },
+    "local/9_3.json:L0002": {
+      "sourceSha256": "0231071cea08ade7b4999f8b5c4859ff28b0fe2193e905ffbd1c517a4eea79d7",
+      "text": "•  Modeus, Şehvetli İblis  •"
+    },
+    "local/9_3.json:L0003": {
+      "sourceSha256": "5630a01ef7694916b2c20e2ddda97facd3b9479ea7f24913c188bf2a503d02cd",
+      "text": "•  Malina, Huysuz İblis  •"
+    },
+    "local/9_3.json:L0004": {
+      "sourceSha256": "197dd1bafd203ab587553642f5146ecd19552f213fd63daf20a0e3fbbb6e84b8",
+      "text": "•  Zdrada, Sürtük İblis  •"
+    },
+    "local/9_4.json:L0001": {
+      "sourceSha256": "9ce213c81c49b5ab171e293933b663c99c4969d547d8ce37a4861f3abfee4c44",
+      "text": "•  Judgement, Başsavcı  •"
+    },
+    "local/9h.json:L0001": {
+      "sourceSha256": "57855d38f7817a8f3975d71fbc53646c2e0a5f627e551c5b52217e0905676d5a",
+      "text": "•  Lucifer, Cehennem’in CEO’su  •"
+    },
+    "local/9h.json:L0002": {
+      "sourceSha256": "22e81fee9070fde08341208b431acd4c3771c84ed02edc043f3d0fe98d9f637f",
+      "text": "•  Justice, Müthiş İblis  •"
+    },
+    "local/m.json:L0033": {
+      "sourceSha256": "7c62ca8f7281455d8853c7a6a534906f26d31800023e09b0704f50a09a69e823",
+      "text": "•  Kadim Yazıt  •"
+    },
+    "local/m1.json:L0001": {
+      "sourceSha256": "229555ec5959ab0efc5188c56ce487a42db263d50e6a810bfd42143191384d1c",
+      "text": "•  Beelzebub, Büyük Sinek  •"
+    },
+    "localHM/hm_1.json:L0001": {
+      "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+      "text": "•  Loremaster, Bilim İblisi  •"
+    },
+    "localHM/hm_1.json:L0002": {
+      "sourceSha256": "f74c7f1b2cc44e9d31a1b0be4696a65dc44b66f85c742824992c442aa3a67306",
+      "text": "•  Lucifer, Hizmetçi İblis  •"
+    },
+    "localHM/hm_1.json:L0003": {
+      "sourceSha256": "442764854e30d2e856479d5a984d366e93952839a80368b05e5dffe5f724f43a",
+      "text": "•  ???  •",
+      "unchangedReason": "Anonymous source speaker label; preserve the reveal boundary."
+    },
+    "localHM/hm_2.json:L0001": {
+      "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+      "text": "•  Loremaster, Bilim İblisi  •"
+    },
+    "localHM/hm_2.json:L0002": {
+      "sourceSha256": "f74c7f1b2cc44e9d31a1b0be4696a65dc44b66f85c742824992c442aa3a67306",
+      "text": "•  Lucifer, Hizmetçi İblis  •"
+    },
+    "localHM/hm_2.json:L0003": {
+      "sourceSha256": "442764854e30d2e856479d5a984d366e93952839a80368b05e5dffe5f724f43a",
+      "text": "•  ???  •",
+      "unchangedReason": "Anonymous source speaker label; preserve the reveal boundary."
+    },
+    "localHM/hm_3.json:L0001": {
+      "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+      "text": "•  Loremaster, Bilim İblisi  •"
+    },
+    "localHM/hm_3.json:L0002": {
+      "sourceSha256": "f74c7f1b2cc44e9d31a1b0be4696a65dc44b66f85c742824992c442aa3a67306",
+      "text": "•  Lucifer, Hizmetçi İblis  •"
+    },
+    "localHM/hm_3.json:L0003": {
+      "sourceSha256": "676081ac3e13a29cd344440710bcb48954501dfe9953846e392b5d6c641af73f",
+      "text": "•  Denek 67  •"
+    },
+    "localHM/hm_4.json:L0001": {
+      "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+      "text": "•  Loremaster, Bilim İblisi  •"
+    },
+    "localHM/hm_4.json:L0002": {
+      "sourceSha256": "676081ac3e13a29cd344440710bcb48954501dfe9953846e392b5d6c641af73f",
+      "text": "•  Denek 67  •"
+    },
+    "localHM/hm_5.json:L0001": {
+      "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+      "text": "•  Loremaster, Bilim İblisi  •"
+    },
+    "localHM/hm_5.json:L0002": {
+      "sourceSha256": "f74c7f1b2cc44e9d31a1b0be4696a65dc44b66f85c742824992c442aa3a67306",
+      "text": "•  Lucifer, Hizmetçi İblis  •"
+    },
+    "localHM/hm_5.json:L0003": {
+      "sourceSha256": "676081ac3e13a29cd344440710bcb48954501dfe9953846e392b5d6c641af73f",
+      "text": "•  Denek 67  •"
+    },
+    "localHM/hm_6.json:L0001": {
+      "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+      "text": "•  Loremaster, Bilim İblisi  •"
+    },
+    "localHM/hm_6.json:L0002": {
+      "sourceSha256": "676081ac3e13a29cd344440710bcb48954501dfe9953846e392b5d6c641af73f",
+      "text": "•  Denek 67  •"
+    },
+    "localHM/hm_7.json:L0001": {
+      "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+      "text": "•  Loremaster, Bilim İblisi  •"
+    },
+    "localHM/hm_7.json:L0002": {
+      "sourceSha256": "f74c7f1b2cc44e9d31a1b0be4696a65dc44b66f85c742824992c442aa3a67306",
+      "text": "•  Lucifer, Hizmetçi İblis  •"
+    },
+    "localHM/hm_7.json:L0003": {
+      "sourceSha256": "3673e190105964f8f5d94e4e4d3988f94b7aa79f4787f2c2563abb266993e290",
+      "text": "•  Justice, Elmalı Turta İblisi  •"
+    },
+    "localHM/hm_7.json:L0004": {
+      "sourceSha256": "676081ac3e13a29cd344440710bcb48954501dfe9953846e392b5d6c641af73f",
+      "text": "•  Denek 67  •"
+    },
+    "localHM/hm_8.json:L0001": {
+      "sourceSha256": "f74c7f1b2cc44e9d31a1b0be4696a65dc44b66f85c742824992c442aa3a67306",
+      "text": "•  Lucifer, Hizmetçi İblis  •"
+    },
+    "localHM/hm_8.json:L0002": {
+      "sourceSha256": "676081ac3e13a29cd344440710bcb48954501dfe9953846e392b5d6c641af73f",
+      "text": "•  Denek 67  •"
+    },
+    "localHM/hm_8.json:L0003": {
+      "sourceSha256": "442764854e30d2e856479d5a984d366e93952839a80368b05e5dffe5f724f43a",
+      "text": "•  ???  •",
+      "unchangedReason": "Anonymous source speaker label; preserve the reveal boundary."
+    }
+  }
+}
