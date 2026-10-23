@@ -1,0 +1,48 @@
+{
+  "status": "carrier planned; scene application and native rendering unverified",
+  "sourceSha256": "3e93cb06d5f6d45715a534410cb906bed0763f5ba5bc8d2c28192c31c0bfc9d2",
+  "compiledSha256": "ada87c6365ac2be008baa279676e92138fca5ddca76cc8b71649374d89271b88",
+  "originalRows": 23,
+  "appendedRows": 2,
+  "finalSourceRowTerminatorAdded": true,
+  "remaps": [
+    {
+      "nodeId": "level0:414:dialogueArray[8]",
+      "expectedIndices": [
+        19,
+        20
+      ],
+      "compiledIndices": [
+        23,
+        24
+      ],
+      "sourceIds": [
+        "local/m1.json:L0020",
+        "local/m1.json:L0021"
+      ],
+      "lines": [
+        {
+          "sourceId": "local/m1.json:L0020",
+          "startUtf16": 0,
+          "endUtf16": 19,
+          "logical": "COMPILED FIRST LINE"
+        },
+        {
+          "sourceId": "local/m1.json:L0021",
+          "startUtf16": 0,
+          "endUtf16": 31,
+          "logical": "Press [ENTER or A] to continue."
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Not a validated translation pack or an installation transaction.",
+    "Caller must bind layout metrics, native object version and all consumers.",
+    "More than two explicit lines requires another supported layout solution."
+  ],
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "sourceId": "local/m1.json:L0020",
+  "scope": "Synthetic opening route; confirms appended table rows and native two-slot assembly, not long-line fitting.",
+  "recipeSha256": "4e593ef4eae44101072b67d26aff3794c92ab5e77f17fee4b08ab92ae6b9f8b4"
+}

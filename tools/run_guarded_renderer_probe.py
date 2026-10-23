@@ -9,6 +9,8 @@ ap.add_argument('--capture-backend',choices=['oculix','native-window'],default='
 ap.add_argument('--probe-pack',type=Path,default=ROOT/'evidence/renderer-probe-01/pack')
 ap.add_argument('--font-patch',type=Path)
 ap.add_argument('--composed-bundle',type=Path,help='Verified Russian draft bundle; applies all payload files temporarily')
+ap.add_argument('--dialogue-pair',type=Path,help='Verified appended-row opening scene/table diagnostic; capture only')
+ap.add_argument('--test-failure-after-dialogue-write',action='store_true')
 ap.add_argument('--test-failure-after-bundle-writes',type=int,help='Inject failure after this many bundle writes; never launches')
 ap.add_argument('--advance-once',action='store_true')
 ap.add_argument('--advance-reviewed-sample',help='Exact registered probe locale; one guarded Return after the sample dialogue')
@@ -31,6 +33,10 @@ ap.add_argument('--test-failure-after-table',action='store_true',help='Exercise 
 ap.add_argument('--start-from-configuration',action='store_true');args=ap.parse_args()
 if args.composed_bundle and (args.font_patch or args.phase1_repair or args.secret_path_repair):
     raise ValueError('Composed bundle cannot be mixed with individual native layers')
+if args.dialogue_pair and (args.composed_bundle or args.font_patch or args.phase1_repair or args.secret_path_repair or args.advance_once or args.capture_backend!='native-window'):
+    raise ValueError('Dialogue pair requires isolated native capture without other layers or progression')
+if args.test_failure_after_dialogue_write and not args.dialogue_pair:
+    raise ValueError('Dialogue failure injection requires a dialogue pair')
 if args.opening_reviewed_sample and (not args.advance_once or not args.font_patch or args.composed_bundle or args.advance_to_main_menu or args.opening_reference_locale!='en' or args.initial_screen!='opening-prompt' or args.capture_backend!='native-window'):
     raise ValueError('Bound opening requires an isolated native font probe with one advance')
 if args.advance_reviewed_sample and (not args.advance_once or not args.font_patch or args.composed_bundle or args.advance_to_main_menu or args.initial_screen!='opening-prompt' or args.opening_reference_locale!='en' or args.capture_backend!='native-window'):
@@ -62,7 +68,13 @@ backup=run/'original-m1.bin';backup.write_bytes(original)
 sys.path.insert(0,str(ROOT))
 from helltaker_localization import core
 bundle_swap=bundle_verification=None
-if args.composed_bundle:
+pair_swap=pair_verification=None
+if args.dialogue_pair:
+    from tools.dialogue_scene_runtime import prepare as prepare_pair
+    pair_swap,pair_verification=prepare_pair(args.dialogue_pair,runtime,run/'dialogue-backup')
+    core.require(pair_verification['scene']=='level0' and pair_verification['table']=='local/m1.json','Capture-only pair must target the opening scene/table')
+    probe=next(after for name,path,before,after in pair_swap.rows if name=='local/m1.json')
+elif args.composed_bundle:
     from tools.composed_bundle_runtime import prepare
     bundle_swap,bundle_verification=prepare(args.composed_bundle,runtime,run/'bundle-backup')
     probe=next(after for name,path,before,after in bundle_swap.rows if name=='local/m1.json')
@@ -70,11 +82,16 @@ else:
     core.verify_pack(args.probe_pack)
     probe=(args.probe_pack/'files/local/m1.json').read_bytes()
 state={'status':'prepared','beforeSha256':sha(original),'probeSha256':sha(probe),'probePack':str(args.probe_pack.resolve()),'target':str(target),'backup':str(backup),'restoration':'pending'}
+if pair_swap:
+    state['dialoguePair']={'path':str(args.dialogue_pair.resolve()),'verification':pair_verification,'files':pair_swap.receipt}
+    state['probePack']=None
 state['arguments']=sys.argv[1:]
 if bundle_swap:
     state['composedBundle']={'path':str(args.composed_bundle.resolve()),'verification':bundle_verification,'files':bundle_swap.receipt}
     state['probePack']=None
 state['recipes']={name:sha((ROOT/'tools'/name).read_bytes()) for name in ['run_guarded_renderer_probe.py','probe_advance_opening.swift','probe_start_configuration.swift','probe_window_inventory.swift','probe_opening_guard.py','probe_menu_guard.py','probe_chapter_guard.py','probe_examtaker_intro_guard.py','probe_phase1_guard.py']}
+if pair_swap:
+    state['recipes'].update({name:sha((ROOT/'tools'/name).read_bytes()) for name in ['dialogue_scene_runtime.py','build_dialogue_scene_plan.py','composed_bundle_runtime.py']})
 if bundle_swap:
     state['recipes'].update({name:sha((ROOT/'tools'/name).read_bytes()) for name in ['composed_bundle_runtime.py','compose_native_bundle.py','verify_unity_roundtrip.py']})
 font_target=font_original=font_payload=None
@@ -135,7 +152,11 @@ def capture_frame(destination):
     if len(matches)!=1:raise RuntimeError('Expected exactly one current task-owned Helltaker window')
     subprocess.run(['/usr/sbin/screencapture','-x','-o','-l',str(matches[0]['kCGWindowNumber']),str(destination)],check=True,timeout=10)
 try:
-    if bundle_swap:
+    if pair_swap:
+        pair_swap.apply(1 if args.test_failure_after_dialogue_write else None)
+        state['dialoguePair']['installedPayloadVerified']=True
+        record()
+    elif bundle_swap:
         bundle_swap.apply(args.test_failure_after_bundle_writes)
         state['composedBundle']['installedPayloadVerified']=True
         record()
@@ -293,7 +314,9 @@ finally:
         try:proc.wait(timeout=10)
         except subprocess.TimeoutExpired:proc.kill();proc.wait(timeout=5)
     state['processExitCode']=None if proc is None else proc.poll()
-    if bundle_swap:
+    if pair_swap:
+        state['restoration']='passed' if pair_swap.restore() else 'blocked: dialogue pair restoration incomplete; backups retained'
+    elif bundle_swap:
         state['restoration']='passed' if bundle_swap.restore() else 'blocked: bundle restoration incomplete; backups retained'
     elif target.read_bytes()==probe:
         core.atomic_write(target,original)

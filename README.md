@@ -912,3 +912,13 @@ This closes the handled-exception rollback gap, not native rendering. Independen
 atomic replacements are not a multi-file transaction; a killed process or power
 loss still requires recovery from retained backups. No game was launched in these
 two application tests.
+
+`tools/build_dialogue_opening_probe.py` produces a recognizable appended-row
+opening pair. The guarded runner's `--dialogue-pair` path accepts only the opening
+scene/table, rejects other layers and progression, and restores both resources.
+`evidence/dialogue-opening-review-01` records a real capture: appended rows 23/24
+display `COMPILED FIRST LINE` above the intact ENTER/A prompt. The runner's own
+between-write failure injection launches no game and restores both files; all
+12 focused tests pass. Original and preview baselines were verified afterward.
+This proves native appended-row dispatch and the existing two-slot newline, not
+measured long-line wrapping, shaped encoding or continuation on the new path.

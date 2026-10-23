@@ -1,0 +1,24 @@
+{
+  "status": "native appended-row dispatch and two-slot newline verified; long-line layout pending",
+  "runtime": "evidence/dialogue-opening-runtime-01",
+  "failureInjection": "evidence/dialogue-opening-failure-01",
+  "frameSha256": "b6932f25da06664b686d345fbdc52d238285b22da811fac8cb5171307df0681a",
+  "visualReview": "COMPILED FIRST LINE visible above intact ENTER/A prompt on separate baselines. Full frame reviewed without notification cropping.",
+  "boundary": "Original table prefix retained; level0 GoalSprite node 8 now selects appended indices [23,24]. Native engine newline connects these rows. This verifies dispatch/assembly, not automatic long-line fitting.",
+  "validation": {
+    "unitTestsPassed": 12,
+    "runnerFailure": "Injected between pair writes; no game process launched; both restored.",
+    "runtimeCapture": "Exact pair installed; native capture reviewed; task process ended; both restored.",
+    "originalNativeFiles": 258,
+    "originalTables": 47,
+    "previewNativeFiles": 258,
+    "previewTables": 47,
+    "allHashesMatch": true
+  },
+  "limits": [
+    "No Return was sent on this new sample; continuation untested for the appended-row path.",
+    "No shaped PUA encoding or font changes in this diagnostic.",
+    "More than two explicit lines still rejected; full layout gate remains open.",
+    "No textures, original game files, engine or authored translations changed."
+  ]
+}
