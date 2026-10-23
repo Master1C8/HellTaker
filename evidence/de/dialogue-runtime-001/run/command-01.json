@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "native-window.png",
+  "sha256": "52ac1b1831dfef6e3b5fdb18fe105f24a6435d10d7fb51c5e0c44e1ade2f2c14",
+  "crops": [
+    [
+      440,
+      580,
+      840,
+      642
+    ]
+  ],
+  "observedState": "German opening prompt complete: Ihr findet Euch von Leere umgeben / Dr\u00fcckt [ENTER or A], um fortzufahren. Umlaut and control token intact; no clipping or notification.",
+  "verticalTolerance": 0
+}

@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "pid": 93687,
+  "stateKey": "review-return",
+  "referenceSha256": "52ac1b1831dfef6e3b5fdb18fe105f24a6435d10d7fb51c5e0c44e1ade2f2c14",
+  "frameSha256": "fa05445b3c7b3fb9c77ba38bbe3b9ddbc6df80346f72ec6c2423f412a6ee7945",
+  "observedState": "German opening prompt complete: Ihr findet Euch von Leere umgeben / Drückt [ENTER or A], um fortzufahren. Umlaut and control token intact; no clipping or notification.",
+  "verticalAlignment": 0,
+  "cropErrors": [
+    0.0
+  ]
+}

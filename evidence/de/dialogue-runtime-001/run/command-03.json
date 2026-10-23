@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-02.png",
+  "sha256": "d67fb91922d8cdd24394ef4df2c6ef6c5b922bbb2101ee537e5f0088636d14b0",
+  "crops": [
+    [
+      460,
+      606,
+      820,
+      640
+    ]
+  ],
+  "observedState": "Main menu shows NEW GAME selected; activate narrative. Menu excluded from acceptance.",
+  "verticalTolerance": 0
+}

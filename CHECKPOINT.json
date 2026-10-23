@@ -1323,13 +1323,13 @@
       "inventorySha256": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
       "glossarySha256": "0b9ed052842cc2f059c593fabd61569cc3803cfd0cc898edc90cb286ba77415a",
       "feasibilityMatrix": "evidence/feasibility-matrix.json",
-      "feasibility": "Full-corpus cmap, shaping/layout, native reinsertion and reversible preview installation passed; actual German gameplay acceptance pending.",
+      "feasibility": "Full-corpus resources and reversible installation passed; bounded native dialogue acceptance recorded.",
       "requiredRecords": 516,
       "authoredRecords": 516,
       "address": "Informal du; Cerberus plural ihr/wir; professional Pandemonica Sie, domestic du; courtly narrator Ihr/Euch. Female Azazel/Loremaster with grammatical der Engel.",
       "editorial": "Full author review plus one source-faithful Malina resource-fit correction; cycle-001 independent review remains pending, cycle-002 supersedes the changed row and its dependencies.",
       "resources": "All 402 body blocks fit: 398 at size 36, three at 34, one at 32. Original font retained. Native header/choice/bold and progression acceptance pending.",
-      "runtime": "not-run",
+      "runtime": "Partial native acceptance: 37 source IDs in 22 reviewed frames, 34 guarded keys. Opening and chapters I–IV recruitment success branches passed, including corrected size-32 Malina greeting. Remaining scenes/platforms pending.",
       "next": "Complete independent review and artifact-bound native/platform acceptance; continue remaining locale authoring.",
       "wording": "translations/de/wording.json",
       "compiledDraft": "translations/de/translation.json",
@@ -1342,7 +1342,8 @@
       "nativeCandidate": "build/de-dialogue-native-001",
       "resourceEvidence": "evidence/de/dialogue-native-001.json",
       "installationEvidence": "evidence/de/dialogue-installation-001/report.json",
-      "resourceFitAudit": "evidence/de/cycle-002/semantic-delta.json"
+      "resourceFitAudit": "evidence/de/cycle-002/semantic-delta.json",
+      "runtimeEvidence": "evidence/de/dialogue-runtime-001/review.json"
     }
   }
 }

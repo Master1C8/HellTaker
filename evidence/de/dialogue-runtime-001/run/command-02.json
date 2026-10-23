@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-01.png",
+  "sha256": "20357fb70b03afe09824af290c7c10f003a299b7ebb4ad11a01bc652cc319230",
+  "crops": [
+    [
+      400,
+      550,
+      880,
+      642
+    ]
+  ],
+  "observedState": "Beelzebub German introduction complete; bold Gro\u00dfe and body gegr\u00fc\u00dft render sharp S and umlaut correctly, no clipping.",
+  "verticalTolerance": 0
+}

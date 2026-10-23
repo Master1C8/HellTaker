@@ -1,0 +1,21 @@
+{
+  "action": "return",
+  "reference": "after-22.png",
+  "sha256": "687149011dfd7d309b0b57f1b7ae0bd2497c8898a68105396d794c97fe1fc41f",
+  "crops": [
+    [
+      335,
+      585,
+      945,
+      640
+    ],
+    [
+      420,
+      668,
+      860,
+      730
+    ]
+  ],
+  "observedState": "Modeus success response fully visible in two rows",
+  "verticalTolerance": 0
+}
