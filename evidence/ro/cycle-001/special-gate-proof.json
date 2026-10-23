@@ -1,0 +1,14 @@
+{
+  "locale": "ro",
+  "status": "passed-author-pretranslation-gate; not independent or runtime acceptance",
+  "records": 515,
+  "review": "All 515 source/target pairs read in two complete bounded batches (260 and 255). All 14 case decisions checked against target context. Four consolidated corrections repair the game idiom, rhythm-game genre reference, skipping syntax and pancake-praise idiom. Original choice identities and outcome logic retained.",
+  "snapshotTargetSha256": "79eb465430608789c201484088885137a9b28581d4578ad7c57305f30188dbe9",
+  "snapshotDecisionsSha256": "e3350698ff2fd71f6e362217e092d9f3e46b2b6b17c0fd689a4cb21175b9af39",
+  "ordinaryRowAbsent": "local/m.json:L0031",
+  "correctionDelta": "evidence/ro/cycle-001/correction-delta.json",
+  "limits": [
+    "Original-font character coverage only; full layout and native acceptance pending.",
+    "Independent review pending."
+  ]
+}

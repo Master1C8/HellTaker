@@ -75,7 +75,7 @@
     },
     "local/4.json": {
       "2": "Minunat, alți idioți fără creier... Nu ți-am mai văzut mutra aia hidoasă.",
-      "3": "Ce jocuri faci?",
+      "3": "Ce joc încerci să joci?",
       "4": "Mi-ar plăcea să mă joc cu tine.",
       "5": "Ce deliciu. Te rog, mai insultă-mă.",
       "6": "Adică... jocuri video? Sigur, de ce nu. Dacă n-ai nimic împotriva strategiilor pe ture.",
@@ -99,7 +99,7 @@
       "7": "Ghinion, vin oricum. Hai, încearcă să mă oprești."
     },
     "local/5h.json": {
-      "3": "Ce? N-ai mai jucat prin temnițe în ritmul muzicii?",
+      "3": "Ce? N-ai mai jucat vreun joc de explorat temnițe bazat pe ritm?",
       "4": "Dacă nu-ți convine ritmul țepilor, șutează niște pietre până când îți convine.",
       "5": "Pute a fum aici. Zdrada trebuie să fie aproape.",
       "6": "O, nu... Te rog, nu..."
@@ -224,7 +224,7 @@
       "7": "O! Văd că știi ce-i bun în viață!",
       "8": "Pot confirma că Lucy e cea mai bună dintre toate.",
       "9": "E inteligentă, harnică și încearcă să mă asasineze doar de două ori pe săptămână.",
-      "10": "Și nici să nu mă pornești despre calitatea clătitelor ei.",
+      "10": "Iar despre calitatea clătitelor ei aș putea vorbi la nesfârșit.",
       "11": "Dar mă tem că n-o poți avea. N-aș renunța niciodată la fata mea preferată."
     },
     "localHM/hm_7.json": {
@@ -331,7 +331,7 @@
       "21": "Dacă tot ne-am abătut atât de mult de la ritual, aș putea să încerc."
     },
     "local/9h.json": {
-      "3": "Dacă nu reușești, sari peste din meniul de pauză. N-am chef să stau aici toată ziua.",
+      "3": "Dacă nu reușești, poți sări peste partea asta din meniul de pauză. N-am chef să stau aici toată ziua.",
       "4": "Ia uite ce dezordine. Se pare că n-a mai folosit nimeni poarta Iadului de ceva vreme...",
       "5": "Mă întreb cum ai ajuns tu aici, de fapt.",
       "6": "Se pare că poate face minuni. Doar a reușit cumva să te scoată din birou.",
@@ -522,7 +522,8 @@
       "46": "SFÂRȘIT"
     },
     "local/m.json": {
-      "34": "Fragment de ritual. Cunoaștere interzisă, fără îndoială."
+      "34": "Fragment de ritual. Cunoaștere interzisă, fără îndoială.",
+      "31": "Mulțumim că ai jucat!"
     },
     "local/m1.json": {
       "2": "Salutări, micuțule. Te rog, nu mă lua în seamă.",

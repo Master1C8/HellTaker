@@ -1,0 +1,26 @@
+[
+  {
+    "id": "local/4.json:L0003",
+    "before": "Ce jocuri faci?",
+    "after": "Ce joc încerci să joci?",
+    "reason": "Replace the unnatural Ce jocuri faci with a suspicious game idiom; preserve the bridge to the flirtatious play-with-you response."
+  },
+  {
+    "id": "local/5h.json:L0003",
+    "before": "Ce? N-ai mai jucat prin temnițe în ritmul muzicii?",
+    "after": "Ce? N-ai mai jucat vreun joc de explorat temnițe bazat pe ritm?",
+    "reason": "Restore the reference to a rhythm-based dungeon-crawler game genre, rather than implying physically playing in dungeons."
+  },
+  {
+    "id": "local/9h.json:L0003",
+    "before": "Dacă nu reușești, sari peste din meniul de pauză. N-am chef să stau aici toată ziua.",
+    "after": "Dacă nu reușești, poți sări peste partea asta din meniul de pauză. N-am chef să stau aici toată ziua.",
+    "reason": "Give sari peste its required object while retaining the menu-skipping instruction and impatience."
+  },
+  {
+    "id": "localHM/hm_6.json:L0010",
+    "before": "Și nici să nu mă pornești despre calitatea clătitelor ei.",
+    "after": "Iar despre calitatea clătitelor ei aș putea vorbi la nesfârșit.",
+    "reason": "Replace the literal and unnatural nu mă pornești despre calitatea with the Romanian expression for endless praise."
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "locale": "ro",
+  "status": "passed static draft validation; not release acceptance",
+  "packFingerprint": "21085d8b0406d91ba585ffbbc959f3fca983d89eb116790a8f06d78fc27350d4",
+  "files": 47,
+  "authoredRowsMatched": 516,
+  "excludedAndProtectedRowsUnchanged": 70,
+  "physicalLineEndingsUnchanged": 586,
+  "correctionBatch": "All four proposed target changes compile together; unchanged target rows preserved exactly.",
+  "pending": [
+    "Corpus layout and native resources",
+    "Independent review",
+    "Installation/restoration",
+    "Native dialogue/roatform acceptance",
+    "Final packaging"
+  ]
+}
