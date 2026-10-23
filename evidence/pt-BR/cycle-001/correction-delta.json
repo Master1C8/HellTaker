@@ -1,0 +1,20 @@
+[
+  {
+    "id": "local/1.json:L0005",
+    "before": "Que tal eu servir VOCÊ, para variar?",
+    "after": "Que tal eu servir VOCÊ em vez disso?",
+    "reason": "Restore the reversal of who serves whom; para variar introduced an unsupported implication of repeated routine."
+  },
+  {
+    "id": "local/10_lu.json:L0003",
+    "before": "Mais uma fornada de panquecas pronta, pelo visto.",
+    "after": "Mais uma leva de panquecas pronta, pelo visto.",
+    "reason": "Use batch-neutral leva; fornada suggests oven baking, unsupported by the source and the following airborne pancake-flipping dialogue."
+  },
+  {
+    "id": "localHM/hm_0.json:L0004",
+    "before": "Certo dia, o protagonista acorda de um sonho.",
+    "after": "Certo dia, o protagonista acorda com um sonho.",
+    "reason": "Restore with a dream and its opening callback; de um sonho instead says waking from a dream and loses the parallel with local/m1.json:L0012 before the nightmare reversal."
+  }
+]

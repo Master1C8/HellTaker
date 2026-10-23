@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "locale": "pt-BR",
-  "status": "pretranslation gate pending complete semantic review",
+  "status": "author pretranslation gate passed; independent review pending",
   "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
   "inputs": {
     "resources/source.json": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
     "resources/dialogue-scope.json": "dc6a109e74929b7cad94ff7a111ecfe617177249275278828adf370268ada1d0",
     "resources/special-scenes.json": "4fbc7a1477592f442c3d602ee89dab65110c795cd8a734b21b197eff8ac74b60",
     "data/games/helltaker/locales/pt-BR.json": "57da7be8a1baf90ae1b5ee0bafce11cefca2b6ba58476338c44887847f46217b",
-    "translations/pt-BR/translation.json": "f4ce4d05b81b5df446834a2b090e717e6ba7623c5637172ff2e0d8445f7cf27e"
+    "translations/pt-BR/translation.json": "2aa10375aeeb2916b343e10499452fa80a132bde973978ef671e3afa0bdc5380"
   },
   "gateRecordCount": 515,
   "cases": {
     "subject-666": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Keep Cobaia 66, lote experimental 6, Três seis, death of 66 and correction to Cobaia 67. Preserve Cobaia não-66 and anonymous labels until the source reveal. Grammatical cobaia does not change male personal agreement.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -22,7 +22,7 @@
         "localHM/hm_0.json:L0001": "7e34a87b674a71f48f91de74f7d4572e416d02449707fd454c90c4b4e6eea28f",
         "localHM/hm_0.json:L0002": "0a5e05b0732377159de43f8a5da63f1cece846b93a38fe75f3a082fc32d4831a",
         "localHM/hm_0.json:L0003": "e009ec6f32e70585f11b4d3bdc63ed86e8cc453b499bdc528a3182d757eedc40",
-        "localHM/hm_0.json:L0004": "8fbfbea5c2df046c1cec7664b8ed251a7548396431dbe6792808e3b851be59ee",
+        "localHM/hm_0.json:L0004": "547e3b760e9206daaff685586794d9b61208923821a0bd9ac95d1508c38b64da",
         "localHM/hm_0.json:L0005": "51434202157c251d4bee11bca9108974cfa9fd6b6dbb845501fc8cce374e6e81",
         "localHM/hm_0.json:L0006": "85803aff176a2bde7dc27748b8e0b25dc42d7b87c04310b98fd6fd081eb8e91d",
         "localHM/hm_1.json:L0001": "03c2472698cb1a206779c91af432ad1ce9e5844a4f5da6d8fc5e3af53ad405ec",
@@ -68,7 +68,7 @@
       }
     },
     "sin-chain-labels": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Keep ego, ganância, luxúria and desespero in order, uppercase threats and Máquina do Pecado. Punishment is postponed, not cancelled. Excluded Latin phase labels remain unchanged.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -127,7 +127,7 @@
       }
     },
     "romance-inversion": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Romantic comedy and an ordinary date are perversions to Modeus; loving too much literally kills. Keep direct proposal, knee threat and recruitment response distinct.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -159,7 +159,7 @@
       }
     },
     "skip-meta": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Preserve menu skipping references and distinct MATE AS DUAS / MATE-SE choices. Original branch identities, including anomalous source outcome, remain unchanged.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -202,7 +202,7 @@
       }
     },
     "abyss-ritual": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Preserve false Rei do Inferno offer, portal de banimento sem volta, confinement, absence of madness, darkness, loneliness, delayed form reveal, interrupted titles and unreliable narration. Ritual inputs unchanged.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -304,7 +304,7 @@
       }
     },
     "maid-callback": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Justice proposes brincar de empregada; Lucifer later is a Demônia Empregada and wants her crown back. Preserve ownership direction and implied offer to make Lucifer a slave.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -341,7 +341,7 @@
       }
     },
     "justice-name": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Justice remains a proper name. Preserve a Demônia Incrível and a Demônia da Torta de Maçã. Falando no diabo contrasts with bênção.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -372,7 +372,7 @@
       }
     },
     "service-and-coffee": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Professional Pandemonica uses o senhor and polite forms; domestic speech uses você. Preserve serving direction, 1 to 10 rating, first ten, tired/sadistic change, broken fingers, exact 5:15pm and espresso duplo.",
       "positive": "Offering to serve leads to coffee; rating ten retains the surprised response; coffee changes the persona.",
       "negative": "Reject swapped service roles, altered rating range or a softened threat that removes the reversal.",
@@ -382,7 +382,7 @@
         "local/1.json:L0002": "ec851b223ecd865cdfb9d24dd560686af070648538f17eb9d69df69b995dd958",
         "local/1.json:L0003": "02cba823ea82c6048babea44a44ff12a63daddde36431153a3eb17b8dc778f87",
         "local/1.json:L0004": "a99ee52c1d738848be10075a987dc35e6cfc8ffe110ac2387cf5648a71c8a1b6",
-        "local/1.json:L0005": "cfa0ba4ea648692a3fa9707c762a4cf082a4a8f1e5d5b233800c97a3ae38bea5",
+        "local/1.json:L0005": "4cc0052e5d22476fb6dcbdc982c1f538b9fe7d5fe847fa393aaa8ac7e36a0303",
         "local/1.json:L0006": "53757bee273670140e702bd058ad4f05475a1325cbf02e40a86dce666fd4a53d",
         "local/1.json:L0007": "6a9e3e53679749e118703c16a9911b06a24d1047d283efb28e6868918742245d",
         "local/1.json:L0008": "65460141194c2df85e278d8c7cad83429f861390daab75bf41c1a956f55f669e",
@@ -412,7 +412,7 @@
       }
     },
     "gaming-double-meaning": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Qual é o seu jogo / jogar com você resolves into estratégia por turnos. Preserve masochistic choice and lethal rejection. Necrópole is a faction. Rhythm advice uses kicking rocks and espinhos.",
       "positive": "The play-together choice reaches the strategy-game response; asking for insults reaches the original fatal branch.",
       "negative": "Reject a translation that removes the flirtation, turns strategies into a sexual activity, or changes spike timing advice.",
@@ -476,7 +476,7 @@
       }
     },
     "angel-self-deception": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Azazel/Loremaster remain female despite grammatical anjo. Preserve curiosity, student past, disguise claim, missing halo, hesitation and denial without early disclosure.",
       "positive": "Looking for angels retains the heaven/departure result; Loremaster interrupts her own halo realization.",
       "negative": "Reject explicit confirmation that the disguise story is true or an explanatory addition revealing the fall before the source does.",
@@ -548,7 +548,7 @@
       }
     },
     "pancake-and-pie-bargain": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Distinguish panquecas, panquecas de chocolate and tortas de maçã. Preserve reward, refusal to surrender Lucy, nós-to-Lucy blame shift and Justice producing another pie.",
       "positive": "Food offer persuades Lucifer; the promised pies have been eaten and Justice supplies a fresh pie.",
       "negative": "Reject giving away Lucy, treating pancakes and apple pies as interchangeable, or assigning the eating to Subject 67.",
@@ -556,7 +556,7 @@
       "targetBindings": {
         "local/10_lu.json:L0001": "3f9c7742ad933f085394a39754c95d39b2f3a18cc37126a7949c6f0ea07108de",
         "local/10_lu.json:L0002": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
-        "local/10_lu.json:L0003": "9c5ac2391bdf1f67d4b8dea137ef7c6c970836b0c200a58e7c5b11f79256f67f",
+        "local/10_lu.json:L0003": "5c493e7264cb072d12eb65786e1226d3c2f4860d2d7e561637edf9b8bb85b31c",
         "local/10_lu.json:L0004": "c5797e07f1701d2fd96fbb18c0133b0cd2d8d74326e64d712f3839568d9605b1",
         "local/10_lu.json:L0005": "63f30608f79dceedfa9c3f226d9cf779678cb13f77daaf4ac7ab15393fb7ff21",
         "local/10_lu.json:L0006": "e42b24158a07a4274bba6ca264d6d53580aed8e292e7c7551017b0f8abdc5c82",
@@ -615,7 +615,7 @@
       }
     },
     "blindness-and-shades": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Justice says sou cega. The 10 pratas wager does not establish laser vision. Preserve sunglasses question and his evasion.",
       "positive": "Justice explains her own shades and asks him about his; his reply remains evasive.",
       "negative": "Reject attributing blindness to Helltaker or confirming he has laser vision.",
@@ -636,7 +636,7 @@
       }
     },
     "domestic-epilogue": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Keep domestic food routine, threats, sexual humor and profanity. Address Cerberus as vocês; collective speech uses nós or a gente. Police are women and still have questions. Abrir remains ending choice.",
       "positive": "Open remains the ending branch; pancakes do not erase the police questions.",
       "negative": "Reject changing who caused the trouble, turning the punishment invitation into fear, or exchanging open and do-not-open outcomes.",
@@ -692,7 +692,7 @@
       }
     },
     "recruitment-choice-consequences": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Keep choices distinct from consequences, including polite choices causing death. Preserve collective Cerberus, speaker identities and action direction.",
       "positive": "Each original choice index still resolves to the same ordered outcome and complete response group.",
       "negative": "Reject swapping choices, removing lethal consequences, or rewriting a deceptive label to describe its result.",
@@ -702,7 +702,7 @@
         "local/1.json:L0002": "ec851b223ecd865cdfb9d24dd560686af070648538f17eb9d69df69b995dd958",
         "local/1.json:L0003": "02cba823ea82c6048babea44a44ff12a63daddde36431153a3eb17b8dc778f87",
         "local/1.json:L0004": "a99ee52c1d738848be10075a987dc35e6cfc8ffe110ac2387cf5648a71c8a1b6",
-        "local/1.json:L0005": "cfa0ba4ea648692a3fa9707c762a4cf082a4a8f1e5d5b233800c97a3ae38bea5",
+        "local/1.json:L0005": "4cc0052e5d22476fb6dcbdc982c1f538b9fe7d5fe847fa393aaa8ac7e36a0303",
         "local/1.json:L0006": "53757bee273670140e702bd058ad4f05475a1325cbf02e40a86dce666fd4a53d",
         "local/1.json:L0007": "6a9e3e53679749e118703c16a9911b06a24d1047d283efb28e6868918742245d",
         "local/1.json:L0008": "65460141194c2df85e278d8c7cad83429f861390daab75bf41c1a956f55f669e",
@@ -799,11 +799,11 @@
   },
   "address": "Brazilian você/te in familiar speech; vocês for Cerberus. Professional Pandemonica uses o senhor and polite forms, domestic speech você. Narrator is courteous. Grammatical anjo and cobaia do not change female angel or male subject identities.",
   "technical": "Logical Unicode, original stable IDs and branch/ritual identity. Static original-font cmap checked separately; final corpus layout and actual Brazilian Portuguese runtime remain unverified.",
-  "pretranslationGate": "needs-review",
+  "pretranslationGate": "passed-author-review",
   "pending": [
-    "Full author semantic pass and all-case decision acceptance",
     "Independent diff review",
     "Corpus resources, installation and native/platform acceptance",
     "Final packaging"
-  ]
+  ],
+  "pretranslationEvidence": "evidence/pt-BR/cycle-001/special-gate-proof.json"
 }

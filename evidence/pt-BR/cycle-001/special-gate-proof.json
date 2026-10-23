@@ -1,0 +1,14 @@
+{
+  "locale": "pt-BR",
+  "status": "passed-author-pretranslation-gate; not independent or runtime acceptance",
+  "records": 515,
+  "review": "All 515 source/target pairs read in five bounded batches. All 14 case decisions checked against final wording. Three corrections checked against source context and native consumer bindings: service choice, pancake cooking conversation and opening dream/nightmare callback.",
+  "snapshotTargetSha256": "4b6caad6d42f555faec967fbb001344dfe01f1e149f04d8881b522a866bf5bdf",
+  "snapshotDecisionsSha256": "977275152a180dc51caa625458d56ee3f2638244fa59e8475cce1bb4f7dd177f",
+  "ordinaryRowAbsent": "local/m.json:L0031",
+  "correctionDelta": "evidence/pt-BR/cycle-001/correction-delta.json",
+  "limits": [
+    "Original-font character coverage only; full layout and native acceptance pending.",
+    "Independent review pending."
+  ]
+}

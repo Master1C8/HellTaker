@@ -4,7 +4,7 @@
   "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
   "glossarySha256": "57da7be8a1baf90ae1b5ee0bafce11cefca2b6ba58476338c44887847f46217b",
   "status": "draft",
-  "scope": "Partial authoring batch; cannot build a complete translation pack.",
+  "scope": "All 516 dialogue-scope records; menus and settings excluded. Author semantic pass complete; independent review pending.",
   "translations": {
     "local/1.json:L0001": {
       "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
@@ -24,7 +24,7 @@
     },
     "local/1.json:L0005": {
       "sourceSha256": "e866600768e02c4cb4a517d38ee6bd193d6327b18097e0ce096069820ad85060",
-      "text": "Que tal eu servir VOCÊ, para variar?"
+      "text": "Que tal eu servir VOCÊ em vez disso?"
     },
     "local/1.json:L0006": {
       "sourceSha256": "4d0ca771d956931bf555845986587c7b0c458765a9e3d93c2ac4bb34791db83f",
@@ -287,7 +287,7 @@
     },
     "local/10_lu.json:L0003": {
       "sourceSha256": "796b6ec29393ad2823a3d9bf2b89992eeabacbb76009e37521b0029fe3d0a066",
-      "text": "Mais uma fornada de panquecas pronta, pelo visto."
+      "text": "Mais uma leva de panquecas pronta, pelo visto."
     },
     "local/10_lu.json:L0004": {
       "sourceSha256": "8000825138b20a57c664a498f03444820b4bfb296b7b2167eafbf8591bc33379",
@@ -1584,6 +1584,10 @@
       "sourceSha256": "e12ab1e92070a4561b552b7bce76d33fdaeff7790f42daa1a8213fbb4c514b25",
       "text": "Ah, qual é. Tenho certeza de que você ia gostar de brincar de empregada."
     },
+    "local/m.json:L0031": {
+      "sourceSha256": "8837545315de75bb3be930f306efd46ada6b9d3fcf419e019794a704aa297237",
+      "text": "Obrigado por jogar!"
+    },
     "local/m.json:L0033": {
       "sourceSha256": "7c62ca8f7281455d8853c7a6a534906f26d31800023e09b0704f50a09a69e823",
       "text": "•  Inscrição Antiga  •"
@@ -1670,7 +1674,7 @@
     },
     "localHM/hm_0.json:L0004": {
       "sourceSha256": "a8cc5803e33959fbd4c30dcc4ad7525c41e8ad69591f6c617ea3d5ac461ecd3f",
-      "text": "Certo dia, o protagonista acorda de um sonho."
+      "text": "Certo dia, o protagonista acorda com um sonho."
     },
     "localHM/hm_0.json:L0005": {
       "sourceSha256": "0f0909f8ac03b9161bbef89b430fa5fa453b708d3703119ce9b6b4e4a01b72ea",
