@@ -1,0 +1,20 @@
+[
+  {
+    "id": "local/10_ma.json:L0005",
+    "before": "Bijna alles wat de mensheid heeft gemaakt is een afgeraffeld vervolg of een waardeloze kopie.",
+    "after": "Bijna alles wat de mensheid heeft gemaakt is een afgeraffeld vervolg of een kutkopie.",
+    "reason": "Restore the profanity in shitty ripoff and Malina’s abrasive gamer voice; waardeloze kopie softened the source insult."
+  },
+  {
+    "id": "local/11_1.json:L0025",
+    "before": "Ik heb een idee! Ik laat je mijn kasteel zien. Volgens mij zul je prachtig vinden wat ik ermee gedaan heb.",
+    "after": "Ik heb een idee! Ik laat je mijn kasteel zien. Volgens mij zul je het prachtig vinden wat ik ermee gedaan heb.",
+    "reason": "Restore the anticipatory object het in the Dutch construction het prachtig vinden wat; retain castle tour, expected delight and her work on the place."
+  },
+  {
+    "id": "local/6h.json:L0005",
+    "before": "Ga je anders doodsteken aan wat stekels. Dat zou grappig zijn.",
+    "after": "Maak jezelf anders van kant op wat stekels. Dat zou grappig zijn.",
+    "reason": "Replace the malformed collocation je doodsteken aan with natural Dutch while retaining the self-killing advice, spikes and Zdrada’s cruel amusement."
+  }
+]

@@ -4,7 +4,7 @@
   "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
   "glossarySha256": "c63c4281ee886ad8ff599a0ebe4fdf1640ddda5122829729e4b38dd92be5ef5a",
   "status": "draft",
-  "scope": "Partial authoring batch; cannot build a complete translation pack.",
+  "scope": "All 516 dialogue-scope records; menus and settings excluded. Author semantic pass complete; independent review pending.",
   "translations": {
     "local/1.json:L0001": {
       "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
@@ -336,7 +336,7 @@
     },
     "local/10_ma.json:L0005": {
       "sourceSha256": "f5e83ef6d3804c677dd78b5a49b2a133f91c2889053bdcaf355390e71d7e85e2",
-      "text": "Bijna alles wat de mensheid heeft gemaakt is een afgeraffeld vervolg of een waardeloze kopie."
+      "text": "Bijna alles wat de mensheid heeft gemaakt is een afgeraffeld vervolg of een kutkopie."
     },
     "local/10_ma.json:L0006": {
       "sourceSha256": "7aafd85b52f6f526999af33307f89696f15860537068cc7735ae4fba16d7dd63",
@@ -696,7 +696,7 @@
     },
     "local/11_1.json:L0025": {
       "sourceSha256": "805df62db10c2ecb98ae55f7d7eec77a2c1f862b4ac470982d6ca15a745da228",
-      "text": "Ik heb een idee! Ik laat je mijn kasteel zien. Volgens mij zul je prachtig vinden wat ik ermee gedaan heb."
+      "text": "Ik heb een idee! Ik laat je mijn kasteel zien. Volgens mij zul je het prachtig vinden wat ik ermee gedaan heb."
     },
     "local/11_1.json:L0026": {
       "sourceSha256": "26b2fdbc859de6ad463e5eff133aba9bef17d502b0848cf171a44cebdc69f87c",
@@ -1090,7 +1090,7 @@
     },
     "local/6h.json:L0005": {
       "sourceSha256": "a8ee3e7e78e83d617e857844eb0768e576fce49b8283845f9c445966d14c24f7",
-      "text": "Ga je anders doodsteken aan wat stekels. Dat zou grappig zijn."
+      "text": "Maak jezelf anders van kant op wat stekels. Dat zou grappig zijn."
     },
     "local/6h.json:L0006": {
       "sourceSha256": "a42f11e433cd9588285720e51168f72b46ef2509c81b952ab5db61f1a59298d0",
@@ -1583,6 +1583,10 @@
     "local/9h.json:L0010": {
       "sourceSha256": "e12ab1e92070a4561b552b7bce76d33fdaeff7790f42daa1a8213fbb4c514b25",
       "text": "Ach, kom nou. Volgens mij zou je best graag dienstmeisje spelen."
+    },
+    "local/m.json:L0031": {
+      "sourceSha256": "8837545315de75bb3be930f306efd46ada6b9d3fcf419e019794a704aa297237",
+      "text": "Bedankt voor het spelen!"
     },
     "local/m.json:L0033": {
       "sourceSha256": "7c62ca8f7281455d8853c7a6a534906f26d31800023e09b0704f50a09a69e823",

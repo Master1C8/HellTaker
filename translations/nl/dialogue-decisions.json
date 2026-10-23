@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "locale": "nl",
-  "status": "pretranslation gate pending complete semantic review",
+  "status": "author pretranslation gate passed; independent review pending",
   "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
   "inputs": {
     "resources/source.json": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
     "resources/dialogue-scope.json": "dc6a109e74929b7cad94ff7a111ecfe617177249275278828adf370268ada1d0",
     "resources/special-scenes.json": "4fbc7a1477592f442c3d602ee89dab65110c795cd8a734b21b197eff8ac74b60",
     "data/games/helltaker/locales/nl.json": "c63c4281ee886ad8ff599a0ebe4fdf1640ddda5122829729e4b38dd92be5ef5a",
-    "translations/nl/translation.json": "0f73e09279763e1b3f861beaa0e93992d7e3d3afac32c9a1352ffb951f746a1e"
+    "translations/nl/translation.json": "014064ad36afd05080233cae14104bea0d514361fac66d4f9506045d1d4aa75a"
   },
   "gateRecordCount": 515,
   "cases": {
     "subject-666": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Keep Proefpersoon 66, experimentele reeks 6, Drie zessen, death of 66 and correction to Proefpersoon 67. Preserve Proefpersoon Niet-66 and anonymous labels until the source reveal.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -68,7 +68,7 @@
       }
     },
     "sin-chain-labels": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Keep ego, hebzucht, wellust and wanhoop in order, uppercase threats and Zondemachine. Punishment is postponed, not cancelled. Excluded Latin phase labels remain unchanged.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -127,7 +127,7 @@
       }
     },
     "romance-inversion": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Romantic comedy and an ordinary date are perversions to Modeus; excessive love kills. Preserve direct proposal, knee threat and recruitment response.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -159,7 +159,7 @@
       }
     },
     "skip-meta": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Preserve menu skipping and distinct DOOD ZE ALLEBEI / DOOD JEZELF choices. Original branch identities, including anomalous source outcome, remain unchanged.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -169,7 +169,7 @@
         "local/6h.json:L0002": "16e65c4010332e252866d8a88fb7a25c274c1e1c756d75efd44110b3da5167f3",
         "local/6h.json:L0003": "3815f3a044e3a0a6956ff52f65f0871a4bf454696477f19a167cec5c2f4d89b6",
         "local/6h.json:L0004": "9bdac05584bb34cd3ccc66598e86688e99f4f0dd69b13e38adec87bce87ed355",
-        "local/6h.json:L0005": "c912fb5ff784c56a3d0016f0095f62b3436ec43c82f044d43021311e3098272e",
+        "local/6h.json:L0005": "8336fd7a3579d537dce5f7014bd669d7fca19afc927f8c2effec10214f1e9648",
         "local/6h.json:L0006": "f34c80ee269f773f81f6f7681bd8578fe541a9cbfabc6d2b5f0095ac787076c2",
         "local/6h.json:L0007": "b13a76f99952b9a1150d02e35bcaf130110724c90ad433c4dc85bb507b38496c",
         "local/6h.json:L0008": "6fa5c252dc3ac4b9ce144ae8c934d050ecba738693bfa9c53aae4f273ccc9f92",
@@ -202,7 +202,7 @@
       }
     },
     "abyss-ritual": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Preserve false Koning van de Hel offer, verbanningsportaal zonder terugweg, confinement, absence of madness, darkness, loneliness, delayed form reveal, interrupted titles and unreliable narration. Ritual inputs unchanged.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -256,7 +256,7 @@
         "local/11_1.json:L0022": "2a06abcd2f780cf8aa2fa441e4eab030ff60c830e38a24aa678b4686577d8065",
         "local/11_1.json:L0023": "50516c28b4018359f1df34e1a28ea202c698f10694e521b123a30e260283d2e6",
         "local/11_1.json:L0024": "5e1f4d2a03e1038c0f7f482b17ce84fd43098cc5a942cb8c4c4a84a0c92a56dd",
-        "local/11_1.json:L0025": "b2f8de29309ea0e1ddba269373c2eba1d72d7f91f09fa9442c099552bc174a9c",
+        "local/11_1.json:L0025": "8693f23049579e3985725650d2033ae3e30121d63410a561425c3ccc67696c07",
         "local/11_1.json:L0026": "3fc832ee0f98852be0c9fa90ade1645561fbd5e3ea71572df405aa35b2473f00",
         "local/11_1.json:L0027": "46b7a632898662bda561b87f4474d2236af6cc639f969f60919d778178a6c9ae",
         "local/11_1.json:L0028": "108b56c344f20442e2c788aa42e46ca8322c7dfd9eb1c1c2dd36d8cfcc6939c6",
@@ -304,7 +304,7 @@
       }
     },
     "maid-callback": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Justice proposes dienstmeisje spelen; Lucifer later is de Dienstmeiddemon and wants her crown back. Preserve ownership direction and implied offer to enslave Lucifer.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -341,7 +341,7 @@
       }
     },
     "justice-name": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Justice remains a proper name. Preserve de Geweldige Demon and de Appeltaartdemon; Als je het over de duivel hebt contrasts with zegen.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -372,7 +372,7 @@
       }
     },
     "service-and-coffee": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Professional Pandemonica uses u; domestic Pandemonica uses je. Preserve serving direction, 1 to 10 rating, first ten, tired/sadistic change, broken fingers, exact 5:15pm and dubbele espresso.",
       "positive": "Offering to serve leads to coffee; rating ten retains the surprised response; coffee changes the persona.",
       "negative": "Reject swapped service roles, altered rating range or a softened threat that removes the reversal.",
@@ -412,7 +412,7 @@
       }
     },
     "gaming-double-meaning": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Welk spelletje speel jij / met je spelen resolves into beurtgebaseerde strategiespellen. Preserve masochistic choice and lethal rejection. Necropolis is a faction. Rhythm advice uses rocks and stekels.",
       "positive": "The play-together choice reaches the strategy-game response; asking for insults reaches the original fatal branch.",
       "negative": "Reject a translation that removes the flirtation, turns strategies into a sexual activity, or changes spike timing advice.",
@@ -422,7 +422,7 @@
         "local/10_ma.json:L0002": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
         "local/10_ma.json:L0003": "0ade31e7693094ca0803e66dd1ab87450a75d9f22793b8b4c18a51594038426b",
         "local/10_ma.json:L0004": "d5b2d8abff13a4900f4bcbcbacb1cb09d21b0c7bdb92f7958139b8c13e6309a7",
-        "local/10_ma.json:L0005": "9c26cedac5d7f3935459b42d5564fe11568f3b8f02ecbb892fe58d710ec800a9",
+        "local/10_ma.json:L0005": "101960c35531e530b3ec8f8e8a3ae5ecd794ae8f6d0385b22c197a4025d48f2a",
         "local/10_ma.json:L0006": "62d96fbe6d93af5d1a4255b4bb38a75f73a72f72746bb5c707823f88f07c6c2b",
         "local/10_ma.json:L0007": "d7acb1258d6713a468f6d5289b3dfa4aa6ee5779940233abc90ff4ac2f8280ce",
         "local/10_ma.json:L0008": "b883e16e406941070020a45a95dc8d48422b4239618fe5f72435c6dc8a4b5d3a",
@@ -476,7 +476,7 @@
       }
     },
     "angel-self-deception": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Azazel/Loremaster remain female with engelenstudente and feminine personal references. Preserve curiosity, student past, disguise claim, missing halo, hesitation and denial without early disclosure.",
       "positive": "Looking for angels retains the heaven/departure result; Loremaster interrupts her own halo realization.",
       "negative": "Reject explicit confirmation that the disguise story is true or an explanatory addition revealing the fall before the source does.",
@@ -548,7 +548,7 @@
       }
     },
     "pancake-and-pie-bargain": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Distinguish pannenkoeken, chocoladepannenkoeken and appeltaarten. Preserve reward, refusal to surrender Lucy, we-to-Lucy blame shift and Justice producing another pie.",
       "positive": "Food offer persuades Lucifer; the promised pies have been eaten and Justice supplies a fresh pie.",
       "negative": "Reject giving away Lucy, treating pancakes and apple pies as interchangeable, or assigning the eating to Subject 67.",
@@ -615,7 +615,7 @@
       }
     },
     "blindness-and-shades": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Justice explicitly says ik blind ben. The 10 piek wager does not establish laser vision. Preserve sunglasses question and his evasion.",
       "positive": "Justice explains her own shades and asks him about his; his reply remains evasive.",
       "negative": "Reject attributing blindness to Helltaker or confirming he has laser vision.",
@@ -636,7 +636,7 @@
       }
     },
     "domestic-epilogue": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Preserve domestic food routine, threats, sexual humor and profanity. Cerberus uses wij/ons and receives jullie; police remain women and still have questions. Opendoen remains ending choice.",
       "positive": "Open remains the ending branch; pancakes do not erase the police questions.",
       "negative": "Reject changing who caused the trouble, turning the punishment invitation into fear, or exchanging open and do-not-open outcomes.",
@@ -692,7 +692,7 @@
       }
     },
     "recruitment-choice-consequences": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author semantic review passed; independent and runtime acceptance pending",
       "decision": "Keep choices distinct from consequences, including polite choices causing death. Preserve collective Cerberus, speaker identities and action direction.",
       "positive": "Each original choice index still resolves to the same ordered outcome and complete response group.",
       "negative": "Reject swapping choices, removing lethal consequences, or rewriting a deceptive label to describe its result.",
@@ -799,11 +799,11 @@
   },
   "address": "Informal je/jij in familiar speech and courteous narration; jullie for Cerberus. Professional Pandemonica uses u, domestic speech je. Lucy addresses Loremaster with u. Women retain zij/haar; male protagonists hij/hem; collective Cerberus wij/ons.",
   "technical": "Logical Unicode, original stable IDs and branch/ritual identity. Static original-font cmap checked separately; final corpus layout and actual Dutch runtime remain unverified.",
-  "pretranslationGate": "needs-review",
+  "pretranslationGate": "passed-author-review",
   "pending": [
-    "Full author semantic pass and all-case decision acceptance",
     "Independent diff review",
     "Corpus resources, installation and native/platform acceptance",
     "Final packaging"
-  ]
+  ],
+  "pretranslationEvidence": "evidence/nl/cycle-001/special-gate-proof.json"
 }

@@ -1,0 +1,17 @@
+{
+  "locale": "nl",
+  "status": "passed static draft validation; not release acceptance",
+  "packFingerprint": "0886106800f15432f8dde4a869a831b9435934ec34ba9472921b8b0737ee96ed",
+  "files": 47,
+  "authoredRowsMatched": 516,
+  "excludedAndProtectedRowsUnchanged": 70,
+  "physicalLineEndingsUnchanged": 586,
+  "correctionBatch": "All three proposed target changes compile together; unchanged target rows preserved exactly.",
+  "pending": [
+    "Corpus layout and native resources",
+    "Independent review",
+    "Installation/restoration",
+    "Native dialogue/platform acceptance",
+    "Final packaging"
+  ]
+}
