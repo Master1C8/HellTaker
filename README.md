@@ -954,3 +954,20 @@ Arabic/Persian/Hebrew/Hindi have static two-line plans at 33/34/31/29 respective
 Thai has no permitted fit at 36 through 28 and is rejected without lost text.
 These use provisional donor line metrics, not rebuilt native fonts: baking,
 resource integration and actual long complex-script rendering remain pending.
+
+The builder's `--clusters --reuse-clusters --fit-long` path now connects fitting
+to prepared glyphs. It scales positioned outlines and advances together while
+retaining original glyphs, and checks rounded ink/advances against the native
+rectangle. Outward rounding of unrounded ink bounds prevents a fractional-unit
+cell underestimate after scaling. This path changes only prepared glyphs; the
+native UI font size stays 36. It does not insert size tags into authored text.
+`evidence/fitted-long-ar-review-01` records the Arabic three-group sample plus
+its complete marked tail at effective size 33: both native lines are visible,
+Latin/digit runs keep their order, and guarded continuation reaches the menu.
+The final rebuild is byte-identical to the runtime-tested font and pack. Original
+and preview baseline hashes match. Twenty-five focused tests pass; static font
+fixtures now read the hash-verified original instead of racing temporary preview
+swaps. Named guard variants retain their canonical locale and exact payload binding.
+The menu has full-frame visual acceptance; an older cross-font pixel template
+was rejected and is not credited as automated acceptance. Other long complex-script
+samples, split-record reassembly and final readability/corpus checks remain pending.

@@ -61,6 +61,32 @@ class ClusterBakingTests(unittest.TestCase):
             bake_clusters(target, donor, line, 0xE100, 36)
         self.assertEqual(before, target.getGlyphOrder())
 
+    def test_scaled_clusters_preserve_positioned_geometry(self):
+        from helltaker_localization.display_layout import layout_block, LayoutBudget
+        text = self.layout['lines'][1]['logical']
+        small = layout_block([{'id': 'a', 'text': text}], self.donor, 'ar', LayoutBudget(960, 120, 60, 33))['lines'][0]
+        target, donor = TTFont(BytesIO(self.target)), TTFont(BytesIO(self.donor))
+        parts = bake_clusters(target, donor, small, 0xE100, 36, display_scale=33/36)
+        width = sum(p['advance'] for p in parts) * 36 / target['head'].unitsPerEm
+        self.assertLessEqual(abs(width - small['advancePx']), 36 / target['head'].unitsPerEm)
+        expected = [g for r in small['shaped']['runsInVisualOrder'] for g in r['glyphs']]
+        self.assertEqual([g for p in parts for g in p['sourceGlyphs']], expected)
+        baseline_target = TTFont(BytesIO(self.target))
+        baseline_parts = bake_clusters(baseline_target, donor, self.layout['lines'][1], 0xE100, 36)
+        def points(font, entries):
+            cursor, result = 0, []
+            for part in entries:
+                coords, _, _ = font['glyf'][part['glyph']].getCoordinates(font['glyf'])
+                result.extend((x + cursor, y) for x, y in coords)
+                cursor += part['advance']
+            return result
+        actual, baseline = points(target, parts), points(baseline_target, baseline_parts)
+        self.assertEqual(len(actual), len(baseline))
+        self.assertLessEqual(max(abs(a - b * 33/36) for p, q in zip(actual, baseline) for a, b in zip(p, q)), 2)
+        for invalid in (0, -1, 1.1, float('nan')):
+            with self.assertRaisesRegex(ValueError, 'Display scale'):
+                bake_clusters(target, donor, small, 0xE200, 36, display_scale=invalid)
+
     def test_repeated_lines_reuse_full_pool_and_keep_occurrence_mapping(self):
         target, donor = TTFont(BytesIO(self.target)), TTFont(BytesIO(self.donor))
         pool = ClusterPool(target)

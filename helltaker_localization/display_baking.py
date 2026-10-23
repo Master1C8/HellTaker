@@ -1,5 +1,6 @@
 """Diagnostic cluster baking; source Unicode and shaping records stay unchanged."""
 from itertools import groupby
+import math
 from fontTools.pens.recordingPen import DecomposingRecordingPen
 from fontTools.pens.transformPen import TransformPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
@@ -51,7 +52,7 @@ class ClusterPool:
         return cp, name
 
 
-def bake_clusters(target, donor, line, first_codepoint, font_size, pool=None):
+def bake_clusters(target, donor, line, first_codepoint, font_size, pool=None, display_scale=1.0):
     """Preserve positioned outlines with cumulative (not per-glyph) rounding.
 
     One native glyph contains each contiguous HarfBuzz cluster. Horizontal ink
@@ -60,7 +61,9 @@ def bake_clusters(target, donor, line, first_codepoint, font_size, pool=None):
     """
     if pool is not None and pool.target is not target:
         raise ValueError('Cluster pool belongs to another target font')
-    scale = target['head'].unitsPerEm / donor['head'].unitsPerEm
+    if not math.isfinite(display_scale) or not 0 < display_scale <= 1:
+        raise ValueError('Display scale must be finite, positive and at most one')
+    scale = target['head'].unitsPerEm / donor['head'].unitsPerEm * display_scale
     shift = -min(0, line['inkBoundsPx'][0]) * target['head'].unitsPerEm / font_size
     glyph_set, order = donor.getGlyphSet(), donor.getGlyphOrder()
     cursor, emitted = 0, 0

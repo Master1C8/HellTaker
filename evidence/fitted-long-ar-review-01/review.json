@@ -1,0 +1,62 @@
+{
+  "status": "long fitted Arabic sample and visually verified menu continuation",
+  "effectiveSize": 33,
+  "nativeFontSize": 36,
+  "mechanism": "Prepared PUA outlines and advances scaled together; original glyphs preserved. Native metrics contain rounded outlines and unrounded measured ink.",
+  "observed": "All three Arabic/Arabic-digit/Latin-digit/Helltaker groups and full marked Arabic tail with END visible. Latin words and numeric sequences retain order. Full native frames clean. Guarded continuation reaches English NEW GAME / CHAPTER SELECT / EXIT menu.",
+  "runs": [
+    {
+      "path": "evidence/fitted-long-ar-opening-01",
+      "pid": 17887,
+      "processAbsent": true,
+      "restoration": "passed",
+      "frames": {
+        "native-window.png": "0ea5ff3bf56041c768bb2b5497b9c42eb2796c5d1a3c8381499cfbd80c5e43e7"
+      }
+    },
+    {
+      "path": "evidence/fitted-long-ar-dialogue-01",
+      "pid": 17974,
+      "processAbsent": true,
+      "restoration": "passed",
+      "frames": {
+        "after-advance.png": "5c45166fb6da72a55230ee5ac778a6d9e789d87fabe5a164e5b237e36cbf4be8",
+        "native-window.png": "c726359d04f45d6cd83f8a9572707d61a57e885b2596c14a22cbe0767b8b582e"
+      }
+    },
+    {
+      "path": "evidence/fitted-long-ar-continuation-01",
+      "pid": 18230,
+      "processAbsent": true,
+      "restoration": "passed",
+      "frames": {
+        "sample-menu.png": "c03ac52a36aee4bbf932603771bd83420bbf2e63ddb88e72b2c39500b5030ceb",
+        "after-advance.png": "62db2e88798074424a6b27143e82429168736e57e44b8867cadb709d48ffdc5e",
+        "native-window.png": "f9bbb74f9ece85586d9731678caa964d129b1fee113929fd8a6008637cd2334f"
+      }
+    }
+  ],
+  "validation": {
+    "testsPassed": 25,
+    "originalNativeFiles": 258,
+    "originalTables": 47,
+    "previewNativeFiles": 258,
+    "previewTables": 47,
+    "allHashesMatch": true,
+    "finalRebuildPayloadsIdentical": true,
+    "rebuiltCandidate": "build/fitted-long-ar-02",
+    "menuVisualReview": "passed",
+    "crossFontMenuTemplate": "rejected; not used as acceptance"
+  },
+  "attempts": [
+    "First static build rejected: rounded target extrema left the cell 0.019 pixels shorter than measured marks. A diagnostic rerun inspected in-memory metrics. No output/game writes. Outward metric rounding fixed the boundary.",
+    "Initial static tests overlapped a preview swap: seven baking tests passed; two fixture setups rejected changed preview. Fixtures now read hash-verified original fonts; final 19 shaping/layout/baking and six guard tests pass.",
+    "A post-run comparison against an older Japanese-font menu rejected label shape. The reference uses different font metrics and is not an equivalent pixel control. Native menu is accepted by full-frame visual review, not that comparison."
+  ],
+  "limits": [
+    "Synthetic repeated sample, not authored game translation.",
+    "Only Arabic long sample has native evidence; four other complex scripts pending.",
+    "This case fits one visual line per record. Split-record reassembly, font359 and full corpus remain pending.",
+    "No texture, engine, original-installation or save changes."
+  ]
+}

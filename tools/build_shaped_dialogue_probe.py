@@ -11,7 +11,7 @@ from fontTools.pens.recordingPen import DecomposingRecordingPen, RecordingPen
 from fontTools.pens.transformPen import TransformPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from helltaker_localization import core
-from helltaker_localization.display_layout import LayoutBudget, layout_block
+from helltaker_localization.display_layout import LayoutBudget, layout_block, fit_block
 from tools.inventory_unity_assets import ui_text
 
 SAMPLES = {
@@ -33,9 +33,10 @@ def outlines(font):
     return result
 
 
-def build(locale, output, clusters=False, reuse_clusters=False):
+def build(locale, output, clusters=False, reuse_clusters=False, fit_long=False):
     core.require(locale in SAMPLES, 'Explicit supported shaping probe locale required')
     core.require(not reuse_clusters or clusters, 'Cluster reuse requires cluster baking')
+    core.require(not fit_long or clusters, 'Long fitting requires cluster baking')
     output = Path(output)
     core.require(not output.exists(), 'Output already exists')
     root = Path('/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data')
@@ -74,9 +75,18 @@ def build(locale, output, clusters=False, reuse_clusters=False):
     original_vertical = {name: getattr(target['hhea'], name) for name in ['ascent', 'descent', 'lineGap']}
     records = [{'id': f'local/m1.json:L000{index}', 'text': text}
                for index, text in enumerate(SAMPLES[locale], 2)]
+    shaping_size = field['fontSize']
+    fitting = None
+    if fit_long:
+        records[0]['text'] = ' '.join([records[0]['text']] * 3)
+        ratio = (donor['hhea'].ascent - donor['hhea'].descent + donor['hhea'].lineGap) / donor['head'].unitsPerEm
+        fitting = fit_block(records, donor_bytes, locale,
+                            [LayoutBudget(width, height, ratio * size, size) for size in range(36, 27, -1)],
+                            max_lines=2)
+        shaping_size = fitting['budget']['font_size_px']
     # Only width is provisional. Final height is checked after native glyph bounds
     # determine the expanded shared font metrics. Never emit a provisional pack.
-    provisional = layout_block(records, donor_bytes, locale, LayoutBudget(width, 20000, 10000, field['fontSize']))
+    provisional = layout_block(records, donor_bytes, locale, LayoutBudget(width, 20000, 10000, shaping_size))
     core.require(len(provisional['lines']) == 2, 'Diagnostic requires exactly two composed lines')
     donor_set, donor_order = donor.getGlyphSet(), donor.getGlyphOrder()
     scale = target['head'].unitsPerEm / donor['head'].unitsPerEm
@@ -87,7 +97,8 @@ def build(locale, output, clusters=False, reuse_clusters=False):
     for index, line in enumerate(provisional['lines']):
         if clusters:
             from helltaker_localization.display_baking import bake_clusters
-            parts = bake_clusters(target, donor, line, 0xE100 + len(baked), field['fontSize'], pool=pool)
+            parts = bake_clusters(target, donor, line, 0xE100 + len(baked), field['fontSize'], pool=pool,
+                                  display_scale=shaping_size / field['fontSize'])
             baked.extend(parts)
             spans.append({'sourceId': line['sourceId'], 'logical': line['logical'],
                           'encoded': ''.join(chr(p['codepoint']) for p in parts), 'clusters': parts})
@@ -134,9 +145,30 @@ def build(locale, output, clusters=False, reuse_clusters=False):
             target['OS/2'].sTypoDescender = min(target['OS/2'].sTypoDescender, low)
             target['OS/2'].usWinAscent = max(target['OS/2'].usWinAscent, high)
             target['OS/2'].usWinDescent = max(target['OS/2'].usWinDescent, -low)
+        # TrueType outline rounding can shrink extrema by a fraction of a
+        # font unit. The cell must also contain the measured, unrounded ink.
+        for line in provisional['lines']:
+            unit_scale = target['head'].unitsPerEm / field['fontSize']
+            low = math.floor(line['inkBoundsPx'][1] * unit_scale)
+            high = math.ceil(line['inkBoundsPx'][3] * unit_scale)
+            target['hhea'].ascent = max(target['hhea'].ascent, high)
+            target['hhea'].descent = min(target['hhea'].descent, low)
+            target['OS/2'].sTypoAscender = max(target['OS/2'].sTypoAscender, high)
+            target['OS/2'].sTypoDescender = min(target['OS/2'].sTypoDescender, low)
+            target['OS/2'].usWinAscent = max(target['OS/2'].usWinAscent, high)
+            target['OS/2'].usWinDescent = max(target['OS/2'].usWinDescent, -low)
     native_line_height = (target['hhea'].ascent - target['hhea'].descent + target['hhea'].lineGap) / target['head'].unitsPerEm * field['fontSize'] * spacing
-    final_layout = layout_block(records, donor_bytes, locale, LayoutBudget(width, height, native_line_height, field['fontSize']))
+    final_layout = layout_block(records, donor_bytes, locale, LayoutBudget(width, height, native_line_height, shaping_size))
     core.require([line['logical'] for line in final_layout['lines']] == [span['logical'] for span in spans], 'Final metrics changed the provisional line plan')
+    if clusters:
+        for span in spans:
+            cursor = left = right = 0
+            for part in span['clusters']:
+                left = min(left, cursor + part['bounds'][0])
+                right = max(right, cursor + part['bounds'][2])
+                cursor += part['advance']
+            actual_width = (max(cursor, right) - left) / target['head'].unitsPerEm * field['fontSize']
+            core.require(actual_width <= width, 'Rounded baked line exceeds native width')
     family = 'VN Revival Shaped ' + ('Cluster' if clusters else 'Dialogue') + ' Probe ' + locale.upper()
     copyright_text = target['name'].getDebugName(0) + '\n' + donor['name'].getDebugName(0)
     for record in target['name'].names:
@@ -197,6 +229,8 @@ def build(locale, output, clusters=False, reuse_clusters=False):
               'sourceTextObjectSha256': core.sha(raw), 'originalHhea': original_vertical,
               'expandedHhea': {name: getattr(reread['hhea'], name) for name in original_vertical},
               'nativeLineHeightHypothesis': native_line_height, 'layout': final_layout,
+              'fitting': fitting, 'displayScale': shaping_size / field['fontSize'],
+              'effectiveShapingSize': shaping_size,
               'nativeFontMetricsBefore': native_metrics_before,
               'nativeFontMetricsAfter': {key: after.objects[358].read_typetree()[key] for key in native_metrics_before},
               'changedObjects': [358], 'verifiedNativeObjects': len(before),
@@ -244,7 +278,10 @@ if __name__ == '__main__':
     parser.add_argument('--opening-from', type=Path, help='Reuse this exact dialogue font for a capture-only opening probe')
     parser.add_argument('--clusters', action='store_true', help='Bake positioned clusters instead of whole-line glyphs')
     parser.add_argument('--reuse-clusters', action='store_true', help='Reuse exact serialized cluster outlines and metrics')
+    parser.add_argument('--fit-long', action='store_true', help='Fit three repetitions of the first sample plus its complete tail')
     parser.add_argument('--opening-line', type=int, choices=(0, 1), default=0)
     args = parser.parse_args()
-    result = opening_from_dialogue(args.locale, args.opening_from, args.output, args.opening_line) if args.opening_from else build(args.locale, args.output, args.clusters, args.reuse_clusters)
+    if args.opening_from and args.fit_long:
+        parser.error('--fit-long cannot be mixed with --opening-from')
+    result = opening_from_dialogue(args.locale, args.opening_from, args.output, args.opening_line) if args.opening_from else build(args.locale, args.output, args.clusters, args.reuse_clusters, args.fit_long)
     print(json.dumps(result))

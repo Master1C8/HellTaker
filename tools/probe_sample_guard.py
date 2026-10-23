@@ -17,7 +17,7 @@ def binding(locale, pack, font_patch, state='sample-dialogue'):
     # verify_pack validates the payload; read the versioned manifest for binding.
     info=core.read_json(pack/'pack.json')
     patch=core.read_json(font_patch/'patch.json')
-    core.require(info['locale']==locale and info['kind']=='probe','Wrong sample locale or pack kind')
+    core.require(info['locale']==row['locale'] and info['kind']=='probe','Wrong sample locale or pack kind')
     core.require(info['fingerprint']==row['packFingerprint'],'Sample pack changed')
     core.require(patch['patchSha256']==row['fontPatchSha256'] and
                  core.sha((font_patch/'sharedassets0.assets').read_bytes())==row['fontPatchSha256'],'Sample font changed')

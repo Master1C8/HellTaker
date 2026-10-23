@@ -1,5 +1,6 @@
 import unittest
 from io import BytesIO
+from pathlib import Path
 import UnityPy
 from fontTools.ttLib import TTFont
 from helltaker_localization import core
@@ -9,11 +10,12 @@ from helltaker_localization.display_shaping import IcuBidi, shape_arabic_runs
 class DisplayShapingTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        path = core.PROJECT / 'build/ru-runtime/helltaker_osx.app/Contents/Resources/Data/sharedassets0.assets'
+        # Static shaping fixtures must not race temporary native preview swaps.
+        path = Path('/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data/sharedassets0.assets')
         data = path.read_bytes()
         expected = core.read_json(core.PROJECT / 'evidence/unity-discovery-v2/source-files.json')['sharedassets0.assets']['sha256']
         if core.sha(data) != expected:
-            raise ValueError('Preview baseline changed')
+            raise ValueError('Original font baseline changed')
         env = UnityPy.load(data)
         asset = next(o.assets_file for o in env.objects)
         cls.font = bytes(asset.objects[359].read_typetree()['m_FontData'])

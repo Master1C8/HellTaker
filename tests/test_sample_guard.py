@@ -10,6 +10,16 @@ from tools.probe_menu_guard import compare_menu
 
 
 class SampleGuardTests(unittest.TestCase):
+    def test_named_variant_retains_locale_and_exact_pack_identity(self):
+        build = core.PROJECT / 'build/fitted-long-ar-01'
+        for state in ('opening-prompt', 'sample-dialogue'):
+            row = binding('ar-fit-long-01', build / 'pack', build, state)
+            self.assertEqual(row['locale'], 'ar')
+            self.assertEqual(row['stateKey'], state)
+            previous = core.PROJECT / 'build/shaped-clusters-ar-03'
+            with self.assertRaisesRegex(ValueError, 'Sample pack changed'):
+                binding('ar-fit-long-01', previous / 'pack', previous, state)
+
     def test_metric_bound_opening_rejects_stale_font_and_prompt(self):
         build = core.PROJECT / 'build/shaped-clusters-ar-03'
         row = binding('ar', build / 'pack', build, 'opening-prompt')
