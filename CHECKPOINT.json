@@ -14,7 +14,8 @@
   "canonicalIntegration": "Local main repository initialized with owner-provided author identity. Initial QA tooling/evidence milestone is committed separately; remaining localization work is not yet integrated or accepted.",
   "publication": "not-run; explicitly prohibited by owner",
   "nextSteps": [
-    "Resolve shared source findings, finish embedded source/secret-mechanic contracts and applicable rendering probes; then finish Russian acceptance and process remaining locales sequentially."
+    "Build full-corpus dialogue font/layout resources from the 516-record shared scope; retain English UI and original textures.",
+    "Complete independent review and installation/runtime acceptance for Russian, then apply the same workflow to all remaining target locales."
   ],
   "supersedes": "The Excel file is a mistaken earlier deliverable and is not the project glossary.",
   "size": {
@@ -1139,5 +1140,50 @@
       "restoration": "passed",
       "captureDirectories": "evidence/dialogue-final-pass-02-<locale>"
     }
+  },
+  "dialogueLocalization": {
+    "status": "in-progress; no locale release accepted yet",
+    "targetLocales": [
+      "zh",
+      "ru",
+      "es",
+      "es-419",
+      "pt-BR",
+      "ja",
+      "de",
+      "ko",
+      "fr",
+      "tr",
+      "pl",
+      "zh-TW",
+      "it",
+      "th",
+      "vi",
+      "id",
+      "uk",
+      "ar",
+      "cs",
+      "hu",
+      "nl",
+      "fa",
+      "ro",
+      "hi",
+      "fil",
+      "el",
+      "bg",
+      "sr",
+      "sw",
+      "he"
+    ],
+    "scopeManifest": "resources/dialogue-scope.json",
+    "recordsPerLocale": 516,
+    "excludedVisibleRows": 49,
+    "protectedRows": 21,
+    "russianDraft": "translations/ru/dialogue-translation.json",
+    "russianSpecialSceneDecisions": "translations/ru/dialogue-decisions.json",
+    "russianEvidence": "evidence/ru/dialogue-scope-001.json",
+    "russianPack": "build/ru-dialogue-draft-001",
+    "sourceAndGlossary": "Reuse existing pinned local English source and 30 reviewed local glossary layers; SiteForMods glossary work reports no published/canonical Helltaker entry there. No source or locale glossary changes made.",
+    "pending": "Other locale dialogue wording, final independent reviews, corpus-specific resources, packaging and target-platform runtime acceptance."
   }
 }
