@@ -1,0 +1,824 @@
+{
+  "schemaVersion": 1,
+  "locale": "he",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "glossarySha256": "ebf8059a49599bacdf6e1600ad8b3e0ff60af48e534d9cb5458bfb1f496182ca",
+  "status": "draft",
+  "scope": "Partial authoring batch; cannot build a complete translation pack.",
+  "translations": {
+    "local/11.json:L0001": {
+      "sourceSha256": "57855d38f7817a8f3975d71fbc53646c2e0a5f627e551c5b52217e0905676d5a",
+      "text": "•  Lucifer, מנכ״לית הגיהינום  •"
+    },
+    "local/11.json:L0002": {
+      "sourceSha256": "22e81fee9070fde08341208b431acd4c3771c84ed02edc043f3d0fe98d9f637f",
+      "text": "•  Justice, השדה המגניבה  •"
+    },
+    "local/11.json:L0003": {
+      "sourceSha256": "229555ec5959ab0efc5188c56ce487a42db263d50e6a810bfd42143191384d1c",
+      "text": "•  Beelzebub, הזבובה הגדולה  •"
+    },
+    "local/11.json:L0004": {
+      "sourceSha256": "be732986d67537d21ec725e93e7b0561fdfa5e69fe0cc8757b9c38222746901c",
+      "text": "•  Helltaker  •",
+      "unchangedReason": "Approved Hebrew glossary ht-001 retains the proper name Helltaker in Latin script."
+    },
+    "local/11.json:L0005": {
+      "sourceSha256": "586344831411ceee76368baa5ba4fbb6d967362744e00997478ce0ef3fe297d8",
+      "text": "מה זה? מישהו סוף סוף פתח שער?"
+    },
+    "local/11.json:L0006": {
+      "sourceSha256": "c550f07e61ce5c70bd3657a21087996613aec682ebb1b0e48104eb523ccaccb0",
+      "text": "שלום לך, קטן שלי. אני Beelzebub."
+    },
+    "local/11.json:L0007": {
+      "sourceSha256": "353034c64a6651b9d6be7b439f0c6a4bc9e93ad7e4aa660e938a0b133ecf06af",
+      "text": "ואתה בוודאי הנבחר. מלך הגיהינום."
+    },
+    "local/11.json:L0008": {
+      "sourceSha256": "d987f9949deef172485b9d9a8696e0ef36a83d7af21c8f2585a2e06651e2763e",
+      "text": "כלומר... אני רק משרתתך הצנועה."
+    },
+    "local/11.json:L0009": {
+      "sourceSha256": "7db6dfb6cbad46552a5928fe847dfa6c7ee0d9e3f1480b308a49c02c47c0ad0f",
+      "text": "היכנס בשער הזה וקח את כס המלכות שמגיע לך בזכות."
+    },
+    "local/11.json:L0010": {
+      "sourceSha256": "ada73b396ae5b6a2c7c81465926eed4db4103ee46d000cbc384b57d74b6f72c2",
+      "text": "היי. זה שער גירוש חד־כיווני?"
+    },
+    "local/11.json:L0011": {
+      "sourceSha256": "99a7e03a70bf7454e0c10b99639ab78c36f38f2f8e4a78167837097d76efc776",
+      "text": "פאק."
+    },
+    "local/11.json:L0012": {
+      "sourceSha256": "204108b44ebf37d8d8e1149d60fee582fe91c7a8489d4b8ca9087934eedbd474",
+      "text": "Beel! ואני קיוויתי שלא אצטרך לראות שוב את הפרצוף שלך."
+    },
+    "local/11.json:L0013": {
+      "sourceSha256": "718d8117244d6811ffe1decd81c0cf6f09a4a5a077bae4e28a2cb2a2ac23fd43",
+      "text": "ההרגשה הדדית, Lucy יקירתי."
+    },
+    "local/11.json:L0014": {
+      "sourceSha256": "fb8c1418e151826b5e447db46ed525a797ca50fccb31dd7e2d0b57ee8f094b89",
+      "text": "חברה ותיקה שלך?"
+    },
+    "local/11.json:L0015": {
+      "sourceSha256": "184605af510c19e9effe0761e64428f706944b7134a983f8fbdfdfea7e5cdca8",
+      "text": "אל תאמין לאף מילה של Beelzebub הגולה."
+    },
+    "local/11.json:L0016": {
+      "sourceSha256": "b99fae3bbbc4798d33fc9bc664710f3611053fdbc30eaf399deafb956109b33a",
+      "text": "השדה מהסוג המסוכן ביותר. כלואה לעד בתהום."
+    },
+    "local/11.json:L0017": {
+      "sourceSha256": "2edfcdd071f4e1edd16db78acd8adfec4ff0417a3bb07ccee22023a3d020ad68",
+      "text": "שאל את Justice. היא הייתה התובעת העליונה אז."
+    },
+    "local/11.json:L0018": {
+      "sourceSha256": "d8edfa6d3c3e65a08cbfbe66047f22d0a2757a47c216b03f6fd962ec17ee50df",
+      "text": "זה היה אדיר. חבל שלא ראית את הקרב האפי ההוא."
+    },
+    "local/11.json:L0019": {
+      "sourceSha256": "789b03b160fbb14c41660750b3d1a60b7177be952618d5a098f074fa5b6bb31f",
+      "text": "אם תעבור בשער, גם הנשמה שלך תיכלא. רק שיגעון מחכה לך שם."
+    },
+    "local/11.json:L0020": {
+      "sourceSha256": "60242cb6fa9bf9b7bd60da919d3e7638f028c97510edd49c36f089cdff151258",
+      "text": "אני כאן כבר די הרבה זמן, ועוד לא מצאתי שום שיגעון. די מאכזב, באמת."
+    },
+    "local/11.json:L0021": {
+      "sourceSha256": "be9a6bb4ea28e5ff2618c45f2c738846551845665d5261839974b26f9411e435",
+      "text": "קצת שיגעון היה מרענן. כל מה שאפשר למצוא כאן הוא אפלה ובדידות."
+    },
+    "local/11.json:L0022": {
+      "sourceSha256": "854a50e2b8d00feee2ea28f2a9bf9c60528012cb81e3108d98e9976ac3bc752c",
+      "text": "פשוט תתעלם מהמזיקה הזאת. אסגור את השער אחרי ארוחת הערב."
+    },
+    "local/11.json:L0023": {
+      "sourceSha256": "6043e39e42249623126399d228f683e4e3d3edb3db58be2b41891922db94bb56",
+      "text": "יום אחד אצא מכאן."
+    },
+    "local/11.json:L0024": {
+      "sourceSha256": "4e7f9882ef21912a487dff69bc660e71db3e02adc223344363e375fa1b62dcf2",
+      "text": "אנחנו נהיה מוכנות."
+    },
+    "local/11_1.json:L0001": {
+      "sourceSha256": "229555ec5959ab0efc5188c56ce487a42db263d50e6a810bfd42143191384d1c",
+      "text": "•  Beelzebub, הזבובה הגדולה  •"
+    },
+    "local/11_1.json:L0002": {
+      "sourceSha256": "00796701fd787c01998f181060a5758ceb4eeb8c196a517a5cb9e563f1e44fbd",
+      "text": "אתה מוצא את עצמך מוקף בריק."
+    },
+    "local/11_1.json:L0003": {
+      "sourceSha256": "deca94c16a06dd75e18a22dfa7fd67480fec04e71d5ed04b344c9eebc05cef51",
+      "text": "גוונים של אפלה שלא ידעת שקיימים."
+    },
+    "local/11_1.json:L0004": {
+      "sourceSha256": "5780b5134eeab7304ff9d41117670caa9a5b56d75b611f69a7bbf5b5ae91156a",
+      "text": "אתה מרגיש אותם יותר משאתה רואה אותם. מושג הראייה חדל להתקיים."
+    },
+    "local/11_1.json:L0005": {
+      "sourceSha256": "d1bf9407a3ce984a440f9d9186aa54b9b4e83c8b5d6f7c169b28ba52cd2d8e98",
+      "text": "ואז, פתאום, אתה חולה. בכל מחלה המוכרת לאדם."
+    },
+    "local/11_1.json:L0006": {
+      "sourceSha256": "75f0af21a24b0a70bfaafbf0e0dccce1cf1e402bcd3da8e038d19328d67207fa",
+      "text": "אבל אינך מת. גם המושג מוות כבר אינו קיים."
+    },
+    "local/11_1.json:L0007": {
+      "sourceSha256": "b363a9c819c650e24942da6bb3d9b4a6974e43bcb40247299f1a4da62d1e6b35",
+      "text": "אתה שומע את הזמזום. אלפי זבובים רוחשים סביבך."
+    },
+    "local/11_1.json:L0008": {
+      "sourceSha256": "a04478e62d3f3947fcfdb04f94e34c735cdb4642c7ca89260ae220bbed819b01",
+      "text": "ואז מכה בך גל מתקתק עד בחילה. הריח המתוק מציף אותך. בלתי נסבל..."
+    },
+    "local/11_1.json:L0009": {
+      "sourceSha256": "cd061445bcfccca06f3e0fbebdb34c6b03d68e72477cc11b8bd5c40ac2421654",
+      "text": "ובכל זאת, בשנים שיבואו תלמד לאהוב אותו."
+    },
+    "local/11_1.json:L0010": {
+      "sourceSha256": "daae4c6af3820c1749ba1536bf1e249939b9eef5145abb1f276f8b83834e85bf",
+      "text": "מה עכשיו..."
+    },
+    "local/11_1.json:L0011": {
+      "sourceSha256": "38efae8e53b1a4c827c520b0f9efc59c031f6aabbf2aca0c2f5fa481a4b54091",
+      "text": "רגע, מה...?"
+    },
+    "local/11_1.json:L0012": {
+      "sourceSha256": "5e2f75c8ae9ec0f0f52fc3695c7642ed1d5da133575d66b1efea25ac7117c0b1",
+      "text": "אתה? איך הצלחת..."
+    },
+    "local/11_1.json:L0013": {
+      "sourceSha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+      "text": "...",
+      "unchangedReason": "Intentional silence/ellipsis with the same dramatic pause."
+    },
+    "local/11_1.json:L0014": {
+      "sourceSha256": "029538f7bc1a4ee6a22ad6a22591c3c7a3164706df196b919fd4fded9f441e83",
+      "text": "אני פשוט לא מאמינה שבאמת עשית את זה."
+    },
+    "local/11_1.json:L0015": {
+      "sourceSha256": "0f1e341f3dd6f2c85443a37f03d6673e0e7e2810ebcd406dce0c2f35ac3b6051",
+      "text": "באמת קנית את כל החרא הזה על מלך הגיהינום? לא, זה פשוט לא ייתכן. אז למה..."
+    },
+    "local/11_1.json:L0016": {
+      "sourceSha256": "a81965cb8ce16478acf2679121b8bdb3ddda771d709b4c6b87d4e9285fb79dcb",
+      "text": "רגע. נדמה לי שאני לא באמת רוצה לדעת."
+    },
+    "local/11_1.json:L0017": {
+      "sourceSha256": "16a3f62f06a9272eaac5a636d0595e880e708c559232ac5ebdca3e5654b524c6",
+      "text": "מאחר שאנחנו תקועים כאן בעתיד הנראה לעין..."
+    },
+    "local/11_1.json:L0018": {
+      "sourceSha256": "ae08ba3a0bc0d613a40baa0f49bf335f2d7dc8a83cfe471a7f87df96cd3d749f",
+      "text": "אולי כדאי שאציג את עצמי כראוי?"
+    },
+    "local/11_1.json:L0019": {
+      "sourceSha256": "b70cafdaf5c8c8f1a0070ad5f8e348eae7fa6082d820da4be6bda13139d3ab90",
+      "text": "יש לי שמות רבים. שליטת המגפה, שומרת הריקבון, גבירת הזבובים, ה..."
+    },
+    "local/11_1.json:L0020": {
+      "sourceSha256": "68388bf455270d6652a804e8f456a4139294d17c4392e3eddd527ca5f81618e4",
+      "text": "רגע, איפה הנימוסים שלי? יש לי אורח. כדאי שאסדר קצת את המראה שלי."
+    },
+    "local/11_1.json:L0021": {
+      "sourceSha256": "8437169de1fa37fa909c79f13265e86e231fbdc98f70c03ea0c450b6f34e738c",
+      "text": "הנה. נדמה לי שבצורה הזאת יהיה לך קצת נוח יותר לשוחח איתי."
+    },
+    "local/11_1.json:L0022": {
+      "sourceSha256": "13be969ea4a1fa2a9ef5e44c9371983dc07b3ee8ddb586fe28fbe8bea286c439",
+      "text": "איפה הייתי? אה, כן..."
+    },
+    "local/11_1.json:L0023": {
+      "sourceSha256": "6e041e2c8d413bbece24ca3a807cdaa0f097f059a6a3e2ccf4595754c7bb5454",
+      "text": "...מוכרת גם כגבירת הזבובים והמלכה ארגמן. נעים להכיר."
+    },
+    "local/11_1.json:L0024": {
+      "sourceSha256": "76f0c1006f629ceec807d5bfaf43c115f1dcb01014cdbd4e105eb1f68c615272",
+      "text": "ברוך הבא לתהום. תרגיש בבית."
+    },
+    "local/11_1.json:L0025": {
+      "sourceSha256": "805df62db10c2ecb98ae55f7d7eec77a2c1f862b4ac470982d6ca15a745da228",
+      "text": "יש לי רעיון! אערוך לך סיור בטירה שלי. נראה לי שתאהב את מה שעשיתי עם המקום."
+    },
+    "local/11_1.json:L0026": {
+      "sourceSha256": "26b2fdbc859de6ad463e5eff133aba9bef17d502b0848cf171a44cebdc69f87c",
+      "text": "כן, בניתי אותה בעצמי. תתפלא אילו דברים אפשר להכין ממרקם האפלה עצמו."
+    },
+    "local/11_1.json:L0027": {
+      "sourceSha256": "590faefb94e10ea7ea8a4dab9daa7023d115ceecd19a92202e6d09fabda35a34",
+      "text": "גלות בתהום גורמת לך לחפש את התחביבים המוזרים ביותר."
+    },
+    "local/11_1.json:L0028": {
+      "sourceSha256": "f072555f24c0739fff81713babc7b925dabf9078e5794327606835372df90423",
+      "text": "היי, רק עכשיו שמתי לב."
+    },
+    "local/11_1.json:L0029": {
+      "sourceSha256": "09274d165a39f3e7cba16185a4ae359a3e0f16d3f6aa3da7f35433c5220c3dbe",
+      "text": "הבאת איתך משהו. אילו ידעתי שאתה יכול לעשות את זה, הייתי מבקשת קצת ממתקים. שדים אוהבים סוכר."
+    },
+    "local/11_1.json:L0030": {
+      "sourceSha256": "b02821546d6d58126095a5e022aea78f8314d7a313f4acc3c4fae96154aa8c67",
+      "text": "פנקייקי שוקולד."
+    },
+    "local/11_1.json:L0031": {
+      "sourceSha256": "b02821546d6d58126095a5e022aea78f8314d7a313f4acc3c4fae96154aa8c67",
+      "text": "פנקייקי שוקולד."
+    },
+    "local/11_1.json:L0032": {
+      "sourceSha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+      "text": "...",
+      "unchangedReason": "Intentional silence/ellipsis with the same dramatic pause."
+    },
+    "local/11_1.json:L0033": {
+      "sourceSha256": "e028df417abda60dbd22cc625e68d58026dc106d4cfc3f1e52b6dc576cb04fa5",
+      "text": "זה היום המאושר בחיי."
+    },
+    "local/11_1.json:L0034": {
+      "sourceSha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+      "text": "...",
+      "unchangedReason": "Intentional silence/ellipsis with the same dramatic pause."
+    },
+    "local/11_1.json:L0035": {
+      "sourceSha256": "81246e91a7ac5434a632511f656b83914b142b473d1f814dbb038444b3f1c6a6",
+      "text": "וזה היה סיפורו של Helltaker."
+    },
+    "local/11_1.json:L0036": {
+      "sourceSha256": "7a932505b7972748b2d58604e3e740fa0362e3b5e15cdbba4eafb3b7e70f4774",
+      "text": "סיפרה לכם אותו Beelzebub הישנה והטובה."
+    },
+    "local/11_1.json:L0037": {
+      "sourceSha256": "bf949d58721660bb1f8389d6842a01e22539395fbf4baec02426f555ac7fe8f9",
+      "text": "אנא סלח על ה... הופעה הקטנה הזאת שלי בסוף הסיפור."
+    },
+    "local/11_1.json:L0038": {
+      "sourceSha256": "d4e343662effd90943385734a0f82d1d1fb30b32a9548254232333785fea05ae",
+      "text": "אני יודעת, אני יודעת... זה לא היה אמור להיות סיפור עליי. אבל פשוט לא יכולתי להתאפק."
+    },
+    "local/11_1.json:L0039": {
+      "sourceSha256": "6568d372190ab582b1da478c0682b597421b0e3a4123d9f5265196095f5e09d9",
+      "text": "אני מניחה שיש לך שאלות. האם זה באמת קרה? איפה Helltaker עכשיו?"
+    },
+    "local/11_1.json:L0040": {
+      "sourceSha256": "fd37e132676afa1cfaf471ccb8b961fc393298a3dbe9bcd9e3abebd683cec79e",
+      "text": "אולי אתה עצמך Helltaker?"
+    },
+    "local/11_1.json:L0041": {
+      "sourceSha256": "0d4d5ddc92ef4be60ea8c541adbc8e31915170a4ecd21d9f7f4e3048fc2cbae2",
+      "text": "פשוט שכחת אחרי כל השנים האלה בתהום."
+    },
+    "local/11_1.json:L0042": {
+      "sourceSha256": "eeb467ee8ecbf0106cb649a06727769df46b653fcfc9a911637cba9e5ab940ad",
+      "text": "או אולי אתה בכלל לא קיים?"
+    },
+    "local/11_1.json:L0043": {
+      "sourceSha256": "b7425202292e26ee5d557526458b6f4f3614805f3aaee4bbcd692c5b26f57138",
+      "text": "ואני רק זבובה זקנה ומסכנה שמדברת עם עצמה."
+    },
+    "local/11_1.json:L0044": {
+      "sourceSha256": "d46e9ae536d748649dbfa151f9ff48961cb6365e9e0cba182f17c823748b909f",
+      "text": "הו הו. למען הסיפור, עדיף להשאיר כמה שאלות ללא תשובה."
+    },
+    "local/11_1.json:L0045": {
+      "sourceSha256": "fcd0b5f94734beca4d57de44c0655067d76599770935faaabe36fca8f19256b5",
+      "text": "עד הפעם הבאה."
+    },
+    "local/11_1.json:L0046": {
+      "sourceSha256": "34a70d32ee976ccf59d2ef10404e3d8fb34a17f5bc2d459e9a8651e90cd5fa74",
+      "text": "הסוף"
+    },
+    "local/1h.json:L0001": {
+      "sourceSha256": "229555ec5959ab0efc5188c56ce487a42db263d50e6a810bfd42143191384d1c",
+      "text": "•  Beelzebub, הזבובה הגדולה  •"
+    },
+    "local/1h.json:L0002": {
+      "sourceSha256": "cd2eadcf0ce406fc6c5ff8ec1cc346c3885ebdfb854fbdbdbf2dd7800affb67a",
+      "text": "אתה רוצה עצה, אבל אין לך את מי לשאול."
+    },
+    "local/1h.json:L0003": {
+      "sourceSha256": "e27de75d538836e01962829b768ef055001c4cf8fb881b9128daaecb5827ea7b",
+      "text": "עוד לא מצאת שדות חמודות."
+    },
+    "local/1h.json:L0004": {
+      "sourceSha256": "513f16e16d014b5ad0bc8cc0bf896ab424638fbf3abfa5d9f5b2852053532138",
+      "text": "וחמודה ככל שאהיה, אני רק המספרת."
+    },
+    "local/1h.json:L0005": {
+      "sourceSha256": "de736552a2772123f79361f3ec4561369047322c0c191a36a39f034e262efc89",
+      "text": "לך תמצא בחורות הראויות להרמון שלך, כדי שתוכל להציק להן בבקשות לעצה כאוות נפשך."
+    },
+    "local/m.json:L0033": {
+      "sourceSha256": "7c62ca8f7281455d8853c7a6a534906f26d31800023e09b0704f50a09a69e823",
+      "text": "•  כתובת עתיקה  •"
+    },
+    "local/m.json:L0034": {
+      "sourceSha256": "6f31a46fa933fc510f208fb313d5803d8b84420c48617d9cc776a192b42dbc0d",
+      "text": "חלק מטקס. ידע אסור, ללא ספק."
+    },
+    "local/m1.json:L0001": {
+      "sourceSha256": "229555ec5959ab0efc5188c56ce487a42db263d50e6a810bfd42143191384d1c",
+      "text": "•  Beelzebub, הזבובה הגדולה  •"
+    },
+    "local/m1.json:L0002": {
+      "sourceSha256": "81912be7295647c7ca71df764927de5290154466db7ca760537bbb1cd373631e",
+      "text": "שלום לך, קטן שלי. בבקשה, אל תתייחס אליי."
+    },
+    "local/m1.json:L0003": {
+      "sourceSha256": "5e88ffe59294422b8a0a3c502d5ffda0ec60a397816b9feaf92bf062b801e333",
+      "text": "זאת רק אני, Beelzebub הישנה והטובה."
+    },
+    "local/m1.json:L0009": {
+      "sourceSha256": "37046b4e426d98cb78d8447056463ece1766845628ffac666c427e4d10f680a0",
+      "text": "שוב הסיפור של Helltaker? מעניין..."
+    },
+    "local/m1.json:L0010": {
+      "sourceSha256": "e047827685906d3f2efe45cfc2544d3f85d2533035b2133aebf6d0b42f244092",
+      "text": "אתה זקוק במקרה למספרת?"
+    },
+    "local/m1.json:L0011": {
+      "sourceSha256": "27886faf6d514f4dea90bdcdf21bd0096025d8379d89a27f94273d93e28e1334",
+      "text": "אז אנא, הרשה לי. אשמח מאוד."
+    },
+    "local/m1.json:L0012": {
+      "sourceSha256": "38e74c72c50c37b76eb9e0e90f9c5f641c85865c7e12c9b8225653f716e59601",
+      "text": "יום אחד התעוררת עם חלום."
+    },
+    "local/m1.json:L0013": {
+      "sourceSha256": "9feb9a3fcaa6f5192094833bc0b8963af23e63d610554a5fd4cbb1baa9e9a94b",
+      "text": "הרמון מלא בבנות־שד."
+    },
+    "local/m1.json:L0014": {
+      "sourceSha256": "c813d967ff085914e350a107ccf744ecc50ee6747c08e0c567240abf420868b0",
+      "text": "אבל זה לא היה חלום שקל להגשים."
+    },
+    "local/m1.json:L0015": {
+      "sourceSha256": "2083c06d98a3a3463625cd8184e4f2de2a4772bf74f51601d939447836c444a1",
+      "text": "הוא היה עלול לעלות לך בחייך."
+    },
+    "local/m1.json:L0016": {
+      "sourceSha256": "5634007b5e8e538e5f42f27c3851b3b95a117382e11697fb31c67ac4dc7ddfb7",
+      "text": "״כשמדובר בבנות־שד, שום מחיר אינו גבוה מדי.״"
+    },
+    "local/m1.json:L0017": {
+      "sourceSha256": "2bcc19cd2374d2d42162f8772293aa33eedceedf76be24767d85afc4241a6c90",
+      "text": "כך אמרת, ויצאת לדרכך למטה, אל הגיהינום."
+    },
+    "local/m1.json:L0019": {
+      "sourceSha256": "9b60eac708b3aa1393c43b06eee04b854185cf3ceff8c07234ed18416028c6c9",
+      "text": "ניסיתי פעמים רבות. עד עכשיו, בלי הרבה הצלחה."
+    },
+    "local/m1.json:L0020": {
+      "sourceSha256": "00796701fd787c01998f181060a5758ceb4eeb8c196a517a5cb9e563f1e44fbd",
+      "text": "אתה מוצא את עצמך מוקף בריק."
+    },
+    "local/m1.json:L0021": {
+      "sourceSha256": "f41cbd8673a5f2496b5de13450aefed84d6afd3a62e2be780fc73ba8a3716a6e",
+      "text": "לחץ על [ENTER or A] כדי להמשיך."
+    },
+    "local/m1.json:L0023": {
+      "sourceSha256": "c7bb6162978c752ed8257e387b1638076486ed11f5573e90957e9f4f9c301cc3",
+      "text": "יש עוד משהו שאתה חפץ בו?"
+    },
+    "localHM/hm_0.json:L0001": {
+      "sourceSha256": "2314619897b3cda51c3ebcfddf8ebec6bf9dfcca1b917c1b75d4ad9becec6b0f",
+      "text": "תעדיף להתחיל מההתחלה?"
+    },
+    "localHM/hm_0.json:L0002": {
+      "sourceSha256": "987da79a133bcc0cdf65d905df787a11e58ab7f538f243257b998f9a296d76ee",
+      "text": "או שאמשיך לחלקים המאוחרים יותר של הסיפור?"
+    },
+    "localHM/hm_0.json:L0003": {
+      "sourceSha256": "de522d754affa401e5e6a390adc16458f518af1a48ce00b5e06ecbf538d30cee",
+      "text": "זה מתחיל כמו רוב הסיפורים."
+    },
+    "localHM/hm_0.json:L0004": {
+      "sourceSha256": "a8cc5803e33959fbd4c30dcc4ad7525c41e8ad69591f6c617ea3d5ac461ecd3f",
+      "text": "יום אחד הגיבור מתעורר עם חלום."
+    },
+    "localHM/hm_0.json:L0005": {
+      "sourceSha256": "0f0909f8ac03b9161bbef89b430fa5fa453b708d3703119ce9b6b4e4a01b72ea",
+      "text": "אבל זה סיוט קודח."
+    },
+    "localHM/hm_0.json:L0006": {
+      "sourceSha256": "ecf0626456b3b31cf00ec68ee11c23bc6d0bcf2c63297f78b7f29cf6246f1b11",
+      "text": "גופו ותודעתו כבר אינם שלו."
+    },
+    "localHM/hm_1.json:L0001": {
+      "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+      "text": "•  Loremaster, שדת המדע  •"
+    },
+    "localHM/hm_1.json:L0002": {
+      "sourceSha256": "f74c7f1b2cc44e9d31a1b0be4696a65dc44b66f85c742824992c442aa3a67306",
+      "text": "•  Lucifer, השדה המשרתת  •"
+    },
+    "localHM/hm_1.json:L0003": {
+      "sourceSha256": "442764854e30d2e856479d5a984d366e93952839a80368b05e5dffe5f724f43a",
+      "text": "•  ???  •",
+      "unchangedReason": "Anonymous source speaker label; preserve the reveal boundary."
+    },
+    "localHM/hm_1.json:L0004": {
+      "sourceSha256": "eb1196da2dbfd7282e61c628fb47023b38833ad36e720f96d0f5baeea3eec481",
+      "text": "עוד אחד התעורר! ואיזה נבדק נאה, אם יורשה לי."
+    },
+    "localHM/hm_1.json:L0005": {
+      "sourceSha256": "3dfa8bbc1419e77aecfcb49428cb0d49558840b5365cedb35d88a27fd6a87bba",
+      "text": "את זו שעשתה לי את זה? תסבירי את עצמך מיד!"
+    },
+    "localHM/hm_1.json:L0006": {
+      "sourceSha256": "3fb59f9f895401e71ffeb56f3a50bc4c879bcad44dabc080c71d71ff61743167",
+      "text": "אני מנסה ליצור הכלאה מושלמת בין אדם לשד."
+    },
+    "localHM/hm_1.json:L0007": {
+      "sourceSha256": "47de4f8e7062a1f339e47d06199cebb172f83b2a80f572b6c9b315ea41a9156a",
+      "text": "נעביר את הגוף המגרה הזה את הניסוי הבא, מה דעתך?"
+    },
+    "localHM/hm_1.json:L0008": {
+      "sourceSha256": "48a0d8deb8642fa6c17f37e81434e184beed0fc3cad5bffd0a73168138ce81c6",
+      "text": "התחילי בשלב 2, Lucy."
+    },
+    "localHM/hm_1.json:L0009": {
+      "sourceSha256": "b5e94c40aa3cf1d5de662d70beb8c608b870651a62dd863c791f444222381d02",
+      "text": "כרצונך, Loremaster."
+    },
+    "localHM/hm_2.json:L0001": {
+      "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+      "text": "•  Loremaster, שדת המדע  •"
+    },
+    "localHM/hm_2.json:L0002": {
+      "sourceSha256": "f74c7f1b2cc44e9d31a1b0be4696a65dc44b66f85c742824992c442aa3a67306",
+      "text": "•  Lucifer, השדה המשרתת  •"
+    },
+    "localHM/hm_2.json:L0003": {
+      "sourceSha256": "442764854e30d2e856479d5a984d366e93952839a80368b05e5dffe5f724f43a",
+      "text": "•  ???  •",
+      "unchangedReason": "Anonymous source speaker label; preserve the reveal boundary."
+    },
+    "localHM/hm_2.json:L0004": {
+      "sourceSha256": "6152e1380b1f89eac029955ad746b99766d949c00daa6c370736a2090bf54fc7",
+      "text": "שיעור התמותה בניסוי הבא די אכזרי. אבל אל תדאג, אני תולה בך תקוות גדולות."
+    },
+    "localHM/hm_2.json:L0005": {
+      "sourceSha256": "cb56d0c58a864b57fbfd74c0d8525f55900c68cb2fbbe3a61bd44db3289f5216",
+      "text": "מספיק עם זה! שחררי אותי, או שאראה לך איך נראה סבל אמיתי!"
+    },
+    "localHM/hm_2.json:L0006": {
+      "sourceSha256": "d93ae7e3314541172ab8bcb9e3238befe692f4f42d7c6c90d96889999244abcd",
+      "text": "לפי הנתונים, אתה נבדק 66 מסדרת הניסויים ה־6. זה מבטיח מאוד."
+    },
+    "localHM/hm_2.json:L0007": {
+      "sourceSha256": "954df3b765ade08c20aa15a0ec3b94d8dff0ece8554a1eb0ce3659f164305c4c",
+      "text": "שלוש שישיות. כן. יש כוח במספרים כאלה. אם מישהו יכול לעבור את המבחן שלי, זה אתה."
+    },
+    "localHM/hm_2.json:L0008": {
+      "sourceSha256": "44685bf383cf6acc6547b77ca9e268bee1168c59e6d1cc2f5600ddd707c548f4",
+      "text": "רשות לדבר, Loremaster?"
+    },
+    "localHM/hm_2.json:L0009": {
+      "sourceSha256": "67b9411e831b50c834aea65bb55960e17568411d9b28777e52ba9b293800828a",
+      "text": "כן, Lucy? מה העניין?"
+    },
+    "localHM/hm_2.json:L0010": {
+      "sourceSha256": "7537bb78e0263178f92c73e245d952ccd45c123513d23800aa1853e31462f949",
+      "text": "נבדק 66 מת אתמול. זה נבדק 67."
+    },
+    "localHM/hm_2.json:L0011": {
+      "sourceSha256": "5e698b5fcbd82bfcf288ac666b16a418c6b325ccaf5a450acd795da9e2a41a38",
+      "text": "ובכן, תודה שהרסת לי את התקוות."
+    },
+    "localHM/hm_3.json:L0001": {
+      "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+      "text": "•  Loremaster, שדת המדע  •"
+    },
+    "localHM/hm_3.json:L0002": {
+      "sourceSha256": "f74c7f1b2cc44e9d31a1b0be4696a65dc44b66f85c742824992c442aa3a67306",
+      "text": "•  Lucifer, השדה המשרתת  •"
+    },
+    "localHM/hm_3.json:L0003": {
+      "sourceSha256": "676081ac3e13a29cd344440710bcb48954501dfe9953846e392b5d6c641af73f",
+      "text": "•  נבדק 67  •"
+    },
+    "localHM/hm_3.json:L0004": {
+      "sourceSha256": "9b5bb551696791f1d4a016abe3956120a89ea7287b6e49205f7c53840ba713e5",
+      "text": "עדיין חי, נבדק לא־66?"
+    },
+    "localHM/hm_3.json:L0005": {
+      "sourceSha256": "240b434633135be33d83fc167f736e726b66cca30dd2e3d38ebda7b0006be12f",
+      "text": "אני בדרך אלייך, ואם את חושבת שהצעצועים שלך יעצרו אותי, את טועה בגדול!"
+    },
+    "localHM/hm_3.json:L0006": {
+      "sourceSha256": "f2dc8aabf9a158057a7b1e4e970180305a173108fa49dd847dce9110038eab8f",
+      "text": "כן, בטח, מה שתגיד. מאחר שסיכויי ההישרדות שלך נמוכים להפליא, כבר אפשר לגלות לך סוד..."
+    },
+    "localHM/hm_3.json:L0007": {
+      "sourceSha256": "fafaa1e1c350f108a0c219afd2c2bf55c7cf53c04c209425b66da904e65a6dd0",
+      "text": "אתה מבין, אני לא באמת שדה. אני בעצם מלאך."
+    },
+    "localHM/hm_3.json:L0008": {
+      "sourceSha256": "8beb63ed73ea2170fdab8b19da2c7cf731b191555b5f7c0034e692b345055e23",
+      "text": "פרויקט המחקר שלי דרש ממני להתחפש לשדה ולטפס לראש ההיררכיה של הגיהינום."
+    },
+    "localHM/hm_3.json:L0009": {
+      "sourceSha256": "b2667ba4624efa8e0c263a59ce00cdca07ab204b0b2ab142dae898454bd2ea04",
+      "text": "תתפלא כמה קל היה להשתלט על הגיהינום."
+    },
+    "localHM/hm_3.json:L0010": {
+      "sourceSha256": "637b0b91bc5dc6faba499dd071d5393a068b669fb15ca1ef993920cc27877f5c",
+      "text": "הם המעיטו בערך הסקרנות שלי. נכון, Lucy?"
+    },
+    "localHM/hm_3.json:L0011": {
+      "sourceSha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+      "text": "...",
+      "unchangedReason": "Intentional silence/ellipsis with the same dramatic pause."
+    },
+    "localHM/hm_4.json:L0001": {
+      "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+      "text": "•  Loremaster, שדת המדע  •"
+    },
+    "localHM/hm_4.json:L0002": {
+      "sourceSha256": "676081ac3e13a29cd344440710bcb48954501dfe9953846e392b5d6c641af73f",
+      "text": "•  נבדק 67  •"
+    },
+    "localHM/hm_4.json:L0003": {
+      "sourceSha256": "8c62ec2e8234667191b8015c8f3ec685f255a38ed60f95376b781d7815cc91c4",
+      "text": "ביצעתי אינספור מעשי זוועה, נכון. אבל הכול בשם המדע."
+    },
+    "localHM/hm_4.json:L0004": {
+      "sourceSha256": "04274be21ac072b8a0b9b78c92c94a47ece928be649e2cfb5e687baa2d30ab4a",
+      "text": "כדי שאפשר יהיה לנתח, לתעד ולתייק כל חטא... ואולי יום אחד אפילו לרפא אותו..."
+    },
+    "localHM/hm_4.json:L0005": {
+      "sourceSha256": "30fd51c5e1fb5f6250af8b62b29777cf7f337ca0b7481edd27b92ae5110fd086",
+      "text": "זה מה שמבדיל בין מלאכים לשדים. המניע שמאחורי המעשים."
+    },
+    "localHM/hm_4.json:L0006": {
+      "sourceSha256": "6dd6555d5f0098a818ec328524bc9d6fbb67b5b54d1d0fd8abea48019c9c6714",
+      "text": "תמשיכי לדבר עם עצמך, מפלצת. עוד מעט הידיים שלי יהיו כרוכות סביב הצוואר שלך."
+    },
+    "localHM/hm_4.json:L0007": {
+      "sourceSha256": "0d4d329f895b7117c4a7cbba7d7542d22b30bc79bab18e688b2d030878ccebf1",
+      "text": "אתה לא מאמין שאני מלאך, נכון?"
+    },
+    "localHM/hm_4.json:L0008": {
+      "sourceSha256": "8c128762765f747394dc5f00e669180c722f90ad90c899063cd3b6e9e63e774d",
+      "text": "הייתי מראה לך את ההילה שלי... אילו רק זכרתי איפה הנחתי אותה."
+    },
+    "localHM/hm_4.json:L0009": {
+      "sourceSha256": "f7eeac29701f36bbbb38a75ed6403b83cc98762519eada92803d914940010c2f",
+      "text": "רגע אחד... לא..."
+    },
+    "localHM/hm_4.json:L0010": {
+      "sourceSha256": "c6d4f07511ac37fb94e6e2d7e184bbf1f86b053dbe63623fe2f8410ef556a59d",
+      "text": "לא, לא, לא! זה בלתי אפשרי. בטח השארתי אותה בחלוק השני שלי."
+    },
+    "localHM/hm_4.json:L0011": {
+      "sourceSha256": "5467efab98c193ea6d92dbc09c10c5fde57948a299187decafc1194a01c2dec9",
+      "text": "המבחן הבא סדיסטי במיוחד. תיהנה."
+    },
+    "localHM/hm_5.json:L0001": {
+      "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+      "text": "•  Loremaster, שדת המדע  •"
+    },
+    "localHM/hm_5.json:L0002": {
+      "sourceSha256": "f74c7f1b2cc44e9d31a1b0be4696a65dc44b66f85c742824992c442aa3a67306",
+      "text": "•  Lucifer, השדה המשרתת  •"
+    },
+    "localHM/hm_5.json:L0003": {
+      "sourceSha256": "676081ac3e13a29cd344440710bcb48954501dfe9953846e392b5d6c641af73f",
+      "text": "•  נבדק 67  •"
+    },
+    "localHM/hm_5.json:L0004": {
+      "sourceSha256": "edb5f86dc7936ed77cdbe81b5f75642e801c918882ce7a8e2ec0136b96664bef",
+      "text": "שאני אקולל! אתה די טוב בשביל מספר שאינו 66. עד עכשיו זה חומר של מצטיינים."
+    },
+    "localHM/hm_5.json:L0005": {
+      "sourceSha256": "3e857b87a342b2f8d265b7ced426e28b788c805588d1ae189d8f402b2725cfd3",
+      "text": "את מבינה שאני תמיד יכול לדלג על חידות דרך התפריט, כן?"
+    },
+    "localHM/hm_5.json:L0006": {
+      "sourceSha256": "d45392e4a55ff88182377b8bc7caad25a2abb49b5d41a61e6ee15cd16eced863",
+      "text": "זה כמעט גורם לי להרגיש שוב צעירה. סטודנטית תמימה שהיא מלאך, כותבת תזה על חטא מודרני."
+    },
+    "localHM/hm_5.json:L0007": {
+      "sourceSha256": "cfd485e86740b1b4d939bae9a96c866b7b0225ec1e66c08950ca95604327976f",
+      "text": "כמובן, עד עכשיו כבר השלמתי מחקר מקיף על כל החטאים בהיסטוריה המתועדת. עשר פעמים."
+    },
+    "localHM/hm_5.json:L0008": {
+      "sourceSha256": "bc20aede03f1c4cee7561bfa9729bb85831fc87db6f53c989167538b398d7e5c",
+      "text": "ובכל זאת, למראה הרמז המיני הקל ביותר היא עדיין מזיעה כמו מתבגר חרמן."
+    },
+    "localHM/hm_5.json:L0009": {
+      "sourceSha256": "65734cfe3e48bf2725a504edaa983f8c726b6012ff2e728d83294b96c2fde4df",
+      "text": "Lucy, בבקשה. אמרתי לך לבקש רשות לפני שאת לועגת לי."
+    },
+    "localHM/hm_6.json:L0001": {
+      "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+      "text": "•  Loremaster, שדת המדע  •"
+    },
+    "localHM/hm_6.json:L0002": {
+      "sourceSha256": "676081ac3e13a29cd344440710bcb48954501dfe9953846e392b5d6c641af73f",
+      "text": "•  נבדק 67  •"
+    },
+    "localHM/hm_6.json:L0003": {
+      "sourceSha256": "aa3eb262225593ee72f37c212b0a63fa099598049166226d5c6bb9ec202cd8e9",
+      "text": "אלוהים, אני לא מאמינה. באמת הגעת לשלב האחרון. שום נבדק אחר לא הגיע רחוק כל כך."
+    },
+    "localHM/hm_6.json:L0004": {
+      "sourceSha256": "588e28f307c6e3db0956ceb4188e39e16f17f3a37b8584acdaeec6794abfee6e",
+      "text": "יש לנו פאי תפוחים. אתה אוהב פאי תפוחים? תעבור את הניסוי האחרון הזה, וכל פאי התפוחים יהיו שלך!"
+    },
+    "localHM/hm_6.json:L0005": {
+      "sourceSha256": "e2e9d1afcf1c1f5b0fa2ce7c54277a23f4fd166ee621e8324bfe91a2574942b1",
+      "text": "יש פרס אחר שהיית רוצה? רק תגיד, והוא שלך!"
+    },
+    "localHM/hm_6.json:L0006": {
+      "sourceSha256": "e89b565bd225a21b4df246372d0341c84f5a73b5badbaa0b8b0ec66685897fe2",
+      "text": "אקח ממך את כל מה שיקר לך. נראה לי שאתחיל בשדה המשרתת הזחוחה שלך."
+    },
+    "localHM/hm_6.json:L0007": {
+      "sourceSha256": "26b1f03689b03edd4754d06d7aff65395d1404df76bc18b051c69470010fed9a",
+      "text": "או! אני רואה שאתה יודע מה טוב בחיים!"
+    },
+    "localHM/hm_6.json:L0008": {
+      "sourceSha256": "fa2384135d3935dddf466fa487e7281d285154ae5ee106ff2d2d863e470ace2c",
+      "text": "אני יכולה להעיד ש־Lucy היא הטובה מכולן."
+    },
+    "localHM/hm_6.json:L0009": {
+      "sourceSha256": "23da5c6aafb35da364421cda74dc3748c79fefef2b34288a269e8a38f0a0191d",
+      "text": "היא חכמה, חרוצה ומנסה להתנקש בי רק פעמיים בשבוע."
+    },
+    "localHM/hm_6.json:L0010": {
+      "sourceSha256": "bbd9f3ff856410437bcfceb52745cd248d99a66ce262082f388fe97f77a69418",
+      "text": "ואל תיתן לי בכלל להתחיל לדבר על איכות הפנקייקים שלה."
+    },
+    "localHM/hm_6.json:L0011": {
+      "sourceSha256": "095e44965e91b8f65730aff9e0a4ac17fd8018ed31ba67c08bac2a9452ab707b",
+      "text": "אבל לצערי לא תוכל לקבל אותה. לעולם לא אוותר על הבחורה הכי טובה שלי."
+    },
+    "localHM/hm_7.json:L0001": {
+      "sourceSha256": "3e4f3160cda754cddd48983628bcf594a156d2cd39b8ab163c81246bc58bc4c3",
+      "text": "•  Loremaster, שדת המדע  •"
+    },
+    "localHM/hm_7.json:L0002": {
+      "sourceSha256": "f74c7f1b2cc44e9d31a1b0be4696a65dc44b66f85c742824992c442aa3a67306",
+      "text": "•  Lucifer, השדה המשרתת  •"
+    },
+    "localHM/hm_7.json:L0003": {
+      "sourceSha256": "3673e190105964f8f5d94e4e4d3988f94b7aa79f4787f2c2563abb266993e290",
+      "text": "•  Justice, שדת פאי התפוחים  •"
+    },
+    "localHM/hm_7.json:L0004": {
+      "sourceSha256": "676081ac3e13a29cd344440710bcb48954501dfe9953846e392b5d6c641af73f",
+      "text": "•  נבדק 67  •"
+    },
+    "localHM/hm_7.json:L0005": {
+      "sourceSha256": "fb15087c7830089188d8c6390fd413bf590877c04e2ff747932964fc8de78989",
+      "text": "עברת."
+    },
+    "localHM/hm_7.json:L0006": {
+      "sourceSha256": "b19c8c9e60c32b8dc96fdf987fa9bda85457f4f5171f7ddc9048b15b881282b5",
+      "text": "סוף סוף הצלחנו."
+    },
+    "localHM/hm_7.json:L0007": {
+      "sourceSha256": "813f790828f0dbf2170edfb0d02669080e47a74b90913ba0d4abb6cd335bae38",
+      "text": "הצלחנו לחטוא נגד הבריאה עצמה."
+    },
+    "localHM/hm_7.json:L0008": {
+      "sourceSha256": "21d40d751da185cbda6521c557068af1bcfd3de222a5248994d59a1ea8842415",
+      "text": "נפלא. עכשיו תעברי לחלק שבו את מוסרת את פאי התפוחים, טוב?"
+    },
+    "localHM/hm_7.json:L0009": {
+      "sourceSha256": "7ccacc814f81d72a536563a12f1f855bf6239fab43918ca04c2446e8767781b4",
+      "text": "פאי התפוחים שהבטחתי לך? קצת נסחפנו וכבר אכלנו אותם."
+    },
+    "localHM/hm_7.json:L0010": {
+      "sourceSha256": "acf70d928ce2b00a5d19ff84ab5c16416e6877e85300470367721e08883c8218",
+      "text": "וכשאני אומרת ״אנחנו״, אני מתכוונת ל־Lucy."
+    },
+    "localHM/hm_7.json:L0011": {
+      "sourceSha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+      "text": "...",
+      "unchangedReason": "Intentional silence/ellipsis with the same dramatic pause."
+    },
+    "localHM/hm_7.json:L0012": {
+      "sourceSha256": "4a62cb1c2ae9c49bd1157a0e1c8c989fb8ccfb26579f03fdf1002cab5ee0aa28",
+      "text": "תצטרך לחכות שמדענית פאי התפוחים הראשית שלנו תכין עוד."
+    },
+    "localHM/hm_7.json:L0013": {
+      "sourceSha256": "cfdcf0ab3958e821cc1bd7303e6fcf8664445a69117740d97363cca90d47d7a2",
+      "text": "פאי התפוחים מוכן!"
+    },
+    "localHM/hm_7.json:L0014": {
+      "sourceSha256": "f0eb6d07a4029d4ab8005bfcc04e65fe238508e8a1390489453c06fae6249cc1",
+      "text": "מדברים על השטן. Justice היא ברכה שלא מפסיקה להעניק."
+    },
+    "localHM/hm_7.json:L0015": {
+      "sourceSha256": "27552c96dd81d00badbe2505af8e772bc6f31ddf9dea1e4c0270b50f704bdb7b",
+      "text": "לא יכולתי לנסח את זה טוב יותר."
+    },
+    "localHM/hm_7.json:L0016": {
+      "sourceSha256": "4d583001c28c13c9a9398809157bb149ce1e865de36376f25e261ed2bf6ff3b3",
+      "text": "אוי, די, תפסיקו."
+    },
+    "localHM/hm_7.json:L0017": {
+      "sourceSha256": "0ac9e65a25634cee28e0b322413e4c1dec675844caaabe44d0b1eb2e9e354096",
+      "text": "הלוואי שתחנקו מהם, מכשפות מטורפות!"
+    },
+    "localHM/hm_7.json:L0018": {
+      "sourceSha256": "687ace0f1ad8b2dc1943004ccfed61d414f9e1b6bd0ccb97845d076dc1ae08cf",
+      "text": "הנה פאי התפוחים שלך. הרווחת אותו ביושר."
+    },
+    "localHM/hm_7.json:L0019": {
+      "sourceSha256": "1afc793eb68254fdd168da0702a7c0176b4118a783a5f51238b76c7061627c77",
+      "text": "Lucy, תהיי נחמדה ותביאי לנו גם קצת קפה."
+    },
+    "localHM/hm_7.json:L0020": {
+      "sourceSha256": "bc4589407a6767224f546d7b824606f5dfc81f17072469a4923bf4e4f4202694",
+      "text": "נבדק 67, אתה הפרט הבריא והיציב הראשון במין חדש של שדים."
+    },
+    "localHM/hm_7.json:L0021": {
+      "sourceSha256": "08a7977e7c29b6483b86ef04bd5823d97f012268d49f5337ed91eebed7e2a22a",
+      "text": "אין לך מושג כמה נוכל ללמוד ממך."
+    },
+    "localHM/hm_7.json:L0022": {
+      "sourceSha256": "324b5502d07248092da948edd031f9beb9dc293ee5efd076f3c1be6e4bc6d881",
+      "text": "ואני רוצה ללמוד הכול."
+    },
+    "localHM/hm_8.json:L0001": {
+      "sourceSha256": "f74c7f1b2cc44e9d31a1b0be4696a65dc44b66f85c742824992c442aa3a67306",
+      "text": "•  Lucifer, השדה המשרתת  •"
+    },
+    "localHM/hm_8.json:L0002": {
+      "sourceSha256": "676081ac3e13a29cd344440710bcb48954501dfe9953846e392b5d6c641af73f",
+      "text": "•  נבדק 67  •"
+    },
+    "localHM/hm_8.json:L0003": {
+      "sourceSha256": "442764854e30d2e856479d5a984d366e93952839a80368b05e5dffe5f724f43a",
+      "text": "•  ???  •",
+      "unchangedReason": "Anonymous source speaker label; preserve the reveal boundary."
+    },
+    "localHM/hm_8.json:L0004": {
+      "sourceSha256": "92b5cbf0b4f469931dc8951619d584261880a40cc2d327e068c637a9e55cbf44",
+      "text": "הנה לך."
+    },
+    "localHM/hm_8.json:L0005": {
+      "sourceSha256": "bf386f3a33e31295b3d97117c16745ff7a065b9f1c463a0453cbe0a3ec5c44d0",
+      "text": "עכשיו אתה נראה כמו שד נאה של ממש."
+    },
+    "localHM/hm_8.json:L0006": {
+      "sourceSha256": "3e44525d970d1f70ee52f7737c5d96aab6ac75b3a1d098df591b165d29124f55",
+      "text": "ההשפלה שלי משעשעת אותך, שדונת עלובה?"
+    },
+    "localHM/hm_8.json:L0007": {
+      "sourceSha256": "2b3860c66d9f8e677d1e2e7024d602368506b43e1b899c544e8e626deb34225c",
+      "text": "נו, באמת. זה נראה עליך טוב. בכנות."
+    },
+    "localHM/hm_8.json:L0008": {
+      "sourceSha256": "bdcd57860fe0a481e9f1b09e20224b902eb1ad1943ca0bac5126dbe590cca106",
+      "text": "לא שיש לך הרבה ברירה במה ללבוש. עכשיו אתה הרכוש של ה״מלאך״ הקטן שלנו."
+    },
+    "localHM/hm_8.json:L0009": {
+      "sourceSha256": "faf8a48f10d9f6fe0ce851766d038ed54743cbf55619b32577655cebd0d0415b",
+      "text": "בעצם, בדיוק כמו כל הגיהינום. איזו חרפה מחורבנת."
+    },
+    "localHM/hm_8.json:L0010": {
+      "sourceSha256": "79a6b7f093af93342ae27248f5f62200bd4e5a8c5b7c126099335d9e9d22b242",
+      "text": "יום אחד אחזיר לעצמי את הכתר. תזכור מה אמרתי."
+    },
+    "localHM/hm_8.json:L0011": {
+      "sourceSha256": "cf1bcdcf93f1ae6b0056736999a01935b703f5e93279d4155e2bb25c794a0239",
+      "text": "אבל מעניין אותי. כשיגיע הזמן... תהיה בצד שלי, או בצד שלה?"
+    },
+    "localHM/hm_8.json:L0012": {
+      "sourceSha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+      "text": "...",
+      "unchangedReason": "Intentional silence/ellipsis with the same dramatic pause."
+    },
+    "localHM/hm_8.json:L0013": {
+      "sourceSha256": "f2a989cbe53fcaf0ba6528ae41da1b512c70b8a1a4bac45f4dae4f7774a693c7",
+      "text": "אותי היא מכירה היטב. אבל אותך היא לא מכירה."
+    },
+    "localHM/hm_8.json:L0014": {
+      "sourceSha256": "ecd1931b7b36bacfb688cc6dc7973ab0ce033b56b7eba53ae49fb6f7fcde999d",
+      "text": "אתה יכול להיות בלתי צפוי, ולכן גם שימושי."
+    },
+    "localHM/hm_8.json:L0015": {
+      "sourceSha256": "f864ce5a652cbbb9b0fcd9c37b60ac2d835eb3dcfe266cf116edff2a52a295ff",
+      "text": "תחשוב על מה שאמרתי, טוב?"
+    },
+    "localHM/hm_8.json:L0016": {
+      "sourceSha256": "8a709cea39b2527574eca73e8771c6aabdaf3623e4399b0e652cc12200a1661a",
+      "text": "אתה מזכיר לי גבר שהכרתי פעם."
+    },
+    "localHM/hm_8.json:L0017": {
+      "sourceSha256": "719ba157890d4fe0ad48f1c2f165ed5af3c22f10063698f87d9959c6b5d676a1",
+      "text": "מעניין מה שלומו בימים אלה."
+    },
+    "localHM/hm_8.json:L0018": {
+      "sourceSha256": "34a70d32ee976ccf59d2ef10404e3d8fb34a17f5bc2d459e9a8651e90cd5fa74",
+      "text": "הסוף"
+    }
+  }
+}

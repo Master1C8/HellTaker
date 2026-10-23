@@ -1191,6 +1191,21 @@
     "russianResourceStatus": "All 516 dialogue records covered by font 358; 402 body layouts composed across 28 scenes, 70 excluded/protected values preserved. Static only; headers/choices/bold narration and actual progression await artifact-bound native QA.",
     "russianInstallationEvidence": "evidence/ru/dialogue-installation-001/report.json",
     "russianRuntimeEvidence": "evidence/ru/dialogue-runtime-001/review.json",
-    "russianRuntimeStatus": "Opening and Beelzebub title/body plus one advance accepted. Guard rejected second input after unexpected change to chapter selection; cause unknown. All preview assets restored and process stopped. Remaining scene/choice/bold/scaled-row checks pending."
+    "russianRuntimeStatus": "Opening and Beelzebub title/body plus one advance accepted. Guard rejected second input after unexpected change to chapter selection; cause unknown. All preview assets restored and process stopped. Remaining scene/choice/bold/scaled-row checks pending.",
+    "hebrew": {
+      "status": "special-scene preparation in progress",
+      "authoredRecords": 201,
+      "requiredRecords": 516,
+      "wording": "translations/he/wording.json",
+      "compiledDraft": "translations/he/translation.json",
+      "decisions": "translations/he/dialogue-decisions.json",
+      "completeAuthorReviewedGroups": [
+        "subject-666",
+        "justice-name",
+        "abyss-ritual"
+      ],
+      "next": "Finish remaining Hebrew special-scene groups; do not treat partial draft as an installable localization.",
+      "tests": "Partial compiler guards: 3 passed; existing full Russian compilation unchanged."
+    }
   }
 }
