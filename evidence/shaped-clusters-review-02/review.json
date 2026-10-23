@@ -1,0 +1,82 @@
+{
+  "status": "Arabic bounded two-line display and continuation passed; U+2028 line-break candidate rejected",
+  "runs": [
+    {
+      "directory": "evidence/separator-runtime-01-space",
+      "pid": 78415,
+      "status": "capture-pending-review",
+      "restoration": "passed",
+      "processAbsent": true,
+      "frames": {
+        "native-window.png": "182f9a57942bfa5b2111def623ff49d49b77921582929236731b656afbbc333b"
+      }
+    },
+    {
+      "directory": "evidence/separator-runtime-02-ls",
+      "pid": 78513,
+      "status": "capture-pending-review",
+      "restoration": "passed",
+      "processAbsent": true,
+      "frames": {
+        "native-window.png": "6db5e45698524737e0f8396940a6060f913ab10cb2dd5c323e15e4b5d95d5bac"
+      }
+    },
+    {
+      "directory": "evidence/shaped-clusters-dialogue-02-ar",
+      "pid": 78609,
+      "status": "failed",
+      "restoration": "passed",
+      "processAbsent": true,
+      "frames": {
+        "native-window.png": "696392a6e020f8a98c58713dcb64772044c159b679be92c6b9951a382380f608"
+      }
+    },
+    {
+      "directory": "evidence/shaped-clusters-dialogue-03-ar",
+      "pid": 78780,
+      "status": "capture-pending-review",
+      "restoration": "passed",
+      "processAbsent": true,
+      "frames": {
+        "after-advance.png": "6da0d5b103562196163d99113eba96ce9d691f7da18f5523fecee79f18d39786",
+        "native-window.png": "cc7327f292b5276ff3cb8ec89d76b5df85dd3223a755f18c6149957e467929ca"
+      }
+    },
+    {
+      "directory": "evidence/shaped-clusters-continuation-01-ar",
+      "pid": 78871,
+      "status": "capture-pending-review",
+      "restoration": "passed",
+      "processAbsent": true,
+      "frames": {
+        "sample-menu.png": "4d859162d89c71e2cf604a479f55e37a68b32938fa2b55a3d573290492f56efb",
+        "after-advance.png": "1a24f55616b6d9c40c0d6a79a78bfbcab969d643a0ded5276b828f835650bfb3",
+        "native-window.png": "3fb8cd96a39e314d3264caae0ad5a95deda1b1af61979b42162575924d717c72"
+      }
+    }
+  ],
+  "separatorReview": {
+    "control": "UPPER LOWER appears on one baseline; following ENTER/A prompt intact.",
+    "candidate": "UPPERLOWER appears on the same baseline without visible spacing; following prompt intact.",
+    "conclusion": "U+2028 is preserved by table reader but does not create a native line break in this field/font/version. Do not use it as a production wrapping mechanism."
+  },
+  "arabicReview": {
+    "display": "Two shaped Arabic lines with Arabic digits, Latin Helltaker 45 and END, joining and marks visible without inter-line overlap or truncation.",
+    "continuation": "Exact sample image/font/pack guard passed; one PID-bound Return reached the English main menu, all three options visible.",
+    "scope": "Synthetic font-358 regular body, native size 36, bounded two-line block; not full-corpus acceptance or font-359 coverage."
+  },
+  "attemptAccounting": [
+    "First Arabic attempt passed opening image guard but rejected Return: AX focused PID 0/status -25212, AppKit inactive; no key sent.",
+    "Planned hide of SC2 did not occur: identity guard rejected because PID 73229 had already exited. A separate read confirmed process absent.",
+    "Second Arabic attempt ran after the foreground condition changed and reached the sample.",
+    "Continuation run bound the reviewed sample and reached menu. All task game processes stopped and preview restored."
+  ],
+  "preservation": {
+    "originalNativeFilesVerified": 258,
+    "originalTablesVerified": 47,
+    "previewNativeFilesVerified": 258,
+    "previewTablesVerified": 47,
+    "texturesChanged": false
+  },
+  "next": "Resolve row-preserving native wrapping separately; test Persian/Hebrew/Hindi/Thai combined dialogue and continuation, plus actual font-359 UI."
+}

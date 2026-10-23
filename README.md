@@ -848,3 +848,17 @@ retains an unresolved effective style: prior state and rich text still matter.
 The exact reviewed coroutine bytes are pinned before reusing this rule. The older
 report remains historical evidence; its unconditional `bodyStyleOverride` must not
 be used as compiler input.
+
+`evidence/shaped-clusters-review-02/review.json` records the native separator pair
+and Arabic combined-dialogue continuation. U+2028 survives the table reader but
+renders as no visible separator in the tested original font-358 field: `UPPER`
+and `LOWER` remain on one baseline. It is rejected as a production line-break
+mechanism; a serializer roundtrip alone must never certify wrapping.
+
+The two-line shaped Arabic sample displays both records, Arabic digits, Latin
+fragments and marks; an exact font/pack/image-bound Return reaches the English
+main menu. This is bounded regular-body display and continuation evidence, not
+full-corpus, font-359, wrapping or other-script acceptance. One earlier attempt
+rejected input after losing focus. All five recorded task processes ended, and
+the preview's 258 native files and 47 tables were verified restored. The original
+installation was independently verified unchanged.

@@ -161,6 +161,31 @@
           638
         ]
       ]
+    },
+    "ar": {
+      "locale": "ar",
+      "status": "visually-reviewed",
+      "stateKey": "sample-dialogue",
+      "packFingerprint": "ee89b0e5fe0a16d86b147328d69b4ed38f28f5930aaec6a2e7a52abd7e85f696",
+      "fontPatchSha256": "69313c415efb219033ed8f96bcea6139e3da3a7574c2ff92b06b9bfb570e3b2d",
+      "m1Sha256": "efb0e8ad5060ce483e4ff640ca210f6b180dcf7599cafc96a1fe32884969e6ae",
+      "referenceFrame": "evidence/shaped-clusters-dialogue-03-ar/after-advance.png",
+      "referenceSha256": "6da0d5b103562196163d99113eba96ce9d691f7da18f5523fecee79f18d39786",
+      "crops": [
+        [
+          480,
+          545,
+          800,
+          580
+        ],
+        [
+          480,
+          585,
+          795,
+          665
+        ]
+      ],
+      "scope": "Reviewed two-line Arabic/Latin/digit sample; one Return must reach the menu. Bounded synthetic display only."
     }
   },
   "openings": {
