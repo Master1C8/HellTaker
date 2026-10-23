@@ -1,0 +1,25 @@
+{
+  "locale": "es",
+  "status": "complete author-reviewed dialogue draft; independent review, resources and runtime pending",
+  "records": 516,
+  "files": 47,
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "glossarySha256": "1cbbc9fd0c7a68706979073cd289e66a4cc6ff4cab5081a92fd6971a00815ccf",
+  "translationSha256": "c476be9437e49553f20f3a28d09c236627d4a734253833ca54782a3ecbea6948",
+  "scopedTranslationSha256": "9fb3ed6ba0cd7a44c94f60034ab28b0598b0801aa90081435b355decf783199e",
+  "pack": "build/es-dialogue-draft-001",
+  "packFingerprint": "3c537226f15f036f6119063e03a1bfe381e64fd291b8616a122d6fe4d665018b",
+  "semanticAudit": "evidence/es/cycle-001/semantic-review.json",
+  "independentClosure": "evidence/es/cycle-001/closure/manifest.json",
+  "closureRecords": 370,
+  "preservation": "All 49 excluded visible rows plus 21 protected physical rows retain source values and endings in the actual 47-table draft.",
+  "tests": {
+    "wordingAndScope": 8,
+    "latinLayoutAndShaping": 15
+  },
+  "limits": [
+    "No independent review acceptance",
+    "Static glyph evidence is not native layout acceptance",
+    "No Spanish game launch or release installation yet"
+  ]
+}

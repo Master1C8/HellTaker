@@ -1,0 +1,14 @@
+{
+  "status": "passed-author-pretranslation-gate; not independent or runtime acceptance",
+  "locale": "es",
+  "records": 515,
+  "review": "All 515 source/target pairs read across base-game recruitment, hints, endings and Examtaker. Five corrections rechecked in native consumer context.",
+  "snapshotTargetSha256": "d461ff424859992bf74e8e732da79b9c7bbe9d82c09c5b59824d98ce1e385cac",
+  "snapshotDecisionsSha256": "6a5bd13b927529e9ae4958b6297558a8502ddc075d6225f2f74ebb0c34c551c5",
+  "ordinaryRowAbsent": "local/m.json:L0031",
+  "correctionDelta": "evidence/es/cycle-001/correction-delta.json",
+  "limits": [
+    "Original-font static character coverage only; no runtime Spanish acceptance.",
+    "Independent review still pending."
+  ]
+}

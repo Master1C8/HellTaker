@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "locale": "es",
-  "status": "pretranslation gate pending complete semantic review",
+  "status": "all 14 in-scope pretranslation decisions author-reviewed; independent review and resources/runtime pending",
   "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
   "inputs": {
     "resources/source.json": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
     "resources/dialogue-scope.json": "dc6a109e74929b7cad94ff7a111ecfe617177249275278828adf370268ada1d0",
     "resources/special-scenes.json": "4fbc7a1477592f442c3d602ee89dab65110c795cd8a734b21b197eff8ac74b60",
     "data/games/helltaker/locales/es.json": "1cbbc9fd0c7a68706979073cd289e66a4cc6ff4cab5081a92fd6971a00815ccf",
-    "translations/es/translation.json": "024d13f6b6414ad955a1fde179f020f2c0f7071b61a47f1528ca5e9e071137f0",
+    "translations/es/translation.json": "c476be9437e49553f20f3a28d09c236627d4a734253833ca54782a3ecbea6948",
     "evidence/feasibility-matrix.json": "f896aceb74393aef6322ec75ce2be656f91cd9d6212f4708b984988f768461ae"
   },
   "gateRecordCount": 515,
   "cases": {
     "subject-666": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author-reviewed complete target group; independent review and resources/runtime pending",
       "decision": "Keep Sujeto 66, lote experimental número 6 and Triple seis before the death report corrects the identity to Sujeto 67; retain Sujeto no-66 and anonymous ??? headers. Both subjects are male, Loremaster and Lucifer female.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -62,7 +62,7 @@
         "localHM/hm_5.json:L0003": "5108807b6578f532251684ebbd82f8ba6909ea8c3baf79a8ea6133fe4f3344ec",
         "localHM/hm_5.json:L0004": "3ec30d48276442ae2f8eb13b76ea9be5e4ad5a8cbf93816708b6457e5997a3e0",
         "localHM/hm_5.json:L0005": "0f150dd4a1fe0bb9ef14732686211ac4bfe669a41732bb74d1d1ea01211f5cbb",
-        "localHM/hm_5.json:L0006": "f0293faad066f196fa43681ed8668d751fd43e9c5d158c3335dd7a6c9ab2d1b0",
+        "localHM/hm_5.json:L0006": "3f8c31353084e0cb55ebd982213a7ebe1c3ab1dee7e35fa5b79d8e7b4c7a4d99",
         "localHM/hm_5.json:L0007": "dcfd2a229bda775506c08fd89f8f5b019ca81c26232a0923ea638b6c5492bb3c",
         "localHM/hm_5.json:L0008": "7ccbbb3542e470d36af9a2b7e2962ace765ca223cd64846dcf1537cec4974d38",
         "localHM/hm_5.json:L0009": "7e0a345270aea5aefc46f1a4fc784c1c3f1193839d199cb5ef0f86d306180dbb"
@@ -70,7 +70,7 @@
       "preservedContextIds": []
     },
     "sin-chain-labels": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author-reviewed complete target group; independent review and resources/runtime pending",
       "decision": "Keep ego, codicia, lujuria, then desesperación in their original order. The excluded Latin phase labels remain original. Judgement's capitals soften only at the original point; she offers postponement, never forgiveness, and retains the oath to kill by torture.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -136,7 +136,7 @@
       ]
     },
     "romance-inversion": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author-reviewed complete target group; independent review and resources/runtime pending",
       "decision": "Modeus calls ordinary romance depravado and a date evidence of degeneracy. Loving too much remains literally fatal; her initial offer still has the knee-breaking refusal-to-release outcome.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -169,7 +169,7 @@
       "preservedContextIds": []
     },
     "skip-meta": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author-reviewed complete target group; independent review and resources/runtime pending",
       "decision": "Use distinct labels MATARLAS A LAS DOS and SUICIDARSE without changing their original dispatch. Preserve skip-from-menu dialogue and the humorous grading language as sobresaliente. Excluded menu labels remain original.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -205,7 +205,7 @@
         "localHM/hm_5.json:L0003": "5108807b6578f532251684ebbd82f8ba6909ea8c3baf79a8ea6133fe4f3344ec",
         "localHM/hm_5.json:L0004": "3ec30d48276442ae2f8eb13b76ea9be5e4ad5a8cbf93816708b6457e5997a3e0",
         "localHM/hm_5.json:L0005": "0f150dd4a1fe0bb9ef14732686211ac4bfe669a41732bb74d1d1ea01211f5cbb",
-        "localHM/hm_5.json:L0006": "f0293faad066f196fa43681ed8668d751fd43e9c5d158c3335dd7a6c9ab2d1b0",
+        "localHM/hm_5.json:L0006": "3f8c31353084e0cb55ebd982213a7ebe1c3ab1dee7e35fa5b79d8e7b4c7a4d99",
         "localHM/hm_5.json:L0007": "dcfd2a229bda775506c08fd89f8f5b019ca81c26232a0923ea638b6c5492bb3c",
         "localHM/hm_5.json:L0008": "7ccbbb3542e470d36af9a2b7e2962ace765ca223cd64846dcf1537cec4974d38",
         "localHM/hm_5.json:L0009": "7e0a345270aea5aefc46f1a4fc784c1c3f1193839d199cb5ef0f86d306180dbb"
@@ -225,7 +225,7 @@
       ]
     },
     "abyss-ritual": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author-reviewed complete target group; independent review and resources/runtime pending",
       "decision": "Use portal de destierro sin retorno and explicit permanent imprisonment, darkness and loneliness. Beelzebub's false Rey del Infierno offer stays a lie. Keep the interrupted title list, appearance change, sugar/crepes callback and final unreliable-narrator questions. Ritual input and source resource identities remain unchanged.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -246,7 +246,7 @@
         "local/11.json:L0013": "5dedeb0a337977c94016c490a188d7a4399ef423a74b1107a6568033b39a0c84",
         "local/11.json:L0014": "ca4d05323191ef315e9e01702198be2ed79fbcaa7ab750bd80565b3bc8149e92",
         "local/11.json:L0015": "b83e7d98793875fc22c80fcb2d6a4fec3be799a9ad28f08d36e77ac3f2da76cc",
-        "local/11.json:L0016": "b243f6941860c435e3eed5c72ac82c3c81b876e7cc5993f6a1c6a03a64f99e57",
+        "local/11.json:L0016": "b9a345e7041068121b69d650206bf849c0dd0d29b09a42da92c621480672cccb",
         "local/11.json:L0017": "6401d8b4cef55c86fea4996daa681bdcae50e9354f9c119937279d579887f834",
         "local/11.json:L0018": "f7e7c90be011d9be76a2def00a3111a7e3d661643482466edb32200f272cc0e4",
         "local/11.json:L0019": "d62ae69bf98b5cb186f4fd14c770d6addab3dfa65962735da413fad675043a3b",
@@ -297,7 +297,7 @@
         "local/11_1.json:L0040": "d2aca83f4e593cb71cd290bd1c7eb9622d78f4c0e45a94ca7dade34ee0c9119b",
         "local/11_1.json:L0041": "8eb026e23d00f8707daeb9aee0939467c58357c13c73b6304261ee22202e64b8",
         "local/11_1.json:L0042": "767fd019f33018deddee20411e41dc22ab951f8d51798a5e3601710100789707",
-        "local/11_1.json:L0043": "d956a8327c45440252989c6e17f4c4b124cfa9f694632ecf8526d794572d28a0",
+        "local/11_1.json:L0043": "7ed2e2d5cc117c5ef639cc602aff6ae8a8903104701f02f77c63e20d9aacc9c5",
         "local/11_1.json:L0044": "de588c169b00b7f0b875d5a3588b41b132b24baada5cf6835d3e8873f2052375",
         "local/11_1.json:L0045": "bcf5e0a90d34556f9359ff476f483e3996fa50e5cce731548713bf20a5b9d1f3",
         "local/11_1.json:L0046": "7ab4f62d323b0ca788f8742708674044b518eb6ca1a508ba4ef0e38adb8579e7",
@@ -318,8 +318,8 @@
         "local/m1.json:L0013": "2a0203d29d974e4f8e064e75ff906fe37d2fbe0bd1aa1dd37724ffb64744cf91",
         "local/m1.json:L0014": "03539eb7d30331bded69225d664faf0689f6e76153bb94d9b406102f0523c5b2",
         "local/m1.json:L0015": "d1681d1a919da027a91c82fc25bc1152376dd379ffd22486105a884ad7d890cf",
-        "local/m1.json:L0016": "2d5ce4b74e8f37d803e26a4d24e2c76d2a16cfeb84a531e9bd0228422f61011a",
-        "local/m1.json:L0017": "1efa8f50dd836eabded8f08f9ee6d0fa35e694122d658e46a4a26d0593b6fbee",
+        "local/m1.json:L0016": "4202f143091270bfec96cbccc172933037bba0a70452a777442dc1c286636bd8",
+        "local/m1.json:L0017": "c54d216c5ee22786ed3603f6786d0e37821e59fd1436992dd298374b5a4ef489",
         "local/m1.json:L0019": "a12ca974c545b2b6cd04f7b0fbd739b1d2a3cf32f0c8652b4fd21100a1fbacbf",
         "local/m1.json:L0020": "87e57bf34efeef1e3ea04fe528fd9d5da1bd49d80923ada299e180d925ed4b4a",
         "local/m1.json:L0021": "9260ec29a6787b0e2ea18278c1323ff1cfab2acaca1e031e79c0f0d4a79d114a",
@@ -336,7 +336,7 @@
       ]
     },
     "maid-callback": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author-reviewed complete target group; independent review and resources/runtime pending",
       "decision": "Justice suggests jugar a ser la sirvienta; later Lucifer is la Demonio Sirvienta and plots to regain her crown. Keep the earlier slave offer directed at Lucifer, not Justice, and retain Lucifer's warning.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -374,7 +374,7 @@
       "preservedContextIds": []
     },
     "justice-name": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author-reviewed complete target group; independent review and resources/runtime pending",
       "decision": "Keep Justice as a proper name. Hablando del diablo and una bendición preserve the demonic/heavenly contrast without translating her name into justicia.",
       "positive": "Review the complete bound group and retain its information order, contrasting meanings and original branch outcomes.",
       "negative": "Reject a wording or mapping that reveals concealed identity early, reverses the joke, or changes the original choice outcome.",
@@ -406,7 +406,7 @@
       "preservedContextIds": []
     },
     "service-and-coffee": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author-reviewed complete target group; independent review and resources/runtime pending",
       "decision": "Keep servirle versus servir yo a USTED, the 1-to-10 rating and delighted first ten. Preserve the Cansada/Sádica header change and threats about broken fingers. Retain 5:15pm exactly and espresso doble; domestic speech switches from professional usted to tú.",
       "positive": "Offering to serve leads to coffee; rating ten retains the surprised response; coffee changes the persona.",
       "negative": "Reject swapped service roles, altered rating range or a softened threat that removes the reversal.",
@@ -451,7 +451,7 @@
       ]
     },
     "gaming-double-meaning": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author-reviewed complete target group; independent review and resources/runtime pending",
       "decision": "Use ¿A qué juegas? and jugar contigo for the flirtation/game ambiguity; the accepted answer remains strategy games while requesting insults leads to death. Keep Necrópolis as a faction and friki language. Rock kicking changes spike timing, not the underlying puzzle.",
       "positive": "The play-together choice reaches the strategy-game response; asking for insults reaches the original fatal branch.",
       "negative": "Reject a translation that removes the flirtation, turns strategies into a sexual activity, or changes spike timing advice.",
@@ -516,7 +516,7 @@
       "preservedContextIds": []
     },
     "angel-self-deception": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author-reviewed complete target group; independent review and resources/runtime pending",
       "decision": "Keep el Ángel Curioso as the approved grammatical title with female character references. Looking for angels still leads to heaven and loses the harem. Loremaster claims to be an angel, nearly recalls the halo's fate, denies it and changes the subject. Do not endorse her disguise story as narrator fact.",
       "positive": "Looking for angels retains the heaven/departure result; Loremaster interrupts her own halo realization.",
       "negative": "Reject explicit confirmation that the disguise story is true or an explanatory addition revealing the fall before the source does.",
@@ -581,7 +581,7 @@
         "localHM/hm_5.json:L0003": "5108807b6578f532251684ebbd82f8ba6909ea8c3baf79a8ea6133fe4f3344ec",
         "localHM/hm_5.json:L0004": "3ec30d48276442ae2f8eb13b76ea9be5e4ad5a8cbf93816708b6457e5997a3e0",
         "localHM/hm_5.json:L0005": "0f150dd4a1fe0bb9ef14732686211ac4bfe669a41732bb74d1d1ea01211f5cbb",
-        "localHM/hm_5.json:L0006": "f0293faad066f196fa43681ed8668d751fd43e9c5d158c3335dd7a6c9ab2d1b0",
+        "localHM/hm_5.json:L0006": "3f8c31353084e0cb55ebd982213a7ebe1c3ab1dee7e35fa5b79d8e7b4c7a4d99",
         "localHM/hm_5.json:L0007": "dcfd2a229bda775506c08fd89f8f5b019ca81c26232a0923ea638b6c5492bb3c",
         "localHM/hm_5.json:L0008": "7ccbbb3542e470d36af9a2b7e2962ace765ca223cd64846dcf1537cec4974d38",
         "localHM/hm_5.json:L0009": "7e0a345270aea5aefc46f1a4fc784c1c3f1193839d199cb5ef0f86d306180dbb"
@@ -589,7 +589,7 @@
       "preservedContextIds": []
     },
     "pancake-and-pie-bargain": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author-reviewed complete target group; independent review and resources/runtime pending",
       "decision": "Keep crepes and tartas de manzana distinct. Crepes persuade Lucifer; Loremaster's collective nos shifts blame to Lucy for eating the pies, Justice replaces the reward. Lucy remains refused as a prize despite praise of her crepes.",
       "positive": "Food offer persuades Lucifer; the promised pies have been eaten and Justice supplies a fresh pie.",
       "negative": "Reject giving away Lucy, treating pancakes and apple pies as interchangeable, or assigning the eating to Subject 67.",
@@ -657,7 +657,7 @@
       "preservedContextIds": []
     },
     "blindness-and-shades": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author-reviewed complete target group; independent review and resources/runtime pending",
       "decision": "Justice explicitly says soy ciega. Helltaker's own sunglasses remain unexplained; 10 pavos is Justice's wager, not confirmation of laser vision.",
       "positive": "Justice explains her own shades and asks him about his; his reply remains evasive.",
       "negative": "Reject attributing blindness to Helltaker or confirming he has laser vision.",
@@ -682,7 +682,7 @@
       ]
     },
     "domestic-epilogue": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author-reviewed complete target group; independent review and resources/runtime pending",
       "decision": "Keep the friendly crepe delivery alongside threats, Zdrada enjoying punishment, Cerberus causing trouble and the police retaining their questions. Abrir is explicitly the ending; No abrir remains the other choice. Police referents are female.",
       "positive": "Open remains the ending branch; pancakes do not erase the police questions.",
       "negative": "Reject changing who caused the trouble, turning the punishment invitation into fear, or exchanging open and do-not-open outcomes.",
@@ -739,7 +739,7 @@
       "preservedContextIds": []
     },
     "recruitment-choice-consequences": {
-      "status": "authored preparation; full semantic review pending",
+      "status": "author-reviewed complete target group; independent review and resources/runtime pending",
       "decision": "Retain every offer independently from its lethal or recruiting consequence, including agreement with Modeus, flattery/insults for Malina and Lucifer's slavery offer. Cerberus speaks as a plural female collective; all choice indices and outcomes remain fixed.",
       "positive": "Each original choice index still resolves to the same ordered outcome and complete response group.",
       "negative": "Reject swapping choices, removing lethal consequences, or rewriting a deceptive label to describe its result.",
@@ -848,12 +848,13 @@
       ]
     }
   },
-  "address": "Peninsular es; formal singular usted for narrator and professional Pandemonica; tú elsewhere, vosotros/vosotras plurals. Latin proper names retained.",
+  "address": "Peninsular es; formal singular usted for narrator and professional Pandemonica; tú elsewhere, vosotros/vosotras plurals. Latin proper names retained. Beelzebub uses theatrical tú for the false royal invitation, then formal usted as narrator and host.",
   "technical": "Use logical Unicode and existing table/body display mapping contracts; no branch, ritual operand or resource identity changes. Corpus resources and native rendering are not yet accepted.",
-  "pretranslationGate": "needs-review",
+  "pretranslationGate": "passed",
   "pending": [
-    "Full semantic pass and collected correction batch",
-    "Actual native layout, header/choice/bold and progression verification",
-    "Independent review and final packaging"
-  ]
+    "Independent diff review",
+    "Corpus-bound resources and native/platform acceptance",
+    "Final packaging"
+  ],
+  "pretranslationGateEvidence": "evidence/es/cycle-001/special-gate-proof.json"
 }

@@ -1,4 +1,4 @@
-"""Compose a complete French native candidate while preserving the original font."""
+"""Compose a complete supported Latin native candidate while preserving the original font."""
 import argparse
 from collections import defaultdict
 from pathlib import Path
@@ -8,23 +8,24 @@ from helltaker_localization import core
 from helltaker_localization.dialogue_rows import append_display_rows
 from helltaker_localization.dialogue_scene import patch_speech
 from tools.extract_scene_fields import Decoder
-from tools.plan_original_font_dialogue import ROOT
+from tools.plan_original_font_dialogue import ROOT, SUPPORTED_LOCALES
 
 
 def build(layout_path, pack_path, output):
     layout_path,pack_path,output=map(Path.resolve,(layout_path,pack_path,output))
     core.require(not output.exists() and core.PROJECT/'build' in output.parents,'Choose a new build output')
     layout=core.read_json(layout_path)
-    core.require(layout['locale']=='fr' and not layout['overflow'],'Expected complete French layout without overflow')
+    locale=layout['locale']
+    core.require(locale in SUPPORTED_LOCALES and not layout['overflow'],'Expected supported complete layout without overflow')
     for name,digest in layout['inputs'].items():
         core.require(core.sha(core.checked_path(core.PROJECT,name).read_bytes())==digest,'Layout input changed: '+name)
     source=core.validate_source(core.read_json(core.SOURCE));scope=core.read_json(core.PROJECT/'resources/dialogue-scope.json')
     core.require(layout['sourceFingerprint']==source['fingerprint'],'Stale layout source')
     pack=core.verify_pack(pack_path)
-    core.require(pack['locale']=='fr' and pack['sourceFingerprint']==source['fingerprint'],'Wrong table pack')
+    core.require(pack['locale']==locale and pack['sourceFingerprint']==source['fingerprint'],'Wrong table pack')
     corpora=[core.checked_path(core.PROJECT,p) for p in layout['inputs'] if Path(p).name=='dialogue-translation.json']
     core.require(len(corpora)==1,'Expected one bound corpus')
-    corpus=core.read_json(corpora[0]);glossary_path=core.PROJECT/'data/games/helltaker/locales/fr.json'
+    corpus=core.read_json(corpora[0]);glossary_path=core.PROJECT/f'data/games/helltaker/locales/{locale}.json'
     core.require(core.sha(glossary_path.read_bytes())==corpus['glossarySha256'],'Stale glossary')
     for key,row in source['records'].items():
         expected=corpus['translations'][key]['text'] if key in corpus['translations'] else row['text']
@@ -78,7 +79,7 @@ def build(layout_path, pack_path, output):
         core.require(core.split_table(payloads[row['path']])[row['line']-1]==(row['text'],ending),'Excluded/protected row changed: '+key)
     paths=[layout_path,pack_path/'pack.json',objects_path,schema_path,manifest_path,glossary_path,Path(__file__).resolve(),
            core.PROJECT/'helltaker_localization/dialogue_rows.py',core.PROJECT/'helltaker_localization/dialogue_scene.py']
-    report={'locale':'fr','adapter':'original-font-latin-v1','status':'complete native candidate; independent review and native acceptance pending',
+    report={'locale':locale,'adapter':'original-font-latin-v1','status':'complete native candidate; independent review and native acceptance pending',
             'sourceFingerprint':source['fingerprint'],'layoutPlan':str(layout_path.relative_to(core.PROJECT)),
             'tablePack':str(pack_path.relative_to(core.PROJECT)),'inputs':{str(p.relative_to(core.PROJECT)):core.sha(p.read_bytes()) for p in paths},
             'font':{'object':358,'assetSha256':layout['originalFontAssetSha256'],'changed':False},

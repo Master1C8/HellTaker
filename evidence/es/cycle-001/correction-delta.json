@@ -1,0 +1,32 @@
+[
+  {
+    "id": "local/11.json:L0016",
+    "after": "Una demonio de lo más peligrosa. Encerrada para siempre en el Abismo.",
+    "reason": "Apply the approved feminine demonio convention consistently to Beelzebub, including article and predicate agreement; preserve her danger and permanent confinement.",
+    "before": "Un demonio de lo más peligroso. Encerrada para siempre en el Abismo."
+  },
+  {
+    "id": "local/11_1.json:L0043",
+    "after": "Y quizá yo solo sea una pobre mosca vieja hablando sola.",
+    "reason": "Supply the modal licensing the subjunctive after the preceding question has closed, preserving the narrator's speculation rather than asserting it as fact.",
+    "before": "Y yo solo sea una pobre mosca vieja hablando sola."
+  },
+  {
+    "id": "local/m1.json:L0016",
+    "after": "«Cuando hay chicas demonio de por medio, ningún precio es demasiado alto»,",
+    "reason": "The native node joins this quotation to the speech attribution in L0017; a full stop incorrectly separates the attribution. Use a comma with the lower-case following dijo.",
+    "before": "«Cuando hay chicas demonio de por medio, ningún precio es demasiado alto»."
+  },
+  {
+    "id": "local/m1.json:L0017",
+    "after": "dijo, mientras se adentraba en el Infierno.",
+    "reason": "Continue the quoted-speech attribution from L0016 within the same native node; lower-case dijo agrees with the corrected comma.",
+    "before": "Dijo, mientras se adentraba en el Infierno."
+  },
+  {
+    "id": "localHM/hm_5.json:L0006",
+    "after": "Casi me siento joven otra vez. Una estudiante ingenua, un ángel escribiendo su tesis sobre el Pecado Moderno.",
+    "reason": "The speaker describes herself as an angel student, not a student belonging to or studying angels. Apposition preserves literal angel identity, female student agreement and the thesis callback without endorsing the claim as narrator fact.",
+    "before": "Casi me siento joven otra vez. Una ingenua estudiante de los ángeles escribiendo su tesis sobre el Pecado Moderno."
+  }
+]

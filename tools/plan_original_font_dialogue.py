@@ -1,4 +1,4 @@
-"""Plan French dialogue against original font 358, without changing game resources."""
+"""Plan supported Latin dialogue against original font 358, without changing game resources."""
 import argparse
 from io import BytesIO
 from pathlib import Path
@@ -9,13 +9,16 @@ from helltaker_localization.display_layout import LayoutBudget, LayoutOverflow, 
 from helltaker_localization.display_shaping import shape_runs
 from tools.build_dialogue_scope import load_scope, scope_translation
 
+SUPPORTED_LOCALES = ('fr', 'es')
+
 ROOT = Path('/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data')
 
 
 def plan(corpus_path):
     source, scope = load_scope()
     corpus = core.read_json(corpus_path)
-    core.require(corpus['locale']=='fr', 'Explicit supported original-font locale required')
+    locale = corpus['locale']
+    core.require(locale in SUPPORTED_LOCALES, 'Explicit supported original-font locale required')
     core.require(corpus == scope_translation(source,scope,corpus), 'Expected complete scoped corpus')
     manifest_path = core.PROJECT/'evidence/unity-discovery-v2/source-files.json'
     blob = (ROOT/'sharedassets0.assets').read_bytes()
@@ -46,7 +49,7 @@ def plan(corpus_path):
                      and row['serializedLocalSize']=={'x':960.0,'y':120.0}, 'Changed body contract')
         records = [{'id':k,'text':corpus['translations'][k]['text'] if k in scope['included'] else source['records'][k]['text']} for k in ids]
         try:
-            result=fit_block(records,font_bytes,'fr',[LayoutBudget(960,120,60,n) for n in (36,34,32,30,28)],max_lines=2)
+            result=fit_block(records,font_bytes,locale,[LayoutBudget(960,120,60,n) for n in (36,34,32,30,28)],max_lines=2)
             result.update(renderer=block['renderer'],bodyStyleOverride=block['bodyStyleOverride'])
             layouts[node]=result
         except LayoutOverflow as error:
@@ -56,9 +59,9 @@ def plan(corpus_path):
         for consumer in row['runtimeBindings']:
             if consumer['role']=='dialogue-body':continue
             native=inventory[consumer['renderer']]
-            metrics=measure(shape_runs(corpus['translations'][key]['text'],font_bytes,'fr'),font_bytes,native['fontData']['fontSize'])
+            metrics=measure(shape_runs(corpus['translations'][key]['text'],font_bytes,locale),font_bytes,native['fontData']['fontSize'])
             others.append({'sourceId':key,**consumer,'metrics':metrics,'status':'measurement only; visible budget and native bold acceptance pending'})
-    return {'locale':'fr','status':'static full-corpus plan; no native acceptance','sourceFingerprint':source['fingerprint'],
+    return {'locale':locale,'status':'static full-corpus plan; no native acceptance','sourceFingerprint':source['fingerprint'],
             'inputs':{str(p.relative_to(core.PROJECT)):core.sha(p.read_bytes()) for p in
                       [corpus_path,manifest_path,bindings_path,inventory_path,core.SOURCE,core.PROJECT/'resources/dialogue-scope.json',Path(__file__).resolve(),
                        core.PROJECT/'helltaker_localization/display_shaping.py',core.PROJECT/'helltaker_localization/display_layout.py']},

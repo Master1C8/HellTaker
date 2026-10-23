@@ -144,7 +144,7 @@
       "3": "•  Sujeto 67  •",
       "4": "¡Que me condenen! Se te da bastante bien para no ser el 66. Por ahora, vas para un sobresaliente.",
       "5": "Sabes que siempre puedo saltarme los puzles desde el menú, ¿verdad?",
-      "6": "Casi me siento joven otra vez. Una ingenua estudiante de los ángeles escribiendo su tesis sobre el Pecado Moderno.",
+      "6": "Casi me siento joven otra vez. Una estudiante ingenua, un ángel escribiendo su tesis sobre el Pecado Moderno.",
       "7": "Claro que, a estas alturas, ya he investigado a fondo todos los pecados de la historia. Diez veces.",
       "8": "Y aun así, en cuanto ve algo un poco sugerente, suda como una adolescente salida.",
       "9": "Lucy, por favor. Te dije que pidieras permiso antes de burlarte de mí."
@@ -530,7 +530,7 @@
       "13": "El sentimiento es mutuo, querida Lucy.",
       "14": "¿Una vieja amiga tuya?",
       "15": "No te creas ni una palabra de Beelzebub la Exiliada.",
-      "16": "Un demonio de lo más peligroso. Encerrada para siempre en el Abismo.",
+      "16": "Una demonio de lo más peligrosa. Encerrada para siempre en el Abismo.",
       "17": "Pregúntale a Justice. Por aquel entonces era la Gran Fiscal.",
       "18": "Fue una pasada. Ojalá hubieras visto aquella batalla épica.",
       "19": "Si cruzas el portal, tu alma también quedará prisionera. Allí solo te espera la locura.",
@@ -583,14 +583,15 @@
       "40": "¿Quizá USTED sea Helltaker?",
       "41": "Simplemente lo ha olvidado tras tantos años en el Abismo.",
       "42": "¿O quizá USTED ni siquiera exista?",
-      "43": "Y yo solo sea una pobre mosca vieja hablando sola.",
+      "43": "Y quizá yo solo sea una pobre mosca vieja hablando sola.",
       "44": "Jo, jo. Por el bien de la historia, es mejor dejar algunas preguntas sin respuesta.",
       "45": "Hasta la próxima.",
       "46": "FIN"
     },
     "local/m.json": {
       "33": "•  Inscripción Antigua  •",
-      "34": "Fragmento de un ritual. Saber prohibido, sin duda."
+      "34": "Fragmento de un ritual. Saber prohibido, sin duda.",
+      "31": "¡Gracias por jugar!"
     },
     "local/m1.json": {
       "1": "•  Beelzebub, La Gran Mosca  •",
@@ -603,8 +604,8 @@
       "13": "Un harén lleno de chicas demonio.",
       "14": "Sin embargo, no era un sueño fácil de cumplir.",
       "15": "Podía costarle la vida.",
-      "16": "«Cuando hay chicas demonio de por medio, ningún precio es demasiado alto».",
-      "17": "Dijo, mientras se adentraba en el Infierno.",
+      "16": "«Cuando hay chicas demonio de por medio, ningún precio es demasiado alto»,",
+      "17": "dijo, mientras se adentraba en el Infierno.",
       "19": "Lo he intentado muchas veces. Hasta ahora, con poco éxito.",
       "20": "Se encuentra rodeado por el vacío.",
       "21": "Pulse [ENTER or A] para continuar.",
