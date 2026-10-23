@@ -1375,6 +1375,27 @@
       "resourceEvidence": "evidence/it/dialogue-native-001.json",
       "installationEvidence": "evidence/it/dialogue-installation-001/report.json",
       "runtimeEvidence": "evidence/it/dialogue-runtime-001/review.json"
+    },
+    "brazilianPortuguese": {
+      "locale": "pt-BR",
+      "processBinding": "processBinding",
+      "stage": "translate-edit: all special-scene records prepared; full semantic pass and ordinary-row gate pending",
+      "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+      "inventorySha256": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
+      "glossarySha256": "57da7be8a1baf90ae1b5ee0bafce11cefca2b6ba58476338c44887847f46217b",
+      "feasibilityMatrix": "evidence/feasibility-matrix.json",
+      "feasibility": "Current corpus static cmap passed; Brazilian Portuguese native/full-corpus layout unverified. Bounded special-scene preparation continues within active all-locale goal; no runtime acceptance.",
+      "requiredRecords": 516,
+      "authoredRecords": 515,
+      "address": "Brazilian você/te in familiar speech; vocês for Cerberus. Professional Pandemonica uses o senhor and polite forms, domestic speech você. Narrator is courteous. Grammatical anjo and cobaia do not change female angel or male subject identities.",
+      "editorial": "Full author semantic review pending; no independent acceptance.",
+      "resources": "All 92 authored characters covered by original font 358 cmap; no corpus layout/native acceptance.",
+      "runtime": "not-run",
+      "next": "Read all 515 English/Brazilian Portuguese pairs, collect consolidated corrections, pass special-scene decisions, then author ordinary thanks row.",
+      "wording": "translations/pt-BR/wording.json",
+      "compiledDraft": "translations/pt-BR/translation.json",
+      "specialDecisions": "translations/pt-BR/dialogue-decisions.json",
+      "evidence": "evidence/pt-BR/preparation-001/report.json"
     }
   }
 }
