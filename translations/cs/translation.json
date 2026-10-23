@@ -4,7 +4,7 @@
   "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
   "glossarySha256": "b962b86734cec3c8bb0ca2ad0ee8c75ee720bdd5c078d4975b118cb64c75002a",
   "status": "draft",
-  "scope": "Partial authoring batch; cannot build a complete translation pack.",
+  "scope": "All 516 dialogue-scope records; menus and settings excluded. Author semantic pass complete; independent review pending.",
   "translations": {
     "local/1.json:L0001": {
       "sourceSha256": "1837582184aaaaa019f84b4c35a7e73e144f6b690a2efea78fbf7a9864b2aed4",
@@ -664,7 +664,7 @@
     },
     "local/11_1.json:L0017": {
       "sourceSha256": "16a3f62f06a9272eaac5a636d0595e880e708c559232ac5ebdca3e5654b524c6",
-      "text": "Když už jsme tu na dohlednou dobu uvázli..."
+      "text": "Když už se odsud v dohledné době nedostaneme..."
     },
     "local/11_1.json:L0018": {
       "sourceSha256": "ae08ba3a0bc0d613a40baa0f49bf335f2d7dc8a83cfe471a7f87df96cd3d749f",
@@ -878,7 +878,7 @@
     },
     "local/3.json:L0002": {
       "sourceSha256": "7aed48cf66efc5d67ae8c13766b2278985195227c8877f987df007f6a2446764",
-      "text": "Jsi člověk? Opravdový člověk? Prosím, vezmi nás s sebou."
+      "text": "Jsi člověk? Opravdový člověk? Prosíme, vezmi nás s sebou."
     },
     "local/3.json:L0003": {
       "sourceSha256": "5ff1974960888cb130a45000e54c9dd192a5c52d18694ffc040335f67d68b788",
@@ -978,7 +978,7 @@
     },
     "local/4h.json:L0007": {
       "sourceSha256": "763c0bc16067e0c52c3863f3102ed03348c753f3c5bd25732fb0ea3524e8989d",
-      "text": "Dělá nedostupnou, ale třeba na ni přijdeš."
+      "text": "Dělá drahoty, ale třeba ji prokoukneš."
     },
     "local/4h.json:L0008": {
       "sourceSha256": "739095b2aaef1b13edca964fbc9363d661ee6e3c8a8b0c58f575a5db380b5279",
@@ -1226,7 +1226,7 @@
     },
     "local/8.json:L0008": {
       "sourceSha256": "b748d61f15875751c686015354d790aeced94d1c7a62a190408ad300ee3395f3",
-      "text": "Čeho chceš dosáhnout? Myslíš, že si podrobíš démony své vůli?"
+      "text": "Čeho chceš dosáhnout? Myslíš, že podrobíš démony své vůli?"
     },
     "local/8.json:L0009": {
       "sourceSha256": "0532e19ab3a85d439ca383e3d755e5ed07b5d24bf2cc611ada7f93ec771089b7",
@@ -1471,7 +1471,7 @@
     },
     "local/9_4.json:L0004": {
       "sourceSha256": "b9b4fe10567f43c02badcabbbe1208af593c794f59699e881c56d0927f4950e8",
-      "text": "Za trest od tebe stojí všechny hříchy."
+      "text": "Když mě trestáš ty, všechny hříchy za to stojí."
     },
     "local/9_4.json:L0005": {
       "sourceSha256": "fa8443082368abeb89d6c7dd7333ff4cd26aef01bd0c1900daf5f6fdfc2c7e48",
@@ -1583,6 +1583,10 @@
     "local/9h.json:L0010": {
       "sourceSha256": "e12ab1e92070a4561b552b7bce76d33fdaeff7790f42daa1a8213fbb4c514b25",
       "text": "Ale no tak. Určitě by se ti líbilo hrát si na služebnou."
+    },
+    "local/m.json:L0031": {
+      "sourceSha256": "8837545315de75bb3be930f306efd46ada6b9d3fcf419e019794a704aa297237",
+      "text": "Díky za hraní!"
     },
     "local/m.json:L0033": {
       "sourceSha256": "7c62ca8f7281455d8853c7a6a534906f26d31800023e09b0704f50a09a69e823",

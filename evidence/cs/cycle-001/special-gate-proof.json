@@ -1,0 +1,14 @@
+{
+  "locale": "cs",
+  "status": "passed-author-pretranslation-gate; not independent or runtime acceptance",
+  "records": 515,
+  "review": "All 515 source/target pairs read in two complete bounded batches (260 and 255). All 14 case decisions checked against target context. Five consolidated corrections restore collective Cerberus, hard-to-get phrasing, confinement wording, subjugation syntax and the punishment compliment. Original choice identities and outcome logic retained.",
+  "snapshotTargetSha256": "dff2026d5a07e18180d37ecb9d2ef3ba0eab86b9b3491c9d16d8089c0d8c99ed",
+  "snapshotDecisionsSha256": "fa4be2a79993c5cc6900d5d6cdd3e0b15b31c5d68e588189a71076f719b95906",
+  "ordinaryRowAbsent": "local/m.json:L0031",
+  "correctionDelta": "evidence/cs/cycle-001/correction-delta.json",
+  "limits": [
+    "Original-font character coverage only; full layout and native acceptance pending.",
+    "Independent review pending."
+  ]
+}

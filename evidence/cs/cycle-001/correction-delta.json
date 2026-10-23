@@ -1,0 +1,32 @@
+[
+  {
+    "id": "local/3.json:L0002",
+    "before": "Jsi člověk? Opravdový člověk? Prosím, vezmi nás s sebou.",
+    "after": "Jsi člověk? Opravdový člověk? Prosíme, vezmi nás s sebou.",
+    "reason": "Use plural Prosíme for the collective Cerberus voice, consistent with nás and potřebujeme."
+  },
+  {
+    "id": "local/4h.json:L0007",
+    "before": "Dělá nedostupnou, ale třeba na ni přijdeš.",
+    "after": "Dělá drahoty, ale třeba ji prokoukneš.",
+    "reason": "Replace incomplete Dělá nedostupnou with a natural Czech hard-to-get idiom while retaining the prospect of figuring her out."
+  },
+  {
+    "id": "local/11_1.json:L0017",
+    "before": "Když už jsme tu na dohlednou dobu uvázli...",
+    "after": "Když už se odsud v dohledné době nedostaneme...",
+    "reason": "Repair the unnatural na dohlednou dobu construction; preserve confinement for the foreseeable future."
+  },
+  {
+    "id": "local/8.json:L0008",
+    "before": "Čeho chceš dosáhnout? Myslíš, že si podrobíš démony své vůli?",
+    "after": "Čeho chceš dosáhnout? Myslíš, že podrobíš démony své vůli?",
+    "reason": "Remove the redundant dative si from podrobit někoho své vůli; preserve subjugation and direction of control."
+  },
+  {
+    "id": "local/9_4.json:L0004",
+    "before": "Za trest od tebe stojí všechny hříchy.",
+    "after": "Když mě trestáš ty, všechny hříchy za to stojí.",
+    "reason": "Restore natural Czech worth-it syntax and clear meaning that punishment by Judgement makes all sins worthwhile."
+  }
+]
