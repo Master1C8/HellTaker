@@ -1,0 +1,27 @@
+{
+  "locale": "pl",
+  "candidate": "build/pl-dialogue-native-002",
+  "candidateSha256": "5117e4b77abda66d2185e97420cd9eb48de11a45451a69dc7f9e527f9029cbf8",
+  "verifiedFreshRebuild": true,
+  "counts": {
+    "dialogueRecords": 516,
+    "tables": 47,
+    "scenes": 28,
+    "remappedBodyNodes": 402,
+    "preservedNodes": 19
+  },
+  "fontUnchanged": true,
+  "bodySizeCounts": {
+    "36": 399,
+    "34": 2,
+    "28": 1
+  },
+  "pending": [
+    "Independent review",
+    "Full native dialogue and platform acceptance",
+    "Final release packaging"
+  ],
+  "previousCandidate": "build/pl-dialogue-native-001",
+  "identicalPayloadFiles": 75,
+  "reuse": "Prior installation and bounded native evidence applies to identical payload bytes only; no additional scene or platform acceptance."
+}

@@ -1248,11 +1248,11 @@
       "independentReviewClosure": "evidence/fr/cycle-002/closure/manifest.json",
       "draftPack": "build/fr-dialogue-draft-002",
       "evidence": "evidence/fr/dialogue-draft-001.json",
-      "nativeCandidate": "build/fr-dialogue-native-008",
-      "resourceEvidence": "evidence/fr/dialogue-native-008.json",
+      "nativeCandidate": "build/fr-dialogue-native-009",
+      "resourceEvidence": "evidence/fr/dialogue-native-009.json",
       "installationEvidence": "evidence/fr/dialogue-installation-001/report.json",
       "resourceFitAudit": "evidence/fr/cycle-002/semantic-delta.json",
-      "recipeRefresh": "Shared Polish locale configuration refreshed; all 75 payload files directly compared byte-identical to prior candidate. Existing bounded evidence reused only for identical payload bytes."
+      "recipeRefresh": "Shared Czech locale configuration refreshed; all 75 payload files directly compared byte-identical to prior candidate. Existing bounded evidence reused only for identical payload bytes."
     },
     "sharedRecipeImpact": "French, Spanish, Latin American Spanish, German, Italian, Brazilian Portuguese and Dutch use the original-font Latin adapter. The six prior Latin candidates were refreshed and all 75 payload files per locale verified byte-identical; their bounded installation/runtime evidence applies only to those bytes. Earlier Russian/Hebrew candidates still require regeneration for current pinned recipe hashes; existing payloads and captured evidence remain unchanged.",
     "spanish": {
@@ -1279,12 +1279,12 @@
       "scopedDraft": "translations/es/dialogue-translation.json",
       "audit": "evidence/es/cycle-001/semantic-review.json",
       "independentReviewClosure": "evidence/es/cycle-001/closure/manifest.json",
-      "nativeCandidate": "build/es-dialogue-native-007",
-      "resourceEvidence": "evidence/es/dialogue-native-007.json",
+      "nativeCandidate": "build/es-dialogue-native-008",
+      "resourceEvidence": "evidence/es/dialogue-native-008.json",
       "installationEvidence": "evidence/es/dialogue-installation-001/report.json",
       "runtimeEvidence": "evidence/es/dialogue-runtime-003/review.json",
       "runtimeHelperRepair": "Guarded native Play! click replaces unreliable AXPress; exact executable, foreground PID and AX hit-test required. Native capture bound 30 seconds. Two failed attempts preserved; all three restored.",
-      "recipeRefresh": "Shared Polish locale configuration refreshed; all 75 payload files directly compared byte-identical to prior candidate. Existing bounded evidence reused only for identical payload bytes."
+      "recipeRefresh": "Shared Czech locale configuration refreshed; all 75 payload files directly compared byte-identical to prior candidate. Existing bounded evidence reused only for identical payload bytes."
     },
     "latinAmericanSpanish": {
       "locale": "es-419",
@@ -1309,11 +1309,11 @@
       "scopedDraft": "translations/es-419/dialogue-translation.json",
       "draftPack": "build/es-419-dialogue-draft-001",
       "validation": "evidence/es-419/cycle-001/validation.json",
-      "nativeCandidate": "build/es-419-dialogue-native-006",
-      "resourceEvidence": "evidence/es-419/dialogue-native-006.json",
+      "nativeCandidate": "build/es-419-dialogue-native-007",
+      "resourceEvidence": "evidence/es-419/dialogue-native-007.json",
       "installationEvidence": "evidence/es-419/dialogue-installation-001/report.json",
       "runtimeEvidence": "evidence/es-419/dialogue-runtime-001/review.json",
-      "recipeRefresh": "Shared Polish locale configuration refreshed; all 75 payload files directly compared byte-identical to prior candidate. Existing bounded evidence reused only for identical payload bytes."
+      "recipeRefresh": "Shared Czech locale configuration refreshed; all 75 payload files directly compared byte-identical to prior candidate. Existing bounded evidence reused only for identical payload bytes."
     },
     "german": {
       "locale": "de",
@@ -1339,12 +1339,12 @@
       "draftPack": "build/de-dialogue-draft-002",
       "validation": "evidence/de/cycle-001/validation.json",
       "independentReviewClosure": "evidence/de/cycle-002/closure/manifest.json",
-      "nativeCandidate": "build/de-dialogue-native-005",
-      "resourceEvidence": "evidence/de/dialogue-native-005.json",
+      "nativeCandidate": "build/de-dialogue-native-006",
+      "resourceEvidence": "evidence/de/dialogue-native-006.json",
       "installationEvidence": "evidence/de/dialogue-installation-001/report.json",
       "resourceFitAudit": "evidence/de/cycle-002/semantic-delta.json",
       "runtimeEvidence": "evidence/de/dialogue-runtime-001/review.json",
-      "recipeRefresh": "Shared Polish locale configuration refreshed; all 75 payload files directly compared byte-identical to prior candidate. Existing bounded evidence reused only for identical payload bytes."
+      "recipeRefresh": "Shared Czech locale configuration refreshed; all 75 payload files directly compared byte-identical to prior candidate. Existing bounded evidence reused only for identical payload bytes."
     },
     "italian": {
       "locale": "it",
@@ -1371,11 +1371,11 @@
       "audit": "evidence/it/cycle-001/semantic-review.json",
       "validation": "evidence/it/cycle-001/validation.json",
       "independentReviewClosure": "evidence/it/cycle-001/closure/manifest.json",
-      "nativeCandidate": "build/it-dialogue-native-004",
-      "resourceEvidence": "evidence/it/dialogue-native-004.json",
+      "nativeCandidate": "build/it-dialogue-native-005",
+      "resourceEvidence": "evidence/it/dialogue-native-005.json",
       "installationEvidence": "evidence/it/dialogue-installation-001/report.json",
       "runtimeEvidence": "evidence/it/dialogue-runtime-001/review.json",
-      "recipeRefresh": "Shared Polish locale configuration refreshed; all 75 payload files directly compared byte-identical to prior candidate. Existing bounded evidence reused only for identical payload bytes."
+      "recipeRefresh": "Shared Czech locale configuration refreshed; all 75 payload files directly compared byte-identical to prior candidate. Existing bounded evidence reused only for identical payload bytes."
     },
     "brazilianPortuguese": {
       "locale": "pt-BR",
@@ -1402,11 +1402,11 @@
       "audit": "evidence/pt-BR/cycle-001/semantic-review.json",
       "validation": "evidence/pt-BR/cycle-001/validation.json",
       "independentReviewClosure": "evidence/pt-BR/cycle-001/closure/manifest.json",
-      "nativeCandidate": "build/pt-BR-dialogue-native-003",
-      "resourceEvidence": "evidence/pt-BR/dialogue-native-003.json",
+      "nativeCandidate": "build/pt-BR-dialogue-native-004",
+      "resourceEvidence": "evidence/pt-BR/dialogue-native-004.json",
       "installationEvidence": "evidence/pt-BR/dialogue-installation-001/report.json",
       "runtimeEvidence": "evidence/pt-BR/dialogue-runtime-001/review.json",
-      "recipeRefresh": "Shared Polish locale configuration refreshed; all 75 payload files directly compared byte-identical to prior candidate. Existing bounded evidence reused only for identical payload bytes."
+      "recipeRefresh": "Shared Czech locale configuration refreshed; all 75 payload files directly compared byte-identical to prior candidate. Existing bounded evidence reused only for identical payload bytes."
     },
     "dutch": {
       "locale": "nl",
@@ -1433,11 +1433,11 @@
       "audit": "evidence/nl/cycle-001/semantic-review.json",
       "validation": "evidence/nl/cycle-001/validation.json",
       "independentReviewClosure": "evidence/nl/cycle-001/closure/manifest.json",
-      "nativeCandidate": "build/nl-dialogue-native-002",
-      "resourceEvidence": "evidence/nl/dialogue-native-002.json",
+      "nativeCandidate": "build/nl-dialogue-native-003",
+      "resourceEvidence": "evidence/nl/dialogue-native-003.json",
       "installationEvidence": "evidence/nl/dialogue-installation-001/report.json",
       "runtimeEvidence": "evidence/nl/dialogue-runtime-001/review.json",
-      "recipeRefresh": "Shared Polish locale configuration refreshed; all 75 payload files directly compared byte-identical to prior candidate. Existing bounded evidence reused only for identical payload bytes."
+      "recipeRefresh": "Shared Czech locale configuration refreshed; all 75 payload files directly compared byte-identical to prior candidate. Existing bounded evidence reused only for identical payload bytes."
     },
     "polish": {
       "locale": "pl",
@@ -1459,16 +1459,17 @@
       "evidence": "evidence/pl/cycle-001/semantic-review.json",
       "draft": "build/pl-dialogue-draft-001",
       "draftFingerprint": "30ce8f9669c0cbb8a31c906f03f9261819f109f383ff325a11e4ac8ce74d5432",
-      "nativeCandidate": "build/pl-dialogue-native-001",
-      "resourceEvidence": "evidence/pl/dialogue-native-001.json",
+      "nativeCandidate": "build/pl-dialogue-native-002",
+      "resourceEvidence": "evidence/pl/dialogue-native-002.json",
       "installationEvidence": "evidence/pl/dialogue-installation-001/report.json",
       "runtimeEvidence": "evidence/pl/dialogue-runtime-001/review.json",
-      "feasibility": "Full-corpus resources and reversible installation passed; bounded native dialogue acceptance recorded."
+      "feasibility": "Full-corpus resources and reversible installation passed; bounded native dialogue acceptance recorded.",
+      "recipeRefresh": "Shared Czech locale configuration refreshed; all 75 payload files directly compared byte-identical to prior candidate. Existing bounded evidence reused only for identical payload bytes."
     },
     "czech": {
       "locale": "cs",
       "processBinding": "processBinding",
-      "stage": "translate-edit: author semantic pass complete; independent review pending",
+      "stage": "Native candidate built; author review, static resources and handled installation checks passed; independent/native acceptance pending",
       "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
       "inventorySha256": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
       "glossarySha256": "b962b86734cec3c8bb0ca2ad0ee8c75ee720bdd5c078d4975b118cb64c75002a",
@@ -1476,15 +1477,18 @@
       "authoredRecords": 516,
       "address": "Familiar ty for most dialogue and narrator listener. Professional Pandemonica uses vy with masculine singular agreement; domestic ty. Lucy uses formal vy to Loremaster. Women use feminine agreement, male protagonists masculine, collective Cerberus feminine plural.",
       "editorial": "All 515 preparation pairs read; five consolidated corrections; 14 special-scene decisions accepted by author; ordinary thanks row authored afterward. Independent 266-record closure pending.",
-      "resources": "Original font covers all 96 preparation characters; corpus layout and native resources pending.",
+      "resources": "All 402 body blocks fit: 401 at size 36 and one at size 32. Original font retained. Actual body, header, choice and bold rendering remain unverified.",
       "runtime": "not-run",
-      "next": "Build corpus-bound Czech layout/native resources, verify installation and in-game dialogue; obtain independent review before release.",
+      "next": "Complete independent review and artifact-bound native/platform acceptance; continue remaining locale authoring.",
       "wording": "translations/cs/wording.json",
       "compiledDraft": "translations/cs/dialogue-translation.json",
       "specialDecisions": "translations/cs/dialogue-decisions.json",
       "evidence": "evidence/cs/cycle-001/semantic-review.json",
       "draft": "build/cs-dialogue-draft-001",
-      "draftFingerprint": "6cf845e81d9d5706370aa755d32f1381436dbb2a527ae0b812e93903566bb1fd"
+      "draftFingerprint": "6cf845e81d9d5706370aa755d32f1381436dbb2a527ae0b812e93903566bb1fd",
+      "nativeCandidate": "build/cs-dialogue-native-001",
+      "resourceEvidence": "evidence/cs/dialogue-native-001.json",
+      "installationEvidence": "evidence/cs/dialogue-installation-001/report.json"
     }
   }
 }
