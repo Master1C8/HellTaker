@@ -1,0 +1,151 @@
+{
+  "locale": "ro",
+  "status": "partial native acceptance; full release pending",
+  "candidate": "build/ro-dialogue-native-001",
+  "candidateSha256": "7dd2aabd6881f0b1c2f811fd0f08aed8d768a0ea5540ca5b9b4ade7f2b51d98f",
+  "pid": 6802,
+  "processExitCode": -15,
+  "runnerExitCode": 0,
+  "shutdown": "Finish command; task-owned process terminated and restoration completed.",
+  "visualReview": {
+    "status": "pass for listed frames only",
+    "frames": [
+      {
+        "file": "evidence/ro/dialogue-runtime-002/run/native-window.png",
+        "sha256": "53c273f262478f7ff54499a5a8d27c16c62410f45b0f01e3ad2ae1f2b1a7a3db",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0020",
+          "local/m1.json:L0021"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/ro/dialogue-runtime-002/run/after-01.png",
+        "sha256": "4d0cb02e6cc33d4542b4a0a077f4a3b6ad6184e3091d10c2b1bb1d279e661282",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0001",
+          "local/m1.json:L0002",
+          "local/m1.json:L0003"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/ro/dialogue-runtime-002/run/after-11.png",
+        "sha256": "50c8614bb8758155ca6b461470a2f32e8c39e42aa3008864e0a9e6301dc420f9",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/4.json:L0001",
+          "local/4.json:L0002",
+          "local/4.json:L0003"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/ro/dialogue-runtime-002/run/after-12.png",
+        "sha256": "5da79241f46e682e3e85fc898c09c8b0aeb8429008083b3889bf58fe19925a52",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/4.json:L0001",
+          "local/4.json:L0002",
+          "local/4.json:L0003",
+          "local/4.json:L0004",
+          "local/4.json:L0005"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/ro/dialogue-runtime-002/run/after-13.png",
+        "sha256": "1a03123ca23c5cae78e53efc9eefd9523c9cd07293c73e534aaf97b058747127",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/4.json:L0001",
+          "local/4.json:L0006"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      }
+    ],
+    "uniqueSourceIds": [
+      "local/4.json:L0001",
+      "local/4.json:L0002",
+      "local/4.json:L0003",
+      "local/4.json:L0004",
+      "local/4.json:L0005",
+      "local/4.json:L0006",
+      "local/m1.json:L0001",
+      "local/m1.json:L0002",
+      "local/m1.json:L0003",
+      "local/m1.json:L0020",
+      "local/m1.json:L0021"
+    ],
+    "uniqueSourceIdCount": 11
+  },
+  "guardedKeyCount": 13,
+  "route": "Chapter Select to IV; built-in Skip Puzzle; Malina choice 1 leads to the turn-based strategy response and SUCCESS.",
+  "malinaSize32Regression": "after-11 and after-12 show complete local/4.json:L0002 and L0003 in two rows at the bound size 32, readable without clipping. Both choices fit; after-13 confirms the gaming double meaning and successful recruitment.",
+  "captureMethod": "Native exact-PID window-ID capture. Existing fallback for documented Oculix cursor startup incompatibility.",
+  "restoration": {
+    "status": "passed",
+    "independentlyVerifiedBaselineFiles": 305,
+    "processAbsent": true,
+    "saveProtection": "Runner read-only sandbox allowed only Unity log writes."
+  },
+  "limitations": [
+    "Author visual review, not independent editorial review.",
+    "Other recruitment scenes, hints, death branches, Examtaker, endings and other platforms unverified. Opening and Pandemonica are covered separately by runtime-001.",
+    "Menus used only for navigation; no menu localization acceptance.",
+    "Puzzle solving not tested."
+  ],
+  "combinedEvidence": {
+    "previousReview": "evidence/ro/dialogue-runtime-001/review.json",
+    "previousReviewSha256": "b70c405f947d8a92017a9bb4ca99eb5e5fb642b0f636e5fca9776f19afd492ed",
+    "uniqueSourceIds": [
+      "local/1.json:L0001",
+      "local/1.json:L0002",
+      "local/1.json:L0003",
+      "local/1.json:L0004",
+      "local/1.json:L0005",
+      "local/1.json:L0008",
+      "local/1.json:L0009",
+      "local/4.json:L0001",
+      "local/4.json:L0002",
+      "local/4.json:L0003",
+      "local/4.json:L0004",
+      "local/4.json:L0005",
+      "local/4.json:L0006",
+      "local/m1.json:L0001",
+      "local/m1.json:L0002",
+      "local/m1.json:L0003",
+      "local/m1.json:L0009",
+      "local/m1.json:L0010",
+      "local/m1.json:L0011",
+      "local/m1.json:L0012",
+      "local/m1.json:L0013",
+      "local/m1.json:L0014",
+      "local/m1.json:L0015",
+      "local/m1.json:L0016",
+      "local/m1.json:L0017",
+      "local/m1.json:L0020",
+      "local/m1.json:L0021"
+    ],
+    "uniqueSourceIdCount": 27,
+    "reviewedFrames": 17,
+    "candidateIdentical": true
+  }
+}

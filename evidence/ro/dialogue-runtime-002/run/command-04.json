@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-03.png",
+  "sha256": "c4ddc321020efcebd48ce9113a8f5237d0786a67712def441ffc57eede367c62",
+  "crops": [
+    [
+      320,
+      650,
+      960,
+      700
+    ]
+  ],
+  "observedState": "Chapter Select selected",
+  "verticalTolerance": 0
+}

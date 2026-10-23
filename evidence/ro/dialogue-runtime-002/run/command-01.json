@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "native-window.png",
+  "sha256": "53c273f262478f7ff54499a5a8d27c16c62410f45b0f01e3ad2ae1f2b1a7a3db",
+  "crops": [
+    [
+      430,
+      580,
+      850,
+      640
+    ]
+  ],
+  "observedState": "Romanian void prompt complete",
+  "verticalTolerance": 0
+}

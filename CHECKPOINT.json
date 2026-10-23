@@ -1504,8 +1504,8 @@
       "authoredRecords": 516,
       "address": "Familiar tu for most dialogue and narrator listener. Professional Pandemonica uses polite plural with masculine singular adjectival agreement; domestic tu. Lucy uses polite plural to Loremaster. Female personal agreement, masculine protagonists, collective Cerberus.",
       "editorial": "All 515 preparation pairs read; four consolidated corrections; 14 special-scene decisions accepted by author; ordinary thanks row authored afterward. Independent 239-record closure pending.",
-      "resources": "All 402 body blocks fit: 399 at size 36, two at 34 and one at 32. Original font retained. Pandemonica size-34 greeting, coffee response and both choices passed bounded native review; size-32 Malina remains unverified. Remaining native consumers and progression still require acceptance.",
-      "runtime": "Partial native acceptance: 21 source IDs in 12 reviewed frames, 18 guarded keys. Narrator introduction, full opening and Chapter I size-34 Pandemonica greeting, both choices and coffee recruitment success passed. Remaining scenes/platforms pending.",
+      "resources": "All 402 body blocks fit: 399 at size 36, two at 34 and one at 32. Original font retained. All three reduced-size body blocks passed bounded native review. Remaining native consumers and progression still require acceptance.",
+      "runtime": "Partial native acceptance: 27 unique source IDs across 17 reviewed frames in two sessions. Opening narration, Pandemonica size-34 greeting/coffee success, and Malina size-32 greeting/choices/strategy-game success passed. Remaining scenes/platforms pending.",
       "next": "Complete independent review and artifact-bound native/platform acceptance; continue remaining locale authoring.",
       "wording": "translations/ro/wording.json",
       "compiledDraft": "translations/ro/dialogue-translation.json",
@@ -1517,7 +1517,10 @@
       "resourceEvidence": "evidence/ro/dialogue-native-001.json",
       "installationEvidence": "evidence/ro/dialogue-installation-001/report.json",
       "runtimeEvidence": "evidence/ro/dialogue-runtime-001/review.json",
-      "feasibility": "Full-corpus resources and reversible installation passed; bounded native dialogue acceptance recorded."
+      "feasibility": "Full-corpus resources and reversible installation passed; bounded native dialogue acceptance recorded.",
+      "additionalRuntimeEvidence": [
+        "evidence/ro/dialogue-runtime-002/review.json"
+      ]
     }
   }
 }

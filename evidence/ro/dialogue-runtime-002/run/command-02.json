@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-01.png",
+  "sha256": "4d0cb02e6cc33d4542b4a0a077f4a3b6ad6184e3091d10c2b1bb1d279e661282",
+  "crops": [
+    [
+      400,
+      545,
+      880,
+      640
+    ]
+  ],
+  "observedState": "Beelzebub introduction complete",
+  "verticalTolerance": 0
+}

@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-11.png",
+  "sha256": "50c8614bb8758155ca6b461470a2f32e8c39e42aa3008864e0a9e6301dc420f9",
+  "crops": [
+    [
+      325,
+      548,
+      955,
+      642
+    ]
+  ],
+  "observedState": "Malina size32 greeting fully visible two rows",
+  "verticalTolerance": 0
+}
