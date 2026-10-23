@@ -523,7 +523,32 @@
     },
     "local/m.json": {
       "34": "Část rituálu. Nepochybně zakázané vědění.",
-      "31": "Díky za hraní!"
+      "31": "Díky za hraní!",
+      "3": "•  ZAČÍT ZNOVU [R or RB]  •",
+      "4": "•  RADA DO ŽIVOTA [L or LB]  •",
+      "5": "•  NABÍDKA PAUZY  •",
+      "6": "HUDBA",
+      "7": "ZVUK",
+      "8": "HLAVNÍ NABÍDKA",
+      "9": "POKRAČOVAT",
+      "10": "PŘESKOČIT HÁDANKU",
+      "14": "NENÍ ÚNIKU!",
+      "15": "Ztlumeno",
+      "16": "Nízká",
+      "17": "Střední",
+      "18": "Vysoká",
+      "19": "I. Řetězy Superbia",
+      "20": "II. Řetězy Avaritia",
+      "21": "III. Řetězy Luxuria",
+      "22": "IV. Řetězy Zoufalství",
+      "1": "Česká verze Helltaker",
+      "24": "Hru vytvořil",
+      "25": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "26": "Zvukový design vytvořil",
+      "27": "Patryk Karwat (pkaudio.info)",
+      "28": "Hudební skladby",
+      "29": "Apropos, Vitality, Epitomize a Luminescent",
+      "30": "od Mittsies (youtube.com/mittsies)"
     },
     "local/m1.json": {
       "2": "Buď zdráv, maličký. Prosím, nevšímej si mě.",
@@ -540,7 +565,35 @@
       "19": "Zkoušela jsem to mnohokrát. Zatím bez většího úspěchu.",
       "20": "Obklopuje tě prázdnota.",
       "21": "Pokračuj stisknutím [ENTER or A].",
-      "23": "Přeješ si ještě něco?"
+      "23": "Přeješ si ještě něco?",
+      "5": "NOVÁ HRA",
+      "6": "VÝBĚR KAPITOLY",
+      "7": "UKONČIT"
+    },
+    "local/m2.json": {
+      "1": "Kapitola I - Unavená Démonka",
+      "2": "Kapitola II - Chlípná Démonka",
+      "3": "Kapitola III - Trojitá Démonka",
+      "4": "Kapitola IV - Nevrlá Démonka",
+      "5": "Kapitola V - Démonka-Mrcha",
+      "6": "Kapitola VI - Zvědavý Anděl",
+      "7": "Kapitola VII - Úžasná Démonka",
+      "8": "Kapitola VIII - Generální Ředitelka Pekla",
+      "9": "Kapitola IX - Judgement",
+      "10": "Kapitola X - Epilog"
+    },
+    "localHM/hm_m.json": {
+      "1": "Bonusová kapitola - Examtaker",
+      "2": "BOŽSKÝ REŽIM",
+      "3": "PŘESKOČIT UTRPENÍ",
+      "4": "Hru vytvořil",
+      "5": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "6": "Zvukový design vytvořil",
+      "7": "Patryk Karwat (pkaudio.info)",
+      "8": "Hudební skladby",
+      "9": "Alchemy, Titanium a Luminescent",
+      "10": "od Mittsies (youtube.com/mittsies)",
+      "13": "Díky za hraní!"
     }
   },
   "unchangedReasons": {

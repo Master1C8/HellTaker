@@ -1,0 +1,15 @@
+{
+  "reviewedRowsSha256": "57a28c947953f76c259362a54d5a87916e4fc7c7f5dd7cc31f2d12748acf3a4f",
+  "findings": [],
+  "conceptContextIds": [],
+  "priorReviewBindings": [
+    {
+      "closureManifest": "evidence/cs/cycle-001/closure/manifest.json",
+      "closureManifestSha256": "1640e073bfcfd1e6892d28da70700697489832c82679b0720b981f3fe5028422",
+      "semanticReview": "evidence/cs/cycle-001/semantic-review.json",
+      "semanticReviewSha256": "1e0b9963f385337b63aa16d33c188ca03684d61e5460d106147823bd7d4c4b9f",
+      "translationSnapshot": "evidence/cs/full-text-cycle-001/previous-translation.json",
+      "translationSnapshotSha256": "e1cf97a06d2b032c84f511f623e85e957716163306aef2cc9ae7d2e9dc94a640"
+    }
+  ]
+}

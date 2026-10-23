@@ -516,7 +516,32 @@
     },
     "local/m.json": {
       "34": "Een deel van een ritueel. Ongetwijfeld verboden kennis.",
-      "31": "Bedankt voor het spelen!"
+      "31": "Bedankt voor het spelen!",
+      "3": "•  HERSTARTEN [R or RB]  •",
+      "4": "•  LEVENSADVIES [L or LB]  •",
+      "5": "•  PAUZEMENU  •",
+      "6": "MUZIEK",
+      "7": "GELUID",
+      "8": "HOOFDMENU",
+      "9": "HERVATTEN",
+      "10": "PUZZEL OVERSLAAN",
+      "14": "ER IS GEEN ONTSNAPPEN AAN!",
+      "15": "Gedempt",
+      "16": "Laag",
+      "17": "Gemiddeld",
+      "18": "Hoog",
+      "19": "I. Ketenen van Superbia",
+      "20": "II. Ketenen van Avaritia",
+      "21": "III. Ketenen van Luxuria",
+      "22": "IV. Ketenen van Wanhoop",
+      "1": "Nederlandse versie van Helltaker",
+      "24": "Spel van",
+      "25": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "26": "Geluidsontwerp door",
+      "27": "Patryk Karwat (pkaudio.info)",
+      "28": "Muzieknummers",
+      "29": "Apropos, Vitality, Epitomize en Luminescent",
+      "30": "van Mittsies (youtube.com/mittsies)"
     },
     "local/m1.json": {
       "2": "Gegroet, kleintje. Let maar niet op mij.",
@@ -533,7 +558,35 @@
       "19": "Ik heb het vaak geprobeerd. Tot nu toe met weinig succes.",
       "20": "Je bent omringd door de leegte.",
       "21": "Druk op [ENTER or A] om verder te gaan.",
-      "23": "Is er nog iets anders wat je verlangt?"
+      "23": "Is er nog iets anders wat je verlangt?",
+      "5": "NIEUW SPEL",
+      "6": "HOOFDSTUK KIEZEN",
+      "7": "AFSLUITEN"
+    },
+    "local/m2.json": {
+      "1": "Hoofdstuk I - De Vermoeide Demon",
+      "2": "Hoofdstuk II - De Wellustige Demon",
+      "3": "Hoofdstuk III - De Drievoudige Demon",
+      "4": "Hoofdstuk IV - De Zure Demon",
+      "5": "Hoofdstuk V - De Kreng-Demon",
+      "6": "Hoofdstuk VI - De Nieuwsgierige Engel",
+      "7": "Hoofdstuk VII - De Geweldige Demon",
+      "8": "Hoofdstuk VIII - De Algemeen Directrice van de Hel",
+      "9": "Hoofdstuk IX - Judgement",
+      "10": "Hoofdstuk X - Epiloog"
+    },
+    "localHM/hm_m.json": {
+      "1": "Bonushoofdstuk - Examtaker",
+      "2": "GODMODUS",
+      "3": "LIJDEN OVERSLAAN",
+      "4": "Spel van",
+      "5": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "6": "Geluidsontwerp door",
+      "7": "Patryk Karwat (pkaudio.info)",
+      "8": "Muzieknummers",
+      "9": "Alchemy, Titanium en Luminescent",
+      "10": "van Mittsies (youtube.com/mittsies)",
+      "13": "Bedankt voor het spelen!"
     }
   },
   "unchangedReasons": {

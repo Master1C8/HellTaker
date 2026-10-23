@@ -6,6 +6,12 @@ Draft translation and static builds are authorized with native acceptance pendin
 do not launch or activate the game. Earlier dialogue-only evidence below applies
 only to its pinned subset, not to the newly included interface surfaces.
 
+Current authoring coverage is 12,786 of 29,070 required text occurrences,
+bound in `evidence/all-locales-static-inventory-2026-10-24-005.json`.
+Complete 969-occurrence author drafts exist for `ru`, `id`, `zh`, `es`,
+`es-419`, `pt-BR`, `it`, `nl`, `pl` and `cs`. Independent review, full resource
+composition and native acceptance remain separate pending gates.
+
 The Russian initial-UI draft covers all 404 display occurrences and preserves all
 331 protected fields. Compile it with `python3 tools/compile_initial_wording.py
 --locale ru --input translations/ru/initial-wording.json --output
@@ -23,8 +29,8 @@ review is in `evidence/id/cycle-001/semantic-review.json`; its immutable 669-row
 dependency closure awaits independent review. Final wrapping/font composition,
 combined packaging and native acceptance remain pending. Generate full-text
 closures with `python3 -m tools.build_full_text_audit_closure`, supplying the
-explicit locale, cycle and a new output directory. Current all-locale coverage is
-bound in `evidence/all-locales-static-inventory-2026-10-24.json`.
+explicit locale, cycle and a new output directory. The first all-locale snapshot is
+retained in `evidence/all-locales-static-inventory-2026-10-24.json`.
 
 The Simplified Chinese draft also covers all 969 visible text occurrences. Its
 components are `build/zh-full-text-draft-001` and
@@ -48,10 +54,16 @@ separate `build/<locale>-full-text-draft-001` and
 `build/<locale>-initial-ui-draft-001` components. Their expanded author reviews
 reuse 516 unchanged dialogue rows and review 453 new UI occurrences per locale.
 The respective pending independent closures contain 658, 757 and 643 rows;
-none is an independent acceptance. The current coverage receipt is
-`evidence/all-locales-static-inventory-2026-10-24-004.json` (11,427 authored
-occurrences of 29,070 required across 30 locales). All game launches remain
-outside the current authorization.
+none is an independent acceptance. Their coverage snapshot is retained in
+`evidence/all-locales-static-inventory-2026-10-24-004.json`.
+
+Dutch, Polish and Czech now have the same full-text draft components under
+`translations/<locale>` and `build/<locale>-{full-text,initial-ui}-draft-001`.
+Their pending independent closures contain 781, 787 and 719 rows, preserving
+all prior dialogue review obligations. Czech uses the approved natural
+`RADA DO ŽIVOTA` in the initial life-advice placeholder: its target-bound leet
+adaptation is explicit because that phrase contains no E to replace with 3.
+This exception preserves every control and protected value.
 
 Protected quantities and Roman chapter markers may adjoin CJK prose without
 invented spaces (`实验体67`, `第II章`). They retain exact values and order; input

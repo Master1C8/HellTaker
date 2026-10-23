@@ -1,0 +1,32 @@
+{
+  "locale": "cs",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "b962b86734cec3c8bb0ca2ad0ee8c75ee720bdd5c078d4975b118cb64c75002a",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "Kapitola II - Démonka Hladová po Lásce",
+    "•  paus  •": "•  pauza  •",
+    "High": "Vysoká",
+    "res": "pokračovat",
+    "•  REST4RT [R or RB]  •": "•  Z4ČÍT ZNOVU [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  RADA DO ŽIVOTA [L or LB]  •",
+    "rest": "přeskočit",
+    "ext": "hlavní nabídka",
+    "mus": "hud.",
+    "snd": "zvuk",
+    "XX. Chains of X": "XX. Řetězy X"
+  },
+  "decisions": {
+    "initialTitle": "Hladová po Lásce preserves deprivation of affection, distinct from runtime Chlípná.",
+    "placeholders": "Consumer-bound res=resume, rest=skip puzzle, ext=main menu. All 150 High duplicates included; volume levels agree with hlasitost.",
+    "leet": "Z4ČÍT ZNOVU retains 4 for A. The approved natural RADA DO ŽIVOTA label has no E to replace with 3; use an explicit target-bound adaptation for that classified initial label only. Controls exact.",
+    "protected": "All 331 protected values and XX/X markers exact."
+  },
+  "editorial": "Author wording reviewed; independent/native acceptance pending.",
+  "leetAdaptations": {
+    "•  LIF3 ADVICE [L or LB]  •": {
+      "status": "author-reviewed",
+      "target": "•  RADA DO ŽIVOTA [L or LB]  •",
+      "reason": "The approved Czech label contains no E for the Latin 3-for-E joke. Preserve natural glossary wording with exact controls; this classified leet placeholder is not a quantity or puzzle code."
+    }
+  }
+}

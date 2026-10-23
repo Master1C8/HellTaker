@@ -1,0 +1,25 @@
+{
+  "locale": "pl",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "26ce6a693af7db212e4bd5a8b2fc3a40300819518165cd845af4783cbbdfc003",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "Rozdział II - Demonka Spragniona Miłości",
+    "•  paus  •": "•  pauza  •",
+    "High": "Wysoki",
+    "res": "wznów",
+    "•  REST4RT [R or RB]  •": "•  Z4CZNIJ OD NOWA [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  ŻYCIOW3 RADY [L or LB]  •",
+    "rest": "pomiń",
+    "ext": "menu główne",
+    "mus": "muz.",
+    "snd": "dźwięk",
+    "XX. Chains of X": "XX. Łańcuchy X"
+  },
+  "decisions": {
+    "initialTitle": "Spragniona Miłości retains longing for love, distinct from runtime Lubieżna.",
+    "placeholders": "Consumer-bound res=resume, rest=skip puzzle, ext=main menu. All 150 High duplicates included.",
+    "leet": "Z4CZNIJ OD NOWA uses 4 for A. ŻYCIOW3 RADY uses 3 for E, inflecting the life-advice label into a natural plural without changing meaning. Controls exact.",
+    "protected": "All 331 protected values and XX/X markers exact."
+  },
+  "editorial": "Author wording reviewed; independent/native acceptance pending."
+}

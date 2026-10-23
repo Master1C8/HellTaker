@@ -523,7 +523,32 @@
     },
     "local/m.json": {
       "34": "Fragment rytuału. Bez wątpienia zakazana wiedza.",
-      "31": "Dzięki za grę!"
+      "31": "Dzięki za grę!",
+      "3": "•  ZACZNIJ OD NOWA [R or RB]  •",
+      "4": "•  ŻYCIOWA RADA [L or LB]  •",
+      "5": "•  MENU PAUZY  •",
+      "6": "MUZYKA",
+      "7": "DŹWIĘK",
+      "8": "MENU GŁÓWNE",
+      "9": "WZNÓW",
+      "10": "POMIŃ ZAGADKĘ",
+      "14": "NIE MA UCIECZKI!",
+      "15": "Wyciszony",
+      "16": "Niski",
+      "17": "Średni",
+      "18": "Wysoki",
+      "19": "I. Łańcuchy Superbia",
+      "20": "II. Łańcuchy Avaritia",
+      "21": "III. Łańcuchy Luxuria",
+      "22": "IV. Łańcuchy Rozpaczy",
+      "1": "Polska wersja Helltaker",
+      "24": "Gra autorstwa",
+      "25": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "26": "Projekt dźwięku autorstwa",
+      "27": "Patryk Karwat (pkaudio.info)",
+      "28": "Utwory muzyczne",
+      "29": "Apropos, Vitality, Epitomize i Luminescent",
+      "30": "autorstwa Mittsies (youtube.com/mittsies)"
     },
     "local/m1.json": {
       "2": "Witaj, maleńki. Nie zwracaj na mnie uwagi.",
@@ -540,7 +565,35 @@
       "19": "Próbowałam wiele razy. Jak dotąd bez większych sukcesów.",
       "20": "Otacza cię pustka.",
       "21": "Naciśnij [ENTER or A], aby kontynuować.",
-      "23": "Czy pragniesz czegoś jeszcze?"
+      "23": "Czy pragniesz czegoś jeszcze?",
+      "5": "NOWA GRA",
+      "6": "WYBIERZ ROZDZIAŁ",
+      "7": "WYJDŹ"
+    },
+    "local/m2.json": {
+      "1": "Rozdział I - Zmęczona Demonka",
+      "2": "Rozdział II - Lubieżna Demonka",
+      "3": "Rozdział III - Potrójna Demonka",
+      "4": "Rozdział IV - Zgorzkniała Demonka",
+      "5": "Rozdział V - Demonka-Suka",
+      "6": "Rozdział VI - Ciekawski Anioł",
+      "7": "Rozdział VII - Odjazdowa Demonka",
+      "8": "Rozdział VIII - Dyrektorka Generalna Piekła",
+      "9": "Rozdział IX - Judgement",
+      "10": "Rozdział X - Epilog"
+    },
+    "localHM/hm_m.json": {
+      "1": "Rozdział bonusowy - Examtaker",
+      "2": "TRYB BOGA",
+      "3": "POMIŃ CIERPIENIE",
+      "4": "Gra autorstwa",
+      "5": "Łukasz Piskorz (twitter.com/vanripperart)",
+      "6": "Projekt dźwięku autorstwa",
+      "7": "Patryk Karwat (pkaudio.info)",
+      "8": "Utwory muzyczne",
+      "9": "Alchemy, Titanium i Luminescent",
+      "10": "autorstwa Mittsies (youtube.com/mittsies)",
+      "13": "Dzięki za grę!"
     }
   },
   "unchangedReasons": {

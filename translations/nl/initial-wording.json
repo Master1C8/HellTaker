@@ -1,0 +1,25 @@
+{
+  "locale": "nl",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "c63c4281ee886ad8ff599a0ebe4fdf1640ddda5122829729e4b38dd92be5ef5a",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "Hoofdstuk II - De Liefdeshongerige Demon",
+    "•  paus  •": "•  pauze  •",
+    "High": "Hoog",
+    "res": "hervatten",
+    "•  REST4RT [R or RB]  •": "•  HERST4RTEN [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  LEV3NSADVIES [L or LB]  •",
+    "rest": "overslaan",
+    "ext": "hoofdmenu",
+    "mus": "muz.",
+    "snd": "geluid",
+    "XX. Chains of X": "XX. Ketenen van X"
+  },
+  "decisions": {
+    "initialTitle": "Liefdeshongerige preserves deprivation of love, distinct from Wellustige.",
+    "placeholders": "Consumer map: res=resume, rest=skip puzzle, ext=main menu. Include all 150 High duplicates.",
+    "leet": "HERST4RTEN and LEV3NSADVIES preserve the source 4/3 substitutions. Controls exact.",
+    "protected": "All 331 protected values and XX/X markers exact."
+  },
+  "editorial": "Author wording reviewed; independent/native acceptance pending."
+}
