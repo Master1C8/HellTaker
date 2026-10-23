@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "after-01.png",
+  "sha256": "6ec75494ab2f179f67769f1ad08d7bad32b620ec1fb9419c605aa537a5ac5cdd",
+  "crops": [
+    [
+      425,
+      550,
+      855,
+      640
+    ]
+  ],
+  "observedState": "Beelzebub Dutch header and introduction complete",
+  "verticalTolerance": 0
+}

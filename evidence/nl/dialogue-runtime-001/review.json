@@ -1,0 +1,115 @@
+{
+  "locale": "nl",
+  "status": "partial native acceptance; full release pending",
+  "candidate": "build/nl-dialogue-native-001",
+  "candidateSha256": "1b7eb3948bbfb0df988471fbbfc82feba974a53413e4da8c001704dbbe9f1896",
+  "pid": 99700,
+  "processExitCode": -15,
+  "runnerExitCode": 0,
+  "shutdown": "Finish command; task-owned process terminated and restoration completed.",
+  "visualReview": {
+    "status": "pass for listed frames only",
+    "frames": [
+      {
+        "file": "evidence/nl/dialogue-runtime-001/run/native-window.png",
+        "sha256": "e71a0b6f2bef34cfcc3cb89148ac04b5804d03b241c545464650c662652d99f4",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0020",
+          "local/m1.json:L0021"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/nl/dialogue-runtime-001/run/after-01.png",
+        "sha256": "6ec75494ab2f179f67769f1ad08d7bad32b620ec1fb9419c605aa537a5ac5cdd",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/m1.json:L0001",
+          "local/m1.json:L0002",
+          "local/m1.json:L0003"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/nl/dialogue-runtime-001/run/after-11.png",
+        "sha256": "44aacfbcd4a2d7b829ccba889bf375d7d47dc36b67abe1c865751d1ab5806de0",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/4.json:L0001",
+          "local/4.json:L0002",
+          "local/4.json:L0003"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/nl/dialogue-runtime-001/run/after-12.png",
+        "sha256": "633f7a309f2d4fb6286c4a43437c3c9f0e5668b4d84a89fb5468d01955a59045",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/4.json:L0001",
+          "local/4.json:L0002",
+          "local/4.json:L0003",
+          "local/4.json:L0004",
+          "local/4.json:L0005"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      },
+      {
+        "file": "evidence/nl/dialogue-runtime-001/run/after-13.png",
+        "sha256": "6c0e43f29e7b06d58c44d84687e0a5ba3a630f9edce8757c6861a73bf5941978",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "sourceIds": [
+          "local/4.json:L0001",
+          "local/4.json:L0006"
+        ],
+        "visualReview": "Complete readable text, no missing glyphs or clipping."
+      }
+    ],
+    "uniqueSourceIds": [
+      "local/4.json:L0001",
+      "local/4.json:L0002",
+      "local/4.json:L0003",
+      "local/4.json:L0004",
+      "local/4.json:L0005",
+      "local/4.json:L0006",
+      "local/m1.json:L0001",
+      "local/m1.json:L0002",
+      "local/m1.json:L0003",
+      "local/m1.json:L0020",
+      "local/m1.json:L0021"
+    ],
+    "uniqueSourceIdCount": 11
+  },
+  "guardedKeyCount": 13,
+  "route": "Chapter Select to IV; built-in Skip Puzzle; Malina choice 1 leads to the turn-based strategy response and SUCCESS.",
+  "malinaSize28Regression": "after-11 and after-12 show complete local/4.json:L0002 and L0003 in two rows at the bound size 28, readable without clipping. Both choices fit; after-13 confirms the gaming double meaning and successful recruitment.",
+  "captureMethod": "Native exact-PID window-ID capture. Existing fallback for documented Oculix cursor startup incompatibility.",
+  "restoration": {
+    "status": "passed",
+    "independentlyVerifiedBaselineFiles": 305,
+    "processAbsent": true,
+    "saveProtection": "Runner read-only sandbox allowed only Unity log writes."
+  },
+  "limitations": [
+    "Author visual review, not independent editorial review.",
+    "Full opening narration, other recruitment scenes, hints, death branches, Examtaker including the size-34 survival-odds line, endings and other platforms unverified.",
+    "Menus used only for navigation; no menu localization acceptance.",
+    "Puzzle solving not tested."
+  ]
+}

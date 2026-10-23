@@ -1,0 +1,21 @@
+{
+  "action": "return",
+  "reference": "after-07.png",
+  "sha256": "f1041cc289232ff98abe1916a112244c44b7f685440244bfa10230bbed29a794",
+  "crops": [
+    [
+      480,
+      605,
+      560,
+      660
+    ],
+    [
+      490,
+      685,
+      790,
+      720
+    ]
+  ],
+  "observedState": "Chapter IV The Sour Demon selected",
+  "verticalTolerance": 0
+}

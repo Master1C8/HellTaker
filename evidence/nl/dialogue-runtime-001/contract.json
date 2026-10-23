@@ -1,0 +1,9 @@
+{
+  "locale": "nl",
+  "candidate": "build/nl-dialogue-native-001",
+  "candidateSha256": "1b7eb3948bbfb0df988471fbbfc82feba974a53413e4da8c001704dbbe9f1896",
+  "scope": "Opening and native chapter navigation to Malina size-28 greeting and recruitment choices. Partial native acceptance only; other scenes and platforms pending.",
+  "capture": "Native exact-PID window-ID fallback for documented Oculix incompatibility.",
+  "saveProtection": "Runner sandbox denies writes except run-local Unity log.",
+  "foregroundAuthorization": "Owner authorized focus as needed in this thread."
+}

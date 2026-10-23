@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "native-window.png",
+  "sha256": "e71a0b6f2bef34cfcc3cb89148ac04b5804d03b241c545464650c662652d99f4",
+  "crops": [
+    [
+      430,
+      580,
+      850,
+      640
+    ]
+  ],
+  "observedState": "Dutch void narration and continue prompt readable",
+  "verticalTolerance": 0
+}
