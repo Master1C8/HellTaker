@@ -48,5 +48,31 @@ class InitialWordingTests(unittest.TestCase):
             with self.subTest(field=field), self.assertRaisesRegex(ValueError, reason):
                 self.compile(wording)
 
+    def test_reviewed_leet_adaptation_does_not_bypass_control_protection(self):
+        source = '•  LIF3 ADVICE [L or LB]  •'
+        wording = copy.deepcopy(self.wording)
+        target = '•  ЖИЗНЕННЫЙ СОВЕТ [L or LB]  •'
+        wording['wording'][source] = target
+        wording['leetAdaptations'] = {source: {'status': 'author-reviewed', 'target': target,
+            'reason': 'The source digit substitutes a Latin letter, not a gameplay quantity; use a natural localized placeholder.'}}
+        self.compile(wording)
+        for decision, reason in [({'status': 'draft', 'target': target, 'reason': 'pending'}, 'Unreviewed or stale'),
+                                 ({'status': 'author-reviewed', 'target': target + 'x', 'reason': 'reviewed'}, 'Unreviewed or stale')]:
+            invalid = copy.deepcopy(wording); invalid['leetAdaptations'][source] = decision
+            with self.subTest(reason=reason), self.assertRaisesRegex(ValueError, reason):
+                self.compile(invalid)
+        invalid = copy.deepcopy(wording)
+        invalid['wording'][source] = target.replace('[L or LB]', '[L или LB]')
+        invalid['leetAdaptations'][source]['target'] = invalid['wording'][source]
+        with self.assertRaisesRegex(ValueError, 'Controls, URLs or numbers changed'):
+            self.compile(invalid)
+
+    def test_leet_adaptation_cannot_reclassify_another_field(self):
+        self.compile()
+        wording = copy.deepcopy(self.wording)
+        wording['leetAdaptations'] = {'High': {'status': 'author-reviewed', 'target': 'Громко', 'reason': 'unsupported'}}
+        with self.assertRaisesRegex(ValueError, 'Only classified initial leet placeholders'):
+            self.compile(wording)
+
 
 if __name__ == '__main__': unittest.main()

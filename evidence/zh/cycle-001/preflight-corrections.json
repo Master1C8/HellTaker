@@ -1,0 +1,8 @@
+[
+  {
+    "id": "localHM/hm_2.json:L0006",
+    "before": "根据数据，你是第6批实验中的实验体66。很有前途。",
+    "after": "根据数据，你是实验体66，来自第6批实验。很有前途。",
+    "reason": "Numeric order must preserve source 66 before 6 for the triple-six setup."
+  }
+]

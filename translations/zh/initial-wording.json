@@ -1,0 +1,37 @@
+{
+  "locale": "zh",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "5b57da5c89d6d494d7c2e52c1f0228dfe9e4e04a61ad7756584b6cd91c4e952e",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "第II章 - 渴爱恶魔",
+    "•  paus  •": "•  暂停  •",
+    "High": "高",
+    "res": "继续",
+    "•  REST4RT [R or RB]  •": "•  重试 [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  人生建议 [L or LB]  •",
+    "rest": "跳过",
+    "ext": "主菜单",
+    "mus": "音乐",
+    "snd": "音效",
+    "XX. Chains of X": "XX. X之链"
+  },
+  "leetAdaptations": {
+    "•  REST4RT [R or RB]  •": {
+      "status": "author-reviewed",
+      "target": "•  重试 [R or RB]  •",
+      "reason": "The source uses a Latin-letter digit substitution in a serialized UI placeholder, not a quantity or puzzle code. Chinese has no matching A/E letter joke; use a natural translated placeholder, retaining exact control brackets and separately recording this deliberate visual adaptation."
+    },
+    "•  LIF3 ADVICE [L or LB]  •": {
+      "status": "author-reviewed",
+      "target": "•  人生建议 [L or LB]  •",
+      "reason": "The source uses a Latin-letter digit substitution in a serialized UI placeholder, not a quantity or puzzle code. Chinese has no matching A/E letter joke; use a natural translated placeholder, retaining exact control brackets and separately recording this deliberate visual adaptation."
+    }
+  },
+  "decisions": {
+    "initialTitle": "渴爱 means longing for love, distinct from the runtime 好色 title.",
+    "placeholders": "res=resume, rest=skip puzzle, ext=main menu per the original consumer map. Keep all 404 occurrences, including inactive High fields.",
+    "leet": "Reviewed natural Chinese placeholder adaptation; do not introduce arbitrary 4/3 syllables or imply a numeric puzzle. Input brackets stay exact.",
+    "protected": "Retain XX/X, counters and all protected fields. Chapter Roman numerals may naturally adjoin Chinese prose."
+  },
+  "editorial": "Author wording review only; independent and native acceptance pending."
+}

@@ -26,6 +26,27 @@ closures with `python3 -m tools.build_full_text_audit_closure`, supplying the
 explicit locale, cycle and a new output directory. Current all-locale coverage is
 bound in `evidence/all-locales-static-inventory-2026-10-24.json`.
 
+The Simplified Chinese draft also covers all 969 visible text occurrences. Its
+components are `build/zh-full-text-draft-001` and
+`build/zh-initial-ui-draft-001`; both remain drafts without final CJK font/layout
+composition or native acceptance. Recompute all-locale structural coverage with
+`python3 -m tools.inventory_text_progress --output evidence/<new-receipt>.json`.
+
+Protected quantities and Roman chapter markers may adjoin CJK prose without
+invented spaces (`实验体67`, `第II章`). They retain exact values and order; input
+brackets and full links remain protected. The two initial Latin leet placeholders
+can use an explicit, reviewed target-bound adaptation when their letter joke has
+no natural counterpart. Such a decision never permits changing controls, counters
+or another field's classification.
+
+The current Russian dialogue component is `build/ru-dialogue-native-002`, with
+updated recipe bindings and all 76 payload files byte-identical to `001`. Its
+artifact tests use that component by default; set
+`HELLTAKER_CYRILLIC_TEST_CANDIDATE` to test another explicit candidate. A stale
+layout dependency is a rejected artifact, even if its old payload was valid.
+Retain the old version, rebuild through the owning recipe, and compare actual
+payload bytes before reusing any earlier runtime observations.
+
 An offline text adapter for the installed Steam English tables from build **6791993**. It exports stable line IDs, validates authored translations, builds native UTF-16 resources, selects a language pack, and restores the exact original files. The game itself is not launched by any command.
 
 The adapter covers both the main game (`local/`) and Examtaker (`localHM/`): **47 files, 586 physical lines, 565 visible-text records and 21 preserved records**. It does not pretend that glossary translations are translated game dialogue.

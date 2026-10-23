@@ -6,6 +6,7 @@ import hashlib
 import json
 import os
 import re
+import unicodedata
 import shutil
 import tempfile
 import uuid
@@ -127,21 +128,37 @@ def join_table(lines):
 
 PROTECTED_TEXT_PATTERN = (r'\[[^\[\]]+\]|https?://[^\s)]+|'
                           r'(?<![\w@])(?:[A-Za-z0-9-]+\.)+(?:com|info|io|net|org)(?:/[^\s)]*)?|'
-                          r'(?<!\w)\d+(?::\d+)?(?:am|pm)?(?!\w)')
+                          r'(?<![A-Za-z0-9_])\d+(?::\d+)?(?:am|pm)?(?![A-Za-z0-9_])')
 
 
 def protected_values(text):
     # These are visible input prompts, URLs and numeric values, not runtime branches.
-    return re.findall(PROTECTED_TEXT_PATTERN, text)
+    return [match.group() for match in re.finditer(PROTECTED_TEXT_PATTERN, text)
+            if not _word_internal_digit(text, match)]
+
+
+def _word_internal_digit(text, match):
+    # CJK and other unspaced scripts may put quantities next to prose. Keep those
+    # quantities, while excluding Latin/Greek/Cyrillic letter substitutions such
+    # as the authored Russian ЖИЗН3ННЫЙ initial label.
+    if not match.group()[0].isdigit() or match.start() == 0 or match.end() == len(text):
+        return False
+    def alphabet(char):
+        if not char.isalpha(): return None
+        name = unicodedata.name(char, '')
+        return next((script for script in ('LATIN', 'GREEK', 'CYRILLIC') if script in name), None)
+    before, after = alphabet(text[match.start()-1]), alphabet(text[match.end()])
+    return before is not None and before == after
 
 
 def protected_display_values(text):
     # English display ordinals contain a translatable suffix: 6th -> 6-й.
     # Compare the numeric value as well as all existing controls/URLs/numbers.
-    pattern = PROTECTED_TEXT_PATTERN + r'|(?<!\w)(?P<ordinal>\d+)(?:st|nd|rd|th)\b'
+    pattern = PROTECTED_TEXT_PATTERN + r'|(?<![A-Za-z0-9_])(?P<ordinal>\d+)(?:st|nd|rd|th)(?![A-Za-z0-9_])'
     # Consume complete URLs and bracket prompts before considering ordinal suffixes.
     # Otherwise normalizing /6th inside a URL could hide a changed protected link.
-    return [match.group('ordinal') or match.group() for match in re.finditer(pattern, text)]
+    return [match.group('ordinal') or match.group() for match in re.finditer(pattern, text)
+            if not _word_internal_digit(text, match)]
 
 
 def record_role(text):
@@ -226,7 +243,7 @@ def validate_text(record, value):
     roman = re.match(r'^(?:Chapter )?([IVX]+)(?:\.\s| -)', source)
     if roman:
         literal = roman.group(1)
-        pattern = r'(?<!\w)' + re.escape(literal) + r'(?!\w)'
+        pattern = r'(?<![A-Za-z0-9_])' + re.escape(literal) + r'(?![A-Za-z0-9_])'
         require(len(re.findall(pattern, value)) == len(re.findall(pattern, source)),
                 'Chapter/phase Roman numeral changed')
     if source.startswith('•') or source.endswith('•'):

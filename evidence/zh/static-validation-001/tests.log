@@ -1,0 +1,251 @@
+test_audio_completion_in_dialogue_requires_new_review (test_audio_contract.AudioTimingTests) ... ok
+test_audio_length_dependency_requires_new_review (test_audio_contract.AudioTimingTests) ... ok
+test_current_dialogue_input_and_audio_boundaries (test_audio_contract.AudioTimingTests) ... ok
+test_missing_input_transition_rejected (test_audio_contract.AudioTimingTests) ... ok
+test_baseline_race_rejected_before_first_write (test_bundle_runtime.SwapTests) ... ok
+test_complete_apply_and_restore (test_bundle_runtime.SwapTests) ... ok
+test_external_mutation_preserved_other_files_restored (test_bundle_runtime.SwapTests) ... ok
+test_partial_failure_restores_written_and_unwritten (test_bundle_runtime.SwapTests) ... ok
+test_control_and_leetspeak_values_preserved (test_compile_initial_wording.InitialWordingTests) ... ok
+test_full_coverage_preserves_dormant_fields_and_protected_values (test_compile_initial_wording.InitialWordingTests) ... ok
+test_leet_adaptation_cannot_reclassify_another_field (test_compile_initial_wording.InitialWordingTests) ... ok
+test_missing_and_extra_wording_rejected (test_compile_initial_wording.InitialWordingTests) ... ok
+test_reviewed_leet_adaptation_does_not_bypass_control_protection (test_compile_initial_wording.InitialWordingTests) ... ok
+test_unknown_locale_and_stale_inputs_rejected (test_compile_initial_wording.InitialWordingTests) ... ok
+test_hebrew_marks_and_numbers_preserve_bidi_and_source_indices (test_complex_scripts.ComplexScriptTests) ... ok
+test_hindi_prebase_vowel_conjunct_and_latin_itemization (test_complex_scripts.ComplexScriptTests) ... ok
+test_thai_mark_positioning_and_dictionary_wrap_without_lost_text (test_complex_scripts.ComplexScriptTests) ... ok
+test_conflicting_object_rejected (test_composed_bundle.CompositionTests) ... ok
+test_delivered_draft (test_composed_bundle.CompositionTests) ... ok
+test_delivered_probe (test_composed_bundle.CompositionTests) ... ok
+test_failed_publication_removes_only_own_staging (test_composed_bundle.CompositionTests) ... ok
+test_overlapping_scene_keeps_both_layers (test_composed_bundle.CompositionTests) ... ok
+test_synthetic_text_requires_explicit_probe (test_composed_bundle.CompositionTests) ... ok
+test_cyrillic_latin_and_numbers_keep_order_and_complete_spans (test_cyrillic_dialogue_layout.CyrillicDialogueLayoutTests) ... ok
+test_unsupported_script_does_not_silently_use_russian_font (test_cyrillic_dialogue_layout.CyrillicDialogueLayoutTests) ... ok
+test_changed_payload_rejected_even_with_unmodified_manifest (test_dialogue_corpus_runtime.CompleteDialogueCandidateTests) ... FAIL
+test_complete_candidate_positive_control (test_dialogue_corpus_runtime.CompleteDialogueCandidateTests) ... ERROR
+test_self_declared_report_changes_do_not_override_rebuild (test_dialogue_corpus_runtime.CompleteDialogueCandidateTests) ... FAIL
+test_exact_pair_and_changed_input (test_dialogue_pair_guard.DialoguePairGuardTests) ... ok
+test_append_keeps_every_existing_byte_and_index (test_dialogue_rows.DialogueRowTests) ... ok
+test_generated_size_preserves_logical_text_and_rejects_unsafe_inputs (test_dialogue_rows.DialogueRowTests) ... ok
+test_more_than_two_lines_and_lost_suffix_are_rejected (test_dialogue_rows.DialogueRowTests) ... ok
+test_record_boundary_is_preserved_and_delimiters_rejected (test_dialogue_rows.DialogueRowTests) ... ok
+test_stale_source_and_choice_sentinel_are_rejected (test_dialogue_rows.DialogueRowTests) ... ok
+test_unterminated_source_gets_boundary_without_shifting_original_rows (test_dialogue_rows.DialogueRowTests) ... ok
+test_choice_sentinel_and_duplicate_assignment_rejected (test_dialogue_scene.DialogueSceneTests) ... ok
+test_native_container_roundtrip_changes_only_selected_object (test_dialogue_scene.DialogueSceneTests) ... ok
+test_paired_builder_and_changed_carrier_rejection (test_dialogue_scene.DialogueSceneTests) ... ok
+test_wrong_indices_and_out_of_range_destination_rejected (test_dialogue_scene.DialogueSceneTests) ... ok
+test_external_mutation_is_not_overwritten (test_dialogue_scene_runtime.DialogueSceneRollbackTests) ... ok
+test_failure_between_writes_restores_both_files (test_dialogue_scene_runtime.DialogueSceneRollbackTests) ... ok
+test_positive_pair_and_body_failure_restore (test_dialogue_scene_runtime.DialogueSceneRollbackTests) ... ok
+test_built_draft_preserves_every_excluded_and_protected_row (test_dialogue_scope.DialogueScopeTests) ... ok
+test_missing_or_stale_wording_fails (test_dialogue_scope.DialogueScopeTests) ... ok
+test_new_initial_dialogue_prose_requires_scope_review (test_dialogue_scope.DialogueScopeTests) ... ok
+test_shared_menu_label_cannot_hide_new_dialogue_consumer (test_dialogue_scope.DialogueScopeTests) ... ok
+test_story_choices_remain_distinct_and_menu_choices_are_preserved (test_dialogue_scope.DialogueScopeTests) ... ok
+test_cluster_partition_preserves_whole_line_geometry_and_source_sequence (test_display_baking.ClusterBakingTests) ... ok
+test_code_reserved_only_in_secondary_unicode_cmap_is_not_overwritten (test_display_baking.ClusterBakingTests) ... ok
+test_collision_rejected_before_first_glyph_mutation (test_display_baking.ClusterBakingTests) ... ok
+test_pooled_serialized_geometry_matches_unpooled_occurrences (test_display_baking.ClusterBakingTests) ... ok
+test_raster_bound_covers_mixed_rounding_and_late_negative_bearing (test_display_baking.ClusterBakingTests) ... ok
+test_repeated_lines_reuse_full_pool_and_keep_occurrence_mapping (test_display_baking.ClusterBakingTests) ... ok
+test_reserved_codes_preserved_and_mutated_owned_mapping_rejected (test_display_baking.ClusterBakingTests) ... ok
+test_scaled_clusters_preserve_positioned_geometry (test_display_baking.ClusterBakingTests) ... ok
+test_all_five_scripts_preserve_one_logical_record_across_two_rows (test_display_compiler.DisplayCompilerTests) ... ok
+test_later_block_cannot_invalidate_earlier_shared_font_cell (test_display_compiler.DisplayCompilerTests) ... ok
+test_mixed_native_sizes_share_pool_and_check_each_cell (test_display_compiler.DisplayCompilerTests) ... ok
+test_protected_blank_retains_native_slot_before_visible_text (test_display_compiler.DisplayCompilerTests) ... ok
+test_unknown_markup_and_encoded_line_loss_rejected (test_display_compiler.DisplayCompilerTests) ... ok
+test_changed_source_and_missing_field_fail_at_relevant_boundary (test_display_consumers.DisplayConsumerTests) ... ok
+test_credit_method_change_cannot_reuse_dispatch_receipt (test_display_consumers.DisplayConsumerTests) ... ok
+test_style_method_change_requires_review (test_display_consumers.DisplayConsumerTests) ... ok
+test_style_write_requires_speaker_control_and_nonnull_character (test_display_consumers.DisplayConsumerTests) ... ok
+test_volume_dispatch_and_distinct_initial_fields (test_display_consumers.DisplayConsumerTests) ... ok
+test_combined_block_rejects_lost_last_record_with_matching_positive_control (test_display_layout.DisplayLayoutTests) ... ok
+test_fit_rejects_bad_configuration_and_does_not_hide_text_errors (test_display_layout.DisplayLayoutTests) ... ok
+test_fit_uses_whole_block_and_native_slot_limit (test_display_layout.DisplayLayoutTests) ... ok
+test_invalid_budget_duplicate_records_and_empty_line (test_display_layout.DisplayLayoutTests) ... ok
+test_nonmonotonic_candidate_widths_do_not_force_greedy_overflow (test_display_layout.DisplayLayoutTests) ... ok
+test_selected_line_retains_global_utf16_ranges_and_digit_direction (test_display_layout.DisplayLayoutTests) ... ok
+test_unbreakable_word_and_nbsp_are_not_split (test_display_layout.DisplayLayoutTests) ... ok
+test_wrapping_preserves_all_logical_content_and_numeric_order (test_display_layout.DisplayLayoutTests) ... ok
+test_digits_and_latin_keep_order_inside_rtl_paragraph (test_display_shaping.DisplayShapingTests) ... ok
+test_joining_control_retained_and_affects_shaping (test_display_shaping.DisplayShapingTests) ... ok
+test_unsupported_inputs_rejected (test_display_shaping.DisplayShapingTests) ... ok
+test_utf16_offsets_do_not_split_supplementary_characters (test_display_shaping.DisplayShapingTests) ... ok
+test_other_dialogue_and_chapter_selection_fail (test_examtaker_intro_guard.ExamtakerIntroGuardTests) ... ok
+test_reviewed_intro_passes (test_examtaker_intro_guard.ExamtakerIntroGuardTests) ... ok
+test_arabic_rounded_cell_contains_unrounded_marks (test_fitted_metrics.FittedMetricsTests) ... ok
+test_hebrew_raster_overflow_rejected_before_emission (test_fitted_metrics.FittedMetricsTests) ... ok
+test_thai_floor_rejection_and_explicit_lower_floor (test_fitted_metrics.FittedMetricsTests) ... ok
+test_display_normalization_preserves_controls_and_compatibility_characters (test_font_extension_scope.FontExtensionScopeTests) ... ok
+test_greek_range_does_not_enable_other_scripts (test_font_extension_scope.FontExtensionScopeTests) ... ok
+test_greek_requires_explicit_range_and_retains_mapping (test_font_extension_scope.FontExtensionScopeTests) ... ok
+test_static_cff_requires_explicit_conversion_and_keeps_quadratic_glyphs (test_font_extension_scope.FontExtensionScopeTests) ... ok
+test_brazilian_portuguese_nasal_vowels_cedilla_and_controls (test_french_dialogue_layout.FrenchDialogueLayoutTests) ... ok
+test_dutch_diaeresis_accents_and_controls (test_french_dialogue_layout.FrenchDialogueLayoutTests) ... ok
+test_french_accents_ligature_and_controls_keep_logical_spans (test_french_dialogue_layout.FrenchDialogueLayoutTests) ... ok
+test_french_configuration_does_not_accept_a_cyrillic_fallback (test_french_dialogue_layout.FrenchDialogueLayoutTests) ... ok
+test_german_umlauts_sharp_s_and_quotes_keep_spans (test_french_dialogue_layout.FrenchDialogueLayoutTests) ... ok
+test_italian_accents_elisions_and_controls_keep_spans (test_french_dialogue_layout.FrenchDialogueLayoutTests) ... ok
+test_spanish_inverted_punctuation_and_accents_keep_spans (test_french_dialogue_layout.FrenchDialogueLayoutTests) ... ok
+test_complete_source_and_new_ui_are_included (test_full_text_audit_closure.FullTextAuditClosureTests) ... ok
+test_wrong_reviewed_source_is_rejected_even_with_valid_hash (test_full_text_audit_closure.FullTextAuditClosureTests) ... ok
+test_all_source_values_are_a_matching_positive_control (test_initial_text_contract.InitialTextContractTests) ... ok
+test_dormant_high_labels_stay_in_display_inventory (test_initial_text_contract.InitialTextContractTests) ... ok
+test_each_preserved_field_rejects_change_at_equality_boundary (test_initial_text_contract.InitialTextContractTests) ... ok
+test_missing_and_unknown_ids_are_not_partial_success (test_initial_text_contract.InitialTextContractTests) ... ok
+test_exact_replacements_both_overlap_directions_and_unicode (test_initial_text_patch.InitialTextPatchTests) ... ok
+test_substring_does_not_satisfy_expected_source (test_initial_text_patch.InitialTextPatchTests) ... ok
+test_actual_47_tables_identity_is_byte_exact (test_localization.AdapterTests) ... ok
+test_bom_endings_blank_rows_and_supplementary_unicode (test_localization.AdapterTests) ... ok
+test_changed_source_records_cannot_be_resealed (test_localization.AdapterTests) ... ok
+test_cli_build_select_status_restore_in_an_isolated_game (test_localization.AdapterTests) ... ok
+test_complete_draft_is_reviewable_but_cannot_be_selected (test_localization.AdapterTests) ... ok
+test_concurrent_adapter_operation_is_rejected (test_localization.AdapterTests) ... ok
+test_controls_numeric_values_and_header_frames_preserved (test_localization.AdapterTests) ... ok
+test_corrupted_original_backup_prevents_restore (test_localization.AdapterTests) ... ok
+test_credit_names_urls_and_markup_are_not_unchecked (test_localization.AdapterTests) ... ok
+test_display_ordinal_preserves_number_with_localized_suffix (test_localization.AdapterTests) ... ok
+test_draft_cannot_claim_reviewed_translation_status (test_localization.AdapterTests) ... ok
+test_duplicate_json_ids_rejected (test_localization.AdapterTests) ... ok
+test_external_modification_is_not_overwritten (test_localization.AdapterTests) ... ok
+test_extract_checks_complete_source_bytes_and_file_set (test_localization.AdapterTests) ... ok
+test_failed_write_rolls_back_to_previous_active_locale (test_localization.AdapterTests) ... ok
+test_full_english_template_cannot_be_reported_translated (test_localization.AdapterTests) ... ok
+test_interrupted_initial_backup_can_resume (test_localization.AdapterTests) ... ok
+test_locale_binding_is_explicit (test_localization.AdapterTests) ... ok
+test_newlines_nul_empty_and_bidi_override_fail (test_localization.AdapterTests) ... ok
+test_partial_translation_cannot_be_a_release (test_localization.AdapterTests) ... ok
+test_path_traversal_and_unknown_resources_fail (test_localization.AdapterTests) ... ok
+test_probe_requires_explicit_lab_install (test_localization.AdapterTests) ... ok
+test_process_interruption_is_resumable_without_blind_overwrite (test_localization.AdapterTests) ... ok
+test_resealed_protected_control_tamper_fails (test_localization.AdapterTests) ... ok
+test_select_switch_restore_and_noop_replay (test_localization.AdapterTests) ... ok
+test_shared_catalog_snapshot_matches_canonical_source (test_localization.AdapterTests) ... ok
+test_stale_source_and_row_fail (test_localization.AdapterTests) ... ok
+test_symlink_payload_and_live_file_are_rejected (test_localization.AdapterTests) ... ok
+test_tampered_pack_fails_even_after_attacker_updates_hashes (test_localization.AdapterTests) ... ok
+test_unknown_locale_has_no_fallback_or_output (test_localization.AdapterTests) ... ok
+test_unknown_or_preserved_ids_fail (test_localization.AdapterTests) ... ok
+test_wrong_build_or_source_identity_is_rejected (test_localization.AdapterTests) ... ok
+test_wrong_encoding_rejected (test_localization.AdapterTests) ... ok
+test_comparison_owns_operand_before_later_animation_call (test_managed_literals.ManagedLiteralTests) ... ok
+test_complete_pinned_assembly_has_no_unclassified_literals (test_managed_literals.ManagedLiteralTests) ... ok
+test_unknown_consumer_stops (test_managed_literals.ManagedLiteralTests) ... ok
+test_chapter_strip_wrong_index_and_missing_box (test_menu_guard.MenuGuardTests) ... ok
+test_expected_selection_and_wrong_selection (test_menu_guard.MenuGuardTests) ... ok
+test_missing_label_rejected_even_with_correct_highlight (test_menu_guard.MenuGuardTests) ... ok
+test_selected_examtaker_is_distinct_from_inactive_ex_tile (test_menu_guard.MenuGuardTests) ... ok
+test_complete_inventory_cannot_promote_header_to_second_font (test_native_layout_contracts.NativeLayoutContractTests) ... ok
+test_dialogue_header_and_body_share_font_with_different_styles (test_native_layout_contracts.NativeLayoutContractTests) ... ok
+test_malformed_boolean_and_overflow_rejected_at_native_boundary (test_native_layout_contracts.NativeLayoutContractTests) ... ok
+test_broader_scene_write_rejected (test_original_findings_review.OriginalFindingsReviewTests) ... ok
+test_complete_review_matches_positive_control (test_original_findings_review.OriginalFindingsReviewTests) ... ok
+test_duplicate_or_missing_findings_rejected (test_original_findings_review.OriginalFindingsReviewTests) ... ok
+test_known_required_gap_prevents_acceptance (test_original_findings_review.OriginalFindingsReviewTests) ... ok
+test_wrong_candidate_cannot_borrow_runtime_receipt (test_original_findings_review.OriginalFindingsReviewTests) ... ok
+test_payload_edit_cannot_pass_the_bound_rebuild (test_original_font_dialogue_candidate.OriginalFontDialogueCandidateTests) ... ok
+test_self_declared_original_font_change_is_rejected (test_original_font_dialogue_candidate.OriginalFontDialogueCandidateTests) ... ok
+test_partial_compiles_but_cannot_become_complete_pack (test_partial_wording.PartialWordingTests) ... ok
+test_partial_still_rejects_changed_subject_number (test_partial_wording.PartialWordingTests) ... ok
+test_proper_name_requires_used_explicit_reason (test_partial_wording.PartialWordingTests) ... ok
+test_counter_and_other_scene_rejected (test_phase1_guard.PhaseOneGuardTests) ... ok
+test_start_and_missing_player (test_phase1_guard.PhaseOneGuardTests) ... ok
+test_output_guards (test_phase1_hint_repair.PhaseOneRepairTests) ... ok
+test_real_source_and_changed_source_rejection (test_phase1_hint_repair.PhaseOneRepairTests) ... ok
+test_control_and_music_offset_boundaries (test_phase6_routes.PhaseSixRouteTests) ... ok
+test_disconnected_chain_is_not_reached (test_phase6_routes.PhaseSixRouteTests) ... ok
+test_unsupported_reachable_choice_and_bad_target_fail (test_phase6_routes.PhaseSixRouteTests) ... ok
+test_intro_guard_accepts_intro_but_rejects_opening (test_probe_guard.OpeningGuardTests) ... ok
+test_missing_prompt_rejected_at_matching_dimensions (test_probe_guard.OpeningGuardTests) ... ok
+test_observed_short_native_title_bar_preserves_content_guard (test_probe_guard.OpeningGuardTests) ... ok
+test_reviewed_prompt_is_accepted (test_probe_guard.OpeningGuardTests) ... ok
+test_russian_prompt_and_missing_prompt (test_probe_guard.OpeningGuardTests) ... ok
+test_uk_probe_requires_letter_sample_and_prompt (test_probe_guard.OpeningGuardTests) ... ok
+test_wrong_locale_reference_rejected (test_probe_guard.OpeningGuardTests) ... ok
+test_number_order_and_full_urls_are_not_relaxed (test_protected_number_boundaries.ProtectedNumberBoundaryTests) ... ok
+test_quantities_next_to_different_writing_systems (test_protected_number_boundaries.ProtectedNumberBoundaryTests) ... ok
+test_roman_chapter_marker_next_to_cjk_is_still_checked (test_protected_number_boundaries.ProtectedNumberBoundaryTests) ... ok
+test_time_is_one_protected_value_in_contiguous_prose (test_protected_number_boundaries.ProtectedNumberBoundaryTests) ... ok
+test_word_internal_digit_substitutions_stay_nonquantitative (test_protected_number_boundaries.ProtectedNumberBoundaryTests) ... ok
+test_changed_reviewed_frame_rejects_before_input (test_review_session.ReviewSessionTests) ... ok
+test_reviewed_input_and_finish (test_review_session.ReviewSessionTests) ... ok
+test_both_observed_entries (test_runtime_entry.RuntimeEntryTests) ... ok
+test_unrelated_gameplay_cannot_authorize_input (test_runtime_entry.RuntimeEntryTests) ... ok
+test_default_launch_rejected_before_output_or_preview_changes (test_runtime_focus_policy.FocusPolicyTests) ... ok
+test_empty_failure_injection_cannot_bypass_launch_gate (test_runtime_focus_policy.FocusPolicyTests) ... ok
+test_menu_transition_controls_next_launch (test_sample_batch.SampleBatchTests) ... vi: menu verified; restored
+el: menu verified; restored
+ok
+test_exact_pack_and_font_binding (test_sample_guard.SampleGuardTests) ... ok
+test_installed_inputs_and_both_visual_regions (test_sample_guard.SampleGuardTests) ... ok
+test_menu_guard_uses_content_coordinates_for_both_title_bars (test_sample_guard.SampleGuardTests) ... ok
+test_menu_postcondition_rejects_unchanged_dialogue (test_sample_guard.SampleGuardTests) ... ok
+test_metric_bound_opening_rejects_stale_font_and_prompt (test_sample_guard.SampleGuardTests) ... ok
+test_named_variant_retains_locale_and_exact_pack_identity (test_sample_guard.SampleGuardTests) ... ok
+test_cycle_does_not_erase_reachable_terminal (test_scene_consumers.ConsumerReviewTests) ... ok
+test_invalid_node_is_not_accepted_as_terminal (test_scene_consumers.ConsumerReviewTests) ... ok
+test_original_choices_keep_different_meanings_and_results (test_scene_consumers.ConsumerReviewTests) ... ok
+test_choice_control_is_not_ordinary_control (test_scene_routes.SceneRouteTests) ... ok
+test_invalid_target_is_not_silently_treated_as_terminal (test_scene_routes.SceneRouteTests) ... ok
+test_terminal_preserves_unvisited_tail (test_scene_routes.SceneRouteTests) ... ok
+test_trigger_variants (test_scene_routes.SceneRouteTests) ... ok
+test_bound_original_and_rejections (test_secret_path_patch.SecretPathPatchTests) ... ok
+test_each_script_uses_actual_settings_font_without_mutating_body (test_settings_probe.SettingsProbeTests) ... ok
+test_unknown_locale_rejected_before_output (test_settings_probe.SettingsProbeTests) ... ok
+test_only_dormant_widget_activation_and_null_tail_change (test_settings_scene_probe.SettingsSceneTests) ... ok
+test_native_trio_rebuild_and_all_write_boundaries_restore (test_shaped_carrier_artifact.ShapedCarrierArtifactTests) ... ok
+test_opening_alias_changes_real_trigger_node_and_preserves_introduction (test_shaped_carrier_artifact.ShapedCarrierArtifactTests) ... ok
+test_current_evidence_and_changed_dependency (test_source_handoff.SourceHandoffTests) ... ok
+test_unaccepted_receipt_does_not_pass_on_hashes (test_source_handoff.SourceHandoffTests) ... ok
+test_current_source_and_full_case_closures (test_special_scene_registry.SpecialSceneTests) ... ok
+test_omitted_initial_display_field_rejected (test_special_scene_registry.SpecialSceneTests) ... ok
+test_swapped_choice_outcomes_rejected_even_with_updated_fingerprint (test_special_scene_registry.SpecialSceneTests) ... ok
+test_first_catalog_locale_and_russian_are_valid_targets (test_translation_cli.TranslationCliTests) ... ok
+test_source_english_is_rejected_as_translation_target (test_translation_cli.TranslationCliTests) ... ok
+
+======================================================================
+ERROR: test_complete_candidate_positive_control (test_dialogue_corpus_runtime.CompleteDialogueCandidateTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/antonkrutov/Desktop/HellTaker/tests/test_dialogue_corpus_runtime.py", line 23, in test_complete_candidate_positive_control
+    report = verify(self.candidate)
+  File "/Users/antonkrutov/Desktop/HellTaker/tools/dialogue_corpus_runtime.py", line 45, in verify
+    build(plans[0], rebuilt)
+  File "/Users/antonkrutov/Desktop/HellTaker/tools/build_dialogue_corpus_candidate.py", line 19, in build
+    core.require(core.sha((core.PROJECT / path).read_bytes()) == expected, 'Stale layout input: ' + path)
+  File "/Users/antonkrutov/Desktop/HellTaker/helltaker_localization/core.py", line 30, in require
+    raise LocalizationError(message)
+helltaker_localization.core.LocalizationError: Stale layout input: helltaker_localization/display_shaping.py
+
+======================================================================
+FAIL: test_changed_payload_rejected_even_with_unmodified_manifest (test_dialogue_corpus_runtime.CompleteDialogueCandidateTests)
+----------------------------------------------------------------------
+helltaker_localization.core.LocalizationError: Stale layout input: helltaker_localization/display_shaping.py
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/antonkrutov/Desktop/HellTaker/tests/test_dialogue_corpus_runtime.py", line 34, in test_changed_payload_rejected_even_with_unmodified_manifest
+    verify(candidate)
+AssertionError: "Candidate payload differs from verified rebuild" does not match "Stale layout input: helltaker_localization/display_shaping.py"
+
+======================================================================
+FAIL: test_self_declared_report_changes_do_not_override_rebuild (test_dialogue_corpus_runtime.CompleteDialogueCandidateTests)
+----------------------------------------------------------------------
+helltaker_localization.core.LocalizationError: Stale layout input: helltaker_localization/display_shaping.py
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/antonkrutov/Desktop/HellTaker/tests/test_dialogue_corpus_runtime.py", line 43, in test_self_declared_report_changes_do_not_override_rebuild
+    verify(candidate)
+AssertionError: "Candidate report differs from verified rebuild" does not match "Stale layout input: helltaker_localization/display_shaping.py"
+
+----------------------------------------------------------------------
+Ran 206 tests in 157.874s
+
+FAILED (failures=2, errors=1)

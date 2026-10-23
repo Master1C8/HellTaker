@@ -1,0 +1,43 @@
+{
+  "status": "all affected tests passed after refreshing the stale Russian artifact; see separate run accounting",
+  "fullSuite": {
+    "tests": 206,
+    "passed": 203,
+    "failedOrErrored": 3,
+    "log": "evidence/zh/static-validation-001/tests.log",
+    "sha256": "6337d9769af80d4e0cf9c5064214d23c1acbde6ea22dae69756f1ce9544ef60e",
+    "failureBoundary": "All three failures came from the old Russian candidate pinned to an earlier display_shaping.py hash. No validator regression was identified."
+  },
+  "affectedRecheck": {
+    "tests": 3,
+    "passed": 3,
+    "log": "evidence/zh/static-validation-001/russian-candidate-recheck.log",
+    "sha256": "9c17ef6d74113afa56f9b7d45cb7b1d7ce482d89f3f3d38e464fe520b5f12ac6",
+    "candidate": "build/ru-dialogue-native-002",
+    "candidateManifestSha256": "145f2c988f35b1566474dd4cb9c722a114088c6c91eaf3139dc6b8435a7dddd2"
+  },
+  "uniqueTestsEffectivelyPassed": 206,
+  "unaffectedTestReuse": "Other 203 tests passed on the same product code. Only the artifact selection in the three Russian tests changed afterward.",
+  "numericRegression": "Natural number/clock/Roman adjacency in CJK and other scripts is validated without inserted spaces; mutated values, order, clocks, URLs and prompts remain rejected.",
+  "leetRegression": "Word-internal substitutions stay nonquantitative; an adaptation requires a recognized source placeholder, author-reviewed reason and exact target binding. Control protection cannot be bypassed.",
+  "allLocaleRecompile": "All 16 started locale drafts recompiled; all 3 saved initial targets match current compiler output.",
+  "codeHashes": {
+    "helltaker_localization/core.py": "4e7c92db6e262cdff588dbb99cfbb0c85e955d91d0553cd7231f90a2de9e071b",
+    "tools/compile_initial_wording.py": "3ae4dffb3f76d841dd964c671e6c36b99e5ac26987f584b582df0c874cd38c11",
+    "tools/inventory_text_progress.py": "9844942244e914648c548da677865dd825472a37f38d4d862532db0e70fa476e",
+    "tests/test_protected_number_boundaries.py": "90945956110984c5678709c2c88d9862ad8a73bf7d60a52b0363a5bf9cbec12e",
+    "tests/test_compile_initial_wording.py": "015ae2683179aa4f46777e362351f1dc395181a0b605be9534fa594664fd9c3f",
+    "tests/test_dialogue_corpus_runtime.py": "7d42f2cf21038fca3a2cd040e77ad86525177de01aff1824590e3301fc5d545d"
+  },
+  "baselines": {
+    "status": "passed",
+    "originalNativeFiles": 258,
+    "previewNativeFiles": 258,
+    "originalTables": 47,
+    "previewTables": 47,
+    "scope": "Exact baseline hashes only; no broader assertion about player preferences or saves.",
+    "gameLaunchedByThisTurn": false,
+    "texturesChanged": false
+  },
+  "nativeAcceptance": "not established by these tests"
+}

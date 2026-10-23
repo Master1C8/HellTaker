@@ -10,7 +10,8 @@ from tools.dialogue_corpus_runtime import verify
 class CompleteDialogueCandidateTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.candidate = core.PROJECT / 'build/ru-dialogue-native-001'
+        candidate_name = os.environ.get('HELLTAKER_CYRILLIC_TEST_CANDIDATE', 'ru-dialogue-native-002')
+        cls.candidate = core.PROJECT / 'build' / candidate_name
         if not cls.candidate.exists():
             raise unittest.SkipTest('Build the complete Russian candidate for artifact integration tests')
 

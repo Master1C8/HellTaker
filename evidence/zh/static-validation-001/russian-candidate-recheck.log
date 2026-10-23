@@ -1,0 +1,8 @@
+test_changed_payload_rejected_even_with_unmodified_manifest (tests.test_dialogue_corpus_runtime.CompleteDialogueCandidateTests) ... ok
+test_complete_candidate_positive_control (tests.test_dialogue_corpus_runtime.CompleteDialogueCandidateTests) ... ok
+test_self_declared_report_changes_do_not_override_rebuild (tests.test_dialogue_corpus_runtime.CompleteDialogueCandidateTests) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 22.359s
+
+OK

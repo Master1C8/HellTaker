@@ -8,6 +8,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from helltaker_localization import core
 from tools.classify_initial_text import validate_preserved
 
+LEET_PLACEHOLDERS = {'•  REST4RT [R or RB]  •', '•  LIF3 ADVICE [L or LB]  •'}
+
 
 def compile_wording(manifest, wording, locale):
     core.require(locale in core.LOCALES and locale != 'en', 'Explicit non-source locale required')
@@ -20,6 +22,15 @@ def compile_wording(manifest, wording, locale):
     core.require(len({row['id'] for row in rows}) == len(rows), 'Duplicate initial source ID')
     expected = {row['source'] for row in rows if row['role'] == 'localize-display'}
     core.require(set(wording['wording']) == expected, 'Initial wording coverage mismatch')
+    adaptations = wording.get('leetAdaptations', {})
+    core.require(isinstance(adaptations, dict) and set(adaptations) <= LEET_PLACEHOLDERS,
+                 'Only classified initial leet placeholders allow an adaptation')
+    for source, decision in adaptations.items():
+        core.require(source in expected and isinstance(decision, dict) and
+                     decision.get('status') == 'author-reviewed' and
+                     decision.get('target') == wording['wording'][source] and
+                     isinstance(decision.get('reason'), str) and bool(decision['reason'].strip()),
+                     'Unreviewed or stale initial leet adaptation')
     values = {}
     for row in rows:
         if row['role'] == 'preserve-exactly':
@@ -28,9 +39,11 @@ def compile_wording(manifest, wording, locale):
             core.require(row['role'] == 'localize-display', 'Unknown initial text role')
             value = wording['wording'][row['source']]
             core.validate_text({'text': row['source']}, value)
-            # Table validation treats embedded word digits differently from numbers.
-            # Initial UI deliberately contains REST4RT/LIF3: retain that visual joke.
-            core.require(re.findall(r'\d+', value) == re.findall(r'\d+', row['source']),
+            # These two serialized labels use word-internal letter substitutions,
+            # not quantities or puzzle codes. A language without the Latin letter
+            # joke needs an explicit reviewed adaptation bound to the exact target.
+            core.require(row['source'] in adaptations or
+                         re.findall(r'\d+', value) == re.findall(r'\d+', row['source']),
                          'Initial numeric/leet glyphs changed')
             if value == row['source']:
                 core.require(bool(wording.get('unchangedReasons', {}).get(row['source'])),

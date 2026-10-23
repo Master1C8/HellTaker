@@ -14,9 +14,9 @@
   "canonicalIntegration": "Local main repository initialized with owner-provided author identity. Initial QA tooling/evidence milestone is committed separately; remaining localization work is not yet integrated or accepted.",
   "publication": "not-run; explicitly prohibited by owner",
   "nextSteps": [
-    "Extend existing locale drafts to all 565 external visible IDs and 404 initial native text occurrences, retaining the shared source inventory.",
-    "Complete remaining locale wording, author semantic audits, and corpus-specific static resource builds.",
-    "Keep independent editorial and native/platform acceptance pending where evidence or authorization is unavailable."
+    "Extend the remaining existing dialogue drafts to all 565 external visible IDs and 404 initial native display occurrences, using applicable pinned prior author reviews.",
+    "Continue unstarted locale dialogue authoring and shared full-scope font/layout/resource composition.",
+    "Complete independent editorial and native/platform acceptance only with the required authorization and evidence."
   ],
   "supersedes": "The Excel file is a mistaken earlier deliverable and is not the project glossary.",
   "size": {
@@ -179,7 +179,7 @@
       "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
     }
   },
-  "activeWork": "Indonesian full text draft and initial UI serialized; next extend other locale drafts to menus/settings and finish remaining locale authoring. No texture work or native launches.",
+  "activeWork": "Simplified Chinese complete text draft and static components verified; expand the remaining existing dialogue drafts to menus/settings and initial UI, then continue unstarted locale dialogue authoring. No textures or native launches.",
   "glossaryLocaleStatus": {
     "status": "passed",
     "source": "en",
@@ -1186,9 +1186,9 @@
     "russianPack": "build/ru-dialogue-draft-001",
     "sourceAndGlossary": "Reuse existing pinned local English source and 30 reviewed local glossary layers; SiteForMods glossary work reports no published/canonical Helltaker entry there. No source or locale glossary changes made.",
     "pending": "Other locale dialogue wording, final independent reviews, corpus-specific resources, packaging and target-platform runtime acceptance.",
-    "russianNativeCandidate": "build/ru-dialogue-native-001",
-    "russianResourceEvidence": "evidence/ru/dialogue-native-001.json",
-    "russianResourceStatus": "All 516 dialogue records covered by font 358; 402 body layouts composed across 28 scenes, 70 excluded/protected values preserved. Static only; headers/choices/bold narration and actual progression await artifact-bound native QA.",
+    "russianNativeCandidate": "build/ru-dialogue-native-002",
+    "russianResourceEvidence": "evidence/ru/dialogue-recipe-refresh-001.json",
+    "russianResourceStatus": "Current-recipe dialogue candidate verified. All 76 payload files byte-identical to 001; 402 body layouts fit. This does not complete initial UI/menu/settings composition or pending native roles/platform acceptance.",
     "russianInstallationEvidence": "evidence/ru/dialogue-installation-001/report.json",
     "russianRuntimeEvidence": "evidence/ru/dialogue-runtime-001/review.json",
     "russianRuntimeStatus": "Opening and Beelzebub title/body plus one advance accepted. Guard rejected second input after unexpected change to chapter selection; cause unknown. All preview assets restored and process stopped. Remaining scene/choice/bold/scaled-row checks pending.",
@@ -1254,7 +1254,7 @@
       "resourceFitAudit": "evidence/fr/cycle-002/semantic-delta.json",
       "recipeRefresh": "Shared Turkish locale configuration refreshed; all 75 payload files directly compared byte-identical to prior candidate. Existing bounded evidence reused only for identical payload bytes."
     },
-    "sharedRecipeImpact": "French, Spanish, Latin American Spanish, German, Italian, Brazilian Portuguese and Dutch use the original-font Latin adapter. The six prior Latin candidates were refreshed and all 75 payload files per locale verified byte-identical; their bounded installation/runtime evidence applies only to those bytes. Earlier Russian/Hebrew candidates still require regeneration for current pinned recipe hashes; existing payloads and captured evidence remain unchanged.",
+    "sharedRecipeImpact": "Prior Latin candidates retain their pinned payload evidence. Russian candidate refreshed to 002 with all 76 payloads verified byte-identical and three artifact tests passed. The older Hebrew candidate still needs regeneration against current recipe hashes. No earlier runtime observation is promoted beyond its original bounded surfaces.",
     "spanish": {
       "locale": "es",
       "processBinding": "processBinding",
@@ -1640,6 +1640,17 @@
         "editorial": "complete author semantic coverage; independent review pending",
         "runtime": "not-run",
         "release": "not-ready; full resource composition pending"
+      },
+      "zh": {
+        "authored": 404,
+        "required": 404,
+        "wording": "translations/zh/initial-wording.json",
+        "target": "translations/zh/initial-translation.json",
+        "staticBuild": "build/zh-initial-ui-draft-001",
+        "evidence": "evidence/zh/initial-ui-draft-001.json",
+        "editorial": "complete author semantic coverage; independent review pending",
+        "runtime": "not-run",
+        "release": "not-ready; final CJK font/layout composition pending"
       }
     }
   },
@@ -1682,11 +1693,11 @@
       "initial": 404,
       "total": 969
     },
-    "currentCoverageReceipt": "evidence/all-locales-static-inventory-2026-10-24.json",
+    "currentCoverageReceipt": "evidence/all-locales-static-inventory-2026-10-24-002.json",
     "coverage": {
-      "externalAuthored": 7838,
+      "externalAuthored": 8403,
       "externalRequired": 16950,
-      "initialAuthored": 808,
+      "initialAuthored": 1212,
       "initialRequired": 12120
     },
     "locales": {
@@ -1716,8 +1727,41 @@
         "independentReviewClosure": "evidence/id/cycle-001/closure/manifest.json",
         "tablePack": "build/id-full-text-draft-001",
         "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission."
+      },
+      "zh": {
+        "processBinding": "processBinding",
+        "stage": "editorial/resources; author draft complete, independent and full CJK resource acceptance pending",
+        "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+        "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
+        "glossarySha256": "5b57da5c89d6d494d7c2e52c1f0228dfe9e4e04a61ad7756584b6cd91c4e952e",
+        "stages": {
+          "scope": "passed",
+          "probe": "static-only continuation authorized; full CJK native feasibility/acceptance pending",
+          "source": "reuse unchanged shared 969-text-occurrence inventory; original textures preserved",
+          "glossary": "passed author review on matching 72-entry Simplified Chinese snapshot",
+          "translate-edit": "passed author draft for all 969 visible text occurrences",
+          "editorial": "complete author semantic coverage; five corrections and 793-row independent-review closure pending",
+          "resources": "47-table draft and 30-file initial UI draft verified; final full-corpus CJK fonts/layout/composition pending",
+          "package": "separate draft components; final package not ready",
+          "runtime": "not-run for this corpus; authorization withheld",
+          "delivery": "in-progress; no release acceptance"
+        },
+        "wording": "translations/zh/wording.json",
+        "target": "translations/zh/translation.json",
+        "initial": "translations/zh/initial-translation.json",
+        "specialDecisions": "translations/zh/dialogue-decisions.json",
+        "semanticReview": "evidence/zh/cycle-001/semantic-review.json",
+        "independentReviewClosure": "evidence/zh/cycle-001/closure/manifest.json",
+        "tablePack": "build/zh-full-text-draft-001",
+        "next": "Finish CJK full-scope resources and required acceptance; continue existing locale UI expansions under static-only authorization."
       }
     },
     "legacyDialogueEvidence": "dialogueLocalization retains earlier subset-specific evidence; it does not establish menu/settings or full-text release acceptance."
+  },
+  "validatorRepair": {
+    "evidence": "evidence/zh/static-validation-001/report.json",
+    "status": "unspaced script number/Roman boundaries and explicitly reviewed initial leet adaptation verified; all 16 existing locale drafts pass current validation",
+    "sourceFingerprintUnchanged": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+    "regression": "实验体67, 第II章 and 5:15pm beside Chinese prose retain exact values; changed values/order/clock/URLs and controls are rejected. Russian ЖИЗН3ННЫЙ remains a nonquantitative letter substitution."
   }
 }
