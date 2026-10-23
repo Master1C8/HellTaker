@@ -1,0 +1,34 @@
+{
+  "status": "partial native acceptance; guard stopped further navigation",
+  "candidateSha256": "1d9d2142ee4130bbfa2bce9027102b2c44d70d1e6ded9f7d832d2b8ef0e3c25e",
+  "acceptedFrames": {
+    "native-window.png": {
+      "sha256": "ac4280692eedb09d2018a24a98e1613fdb36edc6457bdc98e2e6e13fefe3fbce",
+      "review": "Russian opening: both complete body rows and preserved input token readable without clipping."
+    },
+    "after-01.png": {
+      "sha256": "a660be3ccac78835c37d3a99d3bd6b5e9fdfa24f5acf92731ac62edff4733980",
+      "review": "Russian Beelzebub bold speaker title and both body rows readable without clipping; identity and wording match corpus."
+    }
+  },
+  "progression": "One guarded Return advanced Russian opening to Russian Beelzebub introduction.",
+  "guardStop": {
+    "reference": "after-01.png",
+    "freshFrame": "before-02.png",
+    "observed": "Fresh frame shows English chapter selection rather than the reviewed introduction. No second automated key was sent. Cause not established; no renderer defect inferred.",
+    "action": "Runner stopped its child and restored all 76 payload files."
+  },
+  "restoration": "all 258 native baseline files and 47 preview tables verified; task-owned game process absent",
+  "pending": [
+    "Native choices, bold narration and six scaled body blocks",
+    "Further story/Examtaker/secret-path progression",
+    "Independent review and final package/platform acceptance"
+  ],
+  "runtimeSources": {
+    "review_session.py": "aa6c88ead959061e99cb3ff16d9f47177d98722d95002ae9c435eda0750bc2ce",
+    "dialogue_corpus_runtime.py": "60a4e93aea43fbc9f71b4cda261a96864126f51dc2542f8a8a0f64b156ecde83",
+    "run_guarded_renderer_probe.py": "aa8218f1ba261b9fe3b9a17eabd0f9e9b3d545d806c0f5776fea5e983fd3e1aa",
+    "probe_advance_opening.swift": "4ba5b193a49c7c9e09c40098ddb0527bba6c639882e8a904574ffc5c6da2854b",
+    "composed_bundle_runtime.py": "270d3f0d2753a38ebad5ea6621565abdb343d2352aaeeb9c140d6c78acaa2480"
+  }
+}

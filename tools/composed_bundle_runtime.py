@@ -45,6 +45,9 @@ class PreparedSwap:
 
 
 def prepare(bundle, runtime, backup):
+    if (Path(bundle) / 'candidate.json').exists():
+        from tools.dialogue_corpus_runtime import prepare as prepare_corpus
+        return prepare_corpus(bundle, runtime, backup)
     game = Path('/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker')
     core.require(Path(runtime).resolve() == core.PROJECT/'build/ru-runtime', 'Only the approved preview may be changed')
     verification = verify_bundle(bundle, game)

@@ -1,0 +1,15 @@
+{
+  "action": "return",
+  "reference": "native-window.png",
+  "sha256": "ac4280692eedb09d2018a24a98e1613fdb36edc6457bdc98e2e6e13fefe3fbce",
+  "crops": [
+    [
+      425,
+      584,
+      855,
+      640
+    ]
+  ],
+  "observedState": "Russian opening: Ты оказываешься посреди пустоты. Нажми [ENTER or A], чтобы продолжить. Both complete, no clipping or missing glyphs.",
+  "verticalTolerance": 0
+}

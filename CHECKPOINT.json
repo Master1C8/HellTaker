@@ -14,9 +14,9 @@
   "canonicalIntegration": "Local main repository initialized with owner-provided author identity. Initial QA tooling/evidence milestone is committed separately; remaining localization work is not yet integrated or accepted.",
   "publication": "not-run; explicitly prohibited by owner",
   "nextSteps": [
-    "Implement guarded multi-file installation/restoration for the complete Russian dialogue candidate and verify failure paths.",
-    "Run artifact-bound native body/header/choice and progression acceptance; complete independent review.",
-    "Author remaining target-language special-scene groups and dialogue corpora, then apply the same resource and acceptance workflow."
+    "Continue other locale special-scene decisions and dialogue authoring in the background.",
+    "Finish Russian artifact-bound native choice/bold/scaled-body and story progression checks; reconcile the unexpected navigation state before repeating the same input sequence.",
+    "Complete independent reviews, final installation packages and target-platform acceptance for all 30 locales."
   ],
   "supersedes": "The Excel file is a mistaken earlier deliverable and is not the project glossary.",
   "size": {
@@ -1188,6 +1188,9 @@
     "pending": "Other locale dialogue wording, final independent reviews, corpus-specific resources, packaging and target-platform runtime acceptance.",
     "russianNativeCandidate": "build/ru-dialogue-native-001",
     "russianResourceEvidence": "evidence/ru/dialogue-native-001.json",
-    "russianResourceStatus": "All 516 dialogue records covered by font 358; 402 body layouts composed across 28 scenes, 70 excluded/protected values preserved. Static only; headers/choices/bold narration and actual progression await artifact-bound native QA."
+    "russianResourceStatus": "All 516 dialogue records covered by font 358; 402 body layouts composed across 28 scenes, 70 excluded/protected values preserved. Static only; headers/choices/bold narration and actual progression await artifact-bound native QA.",
+    "russianInstallationEvidence": "evidence/ru/dialogue-installation-001/report.json",
+    "russianRuntimeEvidence": "evidence/ru/dialogue-runtime-001/review.json",
+    "russianRuntimeStatus": "Opening and Beelzebub title/body plus one advance accepted. Guard rejected second input after unexpected change to chapter selection; cause unknown. All preview assets restored and process stopped. Remaining scene/choice/bold/scaled-row checks pending."
   }
 }
