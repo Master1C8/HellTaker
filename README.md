@@ -6,17 +6,26 @@ Draft translation and static builds are authorized with native acceptance pendin
 do not launch or activate the game. Earlier dialogue-only evidence below applies
 only to its pinned subset, not to the newly included interface surfaces.
 
-Current authoring coverage is 28,101 of 29,070 required text occurrences,
-bound in `evidence/all-locales-static-inventory-2026-10-24-021.json`.
+Current authoring coverage is 29,070 of 29,070 required text occurrences,
+bound in `evidence/all-locales-static-inventory-2026-10-24-022.json`.
 Complete 969-occurrence author drafts exist for `ru`, `id`, `zh`, `es`,
-`es-419`, `pt-BR`, `it`, `nl`, `pl`, `cs`, `ro`, `hu`, `tr`, `he`, `fr`, `de`, `ja`, `ko`, `zh-TW`, `th`, `vi`, `uk`, `ar`, `fa`, `hi`, `fil`, `el`, `bg` and `sr`.
+`es-419`, `pt-BR`, `it`, `nl`, `pl`, `cs`, `ro`, `hu`, `tr`, `he`, `fr`, `de`, `ja`, `ko`, `zh-TW`, `th`, `vi`, `uk`, `ar`, `fa`, `hi`, `fil`, `el`, `bg`, `sr` and `sw`.
 Independent review, full resource
 composition and native acceptance remain separate pending gates.
+The all-locale build receipt is `evidence/all-locales-draft-build-verification-2026-10-24.json`.
+It compares current table payloads to authored targets and binds native serialization
+receipts to unchanged inputs. Russian retains separate historical table and initial-UI
+review evidence; reconcile its expanded-scope special decisions and immutable editorial
+closure next. Complete draft coverage does not establish full-scope editorial acceptance.
+When producing a locale receipt, verify its declared locale and exact locale-specific
+glossary/input paths against the actual table/native artifact locale as well as hashes.
+Regression: a copied `sr` receipt used for `sw` must fail even if every Serbian hash is
+internally valid. Regenerate the receipt from the verified Swahili artifacts before commit.
 
 Japanese now has complete 969-occurrence author coverage and verified static
 table/native-UI builds. Seven bounded semantic groups produced eight corrections;
 the 927-row independent closure remains pending, as do full CJK fonts/layout
-and native acceptance. The final remaining locale is Swahili.
+and native acceptance. All 30 locale drafts are now complete; font/layout composition and acceptance remain pending.
 
 Korean has complete 969-occurrence author coverage and verified static table and
 native-UI drafts. Three semantic corrections preserve exact tenfold repetition,
@@ -87,6 +96,14 @@ font-role, assembled wrapping and native acceptance remain pending. Prior Serbia
 opening evidence covers body pairs only, without Serbian continuation; display-role
 coverage is static only. Initial 4/A remains in РЕСТ4РТ and cosmetic 3/E moves to
 САВ3Т in ЖИВОТНИ САВ3Т, preserving both source digits and control prompts.
+
+Swahili has complete 969-occurrence author coverage, 24 semantic corrections and
+verified static table/native-UI drafts. All authored values are already NFC.
+The 966-row independent closure and full Swahili glyph/font-role, assembled
+wrapping and native acceptance remain pending. Shared Latin short samples do not
+establish Swahili acceptance; dense-block truncation is a known layout regression.
+Initial 4NZA UPYA retains 4/A; USHAURI WA M4ISHA explicitly adapts 3/E to 4/A,
+preserving the cosmetic letter-digit effect without adding a gameplay quantity.
 
 The full-text closure selector now handles serialized `Credits` components and
 direct `m_Text` fields as well as dialogue nodes. Credit corrections retain the

@@ -179,7 +179,7 @@
       "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
     }
   },
-  "activeWork": "29 locales have complete 969-occurrence author drafts and verified static table/initial-UI components, including Serbian. Continue the final unstarted locale, sw. Independent review, full font/shaping/layout composition, combined packaging and native acceptance remain pending. No textures or native launches.",
+  "activeWork": "All 30 locales have complete 969-occurrence author drafts and verified static table/initial-UI components, including Swahili. Translation draft coverage is 29,070/29,070, not release acceptance. Next reconcile Russian expanded-scope editorial evidence and inspect full-corpus font/layout and packaging gaps. Independent review, full resource composition, combined packaging and native acceptance remain pending. No textures or native launches.",
   "glossaryLocaleStatus": {
     "status": "passed",
     "source": "en",
@@ -1937,6 +1937,17 @@
         "editorial": "complete author semantic coverage; independent review pending",
         "runtime": "not-run",
         "release": "not-ready; full Serbian Cyrillic/locl/font/layout composition pending"
+      },
+      "sw": {
+        "authored": 404,
+        "required": 404,
+        "wording": "translations/sw/initial-wording.json",
+        "target": "translations/sw/initial-translation.json",
+        "staticBuild": "build/sw-initial-ui-draft-001",
+        "evidence": "evidence/sw/initial-ui-draft-001.json",
+        "editorial": "complete author semantic coverage; independent review pending",
+        "runtime": "not-run",
+        "release": "not-ready; full Swahili glyph/font/layout composition pending"
       }
     }
   },
@@ -1979,11 +1990,11 @@
       "initial": 404,
       "total": 969
     },
-    "currentCoverageReceipt": "evidence/all-locales-static-inventory-2026-10-24-021.json",
+    "currentCoverageReceipt": "evidence/all-locales-static-inventory-2026-10-24-022.json",
     "coverage": {
-      "externalAuthored": 16385,
+      "externalAuthored": 16950,
       "externalRequired": 16950,
-      "initialAuthored": 11716,
+      "initialAuthored": 12120,
       "initialRequired": 12120
     },
     "locales": {
@@ -2742,16 +2753,67 @@
         "independentReviewClosure": "evidence/sr/cycle-001/closure/manifest.json",
         "tablePack": "build/sr-full-text-draft-001",
         "next": "Continue final locale sw; finish Serbian independent review, full Cyrillic/locl/font/layout resources and native acceptance."
+      },
+      "sw": {
+        "processBinding": "processBinding",
+        "stage": "editorial/resources; author draft complete, independent and full Swahili resource acceptance pending",
+        "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+        "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
+        "glossarySha256": "74f4b64e14ac0bc225f92c9d7408d8414937039bba1f1c1c03401820d5f784c9",
+        "stages": {
+          "scope": "passed",
+          "probe": "Owner authorized static drafts; shared Latin short samples only, dense-block truncation confirmed; no full Swahili native acceptance",
+          "source": "reuse unchanged shared 969-text-occurrence inventory; original textures preserved",
+          "glossary": "passed author review on matching 72-entry Swahili snapshot",
+          "translate-edit": "passed author draft for all 969 visible text occurrences",
+          "editorial": "969-row author semantic coverage; 24 corrections applied; 966-row independent closure pending",
+          "resources": "47-table draft and 30-file initial UI draft verified; all authored text NFC, full Swahili glyph/font-role/layout composition pending",
+          "package": "separate draft components; final package not ready",
+          "runtime": "not-run for this corpus; authorization withheld",
+          "delivery": "in-progress; no release acceptance"
+        },
+        "wording": "translations/sw/wording.json",
+        "target": "translations/sw/translation.json",
+        "initial": "translations/sw/initial-translation.json",
+        "specialDecisions": "translations/sw/full-text-decisions.json",
+        "semanticReview": "evidence/sw/cycle-001/semantic-review.json",
+        "independentReviewClosure": "evidence/sw/cycle-001/closure/manifest.json",
+        "tablePack": "build/sw-full-text-draft-001",
+        "next": "All locale drafts complete; inspect full-corpus resource/packaging gaps. Finish Swahili independent review, full glyph/font/layout resources and native acceptance."
+      },
+      "ru": {
+        "processBinding": "processBinding",
+        "stage": "editorial/resources; expanded-scope review reconciliation pending",
+        "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+        "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
+        "glossarySha256": "771b5746765482d51d266ad1f3625539e636a000259d123b5f3641c444f50aed",
+        "stages": {
+          "scope": "passed; current expanded all-text scope, original textures excluded",
+          "probe": "Static drafts authorized; historical Russian sample acceptance is subset-bound",
+          "source": "shared 969-occurrence source inventory",
+          "glossary": "reviewed retained Russian snapshot; independent glossary status separate",
+          "translate-edit": "complete author drafts: 565 external and 404 initial native occurrences",
+          "editorial": "Historical 565-row author table review plus separate initial wording review; reconcile full-scope special decisions, protected context and immutable independent closure before acceptance",
+          "resources": "47-table current draft verified; initial UI serialization receipt bound to current target; full corpus font/layout composition pending",
+          "package": "separate draft components; final package not ready",
+          "runtime": "historical subset evidence only; full scope not-run",
+          "delivery": "in-progress; no release acceptance"
+        },
+        "wording": "translations/ru/wording.json",
+        "target": "translations/ru/translation.json",
+        "initial": "translations/ru/initial-translation.json",
+        "semanticReview": "evidence/ru/cycle-001/semantic-review.json",
+        "tablePack": "build/ru-draft-current-01",
+        "next": "Reconcile expanded Russian editorial evidence and special-scene gate before full-scope acceptance."
       }
     },
     "legacyDialogueEvidence": "dialogueLocalization retains earlier subset-specific evidence; it does not establish menu/settings or full-text release acceptance.",
     "authoringQueue": {
       "existingDialogueNeedingFullScope": [],
-      "unstarted": [
-        "sw"
-      ],
+      "unstarted": [],
       "method": "One locale at a time; complete target-bound special decisions before ordinary new UI or dialogue batches.",
-      "nextLocale": "sw"
+      "nextLocale": null,
+      "nextAction": "All drafts complete; reconcile Russian expanded-scope editorial evidence, then inspect full-corpus font/layout and packaging gaps. Independent review and native acceptance remain pending."
     }
   },
   "validatorRepair": {

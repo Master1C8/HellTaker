@@ -1,0 +1,25 @@
+{
+  "locale": "sw",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "74f4b64e14ac0bc225f92c9d7408d8414937039bba1f1c1c03401820d5f784c9",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "Sura ya II - Pepo Mwenye Njaa ya Mapenzi",
+    "High": "Juu",
+    "XX. Chains of X": "XX. Minyororo ya X",
+    "ext": "MENYU KUU",
+    "mus": "MUZIKI",
+    "res": "ENDELEA",
+    "rest": "RUKA FUMBO",
+    "snd": "SAUTI",
+    "•  LIF3 ADVICE [L or LB]  •": "•  USHAURI WA M4ISHA [L or LB]  •",
+    "•  REST4RT [R or RB]  •": "•  4NZA UPYA [R or RB]  •",
+    "•  paus  •": "•  pumziko  •"
+  },
+  "leetAdaptations": {
+    "•  LIF3 ADVICE [L or LB]  •": {
+      "status": "author-reviewed",
+      "target": "•  USHAURI WA M4ISHA [L or LB]  •",
+      "reason": "The Swahili approved USHAURI WA MAISHA has no E. Replace the cosmetic source 3/E with target 4/A in M4ISHA, preserving the letter-number joke, full meaning and unchanged input controls. This is not a quantity or puzzle code."
+    }
+  }
+}
