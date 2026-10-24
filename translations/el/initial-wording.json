@@ -1,0 +1,25 @@
+{
+  "locale": "el",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "2be333afe9123d3cd1a0712775a88489553c223aac127c31454cc9c1ea00c69c",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "Κεφάλαιο II - η Δαιμόνισσα που Διψά για Αγάπη",
+    "•  paus  •": "•  παύση  •",
+    "High": "Υψηλή",
+    "res": "ΣΥΝΕΧΕΙΑ",
+    "•  REST4RT [R or RB]  •": "•  ΕΠ4ΝΕΚΚΙΝΗΣΗ [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  ΣΥΜΒΟΥΛΗ ΖΩΗΣ [L or LB]  •",
+    "rest": "ΠΑΡΑΛΕΙΨΗ ΓΡΙΦΟΥ",
+    "ext": "ΚΥΡΙΟ ΜΕΝΟΥ",
+    "mus": "ΜΟΥΣΙΚΗ",
+    "snd": "ΗΧΟΣ",
+    "XX. Chains of X": "XX. Αλυσίδες του X"
+  },
+  "leetAdaptations": {
+    "•  LIF3 ADVICE [L or LB]  •": {
+      "status": "author-reviewed",
+      "target": "•  ΣΥΜΒΟΥΛΗ ΖΩΗΣ [L or LB]  •",
+      "reason": "Approved ΣΥΜΒΟΥΛΗ ΖΩΗΣ has no E-like epsilon for the source 3/E letter joke. Use natural Greek with the exact controller token; restart retains the 4/alpha visual substitution as ΕΠ4ΝΕΚΚΙΝΗΣΗ. Neither substitution is a quantity or puzzle code."
+    }
+  }
+}

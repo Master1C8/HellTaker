@@ -1,0 +1,27 @@
+{
+  "status": "static draft verification passed; independent, font/layout and runtime acceptance pending",
+  "tablePack": {
+    "path": "build/el-full-text-draft-001",
+    "manifestSha256": "179bae3b3cde62c5b8bef310ccff36b1f2d13f085f3ed8f2e8dbd3e67355eba8",
+    "files": 47,
+    "verification": "python3 -m helltaker_localization verify build/el-full-text-draft-001 passed"
+  },
+  "nativeReceipt": "evidence/el/initial-ui-draft-001.json",
+  "nativeReceiptSha256": "a57a86ee3f5f35d97b9df6c5dd8eba82a7859155df9e8592ef90baffe8404b3d",
+  "closure": {
+    "path": "evidence/el/cycle-001/closure/manifest.json",
+    "sha256": "46fabf1c12b0dd8b44858bd98101db0d5e5f7bba016078b44f45fd6715eccd20",
+    "pending": 959
+  },
+  "unicode": "All 969 authored values already NFC; no normalization mutation applied.",
+  "boundaries": [
+    "Full UTF-16 table build validates 565 translated and 21 protected records across all 47 pinned tables.",
+    "UnityPy native serialization roundtrip verifies 404 selected fields and 331 exact protected fields across 30 files; all unselected objects are byte exact.",
+    "Dependency closure binds every correction and complete dependent concept/scene/renderer context for an independent reviewer.",
+    "Static checks do not prove full Greek glyph/accent coverage, actual loaded face/style, every menu font role, assembled-block wrapping or runtime behavior."
+  ],
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false,
+  "limits": "Separate static draft components, not an accepted combined final package. Native-focus restriction remains in force."
+}
