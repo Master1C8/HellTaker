@@ -1,0 +1,54 @@
+{
+  "locale": "fr",
+  "job": "evidence/cli-editorial-review-001/fr",
+  "reportSha256": "7e3d4f03ea93a7a6d04dab23ed6a6a3fbb6da45e0c9afecf9b348f1f4ad10612",
+  "targetSha256": "be532c6b1021430edb31286ed997ba91bd99b801adac62bad453548aebafb8d6",
+  "glossarySha256": "152f0df28dcfbd561de486894e4ff1ed1c39f5371f27b6fb88000d21682b5813",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "cycle": "evidence/fr/full-text-cycle-002",
+  "accepted": [
+    {
+      "id": "local/6h.json:L0018",
+      "source": "You had enough. You decided to follow Zdrada's advice and killed yourself on the spikes.",
+      "before": "Vous en aviez assez. Vous décidâtes de suivre le conseil de Zdrada et de vous tuer sur les pointes.",
+      "after": "Vous en aviez assez. Vous décidâtes de suivre le conseil de Zdrada et mîtes fin à vos jours sur les pointes.",
+      "reason": "The source explicitly narrates the completed suicide: “decided to follow Zdrada's advice and killed yourself”. The target places both actions under “décidâtes”, stating only a decision to kill yourself. Preserve the enacted lethal outcome, also confirmed by the branch's restart control 666."
+    }
+  ],
+  "reviewedSceneIds": [
+    "local/6h.json:L0001",
+    "local/6h.json:L0002",
+    "local/6h.json:L0003",
+    "local/6h.json:L0004",
+    "local/6h.json:L0005",
+    "local/6h.json:L0006",
+    "local/6h.json:L0007",
+    "local/6h.json:L0008",
+    "local/6h.json:L0009",
+    "local/6h.json:L0010",
+    "local/6h.json:L0011",
+    "local/6h.json:L0012",
+    "local/6h.json:L0013",
+    "local/6h.json:L0014",
+    "local/6h.json:L0015",
+    "local/6h.json:L0016",
+    "local/6h.json:L0017",
+    "local/6h.json:L0018"
+  ],
+  "authorMethod": "Coordinator read all 72 approved glossary entries and the complete affected scene against English. Source death/restart boundary confirmed; Polish cohabitation idiom corrected without dropping the immortal avatar, blood vow or torturous murder. Proposals are full replacement units.",
+  "resourcePreflight": "French/Polish complete proposed blocks fit 36px two-line static original-font model. Korean font/shaping acceptance remains pending; source tokens and authored structure validated.",
+  "status": "Explicit author corrections applied; independent delta pending",
+  "priorReview": {
+    "semanticReview": "evidence/fr/full-text-cycle-001/semantic-review.json",
+    "closureManifest": "evidence/fr/full-text-cycle-001/closure-refresh-001/manifest.json",
+    "independentReport": "evidence/cli-editorial-review-001/fr/report.json",
+    "translationSnapshot": "evidence/fr/full-text-cycle-002/prior-target.json",
+    "wordingSnapshot": "evidence/fr/full-text-cycle-002/prior-wording.json",
+    "semanticReviewSha256": "b34cf6edb1de592a50cb19fb51b6f28f75edcac0bcbf1b16ddb88c2d97aed115",
+    "closureManifestSha256": "7cb83712a0e4b9ef307b8b892426a01f681170415767ad95e31950b942a8f3c1",
+    "independentReportSha256": "7e3d4f03ea93a7a6d04dab23ed6a6a3fbb6da45e0c9afecf9b348f1f4ad10612",
+    "translationSnapshotSha256": "be532c6b1021430edb31286ed997ba91bd99b801adac62bad453548aebafb8d6",
+    "wordingSnapshotSha256": "e935b18867cbcd48e75da53ff56e7e820473ad9100a0e66f93971ccaa99751c0"
+  },
+  "writeBoundary": "Per-file atomic replacements, caught failures restore both originals. Hard termination is not a transaction; exact before images retained. Pair recompiled after writes."
+}

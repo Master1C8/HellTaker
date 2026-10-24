@@ -1,0 +1,84 @@
+{
+  "status": "Five full-text complex-script display compilations with role-specific cap normalization complete; no runtime/UI screen-fit acceptance",
+  "locales": {
+    "fa": {
+      "path": "evidence/fa/full-text-complex-display-002.json",
+      "sha256": "8fe04d2e0a815419f55959745a73cfc3b223c145fff7f763dd2bd6eeebd4fb0e",
+      "display": "build/fa-full-text-display-002",
+      "counts": {
+        "externalLogical": 565,
+        "boundExternal": 562,
+        "unboundLogical": 3,
+        "bodyBlocks": 402,
+        "initialDisplay": 404,
+        "initialProtected": 331,
+        "initialRenderingGroups": 11,
+        "inlineFields": 169
+      }
+    },
+    "ar": {
+      "path": "evidence/ar/full-text-complex-display-002.json",
+      "sha256": "2b575f97221b9949326e8149defe0c1a529f52ce6d50d0e5b6d0a7005f6fb6bc",
+      "display": "build/ar-full-text-display-003",
+      "counts": {
+        "externalLogical": 565,
+        "boundExternal": 562,
+        "unboundLogical": 3,
+        "bodyBlocks": 402,
+        "initialDisplay": 404,
+        "initialProtected": 331,
+        "initialRenderingGroups": 11,
+        "inlineFields": 169
+      }
+    },
+    "he": {
+      "path": "evidence/he/full-text-complex-display-002.json",
+      "sha256": "f1402f4e5d3be15c5aa8cf1b0054e72884985aedd5c745a9fb81b3d5f7d09728",
+      "display": "build/he-full-text-display-001",
+      "counts": {
+        "externalLogical": 565,
+        "boundExternal": 562,
+        "unboundLogical": 3,
+        "bodyBlocks": 402,
+        "initialDisplay": 404,
+        "initialProtected": 331,
+        "initialRenderingGroups": 11,
+        "inlineFields": 169
+      }
+    },
+    "hi": {
+      "path": "evidence/hi/full-text-complex-display-002.json",
+      "sha256": "b6e5a345895c1ac17b5b4c0163dd12792dfe151d098fb9921a0c8283f0117510",
+      "display": "build/hi-full-text-display-001",
+      "counts": {
+        "externalLogical": 565,
+        "boundExternal": 562,
+        "unboundLogical": 3,
+        "bodyBlocks": 402,
+        "initialDisplay": 404,
+        "initialProtected": 331,
+        "initialRenderingGroups": 11,
+        "inlineFields": 169
+      }
+    },
+    "th": {
+      "path": "evidence/th/full-text-complex-display-002.json",
+      "sha256": "17b929b7edb417775a5f1aaa6d6ad2ef13d3332a78013b05ad91113e63a327dd",
+      "display": "build/th-full-text-display-001",
+      "counts": {
+        "externalLogical": 565,
+        "boundExternal": 562,
+        "unboundLogical": 3,
+        "bodyBlocks": 402,
+        "initialDisplay": 404,
+        "initialProtected": 331,
+        "initialRenderingGroups": 11,
+        "inlineFields": 169
+      }
+    }
+  },
+  "normalizationRegression": "Persian global cell failure reproduced on original donor and rejected; normalized donor preserves cmap/contextual glyph identity and passes unchanged 120px body guard.",
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false
+}

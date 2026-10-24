@@ -1,0 +1,46 @@
+{
+  "locale": "ko",
+  "status": "clean",
+  "source_fingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "closure_manifest_sha256": "ae893c048db57596ffaf2d67d1ae7872cfee72234ff19c52a1924e2e3c7c0b23",
+  "review_rows_sha256": "0391f5204adc5e63825df8b4381c50dadb42104869146a614a82e14badf1c81b",
+  "glossary_sha256": "329995d7a4f8149a4e63ea57e9ea6aa7a0ccd0c952c4421205dd0edcc6d462e4",
+  "reviewed_count": 2,
+  "reviewed_ranges": [
+    {
+      "start_index": 0,
+      "end_index": 1,
+      "notes": "Complete English/current-Korean semantic read with the containing exchange and serialized choice/death routing."
+    }
+  ],
+  "extra_reviewed_ids": [
+    "local/6h.json:L0001",
+    "local/6h.json:L0002",
+    "local/6h.json:L0003",
+    "local/6h.json:L0004",
+    "local/6h.json:L0005",
+    "local/6h.json:L0006",
+    "local/6h.json:L0007",
+    "local/6h.json:L0008",
+    "local/6h.json:L0009",
+    "local/6h.json:L0010",
+    "local/6h.json:L0011",
+    "local/6h.json:L0012",
+    "local/6h.json:L0013",
+    "local/6h.json:L0014",
+    "local/6h.json:L0015",
+    "local/6h.json:L0016"
+  ],
+  "unread_ids": [],
+  "findings": [],
+  "needs_context": [],
+  "glossary_notes": "Read all 72 compact term/meaning entries once. Applied character, address, identity and terminology rules; no glossary correction proposed.",
+  "regression_notes": [
+    "All manifest-recorded input and payload hashes verified and unchanged at final verification. Both review rows match the canonical source and current target.",
+    "Reconciled corrected, new, explicitly invalidated and removed dependency sets against the verified previous closure. Exactly two IDs require delta review; no new dependencies.",
+    "Verified prior review receipts and unchanged source, glossary, classification, initial targets, consumer topology and regression catalog. Retained unchanged semantic evidence without rereading the old full closure.",
+    "Read all 15 compact special-case invariants and Korean decisions. Checked mandatory regression contracts; the only changed explicit regression is local/6h.json:L0018.",
+    "The correction preserves the decision to follow Zdrada's advice and explicitly reports the completed death. The preceding interrupted warning remains valid. Distinct kill-both/self-kill choices retain their original routes, and the narration retains restart control 666.",
+    "Read-only independent editorial delta review for build 6791993 only. Original textures excluded; font, layout, runtime, packaging and release acceptance remain pending."
+  ]
+}

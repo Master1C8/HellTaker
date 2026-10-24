@@ -1,0 +1,62 @@
+{
+  "status": "running",
+  "pid": 38041,
+  "jobs": [
+    "evidence/cli-editorial-review-001/fr",
+    "evidence/cli-editorial-review-001/tr",
+    "evidence/cli-editorial-review-001/pl",
+    "evidence/cli-editorial-review-002/id",
+    "evidence/cli-editorial-review-002/zh",
+    "evidence/cli-editorial-review-001/zh-TW",
+    "evidence/cli-editorial-review-001/it",
+    "evidence/cli-editorial-review-001/th",
+    "evidence/cli-editorial-review-001/vi",
+    "evidence/cli-editorial-review-001/uk",
+    "evidence/cli-editorial-review-001/ar",
+    "evidence/cli-editorial-review-001/cs",
+    "evidence/cli-editorial-review-001/hu",
+    "evidence/cli-editorial-review-001/nl",
+    "evidence/cli-editorial-review-001/fa",
+    "evidence/cli-editorial-review-001/ro",
+    "evidence/cli-editorial-review-001/hi",
+    "evidence/cli-editorial-review-001/fil",
+    "evidence/cli-editorial-review-001/el",
+    "evidence/cli-editorial-review-001/bg",
+    "evidence/cli-editorial-review-001/sr",
+    "evidence/cli-editorial-review-001/sw",
+    "evidence/cli-editorial-review-001/he"
+  ],
+  "limit": 3,
+  "launcherSha256": "894c8b620e52202161fd39508624a57f958c82bf8504fbff0d55ef0838259fee",
+  "failures": [],
+  "policy": "Prepared owner-authorized CLI reviews only. No retries or process termination.",
+  "active": [
+    "evidence/cli-editorial-review-001/it",
+    "evidence/cli-editorial-review-001/th",
+    "evidence/cli-editorial-review-001/vi"
+  ],
+  "pending": [
+    "evidence/cli-editorial-review-001/uk",
+    "evidence/cli-editorial-review-001/ar",
+    "evidence/cli-editorial-review-001/cs",
+    "evidence/cli-editorial-review-001/hu",
+    "evidence/cli-editorial-review-001/nl",
+    "evidence/cli-editorial-review-001/fa",
+    "evidence/cli-editorial-review-001/ro",
+    "evidence/cli-editorial-review-001/hi",
+    "evidence/cli-editorial-review-001/fil",
+    "evidence/cli-editorial-review-001/el",
+    "evidence/cli-editorial-review-001/bg",
+    "evidence/cli-editorial-review-001/sr",
+    "evidence/cli-editorial-review-001/sw",
+    "evidence/cli-editorial-review-001/he"
+  ],
+  "finished": [
+    "evidence/cli-editorial-review-001/fr",
+    "evidence/cli-editorial-review-001/tr",
+    "evidence/cli-editorial-review-001/pl",
+    "evidence/cli-editorial-review-002/id",
+    "evidence/cli-editorial-review-002/zh",
+    "evidence/cli-editorial-review-001/zh-TW"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "locale": "fil",
+  "status": "clean",
+  "source_fingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "closure_manifest_sha256": "69b4530a5d234506e3eb87f82c3faa4725debbee1a6f31a752fabab97b1906a9",
+  "review_rows_sha256": "5cd97072f54704f4cdfcc06c26a0f796a47476e45b71894e7291dab06c14278d",
+  "glossary_sha256": "24247744bc86654e06cfb725adffc071af078aa51aca35a374ac512e4f6316f0",
+  "reviewed_count": 21,
+  "reviewed_ranges": [
+    {
+      "start_index": 0,
+      "end_index": 20,
+      "notes": "Complete, untruncated source/current-target read of all assigned delta rows; checked relevant scene context and resolved consumers."
+    }
+  ],
+  "extra_reviewed_ids": [
+    "local/1h.json:L0002",
+    "local/9_4.json:L0019",
+    "localHM/hm_1.json:L0001",
+    "localHM/hm_1.json:L0002",
+    "localHM/hm_1.json:L0003",
+    "localHM/hm_1.json:L0008",
+    "localHM/hm_2.json:L0001",
+    "localHM/hm_2.json:L0002",
+    "localHM/hm_2.json:L0003",
+    "localHM/hm_2.json:L0006",
+    "localHM/hm_2.json:L0007",
+    "localHM/hm_2.json:L0010"
+  ],
+  "unread_ids": [],
+  "findings": [],
+  "needs_context": [],
+  "glossary_notes": "Read all 72 approved term/meaning entries once. Applied character facts, agreement, terminology and identity-reveal rules. No glossary corrections proposed.",
+  "regression_notes": [
+    "All manifest-recorded input and payload hashes matched before review and at the final check. Assigned rows match the current source and targets exactly.",
+    "Verified the delta union, 16 new dependencies and 111 removed dependencies against hashed closure lists. Retained unchanged prior evidence without rereading the old full closure for style.",
+    "All three corrections resolve the prior findings: advice-request agency, shared-roof relationship and the nightmare's delirious quality.",
+    "Read all 15 compact special-case invariants and locale decisions. Checked relevant adaptations, anonymous labels, 66/sixth/67 chronology, speaker roles, assembled newline pairs and choice routing.",
+    "Checked the mandatory regression catalog. Its only changed explicit unit, local/9_4.json:L0017, passes; unchanged regression units and native initial labels retain verified prior evidence.",
+    "Clean only within this pinned independent editorial delta boundary for build 6791993. Original textures excluded; font, layout, runtime and release acceptance remain pending. No files modified."
+  ]
+}

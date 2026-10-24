@@ -1,0 +1,36 @@
+{
+  "locale": "el",
+  "status": "clean",
+  "source_fingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "closure_manifest_sha256": "de117779e01c8afe0e86a5f22d41c6c67f6a781ae854378974178ecd5c4aea57",
+  "review_rows_sha256": "8d26a81af01e8ad73a35eccd3856c5ae9d72ac47d2a598b2632f4986e09b2758",
+  "glossary_sha256": "2be333afe9123d3cd1a0712775a88489553c223aac127c31454cc9c1ea00c69c",
+  "reviewed_count": 10,
+  "reviewed_ranges": [
+    {
+      "start_index": 0,
+      "end_index": 9,
+      "notes": "Complete source/current-target read of all assigned delta rows; checked coherent narration and actual dialogue assembly."
+    }
+  ],
+  "extra_reviewed_ids": [
+    "local/10_ce.json:L0007",
+    "local/10_ed.json:L0001",
+    "local/10_ed.json:L0003",
+    "local/10_xx.json:L0001",
+    "local/10_xx.json:L0002",
+    "local/10_xx.json:L0006"
+  ],
+  "unread_ids": [],
+  "findings": [],
+  "needs_context": [],
+  "glossary_notes": "Read all 72 compact entries. Corrected ΤΙΣ follows the established feminine plural police referent. No glossary changes proposed.",
+  "regression_notes": [
+    "Verified every recorded delta-manifest input and payload hash before review and unchanged at final verification.",
+    "Verified assigned ID order and exact source/current-target values. Reconciled corrected IDs, new dependencies, explicitly invalidated IDs and retired dependencies against hash-verified closure lists.",
+    "Verified prior review bindings. Only local/10_xx.json:L0004 changed in the authored translation snapshot; unchanged prior semantic evidence retained.",
+    "Read all 15 compact special-case invariants and locale decisions. Verified decision input and target bindings; checked the affected domestic-police adaptation against source wording and consumer context.",
+    "Checked mandatory regression contracts. All 54 explicit regression rows retain unchanged prior reviewed wording; source, glossary, initial-label classification, initial targets and consumer topology retain their prior pins.",
+    "Independent read-only editorial delta review for build 6791993 only. Original textures excluded; final font, layout, runtime and release acceptance remain pending."
+  ]
+}

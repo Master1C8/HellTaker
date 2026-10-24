@@ -1,0 +1,82 @@
+{
+  "locale": "fil",
+  "job": "evidence/cli-editorial-review-001/fil",
+  "reportSha256": "9ab3439cb2df4da816853a2ffb5feda6247b6f9dc6af91dc786e20e02dd37b1b",
+  "targetSha256": "2561cc5be1812f8d1503b95817418bbaaaf043b8a60db558b4c209d9181f6cea",
+  "glossarySha256": "24247744bc86654e06cfb725adffc071af078aa51aca35a374ac512e4f6316f0",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "cycle": "evidence/fil/cycle-003",
+  "accepted": [
+    {
+      "id": "local/1h.json:L0005",
+      "source": "Go find some harem worthy maidens so you can pester them for advice to your heart's content.",
+      "before": "Humanap ka ng mga dalagang karapat-dapat sa harem para kulitin mo ng payo hanggang magsawa ka.",
+      "after": "Humanap ka ng mga dalagang karapat-dapat sa harem para kulitin mo sila sa paghingi ng payo hanggang magsawa ka.",
+      "reason": "The source means pestering the maidens to obtain advice. “Kulitin mo ng payo” obscures that request and can suggest pestering them with advice; explicitly preserve who requests it."
+    },
+    {
+      "id": "local/9_4.json:L0017",
+      "source": "You'd share roof with an immortal avatar of pain, blood-sworn to murder you through torture?",
+      "before": "Makikitira ka sa walang-kamatayang sagisag ng sakit, na nanumpa sa dugo na patayin ka sa pagpapahirap?",
+      "after": "Makakasama mo sa iisang bubong ang walang-kamatayang sagisag ng sakit, na nanumpa sa dugo na patayin ka sa pagpapahirap?",
+      "reason": "“Makikitira ka sa” makes the protagonist lodge with Judgement. The preceding invitation is for Judgement to join his harem; the source asks about sharing a roof without reversing the hosting relationship."
+    },
+    {
+      "id": "localHM/hm_0.json:L0005",
+      "source": "But it is a feverish nightmare.",
+      "before": "Pero isa itong nilalagnat na bangungot.",
+      "after": "Pero isa itong nakahihibang na bangungot.",
+      "reason": "“Nilalagnat” describes someone suffering a fever, making the nightmare itself fever-stricken. The source describes the nightmare's feverish, delirious quality."
+    }
+  ],
+  "reviewedSceneIds": [
+    "local/1h.json:L0001",
+    "local/1h.json:L0002",
+    "local/1h.json:L0003",
+    "local/1h.json:L0004",
+    "local/1h.json:L0005",
+    "local/9_4.json:L0001",
+    "local/9_4.json:L0002",
+    "local/9_4.json:L0003",
+    "local/9_4.json:L0004",
+    "local/9_4.json:L0005",
+    "local/9_4.json:L0006",
+    "local/9_4.json:L0007",
+    "local/9_4.json:L0008",
+    "local/9_4.json:L0009",
+    "local/9_4.json:L0010",
+    "local/9_4.json:L0011",
+    "local/9_4.json:L0012",
+    "local/9_4.json:L0013",
+    "local/9_4.json:L0014",
+    "local/9_4.json:L0015",
+    "local/9_4.json:L0016",
+    "local/9_4.json:L0017",
+    "local/9_4.json:L0018",
+    "local/9_4.json:L0019",
+    "local/9_4.json:L0020",
+    "local/9_4.json:L0021",
+    "localHM/hm_0.json:L0001",
+    "localHM/hm_0.json:L0002",
+    "localHM/hm_0.json:L0003",
+    "localHM/hm_0.json:L0004",
+    "localHM/hm_0.json:L0005",
+    "localHM/hm_0.json:L0006"
+  ],
+  "authorMethod": "Approved glossary reused on unchanged hash. Three full exchanges read: requesting advice from the maidens, neutral cohabitation after the hero invites Judgement, and the delirious nightmare introducing Examtaker. Feverish is figurative delirium, not a literal illness assigned to an inanimate nightmare.",
+  "resourcePreflight": "All complete affected dialogue consumer blocks passed current static font budgets; final native/readability acceptance remains pending.",
+  "status": "Explicit author corrections applied; independent delta pending",
+  "priorReview": {
+    "semanticReview": "evidence/fil/cycle-002/semantic-review.json",
+    "closureManifest": "evidence/fil/cycle-002/closure/manifest.json",
+    "independentReport": "evidence/cli-editorial-review-001/fil/report.json",
+    "translationSnapshot": "evidence/fil/cycle-003/prior-target.json",
+    "wordingSnapshot": "evidence/fil/cycle-003/prior-wording.json",
+    "semanticReviewSha256": "a6157207c1a7a6be460ba92011dbb48144adde152117a905514fb0cb2ae146b7",
+    "closureManifestSha256": "4fd7ce988170c9a17d28e20dfe3e6a8f975543ce7acaed1a0fb831ac2161bbcd",
+    "independentReportSha256": "9ab3439cb2df4da816853a2ffb5feda6247b6f9dc6af91dc786e20e02dd37b1b",
+    "translationSnapshotSha256": "2561cc5be1812f8d1503b95817418bbaaaf043b8a60db558b4c209d9181f6cea",
+    "wordingSnapshotSha256": "4c6ae78b9666daec792dfca2ac7e90ca7abaeb5ab11a3541608101dedaba8ada"
+  },
+  "writeBoundary": "Per-file atomic replacements, caught failures restore both originals. Hard termination is not a transaction; exact before images retained. Pair recompiled after writes."
+}

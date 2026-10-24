@@ -1,0 +1,226 @@
+{
+  "status": "All 30 locales clean under the independent closure/delta protocol, with 29070 author-reviewed source-aligned visible text fields",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "locales": {
+    "zh": {
+      "path": "evidence/zh/editorial-final-001.json",
+      "sha256": "eff036500f9e12830f2b9d997db6d571a8b30a3a718fa27ebfc32d6e3f347bf1",
+      "authorCoverage": 969,
+      "finalAssignedRows": 32,
+      "finalCliSessionId": "01a16c71-0bee-7ca2-831e-296596919ea5"
+    },
+    "ru": {
+      "path": "evidence/ru/editorial-final-001.json",
+      "sha256": "9cd443aedd94265c929c7b1bad6ad8ed7aabb32baa873385981fcbc66d00c7bd",
+      "authorCoverage": 969,
+      "finalAssignedRows": 757,
+      "finalCliSessionId": "01a16c54-ba3f-7760-bfd5-6beba1dc81dd"
+    },
+    "es": {
+      "path": "evidence/es/editorial-final-001.json",
+      "sha256": "7747c5ccdff063f6160272d0324f87fb9a9d4d4d1cb6ba25ef53b4952ab79f4a",
+      "authorCoverage": 969,
+      "finalAssignedRows": 823,
+      "finalCliSessionId": "01a16c60-c26d-74f3-971e-fe0493956fd4"
+    },
+    "es-419": {
+      "path": "evidence/es-419/editorial-final-001.json",
+      "sha256": "5b1b2d1f069d8638c9eb2937081ead47c7c8807984e6257194a83133894647f6",
+      "authorCoverage": 969,
+      "finalAssignedRows": 658,
+      "finalCliSessionId": "01a16c67-c24c-7ef3-af18-2c0cb7775081"
+    },
+    "pt-BR": {
+      "path": "evidence/pt-BR/editorial-final-001.json",
+      "sha256": "15ff2f1bc88196a69d35dbc7bbfed6f7fbb11b301d9bea40ead5f6b4bc93bc4d",
+      "authorCoverage": 969,
+      "finalAssignedRows": 757,
+      "finalCliSessionId": "01a16c67-c24c-7ab0-9d0a-78da8aa38827"
+    },
+    "ja": {
+      "path": "evidence/ja/editorial-final-001.json",
+      "sha256": "95c35b9c7a78d4ca78545889f3663f3122e7de0dadc240070ad640f52d5f56a9",
+      "authorCoverage": 969,
+      "finalAssignedRows": 927,
+      "finalCliSessionId": "01a16c60-c26d-7f71-87d6-a881da052202"
+    },
+    "de": {
+      "path": "evidence/de/editorial-final-001.json",
+      "sha256": "a73dde6b768f5281d3a6fd28c3d79e7eecdabccbf9e5968853c13af10fb422a2",
+      "authorCoverage": 969,
+      "finalAssignedRows": 856,
+      "finalCliSessionId": "01a16c60-c26e-7020-a772-85748168f740"
+    },
+    "ko": {
+      "path": "evidence/ko/editorial-final-001.json",
+      "sha256": "7ac011c67a14ac71c304431a25e3c67f1e9fd1543c316f2a43ab85dc38f904a3",
+      "authorCoverage": 969,
+      "finalAssignedRows": 2,
+      "finalCliSessionId": "01a16c7c-0185-72b0-8dc7-87e3277b89b2"
+    },
+    "fr": {
+      "path": "evidence/fr/editorial-final-001.json",
+      "sha256": "f3bff1496d90579fb9d361af6dea5f62ea9d2892899f3e2f63b95e9437c051ef",
+      "authorCoverage": 969,
+      "finalAssignedRows": 6,
+      "finalCliSessionId": "01a16c7c-0185-7370-9dbc-7c5ee5bd0831"
+    },
+    "tr": {
+      "path": "evidence/tr/editorial-final-001.json",
+      "sha256": "13facca1a026684a76c94ea111bea6a642fc5dc09e537744176e2588d7967b18",
+      "authorCoverage": 969,
+      "finalAssignedRows": 819,
+      "finalCliSessionId": "01a16c6c-fc4d-7f80-bed2-7a206e60a706"
+    },
+    "pl": {
+      "path": "evidence/pl/editorial-final-001.json",
+      "sha256": "1f2be786ddc2e818c04cc537ec83bd2571baa1a3f425a63c8047f51806f256c3",
+      "authorCoverage": 969,
+      "finalAssignedRows": 17,
+      "finalCliSessionId": "01a16c7c-0185-7af2-b12d-cdb981aebf40"
+    },
+    "zh-TW": {
+      "path": "evidence/zh-TW/editorial-final-001.json",
+      "sha256": "62ba2ae12e51bf2731001ff626bf266011a858a8d4a38be4cb9ba9ceb813ce60",
+      "authorCoverage": 969,
+      "finalAssignedRows": 809,
+      "finalCliSessionId": "01a16c72-0ef4-7472-8cb7-f7d1d8453856"
+    },
+    "it": {
+      "path": "evidence/it/editorial-final-001.json",
+      "sha256": "4c8231d88033763bf19d92cfb7a9cd0ac1c1e99e6c20e4a17b5c5aa87087d8d5",
+      "authorCoverage": 969,
+      "finalAssignedRows": 643,
+      "finalCliSessionId": "01a16c72-f9df-7ee2-804a-f890fdd49d23"
+    },
+    "th": {
+      "path": "evidence/th/editorial-final-001.json",
+      "sha256": "1d573adb8d7453c21593ac8bd481a92661d6978c1aa953d1b89bffb9912b6b0b",
+      "authorCoverage": 969,
+      "finalAssignedRows": 883,
+      "finalCliSessionId": "01a16c73-1d55-71b2-b4de-0ca63f494c1a"
+    },
+    "vi": {
+      "path": "evidence/vi/editorial-final-001.json",
+      "sha256": "8ea6fe5e4b20963503b1d1ad0de9fca15cc60a2491573f943c6c73f91bd7df43",
+      "authorCoverage": 969,
+      "finalAssignedRows": 877,
+      "finalCliSessionId": "01a16c76-9a2f-7ee1-a59c-6482dfcb6482"
+    },
+    "id": {
+      "path": "evidence/id/editorial-final-001.json",
+      "sha256": "b38d9426f4755e8d33278758d346828f9230415e71299cffdd4c03b11b06f6ac",
+      "authorCoverage": 969,
+      "finalAssignedRows": 144,
+      "finalCliSessionId": "01a16c71-0028-7c10-9cfd-9b8774857243"
+    },
+    "uk": {
+      "path": "evidence/uk/editorial-final-001.json",
+      "sha256": "9c81b4708dba2aaae3cabb417307bf9429c3dfe420fd3d2cdff0c0f55d55e904",
+      "authorCoverage": 969,
+      "finalAssignedRows": 748,
+      "finalCliSessionId": "01a16c7d-ef10-7802-b253-d24c0a9e9d63"
+    },
+    "ar": {
+      "path": "evidence/ar/editorial-final-001.json",
+      "sha256": "870f16e68b1487da28879010b817817784f4a45f4cf8443918b88157834d8a6a",
+      "authorCoverage": 969,
+      "finalAssignedRows": 952,
+      "finalCliSessionId": "01a16c7e-35c6-74b3-824a-ff0bba27c07f"
+    },
+    "cs": {
+      "path": "evidence/cs/editorial-final-001.json",
+      "sha256": "7741994b1a5bb77e867395e8908a09681e2cf4379b32d52ab9822d4023a3d091",
+      "authorCoverage": 969,
+      "finalAssignedRows": 719,
+      "finalCliSessionId": "01a16c81-b35e-7a40-bc64-e6b8bbafcb01"
+    },
+    "hu": {
+      "path": "evidence/hu/editorial-final-001.json",
+      "sha256": "f46e45744f801eed2eed4d43d66ae9d50adc10ca60650e720f48f523c9dc9d16",
+      "authorCoverage": 969,
+      "finalAssignedRows": 782,
+      "finalCliSessionId": "01a16c82-407e-78a1-b8c9-fe469f016a07"
+    },
+    "nl": {
+      "path": "evidence/nl/editorial-final-001.json",
+      "sha256": "da2ddbd02dbb48e015b3df9a81b75efa28447383ff1902ca5d2e31aae91e70aa",
+      "authorCoverage": 969,
+      "finalAssignedRows": 781,
+      "finalCliSessionId": "01a16c82-aa5e-7b60-a57e-0dc9e00e4a9d"
+    },
+    "fa": {
+      "path": "evidence/fa/editorial-final-001.json",
+      "sha256": "2dd852be7a693ec45e28062096fbe0c935c5bfff5260783e80843a82ca06ecb1",
+      "authorCoverage": 969,
+      "finalAssignedRows": 941,
+      "finalCliSessionId": "01a16c85-bd7e-7223-bbf5-543bbc895ac0"
+    },
+    "ro": {
+      "path": "evidence/ro/editorial-final-001.json",
+      "sha256": "107dc4f38d2a208f3d548ee3e87f8eea06389d30b330509ee7d42dc8dbe569c4",
+      "authorCoverage": 969,
+      "finalAssignedRows": 692,
+      "finalCliSessionId": "01a16c85-c940-7aa3-b012-d292ed1dda8b"
+    },
+    "hi": {
+      "path": "evidence/hi/editorial-final-001.json",
+      "sha256": "15ef4987ab1f6d887f7133f06dea0de96f52e4ccda4beaca9a9d31910b43fecd",
+      "authorCoverage": 969,
+      "finalAssignedRows": 5,
+      "finalCliSessionId": "01a16c99-9654-7dd1-956b-43907a115854"
+    },
+    "fil": {
+      "path": "evidence/fil/editorial-final-001.json",
+      "sha256": "8e976eff921a3a3192ade9aa594a49b8b1ed676f165c5e622b21b25aa16d2f36",
+      "authorCoverage": 969,
+      "finalAssignedRows": 21,
+      "finalCliSessionId": "01a16c9c-0da5-74c3-b9c9-704d107ec7c5"
+    },
+    "el": {
+      "path": "evidence/el/editorial-final-001.json",
+      "sha256": "244be1a131e61ebabe384bc7a44be0b76b0b003026dbc2e60a3b7c8aacbfa047",
+      "authorCoverage": 969,
+      "finalAssignedRows": 10,
+      "finalCliSessionId": "01a16c9c-0da6-7e21-b764-587ac730a803"
+    },
+    "bg": {
+      "path": "evidence/bg/editorial-final-001.json",
+      "sha256": "281985244826e0e595578c39499ece4f041d059cb10d61c6ec68248d719f790e",
+      "authorCoverage": 969,
+      "finalAssignedRows": 851,
+      "finalCliSessionId": "01a16c8a-ee41-7283-b137-6199ea7b7754"
+    },
+    "sr": {
+      "path": "evidence/sr/editorial-final-001.json",
+      "sha256": "773860809e376a6e0e2effbd851c3cb494e7c8ce6336f50dcac8f3de512642ec",
+      "authorCoverage": 969,
+      "finalAssignedRows": 840,
+      "finalCliSessionId": "01a16c8d-1709-7230-a60a-b10b6fa9ce22"
+    },
+    "sw": {
+      "path": "evidence/sw/editorial-final-001.json",
+      "sha256": "4c3656a6c051674dbb5194dd6558cd011aef604d846603cce057d8ebb2bf8831",
+      "authorCoverage": 969,
+      "finalAssignedRows": 3,
+      "finalCliSessionId": "01a16ca4-3d87-7633-ab29-08f301f21087"
+    },
+    "he": {
+      "path": "evidence/he/editorial-final-001.json",
+      "sha256": "f094635bcd6635b252a5ebdbcb25b38fcba4abaaf0eb0e87f5dbb313a713143f",
+      "authorCoverage": 969,
+      "finalAssignedRows": 809,
+      "finalCliSessionId": "01a16c8e-8f8a-7ed2-86b8-76111917831b"
+    }
+  },
+  "counts": {
+    "locales": 30,
+    "authorVisibleFields": 29070,
+    "external": 16950,
+    "initialDisplay": 12120
+  },
+  "limits": "Independent closure/delta coverage is recorded per locale; this is not a claim of 29070 second full rereads. Font/layout/native/package/runtime acceptance remain separate.",
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false
+}

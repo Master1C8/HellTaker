@@ -1,0 +1,107 @@
+{
+  "status": "10 complete simple-script font-role extensions statically verified; not shaping/layout/native acceptance",
+  "locales": {
+    "ru": {
+      "path": "evidence/ru/full-text-font-extension-001.json",
+      "sha256": "6e770d0bbd6a136eced15dd45bb2e124a6c4bc96a461e3067e537ac68ec09376",
+      "output": "build/ru-full-text-font-001",
+      "added": 79,
+      "changedObjects": [
+        358,
+        359
+      ]
+    },
+    "uk": {
+      "path": "evidence/uk/full-text-font-extension-001.json",
+      "sha256": "e501a9500fc3fe633d150097a9c4399ba6195f7c523b41cad25be3ded4e41c47",
+      "output": "build/uk-full-text-font-001",
+      "added": 80,
+      "changedObjects": [
+        358,
+        359
+      ]
+    },
+    "bg": {
+      "path": "evidence/bg/full-text-font-extension-001.json",
+      "sha256": "f4f0bbbe9bac1acdd9cfea0376bc32a75000d2ac5b5ab2f928f5ac89467a70c5",
+      "output": "build/bg-full-text-font-001",
+      "added": 73,
+      "changedObjects": [
+        358,
+        359
+      ]
+    },
+    "sr": {
+      "path": "evidence/sr/full-text-font-extension-001.json",
+      "sha256": "38da166978101b686151f56bf966b3da4a617085f6dc3ec6f194ec5dcb3cb93b",
+      "output": "build/sr-full-text-font-001",
+      "added": 76,
+      "changedObjects": [
+        358,
+        359
+      ]
+    },
+    "el": {
+      "path": "evidence/el/full-text-font-extension-001.json",
+      "sha256": "7191d00a23b3a5e64402b8bcca5d1c7bffa23cd75af2844744130f21a6f8b015",
+      "output": "build/el-full-text-font-001",
+      "added": 75,
+      "changedObjects": [
+        358,
+        359
+      ]
+    },
+    "vi": {
+      "path": "evidence/vi/full-text-font-extension-001.json",
+      "sha256": "1c14f8fc56df82e16adf7f55cb78d4e3e55cf9b09dfda0170ddd99514c20fd18",
+      "output": "build/vi-full-text-font-001",
+      "added": 4,
+      "changedObjects": [
+        359
+      ]
+    },
+    "zh": {
+      "path": "evidence/zh/full-text-font-extension-001.json",
+      "sha256": "dde7be38efee51afb7564a07cdd74ad72fd45ce53fbb8166cfdc8cdc25a6680a",
+      "output": "build/zh-full-text-font-001",
+      "added": 1001,
+      "changedObjects": [
+        358,
+        359
+      ]
+    },
+    "zh-TW": {
+      "path": "evidence/zh-TW/full-text-font-extension-001.json",
+      "sha256": "820f2181a466165bff3d1657ad4afe68fa55738090962587b5e7310f40e48fee",
+      "output": "build/zh-TW-full-text-font-001",
+      "added": 994,
+      "changedObjects": [
+        358,
+        359
+      ]
+    },
+    "ja": {
+      "path": "evidence/ja/full-text-font-extension-001.json",
+      "sha256": "c1e750b80ba5b7bc164775d58ce7b3126bdb4e60f0159cf2144ee8af77f2da23",
+      "output": "build/ja-full-text-font-001",
+      "added": 760,
+      "changedObjects": [
+        358,
+        359
+      ]
+    },
+    "ko": {
+      "path": "evidence/ko/full-text-font-extension-001.json",
+      "sha256": "812b08ae51f7938f997d8b97ccabfd8f67836aed3217e393afd159100c8b0ea7",
+      "output": "build/ko-full-text-font-001",
+      "added": 649,
+      "changedObjects": [
+        358,
+        359
+      ]
+    }
+  },
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false
+}

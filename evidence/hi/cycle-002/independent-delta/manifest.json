@@ -1,0 +1,40 @@
+{
+  "locale": "hi",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "status": "Independent correction delta pending; prior unchanged evidence retained",
+  "inputs": {
+    "resources/source.json": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
+    "resources/initial-text-classification.json": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+    "translations/hi/translation.json": "12de688ed8c6e4f96a07cd10330fde0b4be569cbd8234ef737718a6b1a58b39b",
+    "translations/hi/initial-translation.json": "0b111d4f060d0894c4ee16ecdd28344c7638ab7f5be694e5cd0b4f4c5ef6f687",
+    "data/games/helltaker/locales/hi.json": "58b900fcb2591abc7ae7526806ab872382d1ee1a689a287cab93f2e50dce9bf0",
+    "evidence/hi/cycle-002/before-review-rows.json": "6ca1f0f0b349c26735aa797875ee77b32ec0fb3d7a6c3deab0c532418961862e",
+    "evidence/hi/cycle-002/findings.json": "ccad4779ea915ed20c7be57be2e782a79099f3b967bce74143f5e17a9cbd2f68",
+    "evidence/display-consumer-bindings-04.json": "3d9b1dc125fbf66c642d2b9eebd5c39d2d94ebfbf6d2c9402093b3275ab35ba6",
+    "evidence/scene-fields-v2/objects.json": "820dde366944785b34a7ba5eaca0349e882afa40c33a3b883e08106224380f9c",
+    "resources/dialogue-editorial-regressions.json": "50127287b354110bda1a7396b805f776fa69be4fa3a7e74d7a452e2f9b7d81e3",
+    "resources/dialogue-scope.json": "dc6a109e74929b7cad94ff7a111ecfe617177249275278828adf370268ada1d0",
+    "tools/build_full_text_audit_closure.py": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+    "evidence/hi/cycle-002/closure/manifest.json": "4c33b815a070e80f203cc173f63c3c032337ded3c1c524836610cfc9dc1a0a9b",
+    "evidence/hi/cycle-002/prior-review-bindings.json": "e1d1c639724cf98962ce9856af16fe6582674609ba0cce3f5cef8194dadf44a4",
+    "evidence/hi/cycle-001/closure/manifest.json": "ec0c4b42174a1e26a5f12e914e4e73a5e4ae4a01d470aa050c3490e94a1fce84",
+    "evidence/cli-editorial-review-001/hi/report.json": "233237af163fe0f81d6b1a619e5d7ab05d61c360f61b4a386db68892a5c5c3b0",
+    "evidence/hi/cycle-002/prior-target.json": "a7cd607d3a88cd40ae7038dba1d1b78b469d75ae8ac74ac8238731ca36d0a281",
+    "evidence/hi/cycle-002/prior-wording.json": "57f339e569edbd6974aae185ceeca1d70a40eee85b05ad6dbcae0a9c8a2e34d2",
+    "tools/build_cli_editorial_delta.py": "821d9121c3e182b1621551858a3c7f40abc17ea4908ded6a53df59db65f01bcf"
+  },
+  "files": {
+    "changed-ids.json": "aa708deef05d465319fbf4858ab7ba85916cbe1f8b67f547d9ca6f9b0443d6bc",
+    "closure-ids.json": "9559ae2c57d2603edc88a6262cf3fd8da499f5d8a6217ecdf6d6830c0d771f07",
+    "review-ids.json": "0b27d396f165439cfb7fba65b60062451ae0a8a1ebbe72be30fa44b747417745",
+    "review-rows.json": "c1084824c9ca87a61fbb2d2d9a04b83569b5a7ff1ba199e891c6cfc97401fc45",
+    "components.json": "e27f5f4d3e8f8452c800475dd932d2ddb484432bbb83e7790d0bddc38c04bb75",
+    "runtime-context.json": "59946ed5101ebc67a00fd78ac706c1b2ed39edb2cd377e8cb98a1734d2357d5f"
+  },
+  "changedCount": 2,
+  "closureCount": 789,
+  "deltaReviewCount": 5,
+  "previousClosureCount": 935,
+  "algorithm": "corrected + current-minus-previous closure + explicitly invalidated IDs",
+  "serialization": "UTF-8 JSON, LF, final newline"
+}

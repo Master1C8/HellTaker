@@ -1,0 +1,168 @@
+{
+  "status": "Ten full-text native candidates with full-role simple-script glyph extensions composed; final native/layout/readability acceptance pending",
+  "locales": {
+    "ru": {
+      "path": "evidence/ru/full-text-native-extended-font-001.json",
+      "sha256": "390c5fc49291165469705fb5951d544e238ab5c37e171a429bd0c93c11b237f2",
+      "candidate": "build/ru-full-text-native-001",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735,
+        "fontObjectsChanged": 2
+      }
+    },
+    "uk": {
+      "path": "evidence/uk/full-text-native-extended-font-001.json",
+      "sha256": "90875fba438921aa29e4bb335b6356bcdb3245c8e3a55284f29c97fbb867bea7",
+      "candidate": "build/uk-full-text-native-001",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735,
+        "fontObjectsChanged": 2
+      }
+    },
+    "bg": {
+      "path": "evidence/bg/full-text-native-extended-font-001.json",
+      "sha256": "c569215ea8568ff4150b0326623581657585a82f3d5e89b323716206271a24a4",
+      "candidate": "build/bg-full-text-native-001",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735,
+        "fontObjectsChanged": 2
+      }
+    },
+    "sr": {
+      "path": "evidence/sr/full-text-native-extended-font-001.json",
+      "sha256": "dba05495ed1a4a8c3454d3c8243dd6039e39ac3621ee19c66ee9b35ffb6b7083",
+      "candidate": "build/sr-full-text-native-001",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735,
+        "fontObjectsChanged": 2
+      }
+    },
+    "el": {
+      "path": "evidence/el/full-text-native-extended-font-001.json",
+      "sha256": "d7ed1d73eacd5a45eabae8085740baf035e8db63d562b3acd052905708bc2c09",
+      "candidate": "build/el-full-text-native-001",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735,
+        "fontObjectsChanged": 2
+      }
+    },
+    "vi": {
+      "path": "evidence/vi/full-text-native-extended-font-001.json",
+      "sha256": "00b689f4df981007c3549f9799ca9c3b1930cad20ee7c2c5b5c87fcf46127b1e",
+      "candidate": "build/vi-full-text-native-002",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735,
+        "fontObjectsChanged": 1
+      }
+    },
+    "zh": {
+      "path": "evidence/zh/full-text-native-extended-font-001.json",
+      "sha256": "84713a26adc8f378242582ee4f51fd744d31eb6093952a2693003ff18d8a4c6e",
+      "candidate": "build/zh-full-text-native-001",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735,
+        "fontObjectsChanged": 2
+      }
+    },
+    "zh-TW": {
+      "path": "evidence/zh-TW/full-text-native-extended-font-001.json",
+      "sha256": "6c2d19a72e9bc1f999b1f77322daf0c43f2ec98d23995a1fb4265050b1af8e59",
+      "candidate": "build/zh-TW-full-text-native-001",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735,
+        "fontObjectsChanged": 2
+      }
+    },
+    "ja": {
+      "path": "evidence/ja/full-text-native-extended-font-001.json",
+      "sha256": "467041f2c4330f5664eecdaff8e857f7d5faae95380e3e17694db81e123a6191",
+      "candidate": "build/ja-full-text-native-001",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735,
+        "fontObjectsChanged": 2
+      }
+    },
+    "ko": {
+      "path": "evidence/ko/full-text-native-extended-font-001.json",
+      "sha256": "e23c62277df7c952034e9f41a6a392a522943c158002cfe706ffd2cc3d1f2153",
+      "candidate": "build/ko-full-text-native-001",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735,
+        "fontObjectsChanged": 2
+      }
+    }
+  },
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false
+}

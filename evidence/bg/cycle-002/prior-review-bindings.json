@@ -1,0 +1,11 @@
+{
+  "semanticReview": "evidence/bg/cycle-001/semantic-review.json",
+  "semanticReviewSha256": "90b468d402350a13b0c34b1062840667fb08b4df153a17773f93a50749d3d9c6",
+  "closureManifest": "evidence/bg/cycle-001/closure/manifest.json",
+  "closureManifestSha256": "95722eec151e901d302bb5bae8c3fb0cdeb45be4bfdfa393b8178e3352c393ee",
+  "translationSnapshot": "evidence/bg/cycle-002/prior-target.json",
+  "translationSnapshotSha256": "eca7c37422e5f317d522a24e698ac3dcd045bb39bac5a24ce77c8ddd7e14e6fd",
+  "wordingSnapshot": "evidence/bg/cycle-002/prior-wording.json",
+  "wordingSnapshotSha256": "b6246d1d86fb3d65058a8305bf0aa5a493fe027e026789a61b947ce0fdca6c11",
+  "priorPendingIds": 851
+}

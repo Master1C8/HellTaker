@@ -1,0 +1,22 @@
+{
+  "locale": "bg",
+  "before": "Чудесно, още безмозъчни идиоти... Не съм виждала грозната ти физиономия досега.",
+  "after": "Чудесно, още безмозъчни идиоти... Не съм виждала грозната ти мутра.",
+  "source": "Great, more braindead idiots... Never seen your ugly face before.",
+  "reason": "Retain sarcastic great, more brainless idiots, never-before-seen ugly face and female speaker agreement; use the natural rough noun мутра and remove redundant досега. The following game question is unchanged.",
+  "fontSha256": "67c7f7d393e72587555adc1e305dbe032a34176f049cd606341f94efa3b18326",
+  "fontExtension": "build/bg-full-text-font-001/font-extension.json",
+  "size": 32,
+  "completeBlockRecords": [
+    {
+      "id": "local/4.json:L0002",
+      "text": "Чудесно, още безмозъчни идиоти... Не съм виждала грозната ти мутра."
+    },
+    {
+      "id": "local/4.json:L0003",
+      "text": "Каква игра играеш?"
+    }
+  ],
+  "lines": 2,
+  "limits": "Static complete-block model, no native acceptance"
+}

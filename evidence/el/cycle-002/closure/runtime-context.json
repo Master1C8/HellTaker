@@ -1,0 +1,79 @@
+{
+  "nodes": {
+    "level16:1701:dialogueArray[0]": {
+      "talkText": [
+        2
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 1,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 160
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        1
+      ]
+    },
+    "level16:1701:dialogueArray[1]": {
+      "talkText": [
+        3
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 0,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 10,
+        "pathId": 156
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        2
+      ]
+    },
+    "level16:1701:dialogueArray[2]": {
+      "talkText": [
+        4
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 1,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 160
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        3
+      ]
+    }
+  },
+  "fields": {},
+  "credits": {},
+  "note": "Protected original routing/component fields and initial text context; not translated coverage."
+}

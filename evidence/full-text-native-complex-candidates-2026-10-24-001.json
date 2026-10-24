@@ -1,0 +1,108 @@
+{
+  "status": "Five complete complex-script native static candidates composed and all 735 initial fields reread per locale; no runtime/UI screen-fit acceptance",
+  "locales": {
+    "fa": {
+      "path": "evidence/fa/full-text-native-complex-001.json",
+      "sha256": "f02d45dfd7b2e0bd54549fa4ea869ae4a6d61e599b177edb5a47c5265ecc7651",
+      "candidate": "build/fa-full-text-native-001",
+      "counts": {
+        "externalLogical": 565,
+        "boundExternal": 562,
+        "unboundLogical": 3,
+        "bodyBlocks": 402,
+        "initialDisplay": 404,
+        "initialProtected": 331,
+        "initialRenderingGroups": 11,
+        "inlineFields": 169,
+        "externalProtected": 21,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735,
+        "fontObjectsChanged": 2
+      }
+    },
+    "ar": {
+      "path": "evidence/ar/full-text-native-complex-001.json",
+      "sha256": "8bfe29c22692770fde4abd529274786a18607ccf9c1a505992436a7677d5696a",
+      "candidate": "build/ar-full-text-native-002",
+      "counts": {
+        "externalLogical": 565,
+        "boundExternal": 562,
+        "unboundLogical": 3,
+        "bodyBlocks": 402,
+        "initialDisplay": 404,
+        "initialProtected": 331,
+        "initialRenderingGroups": 11,
+        "inlineFields": 169,
+        "externalProtected": 21,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735,
+        "fontObjectsChanged": 2
+      }
+    },
+    "he": {
+      "path": "evidence/he/full-text-native-complex-001.json",
+      "sha256": "c233a977e05088297fb6709d491051ddf4346105da2a9c57fa8c958df995778d",
+      "candidate": "build/he-full-text-native-001",
+      "counts": {
+        "externalLogical": 565,
+        "boundExternal": 562,
+        "unboundLogical": 3,
+        "bodyBlocks": 402,
+        "initialDisplay": 404,
+        "initialProtected": 331,
+        "initialRenderingGroups": 11,
+        "inlineFields": 169,
+        "externalProtected": 21,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735,
+        "fontObjectsChanged": 2
+      }
+    },
+    "hi": {
+      "path": "evidence/hi/full-text-native-complex-001.json",
+      "sha256": "6e8c7a0b64eeb092e586e167a788393c2a5c91f5712c09c9ff5fb6141d85c5fb",
+      "candidate": "build/hi-full-text-native-001",
+      "counts": {
+        "externalLogical": 565,
+        "boundExternal": 562,
+        "unboundLogical": 3,
+        "bodyBlocks": 402,
+        "initialDisplay": 404,
+        "initialProtected": 331,
+        "initialRenderingGroups": 11,
+        "inlineFields": 169,
+        "externalProtected": 21,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735,
+        "fontObjectsChanged": 2
+      }
+    },
+    "th": {
+      "path": "evidence/th/full-text-native-complex-001.json",
+      "sha256": "05e3da1fba696c6b08966d00ede162599a39e4d75103e1eb9245c3ed4f5a0aca",
+      "candidate": "build/th-full-text-native-001",
+      "counts": {
+        "externalLogical": 565,
+        "boundExternal": 562,
+        "unboundLogical": 3,
+        "bodyBlocks": 402,
+        "initialDisplay": 404,
+        "initialProtected": 331,
+        "initialRenderingGroups": 11,
+        "inlineFields": 169,
+        "externalProtected": 21,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735,
+        "fontObjectsChanged": 2
+      }
+    }
+  },
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false
+}

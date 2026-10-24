@@ -1,0 +1,61 @@
+{
+  "locale": "sw",
+  "reviewedRowsSha256": "082911f17b0b1e62a73f9a68ce11b93025935ba91674cde00e00326631d0cdba",
+  "findings": [
+    {
+      "id": "local/9_2.json:L0006",
+      "source": "YOUR EGO. YOUR GREED. YOUR LUST. YOU ARE YOUR OWN TORTURER.",
+      "before": "NAFSI YAKO. UCHOYO WAKO. TAMAA ZAKO ZA NGONO. WEWE NDIWE MTESEJI WAKO MWENYEWE.",
+      "after": "NAFSI YAKO. UCHOYO WAKO. TAMAA ZAKO ZA NGONO. WEWE NDIWE MTESAJI WAKO MWENYEWE.",
+      "reason": "The source says “your own torturer.” The agent noun derived from tesa is mtesaji; MTESEJI is misspelled. Correcting it also agrees with the established glossary spelling."
+    }
+  ],
+  "conceptContextIds": [
+    "local/9_2.json:L0001",
+    "local/9_2.json:L0002",
+    "local/9_2.json:L0003",
+    "local/9_2.json:L0004",
+    "local/9_2.json:L0005",
+    "local/9_2.json:L0006",
+    "local/9_2.json:L0007",
+    "local/9_2.json:L0008",
+    "local/9_2.json:L0009",
+    "local/9_2.json:L0010",
+    "local/9_2.json:L0011",
+    "local/9_3.json:L0005",
+    "local/9_3.json:L0006",
+    "local/9_3.json:L0007",
+    "local/9_4.json:L0001",
+    "local/9_4.json:L0002",
+    "local/9_4.json:L0003",
+    "local/9_4.json:L0004",
+    "local/9_4.json:L0005",
+    "local/9_4.json:L0006",
+    "local/9_4.json:L0007",
+    "local/9_4.json:L0008",
+    "local/9_4.json:L0009",
+    "local/9_4.json:L0010",
+    "local/9_4.json:L0011",
+    "local/9_4.json:L0012",
+    "local/9_4.json:L0013",
+    "local/9_4.json:L0014",
+    "local/9_4.json:L0015",
+    "local/9_4.json:L0016",
+    "local/9_4.json:L0017",
+    "local/9_4.json:L0018",
+    "local/9_4.json:L0019",
+    "local/9_4.json:L0020",
+    "local/9_4.json:L0021",
+    "local/m.json:L0014",
+    "local/m.json:L0019",
+    "local/m.json:L0020",
+    "local/m.json:L0021",
+    "local/m.json:L0022"
+  ],
+  "nontranslatableContextIds": [],
+  "affectedCases": [
+    "sin-chain-labels"
+  ],
+  "decision": "evidence/cli-editorial-review-001/sw/author-decision.json",
+  "decisionSha256": "2288981248d8b2761629c7117457b5999515878bbaa5b990eab19a7fadf2ef2d"
+}

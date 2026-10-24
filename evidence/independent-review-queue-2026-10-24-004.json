@@ -1,0 +1,221 @@
+{
+  "status": "All 30 current independent editorial gates clean",
+  "method": "Fresh read-only CLI sessions; no collaboration agents",
+  "locales": {
+    "es": {
+      "status": "clean",
+      "finalReceipt": "evidence/es/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/es/report.json",
+      "validation": "evidence/cli-editorial-review-001/es/coordinator-validation.json",
+      "assignedRows": 823
+    },
+    "es-419": {
+      "status": "clean",
+      "finalReceipt": "evidence/es-419/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/es-419/report.json",
+      "validation": "evidence/cli-editorial-review-001/es-419/coordinator-validation.json",
+      "assignedRows": 658
+    },
+    "pt-BR": {
+      "status": "clean",
+      "finalReceipt": "evidence/pt-BR/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/pt-BR/report.json",
+      "validation": "evidence/cli-editorial-review-001/pt-BR/coordinator-validation.json",
+      "assignedRows": 757
+    },
+    "de": {
+      "status": "clean",
+      "finalReceipt": "evidence/de/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/de/report.json",
+      "validation": "evidence/cli-editorial-review-001/de/coordinator-validation.json",
+      "assignedRows": 856
+    },
+    "fr": {
+      "status": "clean",
+      "finalReceipt": "evidence/fr/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-002/fr/report.json",
+      "validation": "evidence/cli-editorial-review-002/fr/coordinator-validation.json",
+      "assignedRows": 6
+    },
+    "tr": {
+      "status": "clean",
+      "finalReceipt": "evidence/tr/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/tr/report.json",
+      "validation": "evidence/cli-editorial-review-001/tr/coordinator-validation.json",
+      "assignedRows": 819
+    },
+    "pl": {
+      "status": "clean",
+      "finalReceipt": "evidence/pl/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-002/pl/report.json",
+      "validation": "evidence/cli-editorial-review-002/pl/coordinator-validation.json",
+      "assignedRows": 17
+    },
+    "it": {
+      "status": "clean",
+      "finalReceipt": "evidence/it/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/it/report.json",
+      "validation": "evidence/cli-editorial-review-001/it/coordinator-validation.json",
+      "assignedRows": 643
+    },
+    "id": {
+      "status": "clean",
+      "finalReceipt": "evidence/id/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-002/id/report.json",
+      "validation": "evidence/cli-editorial-review-002/id/coordinator-validation.json",
+      "assignedRows": 144
+    },
+    "cs": {
+      "status": "clean",
+      "finalReceipt": "evidence/cs/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/cs/report.json",
+      "validation": "evidence/cli-editorial-review-001/cs/coordinator-validation.json",
+      "assignedRows": 719
+    },
+    "hu": {
+      "status": "clean",
+      "finalReceipt": "evidence/hu/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/hu/report.json",
+      "validation": "evidence/cli-editorial-review-001/hu/coordinator-validation.json",
+      "assignedRows": 782
+    },
+    "nl": {
+      "status": "clean",
+      "finalReceipt": "evidence/nl/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/nl/report.json",
+      "validation": "evidence/cli-editorial-review-001/nl/coordinator-validation.json",
+      "assignedRows": 781
+    },
+    "ro": {
+      "status": "clean",
+      "finalReceipt": "evidence/ro/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/ro/report.json",
+      "validation": "evidence/cli-editorial-review-001/ro/coordinator-validation.json",
+      "assignedRows": 692
+    },
+    "fil": {
+      "status": "clean",
+      "finalReceipt": "evidence/fil/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-002/fil/report.json",
+      "validation": "evidence/cli-editorial-review-002/fil/coordinator-validation.json",
+      "assignedRows": 21
+    },
+    "sw": {
+      "status": "clean",
+      "finalReceipt": "evidence/sw/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-002/sw/report.json",
+      "validation": "evidence/cli-editorial-review-002/sw/coordinator-validation.json",
+      "assignedRows": 3
+    },
+    "ru": {
+      "status": "clean",
+      "finalReceipt": "evidence/ru/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/ru/report.json",
+      "validation": "evidence/cli-editorial-review-001/ru/coordinator-validation.json",
+      "assignedRows": 757
+    },
+    "uk": {
+      "status": "clean",
+      "finalReceipt": "evidence/uk/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/uk/report.json",
+      "validation": "evidence/cli-editorial-review-001/uk/coordinator-validation.json",
+      "assignedRows": 748
+    },
+    "bg": {
+      "status": "clean",
+      "finalReceipt": "evidence/bg/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/bg/report.json",
+      "validation": "evidence/cli-editorial-review-001/bg/coordinator-validation.json",
+      "assignedRows": 851
+    },
+    "sr": {
+      "status": "clean",
+      "finalReceipt": "evidence/sr/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/sr/report.json",
+      "validation": "evidence/cli-editorial-review-001/sr/coordinator-validation.json",
+      "assignedRows": 840
+    },
+    "el": {
+      "status": "clean",
+      "finalReceipt": "evidence/el/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-002/el/report.json",
+      "validation": "evidence/cli-editorial-review-002/el/coordinator-validation.json",
+      "assignedRows": 10
+    },
+    "vi": {
+      "status": "clean",
+      "finalReceipt": "evidence/vi/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/vi/report.json",
+      "validation": "evidence/cli-editorial-review-001/vi/coordinator-validation.json",
+      "assignedRows": 877
+    },
+    "zh": {
+      "status": "clean",
+      "finalReceipt": "evidence/zh/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-002/zh/report.json",
+      "validation": "evidence/cli-editorial-review-002/zh/coordinator-validation.json",
+      "assignedRows": 32
+    },
+    "zh-TW": {
+      "status": "clean",
+      "finalReceipt": "evidence/zh-TW/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/zh-TW/report.json",
+      "validation": "evidence/cli-editorial-review-001/zh-TW/coordinator-validation.json",
+      "assignedRows": 809
+    },
+    "ja": {
+      "status": "clean",
+      "finalReceipt": "evidence/ja/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/ja/report.json",
+      "validation": "evidence/cli-editorial-review-001/ja/coordinator-validation.json",
+      "assignedRows": 927
+    },
+    "ko": {
+      "status": "clean",
+      "finalReceipt": "evidence/ko/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-002/ko/report.json",
+      "validation": "evidence/cli-editorial-review-002/ko/coordinator-validation.json",
+      "assignedRows": 2
+    },
+    "fa": {
+      "status": "clean",
+      "finalReceipt": "evidence/fa/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/fa/report.json",
+      "validation": "evidence/cli-editorial-review-001/fa/coordinator-validation.json",
+      "assignedRows": 941
+    },
+    "ar": {
+      "status": "clean",
+      "finalReceipt": "evidence/ar/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/ar/report.json",
+      "validation": "evidence/cli-editorial-review-001/ar/coordinator-validation.json",
+      "assignedRows": 952
+    },
+    "he": {
+      "status": "clean",
+      "finalReceipt": "evidence/he/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/he/report.json",
+      "validation": "evidence/cli-editorial-review-001/he/coordinator-validation.json",
+      "assignedRows": 809
+    },
+    "hi": {
+      "status": "clean",
+      "finalReceipt": "evidence/hi/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-002/hi/report.json",
+      "validation": "evidence/cli-editorial-review-002/hi/coordinator-validation.json",
+      "assignedRows": 5
+    },
+    "th": {
+      "status": "clean",
+      "finalReceipt": "evidence/th/editorial-final-001.json",
+      "report": "evidence/cli-editorial-review-001/th/report.json",
+      "validation": "evidence/cli-editorial-review-001/th/coordinator-validation.json",
+      "assignedRows": 883
+    }
+  },
+  "completedSessions": 39,
+  "initialClosures": 30,
+  "correctionDeltas": 9,
+  "usage": "evidence/cli-editorial-review-001/usage-final-001.json",
+  "runtimeAcceptance": "deferred; not run for final payloads"
+}

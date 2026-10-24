@@ -1,0 +1,19 @@
+{
+  "status": "passed actual complete composition and delivery fault boundary",
+  "failure": "Injected interrupted copy after payload fragment creation leaves no candidate.json success manifest. Partial files are not accepted.",
+  "positiveControl": {
+    "candidate": "build/vi-full-text-native-002",
+    "counts": {
+      "externalVisible": 565,
+      "externalProtected": 21,
+      "initialDisplay": 404,
+      "initialPreserved": 331,
+      "remappedBodies": 402,
+      "tables": 47,
+      "nativeScenes": 30,
+      "verifiedInitialFields": 735,
+      "fontObjectsChanged": 1
+    }
+  },
+  "boundary": "Real native serialization/staging and final manifest publication; only destination copy was replaced for fault injection. No runtime or editorial acceptance claimed."
+}

@@ -6,266 +6,72 @@ Draft translation and static builds are authorized with native acceptance pendin
 do not launch or activate the game. Earlier dialogue-only evidence below applies
 only to its pinned subset, not to the newly included interface surfaces.
 
-Current authoring coverage is 29,070 of 29,070 required text occurrences,
-bound in `evidence/all-locales-static-inventory-2026-10-24-022.json`.
-Complete 969-occurrence author drafts exist for `ru`, `id`, `zh`, `es`,
-`es-419`, `pt-BR`, `it`, `nl`, `pl`, `cs`, `ro`, `hu`, `tr`, `he`, `fr`, `de`, `ja`, `ko`, `zh-TW`, `th`, `vi`, `uk`, `ar`, `fa`, `hi`, `fil`, `el`, `bg`, `sr` and `sw`.
-Independent review, full resource
-composition and native acceptance remain separate pending gates.
-The all-locale build receipt is `evidence/all-locales-draft-build-verification-2026-10-24.json`.
-It compares current table payloads to authored targets and binds native serialization
-receipts to unchanged inputs. Russian full-scope author coverage is now reconciled from verified 516-ID dialogue
-evidence and 453 actual UI reads. The new 757-ID independent closure retains all 238
-prior pending IDs. Complete draft coverage does not establish editorial acceptance.
-When producing a locale receipt, verify its declared locale and exact locale-specific
-glossary/input paths against the actual table/native artifact locale as well as hashes.
-Regression: a copied `sr` receipt used for `sw` must fail even if every Serbian hash is
-internally valid. Regenerate the receipt from the verified Swahili artifacts before commit.
+Current static delivery (2026-10-24): all **30 locales and 29,070 visible text
+occurrences** are authored, with complete retained author coverage and clean
+independent editorial closure/delta evidence. The independent readers ran through
+**39 fresh read-only Codex CLI sessions** (30 initial reviews, nine correction
+deltas); no collaboration agents were used. The coordinator adjudicated corrections
+against complete scenes and approved glossaries, then rebuilt affected resources.
 
-The current independent-review queue is `evidence/independent-review-queue-2026-10-24-001.json`:
-all 30 pinned closures, 24,458 pending review occurrences. Twenty earlier generator
-bindings were refreshed using the current command; old immutable files remain. All
-20 ID/component/review-row sets are byte-identical, with only empty native/Credits
-context fields added. See `evidence/all-locales-review-closure-refresh-2026-10-24.json`.
-After a closure-generator change, regenerate dependent sets into new directories,
-compare exact IDs/components and input hashes, then update the queue. Regression:
-old generator hashes must not silently pass as current evidence merely because the
-pending counts match; retain prior evidence and account for every added/removed ID.
+Current evidence:
 
-Full-text font preflight: `evidence/full-text-font-coverage-2026-10-24-001.json`
-and its `full-text-font-coverage-check-2026-10-24-001.json` receipt bind all current
-corpora to actual font consumers. Fifteen locales need no added cmap codepoints;
-15 need font extensions. Vietnamese is complete in body font 358 but misses four
-characters in display font 359. This is cmap/space coverage, not glyph-shape,
-shaping, wrapping, fallback or native acceptance. The three unbound external IDs
-remain explicitly listed with their source review references.
+- `evidence/all-locales-editorial-final-2026-10-24-001.json`: all 30 editorial gates.
+- `evidence/all-locales-static-inventory-2026-10-24-025.json`: complete source coverage.
+- `evidence/full-text-native-current-2026-10-24-001.json`: authoritative current
+  combined native candidates, layouts, fonts, input hashes and acceptance limits.
+- `evidence/all-locales-draft-build-verification-2026-10-24-004.json`: every current
+  table compared to authored Unicode, all combined payload bytes and inputs rehashed.
+- `evidence/cli-editorial-review-001/usage-final-001.json`: distinct reviewer sessions
+  and measured usage; coordinator work is accounted separately as mixed parent work.
 
-Reproduce without launching or writing to the game:
+All 30 combined candidates contain 47 external tables and 30 serialized scenes,
+with all 735 initial fields read back per locale (404 translated, 331 protected).
+Every locale has 402 complete body blocks fitted into the original 960x120/two-line
+model. Fifteen use original fonts; ten retain original glyphs and add role-specific
+missing glyphs; Arabic, Persian, Hebrew, Hindi and Thai use deterministic shaped
+cluster carriers across body, inline and initial text. Logical Unicode remains
+available separately for editing. These are macOS original-file static drafts.
 
-```sh
-.venv-localization/bin/python -m tools.inventory_full_text_font_coverage --data-root "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data" --output evidence/full-text-font-coverage-NEW.json
-```
+Font handling preserves source glyph outlines, advances, cmap entries, positive
+space and vertical metrics. The complex-script donor normalization aligns cap
+height to the actual original font role before cluster compilation. A raw Persian
+font exceeded the shared 60px line cell; the compiler continues to reject it.
+The normalized matching positive control fits without weakening that shared guard.
+Derived body/display families are distinct to avoid native font-cache collisions.
 
-The recipe distinguishes 728 UI.Text objects from seven TextMesh objects. Read
-TextMesh size/style/characterSize from verified original scenes; do not infer UI
-rectangles or discard those renderers. Regression: a body-only Vietnamese check
-passes while the full-role inventory must still report its four display-font gaps.
+The complete native body model does **not** establish synthetic-bold behavior,
+effective non-body UI fitting, readability, Windows compatibility or final in-game
+acceptance. Three source strings per locale remain translated logically without a
+verified renderer binding; no font or dispatch was guessed. No final payload was
+installed or launched. Original textures remain unchanged.
 
-Full-text original-font layout planning now covers those 15 locales:
-`evidence/full-text-original-font-layout-2026-10-24-001.json` binds every locale plan
-and the actual Python/HarfBuzz/ICU environment. Thirteen locales fit all 402 body
-blocks in the existing 960x120/two-line model. Filipino has two rejected blocks and
-Swahili one; all remain explicit unresolved cases with complete source/target rows.
-No wording was changed or omitted. The other 1,634 consumer occurrences per locale
-(including all 735 native initial fields) are measurements only, without UI-visible
-budget, synthetic-bold or 3D screen-fit acceptance.
-
-Use the project interpreter, whose lock now includes `uharfbuzz==0.57.0` (linked
-HarfBuzz 15.0.0). The shaping helper adds explicit Latin mappings for `id`, `fil`
-and `sw`; existing locale mappings are unchanged. Twelve shaping/layout regression
-tests passed. Reproduce one plan with a new output path:
+Reproduce packages from the canonical committed sources and verified current builds
+without launching or modifying the game (choose a fresh output directory):
 
 ```sh
-.venv-localization/bin/python -m tools.plan_full_text_original_fonts --locale sw --data-root "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data" --coverage evidence/full-text-font-coverage-2026-10-24-001.json --output evidence/sw/full-text-original-font-layout-NEW.json
+.venv-localization/bin/python -m tools.package_full_text_drafts \
+  --state evidence/full-text-native-current-2026-10-24-001.json \
+  --data-root "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data" \
+  --output dist/helltaker-6791993-text-drafts-NEW
 ```
 
-A complete-record overflow must remain rejected; do not drop a source line, shorten
-meaning or infer native readability from model fitting. Adjudicate a complete
-correction batch per affected locale, then rebuild only its invalidated dependencies.
+The packager requires committed current sources, produces individual locale ZIPs
+and an aggregate ZIP, and reopens each archive to verify hashes, CRC, editorial
+bindings and the exact 79-file game-relative payload. All locales include
+`sharedassets0.assets`, restoring the original font asset for original-font locales
+so switching languages does not retain another locale's replacement fonts.
+Success receipts are written only after complete verification. A failed partial
+write is not a completed package; reconcile its exact directory before retrying.
+Existing destinations are never overwritten. Preserve source tables and original
+font licenses in every archive. Archives are drafts, not accepted releases.
 
-Japanese now has complete 969-occurrence author coverage and verified static
-table/native-UI builds. Seven bounded semantic groups produced eight corrections;
-the 927-row independent closure remains pending, as do full CJK fonts/layout
-and native acceptance. All 30 locale drafts are now complete; font/layout composition and acceptance remain pending.
+Forty-two shaping, layout, cluster, font-normalization and text-serialization tests
+passed. Actual Persian display and native payloads also reproduced byte for byte;
+wrong-locale input, forged payload and interrupted delivery controls reject at their
+intended boundary. Per-file atomic writes are not a multi-file transaction.
 
-Korean has complete 969-occurrence author coverage and verified static table and
-native-UI drafts. Three semantic corrections preserve exact tenfold repetition,
-gamer/geek meaning and hand-claw reference. The 752-row independent closure and
-full Korean CJK fonts/layout/native acceptance remain pending.
-
-Traditional Chinese now covers all 969 visible text occurrences with verified
-static table and native-UI drafts. Eight author corrections include actual-scene
-male addressee bindings, knife depth, sexual meaning and fate. Independent review
-of the 809-row closure, full TC CJK resources and native acceptance remain pending.
-Names retain the approved Latin spelling; wording was authored directly from English.
-
-Thai has complete 969-occurrence author coverage, nine semantic corrections and
-verified static table/native-UI drafts. The 883-row independent closure remains
-pending. Its bounded prior dialogue sample does not establish full-corpus shaping,
-mark stacking, dictionary word breaks, all menu font roles or native acceptance.
-
-Vietnamese has complete 969-occurrence author coverage and verified static table
-and native-UI drafts. All logical wording is NFC; nine semantic corrections cover
-referents, group inclusion, participant count and grammar. The 877-row independent
-closure and full glyph/diacritic/font-role/layout/native acceptance remain pending.
-
-Ukrainian has complete 969-occurrence author coverage, five semantic corrections
-and verified static table/native-UI drafts. The 748-row independent closure and
-full Ukrainian glyph/font-role/layout/native acceptance remain pending.
-
-Arabic has complete 969-occurrence author coverage, 16 semantic corrections
-and verified static table/native-UI drafts. The 952-row independent closure
-remains pending, as do full joining/diacritic, Latin-name/numeric bidi, font-role,
-layout and native acceptance. Logical wording uses no manual visual reversal or
-bidi control characters; the two initial Latin leet labels have explicit adaptations.
-
-Persian has complete 969-occurrence author coverage, 14 semantic corrections
-and verified static table/native-UI drafts. The 941-row independent closure and
-full Persian ZWNJ/joining/diacritic, Latin-name/numeric bidi, font-role, layout and
-native acceptance remain pending. Source ASCII quantities remain exact; prior
-sample evidence applies only to its pinned strings and resources.
-
-Hindi has complete 969-occurrence author coverage, 16 semantic corrections and
-verified static table/native-UI drafts. The 935-row independent closure remains
-pending, as do full Devanagari prebase-vowel/conjunct/nukta/mark coverage, every
-font role, wrapping and native acceptance. Prior sample evidence proves only its
-pinned strings/resources; source ASCII quantities remain exact.
-
-Filipino has complete 969-occurrence author coverage, 25 semantic corrections
-and verified static table/native-UI drafts. The 945-row independent closure and
-full Filipino glyph/diacritic/font-role, assembled-block layout, wrapping and
-native acceptance remain pending. Shared Latin short/dense samples do not establish
-Filipino acceptance; the known dense-block truncation remains a layout regression.
-
-Greek has complete 969-occurrence author coverage, 13 semantic corrections and
-verified static table/native-UI drafts. All authored values are already NFC.
-The 959-row independent closure and full Greek capital/lowercase/tonos/diaeresis,
-actual face/style, font-role, assembled wrapping and native acceptance remain
-pending; prior alphabet evidence is limited to its pinned strings/resources.
-
-Bulgarian has complete 969-occurrence author coverage, 8 semantic corrections and
-verified static table/native-UI drafts. All authored values are already NFC.
-The 851-row independent closure and full Cyrillic/grave-i/local-form (locl),
-font-role, assembled wrapping and native acceptance remain pending. Prior Bulgarian
-opening evidence covers body only, without Bulgarian continuation; display-role
-coverage is static only. Both native 4/3 letter jokes retain their source digits.
-
-Serbian has complete 969-occurrence author coverage, 6 semantic corrections and
-verified static table/native-UI drafts. All authored values are already NFC.
-The 840-row independent closure and full Serbian Cyrillic/local-form (locl),
-font-role, assembled wrapping and native acceptance remain pending. Prior Serbian
-opening evidence covers body pairs only, without Serbian continuation; display-role
-coverage is static only. Initial 4/A remains in РЕСТ4РТ and cosmetic 3/E moves to
-САВ3Т in ЖИВОТНИ САВ3Т, preserving both source digits and control prompts.
-
-Swahili has complete 969-occurrence author coverage, 24 semantic corrections and
-verified static table/native-UI drafts. All authored values are already NFC.
-The 966-row independent closure and full Swahili glyph/font-role, assembled
-wrapping and native acceptance remain pending. Shared Latin short samples do not
-establish Swahili acceptance; dense-block truncation is a known layout regression.
-Initial 4NZA UPYA retains 4/A; USHAURI WA M4ISHA explicitly adapts 3/E to 4/A,
-preserving the cosmetic letter-digit effect without adding a gameplay quantity.
-
-The full-text closure selector now handles serialized `Credits` components and
-direct `m_Text` fields as well as dialogue nodes. Credit corrections retain the
-complete scene/table block, including unchanged contributor rows; component indices
-are checked against exact source bindings. Scalar context must exist in the shared
-initial inventory. Unknown topology still rejects before creating output.
-Regression: correcting both Game-by labels must retain all 21 credit components
-and author names across the three scenes; a music-label correction binds all 30
-initial fields. Invalid credit indices and unknown consumers reject after matching
-positive controls. The focused suite passed 15 tests; see
-`evidence/uk/cycle-001/consumer-topology-repair.json`. Old immutable closures remain
-pinned; new cycles bind the repaired selector.
-
-The Russian initial-UI draft covers all 404 display occurrences and preserves all
-331 protected fields. Compile it with `python3 tools/compile_initial_wording.py
---locale ru --input translations/ru/initial-wording.json --output
-translations/ru/initial-translation.json`. The existing native builder produces
-`build/ru-initial-ui-draft-001`; its bound serialization receipt is
-`evidence/ru/initial-ui-draft-001.json`. It remains separate from the dialogue
-candidate and needs font/resource composition, independent review and native
-acceptance before delivery. No texture or installed game file was modified.
-
-The Indonesian author draft now covers all 565 external visible rows and all 404
-initial display fields. Its separate static components are
-`build/id-full-text-draft-001` and `build/id-initial-ui-draft-001`. The latter
-rebuilds byte-for-byte across all 30 scene files. The full 969-occurrence author
-review is in `evidence/id/cycle-001/semantic-review.json`; its immutable 669-row
-dependency closure awaits independent review. Final wrapping/font composition,
-combined packaging and native acceptance remain pending. Generate full-text
-closures with `python3 -m tools.build_full_text_audit_closure`, supplying the
-explicit locale, cycle and a new output directory. The first all-locale snapshot is
-retained in `evidence/all-locales-static-inventory-2026-10-24.json`.
-
-The Simplified Chinese draft also covers all 969 visible text occurrences. Its
-components are `build/zh-full-text-draft-001` and
-`build/zh-initial-ui-draft-001`; both remain drafts without final CJK font/layout
-composition or native acceptance. Recompute all-locale structural coverage with
-`python3 -m tools.inventory_text_progress --output evidence/<new-receipt>.json`.
-
-The Spanish full-text draft now covers 969 occurrences in
-`build/es-full-text-draft-001` and `build/es-initial-ui-draft-001`. Its prior
-516 dialogue translations are unchanged. The expanded author review binds that
-complete prior review to an archived target snapshot and covers 453 new menu,
-credit and initial UI occurrences. The 823-row independent closure in
-`evidence/es/full-text-cycle-001/closure` preserves all 370 previously pending
-dialogue review IDs. Review reuse requires matching source, glossary, reviewed
-wording and every old closure dependency; changed baseline wording is rejected.
-Font/layout composition, combined packaging and runtime acceptance remain pending.
-
-Latin American Spanish, Brazilian Portuguese and Italian now have the same
-969-occurrence full-text draft coverage, each under `translations/<locale>` with
-separate `build/<locale>-full-text-draft-001` and
-`build/<locale>-initial-ui-draft-001` components. Their expanded author reviews
-reuse 516 unchanged dialogue rows and review 453 new UI occurrences per locale.
-The respective pending independent closures contain 658, 757 and 643 rows;
-none is an independent acceptance. Their coverage snapshot is retained in
-`evidence/all-locales-static-inventory-2026-10-24-004.json`.
-
-Dutch, Polish and Czech now have the same full-text draft components under
-`translations/<locale>` and `build/<locale>-{full-text,initial-ui}-draft-001`.
-Their pending independent closures contain 781, 787 and 719 rows, preserving
-all prior dialogue review obligations. Czech uses the approved natural
-`RADA DO ŽIVOTA` in the initial life-advice placeholder: its target-bound leet
-adaptation is explicit because that phrase contains no E to replace with 3.
-This exception preserves every control and protected value.
-
-Romanian, Hungarian and Turkish have the same full-text draft components.
-Their expanded author reviews each reuse 516 unchanged dialogue rows and
-cover 453 new UI occurrences. Pending independent closures contain 692, 782
-and 819 rows. Hungarian chapter labels use `I. fejezet` numbering; Turkish
-labels preserve local dotted/dotless I spelling and the original Roman markers.
-All three native UI drafts pass field readback and exact unselected-object
-comparison; this does not establish final font/layout composition or runtime fit.
-
-The Hebrew full-text draft has the same 969-occurrence coverage, with separate
-`build/he-full-text-draft-001` and `build/he-initial-ui-draft-001` components.
-Its expanded author review reuses the exact prior 516-row artifact and reviews
-453 new UI occurrences. The 809-row independent closure preserves all 356
-previously pending IDs from `closure-v2`. Logical Hebrew serialization is not
-bidi shaping, font/layout composition or native acceptance.
-
-Older semantic reports can bind `finalInputs` and the full pre-correction rows
-instead of repeating every reviewed ID. Reuse requires their exact final target,
-an archived wording snapshot, complete source coverage, every recorded correction
-and the identified closure version. The generator rejects resealed reports with
-a different final artifact or an incomplete correction count. Preserve the old
-reports and closures; do not relabel their author reviews as independent.
-
-French and German have complete full-text drafts and verified static table and
-initial-UI components. Each reuses its original 516-row review through an exact
-one-row resource-fit continuation. The original target bytes are archived from
-their verified Git versions. The generator checks every intermediate source and
-target row, correction, predecessor report and dependency before accepting that
-chain. Both pending closure sets survive: 275 French and 403 German dialogue
-IDs, expanded to 728 and 856 rows with the newly included UI. Omitting the
-continuation or resealing an inconsistent delta report fails before output creation.
-
-Protected quantities and Roman chapter markers may adjoin CJK prose without
-invented spaces (`实验体67`, `第II章`). They retain exact values and order; input
-brackets and full links remain protected. The two initial Latin leet placeholders
-can use an explicit, reviewed target-bound adaptation when their letter joke has
-no natural counterpart. Such a decision never permits changing controls, counters
-or another field's classification.
-
-The current Russian dialogue component is `build/ru-dialogue-native-002`, with
-updated recipe bindings and all 76 payload files byte-identical to `001`. Its
-artifact tests use that component by default; set
-`HELLTAKER_CYRILLIC_TEST_CANDIDATE` to test another explicit candidate. A stale
-layout dependency is a rejected artifact, even if its old payload was valid.
-Retain the old version, rebuild through the owning recipe, and compare actual
-payload bytes before reusing any earlier runtime observations.
+The detailed recipes below include historical subset experiments. They do not
+supersede the current scope, authoritative native-state receipt or acceptance limits.
 
 An offline text adapter for the installed Steam English tables from build **6791993**. It exports stable line IDs, validates authored translations, builds native UTF-16 resources, selects a language pack, and restores the exact original files. The game itself is not launched by any command.
 

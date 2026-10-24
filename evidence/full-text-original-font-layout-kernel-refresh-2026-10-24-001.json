@@ -1,0 +1,248 @@
+{
+  "status": "15 original-font plans rerun on expanded locale/script kernel; complete geometry and consumer results exactly unchanged",
+  "locales": {
+    "es": {
+      "path": "evidence/es/full-text-original-font-layout-005.json",
+      "sha256": "ee1978435b4b5aeb63754b4c37ce20c69c474121d125d7ae940d2ae23902a2c9",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "priorUnchangedGeometry": true
+    },
+    "es-419": {
+      "path": "evidence/es-419/full-text-original-font-layout-005.json",
+      "sha256": "770de4303f2b795a2155a95bfe320be812e2a7e9da766b0e7890233feb3c2f0c",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "priorUnchangedGeometry": true
+    },
+    "pt-BR": {
+      "path": "evidence/pt-BR/full-text-original-font-layout-005.json",
+      "sha256": "19abbb96bcb236cf9fcaf53452c4f4b1e22cd5e8f2756ba07ee602fe7ce14493",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "priorUnchangedGeometry": true
+    },
+    "de": {
+      "path": "evidence/de/full-text-original-font-layout-005.json",
+      "sha256": "79394bc9f1b3dac72ee6be7376bc81620fab2d298003bdaa34f4952d622033ae",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "priorUnchangedGeometry": true
+    },
+    "fr": {
+      "path": "evidence/fr/full-text-original-font-layout-005.json",
+      "sha256": "1a4f9b9a28cfe0afc83c498ffe397a4fae5d74bbbb8b7448f999be6d478d866b",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "priorUnchangedGeometry": true
+    },
+    "tr": {
+      "path": "evidence/tr/full-text-original-font-layout-005.json",
+      "sha256": "84b223cd4c1d9a4e18d1789fb971a417564e4d2f7d9cb4af6ce588205927d70d",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "priorUnchangedGeometry": true
+    },
+    "pl": {
+      "path": "evidence/pl/full-text-original-font-layout-005.json",
+      "sha256": "a44fb5cdeafcd2605f486c459e55656f8527ac225f93fc1b733603a0b84e91f9",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "priorUnchangedGeometry": true
+    },
+    "it": {
+      "path": "evidence/it/full-text-original-font-layout-005.json",
+      "sha256": "64c556abb61db880ffd87d9c6806ce8e730928a415886e971d0d14be1ef8246b",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "priorUnchangedGeometry": true
+    },
+    "id": {
+      "path": "evidence/id/full-text-original-font-layout-005.json",
+      "sha256": "8e7c01c5961f8b4a48a363c99fa578da8615628a5638a62f597ae67cd522ed77",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "priorUnchangedGeometry": true
+    },
+    "cs": {
+      "path": "evidence/cs/full-text-original-font-layout-005.json",
+      "sha256": "332054c664114d7bc3d9171ed56a5bbe81577aeda4dbd3b7a8db45100fc15b22",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "priorUnchangedGeometry": true
+    },
+    "hu": {
+      "path": "evidence/hu/full-text-original-font-layout-005.json",
+      "sha256": "0df37185930fcc08853f643378f786e10be986e31e3cdfbf8f804e0b06d26524",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "priorUnchangedGeometry": true
+    },
+    "nl": {
+      "path": "evidence/nl/full-text-original-font-layout-005.json",
+      "sha256": "6b2899650dd6cb25eee57b176bc67e67a2afabd1274569bffc666b71626d2ed2",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "priorUnchangedGeometry": true
+    },
+    "ro": {
+      "path": "evidence/ro/full-text-original-font-layout-005.json",
+      "sha256": "edf77f6b09c7e4b097659fc6f8962b7e9456417979693adcf801305bfe432078",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "priorUnchangedGeometry": true
+    },
+    "fil": {
+      "path": "evidence/fil/full-text-original-font-layout-005.json",
+      "sha256": "f68aa7693f68af4132516b4c756c138ba9b8b5639af46e94b819c7279004aa94",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "priorUnchangedGeometry": true
+    },
+    "sw": {
+      "path": "evidence/sw/full-text-original-font-layout-005.json",
+      "sha256": "53b6c875f8bbcc684df7cfd2a8157ce6528b02fd0b1c88001b91d8f4bcac2f89",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "priorUnchangedGeometry": true
+    }
+  },
+  "kernel": "fc6c8d3fa1356bec878560de79283912c7d8f52fc3ed04dcdedbea05d566b460",
+  "tests": "14 shaping/layout tests passed; Japanese mixed scripts and negative locale isolation covered",
+  "nativeAcceptance": false
+}

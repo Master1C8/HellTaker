@@ -1,0 +1,44 @@
+{
+  "locale": "bg",
+  "status": "author complete affected scene read and faithful layout wording correction; independent full closure pending",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "glossarySha256": "2bf34c205cdcf159d65bd346909c13d51d52555508c21b7595ed7e94958f6f19",
+  "changedIds": [
+    "local/4.json:L0002"
+  ],
+  "reviewedIds": [
+    "local/4.json:L0001",
+    "local/4.json:L0002",
+    "local/4.json:L0003",
+    "local/4.json:L0004",
+    "local/4.json:L0005",
+    "local/4.json:L0006",
+    "local/4.json:L0007",
+    "local/4.json:L0008"
+  ],
+  "findings": [
+    {
+      "source": "Great, more braindead idiots... Never seen your ugly face before.",
+      "before": "Чудесно, още безмозъчни идиоти... Не съм виждала грозната ти физиономия досега.",
+      "after": "Чудесно, още безмозъчни идиоти... Не съм виждала грозната ти мутра.",
+      "reason": "Retain sarcastic great, more brainless idiots, never-before-seen ugly face and female speaker agreement; use the natural rough noun мутра and remove redundant досега. The following game question is unchanged.",
+      "id": "local/4.json:L0002"
+    }
+  ],
+  "priorReview": {
+    "semanticReview": "evidence/bg/cycle-001/semantic-review.json",
+    "semanticReviewSha256": "90b468d402350a13b0c34b1062840667fb08b4df153a17773f93a50749d3d9c6",
+    "closureManifest": "evidence/bg/cycle-001/closure/manifest.json",
+    "closureManifestSha256": "95722eec151e901d302bb5bae8c3fb0cdeb45be4bfdfa393b8178e3352c393ee",
+    "translationSnapshot": "evidence/bg/cycle-002/prior-target.json",
+    "translationSnapshotSha256": "eca7c37422e5f317d522a24e698ac3dcd045bb39bac5a24ce77c8ddd7e14e6fd",
+    "wordingSnapshot": "evidence/bg/cycle-002/prior-wording.json",
+    "wordingSnapshotSha256": "b6246d1d86fb3d65058a8305bf0aa5a493fe027e026789a61b947ce0fdca6c11",
+    "priorPendingIds": 851
+  },
+  "preflight": "evidence/bg/layout-wording-preflight-001.json",
+  "preflightSha256": "81d26a54ce9a927b154cc7383d0730c2d36d1ae30f05d525ff4205ece281a205",
+  "method": "All 72 approved glossary entries and complete eight-line source/target Malina exchange read. Female speaker, insults, new encounter and both choice consequences preserved. No new full semantic pass claimed.",
+  "texturesChanged": false,
+  "runtime": "not run"
+}

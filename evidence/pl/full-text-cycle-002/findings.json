@@ -1,0 +1,52 @@
+{
+  "locale": "pl",
+  "reviewedRowsSha256": "5dcdb321cda251f110bc5c04be7ee5b0a2e28cfd9983c4a3245092d04bdfa95f",
+  "findings": [
+    {
+      "id": "local/9_4.json:L0017",
+      "source": "You'd share roof with an immortal avatar of pain, blood-sworn to murder you through torture?",
+      "before": "Chcesz dzielić dach z nieśmiertelnym wcieleniem bólu, które przysięgło krwią zamęczyć cię na śmierć?",
+      "after": "Chcesz mieszkać pod jednym dachem z nieśmiertelnym wcieleniem bólu, które przysięgło krwią zamęczyć cię na śmierć?",
+      "reason": "The source's “share roof” means living together. “Dzielić dach” is an unnatural literal calque; the Polish idiom is “mieszkać pod jednym dachem”."
+    }
+  ],
+  "conceptContextIds": [
+    "local/9_2.json:L0005",
+    "local/9_2.json:L0006",
+    "local/9_3.json:L0005",
+    "local/9_3.json:L0006",
+    "local/9_3.json:L0007",
+    "local/9_4.json:L0001",
+    "local/9_4.json:L0002",
+    "local/9_4.json:L0003",
+    "local/9_4.json:L0004",
+    "local/9_4.json:L0005",
+    "local/9_4.json:L0006",
+    "local/9_4.json:L0007",
+    "local/9_4.json:L0008",
+    "local/9_4.json:L0009",
+    "local/9_4.json:L0010",
+    "local/9_4.json:L0011",
+    "local/9_4.json:L0012",
+    "local/9_4.json:L0013",
+    "local/9_4.json:L0014",
+    "local/9_4.json:L0015",
+    "local/9_4.json:L0016",
+    "local/9_4.json:L0017",
+    "local/9_4.json:L0018",
+    "local/9_4.json:L0019",
+    "local/9_4.json:L0020",
+    "local/9_4.json:L0021",
+    "local/m.json:L0014",
+    "local/m.json:L0019",
+    "local/m.json:L0020",
+    "local/m.json:L0021",
+    "local/m.json:L0022"
+  ],
+  "nontranslatableContextIds": [],
+  "affectedCases": [
+    "sin-chain-labels"
+  ],
+  "decision": "evidence/cli-editorial-review-001/pl/author-decision.json",
+  "decisionSha256": "41a3df6aa5507f0b779d4179d0f7b35fd038b1d6741ed4826015aa97303fc350"
+}

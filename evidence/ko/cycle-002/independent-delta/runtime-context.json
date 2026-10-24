@@ -1,0 +1,55 @@
+{
+  "nodes": {
+    "level6:808:dialogueArray[10]": {
+      "talkText": [
+        16
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 2,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 2,
+        "pathId": 124
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        11
+      ]
+    },
+    "level6:808:dialogueArray[11]": {
+      "talkText": [
+        17
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 666,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 170
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "achiev_01",
+      "oneliner": [],
+      "outcome": [
+        666
+      ]
+    }
+  },
+  "fields": {},
+  "credits": {},
+  "note": "Protected original routing/component fields and initial text context; not translated coverage."
+}

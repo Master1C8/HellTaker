@@ -23,9 +23,11 @@ def _outlines(font):
 
 
 def compile_blocks(blocks, target_bytes, donor_bytes, locale, budgets,
-                   native_size=36, *, native_sizes=None, line_limits=None):
+                   native_size=36, *, native_sizes=None, line_limits=None, font_family=None):
     """Compile all consumers into one shared pool before serializing any table."""
     core.require(type(native_size) is int and native_size>0,'Explicit positive native font size required')
+    core.require(font_family is None or (isinstance(font_family, str) and bool(font_family.strip())),
+                 'Explicit font family must be nonempty')
     ordered_nodes = [b['nodeId'] for b in blocks]
     nodes = set(ordered_nodes)
     core.require(blocks and len(nodes)==len(blocks),'Unique nonempty consumer identities required')
@@ -82,7 +84,7 @@ def compile_blocks(blocks, target_bytes, donor_bytes, locale, budgets,
     target['OS/2'].sTypoDescender=min(target['OS/2'].sTypoDescender,target['hhea'].descent)
     target['OS/2'].usWinAscent=max(target['OS/2'].usWinAscent,target['hhea'].ascent)
     target['OS/2'].usWinDescent=max(target['OS/2'].usWinDescent,-target['hhea'].descent)
-    family='VN Compiled '+locale
+    family=font_family if font_family is not None else 'VN Compiled '+locale
     copyright_text='\n'.join(dict.fromkeys(filter(None,[target['name'].getDebugName(0),donor['name'].getDebugName(0)])))
     for record in target['name'].names:
         value={0:copyright_text,1:family,4:family,6:family.replace(' ',''),16:family}.get(record.nameID)

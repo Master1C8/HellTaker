@@ -1,0 +1,38 @@
+{
+  "locale": "zh",
+  "status": "clean current independent editorial closure/delta with complete retained author coverage",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "sourceSha256": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
+  "initialSourceSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "5b57da5c89d6d494d7c2e52c1f0228dfe9e4e04a61ad7756584b6cd91c4e952e",
+  "externalTargetSha256": "d1832ea07b6a5299cf02e3ab81bad9d44a6f6ac3d4c99dc23ea4d55739374e5a",
+  "wordingSha256": "2ea4ce93dc34ef400c18bea85898b8750f1994b959381ca287123b93ca62f872",
+  "initialTargetSha256": "37091d5d05fdd73490f226c7e59430c1c08f70f3efe15be415871e1b0cb48765",
+  "authorSemanticReview": "evidence/zh/cycle-002/semantic-review.json",
+  "authorSemanticReviewSha256": "1b5122b1cc820a965690662cfd2a13ffceab60c474c467fe937017d817cd63d7",
+  "authorUniqueCoverage": 969,
+  "inheritedCoverageBinding": {
+    "priorSemanticReview": "evidence/zh/cycle-001/semantic-review.json",
+    "priorSemanticReviewSha256": "bc9d3a59a0082366ba9bde20ea53960fc09f687a65f57c167f344a97dd1aaf95",
+    "archivedTarget": "evidence/zh/cycle-002/prior-target.json",
+    "archivedTargetSha256": "2a1fa7d1b701e7d01016371ebb51615089a5acc7dace1b903fee7a84ffe243cd",
+    "exactChangedIds": [
+      "local/10_ma.json:L0005",
+      "local/10_xx.json:L0004"
+    ]
+  },
+  "firstIndependentReport": "evidence/cli-editorial-review-001/zh/report.json",
+  "firstIndependentReportSha256": "b733690f6b430666c3b61f6eb66c3e1e31acf76c92521dab1d6b306d3be91358",
+  "finalIndependentReport": "evidence/cli-editorial-review-002/zh/report.json",
+  "finalIndependentReportSha256": "178d8612792ca1aa1c8a6521d8debd56f1f5e7630f14bbc2ebcbe22ff02693f1",
+  "finalIndependentValidation": "evidence/cli-editorial-review-002/zh/coordinator-validation.json",
+  "finalAssignedRows": 32,
+  "regressionCatalog": "resources/dialogue-editorial-regressions.json",
+  "regressionCatalogSha256": "50127287b354110bda1a7396b805f776fa69be4fa3a7e74d7a452e2f9b7d81e3",
+  "regressions": "Reader confirmed mandatory catalog, exact hashes and no unresolved context; current full authored structures recompiled in linked coverage receipt",
+  "fullStructuralReceipt": "evidence/all-locales-static-inventory-2026-10-24-025.json",
+  "fullStructuralReceiptSha256": "76b293887d614b624ad782297bd0187de9372ee6f8e7f3a5c7c59cb7fc75b73f",
+  "runtime": "not run for final corpus; owner authorization deferred",
+  "releaseReady": false,
+  "texturesChanged": false
+}

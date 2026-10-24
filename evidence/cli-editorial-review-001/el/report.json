@@ -1,0 +1,60 @@
+{
+  "locale": "el",
+  "status": "findings",
+  "source_fingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "closure_manifest_sha256": "46fabf1c12b0dd8b44858bd98101db0d5e5f7bba016078b44f45fd6715eccd20",
+  "review_rows_sha256": "ff7acdaeab3a6123fd42036d69dfa96b81924037f4d548901091ecd32b0169b6",
+  "glossary_sha256": "2be333afe9123d3cd1a0712775a88489553c223aac127c31454cc9c1ea00c69c",
+  "reviewed_count": 959,
+  "reviewed_ranges": [
+    {"start_index": 0, "end_index": 44, "notes": "Complete source/target read."},
+    {"start_index": 45, "end_index": 89, "notes": "Complete source/target read."},
+    {"start_index": 90, "end_index": 134, "notes": "Complete source/target read."},
+    {"start_index": 135, "end_index": 179, "notes": "Complete source/target read."},
+    {"start_index": 180, "end_index": 224, "notes": "Complete source/target read."},
+    {"start_index": 225, "end_index": 269, "notes": "Complete source/target read."},
+    {"start_index": 270, "end_index": 314, "notes": "Complete source/target read."},
+    {"start_index": 315, "end_index": 359, "notes": "Complete source/target read."},
+    {"start_index": 360, "end_index": 404, "notes": "Complete source/target read."},
+    {"start_index": 405, "end_index": 449, "notes": "Complete source/target read."},
+    {"start_index": 450, "end_index": 494, "notes": "Complete source/target read."},
+    {"start_index": 495, "end_index": 539, "notes": "Complete source/target read."},
+    {"start_index": 540, "end_index": 584, "notes": "Complete source/target read; initial labels checked against classification."},
+    {"start_index": 585, "end_index": 629, "notes": "Every initial occurrence read; distinct pairs checked against resolved functions."},
+    {"start_index": 630, "end_index": 674, "notes": "Every initial occurrence read against classified functions."},
+    {"start_index": 675, "end_index": 719, "notes": "Every initial occurrence read against classified functions."},
+    {"start_index": 720, "end_index": 764, "notes": "Every initial occurrence read against classified functions."},
+    {"start_index": 765, "end_index": 809, "notes": "Every initial occurrence read against classified functions."},
+    {"start_index": 810, "end_index": 854, "notes": "Every initial occurrence read against classified functions."},
+    {"start_index": 855, "end_index": 899, "notes": "Every initial occurrence read against classified functions."},
+    {"start_index": 900, "end_index": 944, "notes": "Every initial occurrence read against classified functions."},
+    {"start_index": 945, "end_index": 958, "notes": "Complete final initial-label chunk."}
+  ],
+  "extra_reviewed_ids": [],
+  "unread_ids": [],
+  "findings": [
+    {
+      "id": "local/10_xx.json:L0004",
+      "before": "ΕΙΣΒΟΛΕΙΣ ΕΠΙΔΙΩΚΟΥΝ ΝΑ ΚΑΤΑΠΑΤΗΣΟΥΝ ΤΗΝ ΕΠΙΚΡΑΤΕΙΑ ΜΑΣ! ΝΑ ΤΟΥΣ ΕΞΟΝΤΩΣΩ;",
+      "proposed": "ΕΙΣΒΟΛΕΙΣ ΕΠΙΔΙΩΚΟΥΝ ΝΑ ΚΑΤΑΠΑΤΗΣΟΥΝ ΤΗΝ ΕΠΙΚΡΑΤΕΙΑ ΜΑΣ! ΝΑ ΤΙΣ ΕΞΟΝΤΩΣΩ;",
+      "reason": "The epilogue intruders are the police officers at the door. The approved glossary establishes both officers as women and specifies collective αυτές/τις. Masculine ΤΟΥΣ conflicts with that referent.",
+      "category": "gender-agreement",
+      "context_ids": [
+        "local/10_ce.json:L0007",
+        "local/10_ed.json:L0001",
+        "local/10_ed.json:L0003",
+        "local/10_xx.json:L0005"
+      ]
+    }
+  ],
+  "needs_context": [],
+  "glossary_notes": "Read all 72 compact entries, retaining character facts and agreement rules. No glossary changes proposed.",
+  "regression_notes": [
+    "All recorded manifest input and payload hashes verified before review and rechecked unchanged afterward.",
+    "All 959 review rows match the exact assigned ID order and current logical source/target values; recorded protected values match.",
+    "Read all 15 special-case invariants and locale decisions; checked adaptations against actual wording.",
+    "Mandatory regression IDs are all within the reviewed closure. Checked reveals, agency, choices, Cerberus plurality, numeric jokes, recurring callbacks, credits and control tokens.",
+    "All 404 assigned initial occurrences reviewed, including disabled High duplicates, short functional labels, Love-Starved distinction and declared leet adaptations.",
+    "Read-only independent editorial review for build 6791993 only. Original textures excluded; font, layout, runtime and release acceptance remain pending."
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "status": "Observed shared-font cell failure; no output accepted",
+  "error": "Final shared font metrics exceed consumer height: level0:414:dialogueArray[0]",
+  "expectedMaximumBodyCellPx": 60,
+  "observedCellPx": 64.828125,
+  "fontMetrics": {
+    "ascent": 1177,
+    "descent": -667,
+    "lineGap": 0
+  },
+  "highestContributors": [
+    {
+      "node": "level16:1697:dialogueArray[6]",
+      "low": -290,
+      "high": 1177,
+      "nativeSize": 36,
+      "displaySize": 36,
+      "ids": [
+        "local/11.json:L0011"
+      ]
+    },
+    {
+      "node": "level5:714:dialogueArray[2]",
+      "low": -649,
+      "high": 1177,
+      "nativeSize": 36,
+      "displaySize": 36,
+      "ids": [
+        "local/5.json:L0005"
+      ]
+    },
+    {
+      "node": "level0:414:dialogueArray[0]",
+      "low": -649,
+      "high": 1157,
+      "nativeSize": 36,
+      "displaySize": 36,
+      "ids": [
+        "local/m1.json:L0002",
+        "local/m1.json:L0003"
+      ]
+    },
+    {
+      "node": "level0:414:dialogueArray[3]",
+      "low": -530,
+      "high": 1157,
+      "nativeSize": 36,
+      "displaySize": 36,
+      "ids": [
+        "local/m1.json:L0010"
+      ]
+    },
+    {
+      "node": "level1:684:dialogueArray[4]",
+      "low": -649,
+      "high": 1157,
+      "nativeSize": 36,
+      "displaySize": 36,
+      "ids": [
+        "local/1.json:L0008",
+        "local/1.json:L0009"
+      ]
+    },
+    {
+      "node": "level11:4144:dialogueArray[5]",
+      "low": -364,
+      "high": 1157,
+      "nativeSize": 36,
+      "displaySize": 36,
+      "ids": [
+        "local/9_1.json:L0010"
+      ]
+    }
+  ],
+  "lowestContributors": [
+    {
+      "node": "inline:localHM/hm_1.json:L0001",
+      "low": -667,
+      "high": 781,
+      "nativeSize": 40,
+      "displaySize": 40,
+      "ids": [
+        "localHM/hm_1.json:L0001"
+      ]
+    },
+    {
+      "node": "inline:localHM/hm_2.json:L0001",
+      "low": -667,
+      "high": 781,
+      "nativeSize": 40,
+      "displaySize": 40,
+      "ids": [
+        "localHM/hm_2.json:L0001"
+      ]
+    },
+    {
+      "node": "inline:localHM/hm_3.json:L0001",
+      "low": -667,
+      "high": 781,
+      "nativeSize": 40,
+      "displaySize": 40,
+      "ids": [
+        "localHM/hm_3.json:L0001"
+      ]
+    },
+    {
+      "node": "inline:localHM/hm_4.json:L0001",
+      "low": -667,
+      "high": 781,
+      "nativeSize": 40,
+      "displaySize": 40,
+      "ids": [
+        "localHM/hm_4.json:L0001"
+      ]
+    },
+    {
+      "node": "inline:localHM/hm_5.json:L0001",
+      "low": -667,
+      "high": 781,
+      "nativeSize": 40,
+      "displaySize": 40,
+      "ids": [
+        "localHM/hm_5.json:L0001"
+      ]
+    },
+    {
+      "node": "inline:localHM/hm_6.json:L0001",
+      "low": -667,
+      "high": 781,
+      "nativeSize": 40,
+      "displaySize": 40,
+      "ids": [
+        "localHM/hm_6.json:L0001"
+      ]
+    }
+  ],
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "targetSha256": "0d913fc0088a6010b204ab918556fe1307e10fde0a086f6bd1d3e7c8e1d5a639",
+  "compilerSha256": "ed2b012d4fb07bc3f1276854f2f7999b500fb85bcc75c2208a9467a1f646a235",
+  "prepareSha256": "20aab8715caa459f4572511be32bc41d1f6f23f20b476f076c53777f7211e98b"
+}

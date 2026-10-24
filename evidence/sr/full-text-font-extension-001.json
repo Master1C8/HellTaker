@@ -1,0 +1,1080 @@
+{
+  "locale": "sr",
+  "status": "Full-role missing-glyph extension statically verified; not shaping/layout/native acceptance",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "inputs": {
+    "resources/source.json": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
+    "resources/initial-text-classification.json": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+    "evidence/native-layout-inventory-01.json": "fb9738909fe6942e6dc29516bbe9d23dd1bc09aab7601aaae886afd4dea9ee5c",
+    "evidence/display-consumer-bindings-04.json": "3d9b1dc125fbf66c642d2b9eebd5c39d2d94ebfbf6d2c9402093b3275ab35ba6",
+    "evidence/unity-discovery-v2/source-files.json": "5e6fbe473234e9185e41a6cb497c6536be799525121742d984bc8e37ae0c9863",
+    "tools/inventory_full_text_font_coverage.py": "74a89f938134be58e04486cc02b84d60c8fbd920351837348e7690bb84d3297c",
+    "translations/sr/translation.json": "edab410dd5f82fdffa021d53778fbbeec79379ed0dfa0d319769141bf06e65b9",
+    "translations/sr/initial-translation.json": "b0bd86c9d4c92ef60dc197c80fd44abe7874cfda282e3da300486ce07f3281ac",
+    "data/games/helltaker/locales/sr.json": "afb46e88bb3738ff0f9cd530111707e80bab7ea1b4db7d96d1059e8574aa5de9",
+    "evidence/full-text-font-coverage-2026-10-24-004.json": "5a641eaa33dc69c7e1a2330e7dac7841486e62db5e5d8d5b125aa844fe814d0f",
+    "resources/fonts/vendor/noto-serif/provenance.json": "db03eb77e18c7696c2e43df684785c7dab703137b38fa1d943376a799ddc1db7",
+    "resources/fonts/vendor/noto-serif/NotoSerif-variable.ttf": "4d8e6761424656867019081a1a01336f3cb086982682698714054fc33f782713",
+    "resources/fonts/vendor/noto-serif/OFL.txt": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+    "tools/build_full_text_font_extensions.py": "07d783b5a73e3c21e70a3b0a08d3f053953e6a4acf455b8656601bd3c5af11e0",
+    "tools/build_cyrillic_font_patch.py": "605856f73e6825dd5251a13305e6e0dafb38b706b19f8d56f6bc4075d8398f96",
+    "requirements-native.lock": "a889025a862a2f2b15ee5cf83a2a7642bc6fd4222116c398cb8a1cf9863e0322",
+    "resources/fonts/licenses/crimsonpro-OFL.txt": "1820869bd5baa1c2d88fa87c89eea532cf9442d841008acab720654b7f82823d",
+    "resources/fonts/licenses/amiri-OFL.txt": "72de68e5954f4fdd24702292ef5a32f003ca960ec9330dc86e5eefb5dffb9b22"
+  },
+  "fonts": {
+    "sharedassets0.assets:358": {
+      "family": "VN Revival sr Body",
+      "weight": 500,
+      "donorScale": 0.8221288515406162,
+      "sourceSha256": "e9dcb2b502a53610381e2c55b2b5e334ba7ebb3a11da6210ab772f8ab814d21e",
+      "fontSha256": "e52fa9df830afc4e6f62485a85e203af885c1dbd2caa3a6b5f70a3ddb9f4a60b",
+      "added": [
+        {
+          "codepoint": 1026,
+          "glyph": "vnFull0402",
+          "advance": 658,
+          "bounds": [
+            18,
+            0,
+            627,
+            587
+          ]
+        },
+        {
+          "codepoint": 1032,
+          "glyph": "vnFull0408",
+          "advance": 304,
+          "bounds": [
+            -9,
+            -197,
+            281,
+            587
+          ]
+        },
+        {
+          "codepoint": 1033,
+          "glyph": "vnFull0409",
+          "advance": 794,
+          "bounds": [
+            3,
+            -8,
+            764,
+            587
+          ]
+        },
+        {
+          "codepoint": 1034,
+          "glyph": "vnFull040A",
+          "advance": 840,
+          "bounds": [
+            30,
+            0,
+            810,
+            587
+          ]
+        },
+        {
+          "codepoint": 1035,
+          "glyph": "vnFull040B",
+          "advance": 709,
+          "bounds": [
+            18,
+            0,
+            686,
+            587
+          ]
+        },
+        {
+          "codepoint": 1039,
+          "glyph": "vnFull040F",
+          "advance": 651,
+          "bounds": [
+            31,
+            -155,
+            620,
+            587
+          ]
+        },
+        {
+          "codepoint": 1040,
+          "glyph": "vnFull0410",
+          "advance": 589,
+          "bounds": [
+            0,
+            0,
+            589,
+            587
+          ]
+        },
+        {
+          "codepoint": 1041,
+          "glyph": "vnFull0411",
+          "advance": 520,
+          "bounds": [
+            30,
+            0,
+            483,
+            587
+          ]
+        },
+        {
+          "codepoint": 1042,
+          "glyph": "vnFull0412",
+          "advance": 547,
+          "bounds": [
+            31,
+            0,
+            500,
+            587
+          ]
+        },
+        {
+          "codepoint": 1043,
+          "glyph": "vnFull0413",
+          "advance": 471,
+          "bounds": [
+            31,
+            0,
+            451,
+            587
+          ]
+        },
+        {
+          "codepoint": 1044,
+          "glyph": "vnFull0414",
+          "advance": 612,
+          "bounds": [
+            11,
+            -155,
+            586,
+            587
+          ]
+        },
+        {
+          "codepoint": 1045,
+          "glyph": "vnFull0415",
+          "advance": 522,
+          "bounds": [
+            30,
+            0,
+            487,
+            587
+          ]
+        },
+        {
+          "codepoint": 1046,
+          "glyph": "vnFull0416",
+          "advance": 818,
+          "bounds": [
+            -6,
+            0,
+            824,
+            587
+          ]
+        },
+        {
+          "codepoint": 1047,
+          "glyph": "vnFull0417",
+          "advance": 495,
+          "bounds": [
+            34,
+            -8,
+            450,
+            595
+          ]
+        },
+        {
+          "codepoint": 1048,
+          "glyph": "vnFull0418",
+          "advance": 667,
+          "bounds": [
+            31,
+            0,
+            636,
+            587
+          ]
+        },
+        {
+          "codepoint": 1050,
+          "glyph": "vnFull041A",
+          "advance": 585,
+          "bounds": [
+            30,
+            0,
+            591,
+            587
+          ]
+        },
+        {
+          "codepoint": 1051,
+          "glyph": "vnFull041B",
+          "advance": 606,
+          "bounds": [
+            3,
+            -8,
+            576,
+            587
+          ]
+        },
+        {
+          "codepoint": 1052,
+          "glyph": "vnFull041C",
+          "advance": 788,
+          "bounds": [
+            30,
+            0,
+            758,
+            587
+          ]
+        },
+        {
+          "codepoint": 1053,
+          "glyph": "vnFull041D",
+          "advance": 659,
+          "bounds": [
+            31,
+            0,
+            628,
+            587
+          ]
+        },
+        {
+          "codepoint": 1054,
+          "glyph": "vnFull041E",
+          "advance": 616,
+          "bounds": [
+            43,
+            -8,
+            572,
+            595
+          ]
+        },
+        {
+          "codepoint": 1055,
+          "glyph": "vnFull041F",
+          "advance": 651,
+          "bounds": [
+            31,
+            0,
+            620,
+            587
+          ]
+        },
+        {
+          "codepoint": 1056,
+          "glyph": "vnFull0420",
+          "advance": 508,
+          "bounds": [
+            30,
+            0,
+            477,
+            587
+          ]
+        },
+        {
+          "codepoint": 1057,
+          "glyph": "vnFull0421",
+          "advance": 514,
+          "bounds": [
+            43,
+            -8,
+            484,
+            595
+          ]
+        },
+        {
+          "codepoint": 1058,
+          "glyph": "vnFull0422",
+          "advance": 524,
+          "bounds": [
+            20,
+            0,
+            503,
+            587
+          ]
+        },
+        {
+          "codepoint": 1059,
+          "glyph": "vnFull0423",
+          "advance": 546,
+          "bounds": [
+            0,
+            -8,
+            549,
+            587
+          ]
+        },
+        {
+          "codepoint": 1060,
+          "glyph": "vnFull0424",
+          "advance": 725,
+          "bounds": [
+            39,
+            -13,
+            687,
+            600
+          ]
+        },
+        {
+          "codepoint": 1061,
+          "glyph": "vnFull0425",
+          "advance": 562,
+          "bounds": [
+            8,
+            0,
+            553,
+            587
+          ]
+        },
+        {
+          "codepoint": 1062,
+          "glyph": "vnFull0426",
+          "advance": 651,
+          "bounds": [
+            31,
+            -155,
+            625,
+            587
+          ]
+        },
+        {
+          "codepoint": 1063,
+          "glyph": "vnFull0427",
+          "advance": 629,
+          "bounds": [
+            14,
+            0,
+            599,
+            587
+          ]
+        },
+        {
+          "codepoint": 1064,
+          "glyph": "vnFull0428",
+          "advance": 897,
+          "bounds": [
+            30,
+            0,
+            867,
+            587
+          ]
+        },
+        {
+          "codepoint": 1072,
+          "glyph": "vnFull0430",
+          "advance": 474,
+          "bounds": [
+            35,
+            -8,
+            436,
+            449
+          ]
+        },
+        {
+          "codepoint": 1073,
+          "glyph": "vnFull0431",
+          "advance": 484,
+          "bounds": [
+            39,
+            -8,
+            450,
+            633
+          ]
+        },
+        {
+          "codepoint": 1074,
+          "glyph": "vnFull0432",
+          "advance": 466,
+          "bounds": [
+            28,
+            0,
+            436,
+            441
+          ]
+        },
+        {
+          "codepoint": 1075,
+          "glyph": "vnFull0433",
+          "advance": 397,
+          "bounds": [
+            28,
+            0,
+            379,
+            441
+          ]
+        },
+        {
+          "codepoint": 1076,
+          "glyph": "vnFull0434",
+          "advance": 509,
+          "bounds": [
+            10,
+            -148,
+            484,
+            441
+          ]
+        },
+        {
+          "codepoint": 1077,
+          "glyph": "vnFull0435",
+          "advance": 446,
+          "bounds": [
+            35,
+            -8,
+            416,
+            449
+          ]
+        },
+        {
+          "codepoint": 1078,
+          "glyph": "vnFull0436",
+          "advance": 677,
+          "bounds": [
+            0,
+            0,
+            677,
+            441
+          ]
+        },
+        {
+          "codepoint": 1079,
+          "glyph": "vnFull0437",
+          "advance": 398,
+          "bounds": [
+            28,
+            -8,
+            367,
+            449
+          ]
+        },
+        {
+          "codepoint": 1080,
+          "glyph": "vnFull0438",
+          "advance": 556,
+          "bounds": [
+            28,
+            0,
+            528,
+            441
+          ]
+        },
+        {
+          "codepoint": 1082,
+          "glyph": "vnFull043A",
+          "advance": 493,
+          "bounds": [
+            28,
+            0,
+            493,
+            441
+          ]
+        },
+        {
+          "codepoint": 1083,
+          "glyph": "vnFull043B",
+          "advance": 506,
+          "bounds": [
+            3,
+            -8,
+            479,
+            441
+          ]
+        },
+        {
+          "codepoint": 1084,
+          "glyph": "vnFull043C",
+          "advance": 684,
+          "bounds": [
+            28,
+            0,
+            656,
+            441
+          ]
+        },
+        {
+          "codepoint": 1085,
+          "glyph": "vnFull043D",
+          "advance": 552,
+          "bounds": [
+            28,
+            0,
+            524,
+            441
+          ]
+        },
+        {
+          "codepoint": 1086,
+          "glyph": "vnFull043E",
+          "advance": 482,
+          "bounds": [
+            35,
+            -8,
+            446,
+            449
+          ]
+        },
+        {
+          "codepoint": 1087,
+          "glyph": "vnFull043F",
+          "advance": 543,
+          "bounds": [
+            28,
+            0,
+            516,
+            441
+          ]
+        },
+        {
+          "codepoint": 1088,
+          "glyph": "vnFull0440",
+          "advance": 525,
+          "bounds": [
+            24,
+            -197,
+            490,
+            449
+          ]
+        },
+        {
+          "codepoint": 1089,
+          "glyph": "vnFull0441",
+          "advance": 411,
+          "bounds": [
+            35,
+            -8,
+            387,
+            449
+          ]
+        },
+        {
+          "codepoint": 1090,
+          "glyph": "vnFull0442",
+          "advance": 441,
+          "bounds": [
+            18,
+            0,
+            423,
+            441
+          ]
+        },
+        {
+          "codepoint": 1091,
+          "glyph": "vnFull0443",
+          "advance": 477,
+          "bounds": [
+            3,
+            -206,
+            477,
+            441
+          ]
+        },
+        {
+          "codepoint": 1092,
+          "glyph": "vnFull0444",
+          "advance": 615,
+          "bounds": [
+            35,
+            -198,
+            580,
+            625
+          ]
+        },
+        {
+          "codepoint": 1093,
+          "glyph": "vnFull0445",
+          "advance": 491,
+          "bounds": [
+            5,
+            0,
+            486,
+            441
+          ]
+        },
+        {
+          "codepoint": 1094,
+          "glyph": "vnFull0446",
+          "advance": 544,
+          "bounds": [
+            28,
+            -148,
+            520,
+            441
+          ]
+        },
+        {
+          "codepoint": 1095,
+          "glyph": "vnFull0447",
+          "advance": 526,
+          "bounds": [
+            14,
+            0,
+            496,
+            441
+          ]
+        },
+        {
+          "codepoint": 1096,
+          "glyph": "vnFull0448",
+          "advance": 776,
+          "bounds": [
+            28,
+            0,
+            748,
+            441
+          ]
+        },
+        {
+          "codepoint": 1106,
+          "glyph": "vnFull0452",
+          "advance": 502,
+          "bounds": [
+            23,
+            -195,
+            451,
+            625
+          ]
+        },
+        {
+          "codepoint": 1112,
+          "glyph": "vnFull0458",
+          "advance": 268,
+          "bounds": [
+            -2,
+            -197,
+            195,
+            627
+          ]
+        },
+        {
+          "codepoint": 1113,
+          "glyph": "vnFull0459",
+          "advance": 659,
+          "bounds": [
+            3,
+            -8,
+            639,
+            441
+          ]
+        },
+        {
+          "codepoint": 1114,
+          "glyph": "vnFull045A",
+          "advance": 705,
+          "bounds": [
+            28,
+            0,
+            686,
+            441
+          ]
+        },
+        {
+          "codepoint": 1115,
+          "glyph": "vnFull045B",
+          "advance": 543,
+          "bounds": [
+            22,
+            0,
+            515,
+            625
+          ]
+        },
+        {
+          "codepoint": 1119,
+          "glyph": "vnFull045F",
+          "advance": 543,
+          "bounds": [
+            28,
+            -148,
+            516,
+            441
+          ]
+        }
+      ],
+      "existingOutlinesAndMetrics": "exactly preserved",
+      "copyright": "Copyright 2018 The Crimson Pro Project Authors (https://github.com/Fonthausen/CrimsonPro)\nCopyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
+      "donorKerning": "not imported",
+      "donorWeight": 500,
+      "curveConversion": null,
+      "changed": true,
+      "requiredCodepoints": [
+        32,
+        33,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        58,
+        63,
+        65,
+        66,
+        69,
+        73,
+        75,
+        76,
+        77,
+        78,
+        80,
+        82,
+        83,
+        84,
+        86,
+        88,
+        91,
+        93,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        104,
+        105,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        321,
+        1026,
+        1032,
+        1033,
+        1034,
+        1035,
+        1039,
+        1040,
+        1041,
+        1042,
+        1043,
+        1044,
+        1045,
+        1046,
+        1047,
+        1048,
+        1050,
+        1051,
+        1052,
+        1053,
+        1054,
+        1055,
+        1056,
+        1057,
+        1058,
+        1059,
+        1060,
+        1061,
+        1062,
+        1063,
+        1064,
+        1072,
+        1073,
+        1074,
+        1075,
+        1076,
+        1077,
+        1078,
+        1079,
+        1080,
+        1082,
+        1083,
+        1084,
+        1085,
+        1086,
+        1087,
+        1088,
+        1089,
+        1090,
+        1091,
+        1092,
+        1093,
+        1094,
+        1095,
+        1096,
+        1106,
+        1112,
+        1113,
+        1114,
+        1115,
+        1119,
+        8220,
+        8222,
+        8226
+      ]
+    },
+    "sharedassets0.assets:359": {
+      "family": "VN Revival sr Display",
+      "weight": 400,
+      "donorScale": 1.8683473389355743,
+      "sourceSha256": "f3615b08cc3d78409474c28ed7c9e0fb5cc42435e12080a385e1a4163ab46708",
+      "fontSha256": "4b39432bddebe7ca9a3918d5cd87d6bb5ee348bf6bcef614c76e08127ead03fc",
+      "added": [
+        {
+          "codepoint": 1041,
+          "glyph": "vnFull0411",
+          "advance": 1177,
+          "bounds": [
+            75,
+            0,
+            1084,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1042,
+          "glyph": "vnFull0412",
+          "advance": 1224,
+          "bounds": [
+            75,
+            0,
+            1112,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1053,
+          "glyph": "vnFull041D",
+          "advance": 1489,
+          "bounds": [
+            75,
+            0,
+            1414,
+            1334
+          ]
+        },
+        {
+          "codepoint": 1057,
+          "glyph": "vnFull0421",
+          "advance": 1145,
+          "bounds": [
+            103,
+            -19,
+            1080,
+            1353
+          ]
+        },
+        {
+          "codepoint": 1072,
+          "glyph": "vnFull0430",
+          "advance": 1065,
+          "bounds": [
+            84,
+            -19,
+            972,
+            1020
+          ]
+        },
+        {
+          "codepoint": 1074,
+          "glyph": "vnFull0432",
+          "advance": 1033,
+          "bounds": [
+            75,
+            0,
+            958,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1076,
+          "glyph": "vnFull0434",
+          "advance": 1153,
+          "bounds": [
+            28,
+            -336,
+            1087,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1077,
+          "glyph": "vnFull0435",
+          "advance": 1000,
+          "bounds": [
+            84,
+            -19,
+            925,
+            1020
+          ]
+        },
+        {
+          "codepoint": 1079,
+          "glyph": "vnFull0437",
+          "advance": 887,
+          "bounds": [
+            65,
+            -19,
+            813,
+            1020
+          ]
+        },
+        {
+          "codepoint": 1080,
+          "glyph": "vnFull0438",
+          "advance": 1261,
+          "bounds": [
+            75,
+            0,
+            1186,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1082,
+          "glyph": "vnFull043A",
+          "advance": 1106,
+          "bounds": [
+            75,
+            0,
+            1106,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1086,
+          "glyph": "vnFull043E",
+          "advance": 1080,
+          "bounds": [
+            84,
+            -19,
+            996,
+            1020
+          ]
+        },
+        {
+          "codepoint": 1088,
+          "glyph": "vnFull0440",
+          "advance": 1188,
+          "bounds": [
+            65,
+            -448,
+            1104,
+            1020
+          ]
+        },
+        {
+          "codepoint": 1089,
+          "glyph": "vnFull0441",
+          "advance": 919,
+          "bounds": [
+            84,
+            -19,
+            863,
+            1020
+          ]
+        },
+        {
+          "codepoint": 1091,
+          "glyph": "vnFull0443",
+          "advance": 1065,
+          "bounds": [
+            9,
+            -467,
+            1065,
+            1001
+          ]
+        },
+        {
+          "codepoint": 1114,
+          "glyph": "vnFull045A",
+          "advance": 1586,
+          "bounds": [
+            75,
+            0,
+            1540,
+            1001
+          ]
+        }
+      ],
+      "existingOutlinesAndMetrics": "exactly preserved",
+      "copyright": "Copyright (c) 2010-2016, Khaled Hosny <khaledhosny@eglug.org>.\nPortions copyright (c) 2010, Sebastian Kosch <sebastian@aldusleaf.org>.\nCopyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
+      "donorKerning": "not imported",
+      "donorWeight": 400,
+      "curveConversion": null,
+      "changed": true,
+      "requiredCodepoints": [
+        32,
+        50,
+        51,
+        69,
+        73,
+        86,
+        88,
+        1041,
+        1042,
+        1053,
+        1057,
+        1072,
+        1074,
+        1076,
+        1077,
+        1079,
+        1080,
+        1082,
+        1086,
+        1088,
+        1089,
+        1091,
+        1114
+      ]
+    },
+    "sharedassets21.assets:125": {
+      "changed": false,
+      "requiredCodepoints": [
+        48,
+        51,
+        88
+      ],
+      "fontSha256": "f35b8ce74c9aedbd51e790b178c5dfbfe62068772db6e924a455247781cc7356"
+    }
+  },
+  "asset": "sharedassets0.assets",
+  "sourceSha256": "4d28c4dc6c35a7db4094737a1be5f57ad257d7dda00670f81a7d5af15068fb75",
+  "patchSha256": "d08af89aaf6b967b4e4a0917902498f4140c84c6b587ef9b37fb85e0d9805cfe",
+  "changedObjects": [
+    358,
+    359
+  ],
+  "verifiedNativeObjects": 735,
+  "allOtherObjectsByteExact": true,
+  "donor": "resources/fonts/vendor/noto-serif/NotoSerif-variable.ttf",
+  "files": {
+    "sharedassets0.assets": "d08af89aaf6b967b4e4a0917902498f4140c84c6b587ef9b37fb85e0d9805cfe",
+    "font-359.ttf": "4b39432bddebe7ca9a3918d5cd87d6bb5ee348bf6bcef614c76e08127ead03fc",
+    "font-358.ttf": "e52fa9df830afc4e6f62485a85e203af885c1dbd2caa3a6b5f70a3ddb9f4a60b",
+    "licenses/CrimsonPro-OFL.txt": "1820869bd5baa1c2d88fa87c89eea532cf9442d841008acab720654b7f82823d",
+    "licenses/Donor-OFL.txt": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+    "licenses/Amiri-OFL.txt": "72de68e5954f4fdd24702292ef5a32f003ca960ec9330dc86e5eefb5dffb9b22"
+  },
+  "limits": [
+    "No imported donor kerning/shaping tables. Complex-script locales are excluded.",
+    "CJK uses the explicit regional regular face; source body weight 500 is not synthesized.",
+    "One-unit CFF conversion bound is not pixel parity proof.",
+    "Full wrapping, bold, UI budgets, native readability and combined packaging remain pending."
+  ],
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false
+}

@@ -1,0 +1,12 @@
+{
+  "semanticReview": "evidence/hi/cycle-001/semantic-review.json",
+  "closureManifest": "evidence/hi/cycle-001/closure/manifest.json",
+  "independentReport": "evidence/cli-editorial-review-001/hi/report.json",
+  "translationSnapshot": "evidence/hi/cycle-002/prior-target.json",
+  "wordingSnapshot": "evidence/hi/cycle-002/prior-wording.json",
+  "semanticReviewSha256": "db72f93cf3d11a4842ad3ba5a176edea25bda45a9004d0c4bcfe52230324e413",
+  "closureManifestSha256": "ec0c4b42174a1e26a5f12e914e4e73a5e4ae4a01d470aa050c3490e94a1fce84",
+  "independentReportSha256": "233237af163fe0f81d6b1a619e5d7ab05d61c360f61b4a386db68892a5c5c3b0",
+  "translationSnapshotSha256": "a7cd607d3a88cd40ae7038dba1d1b78b469d75ae8ac74ac8238731ca36d0a281",
+  "wordingSnapshotSha256": "57f339e569edbd6974aae185ceeca1d70a40eee85b05ad6dbcae0a9c8a2e34d2"
+}

@@ -1,0 +1,176 @@
+{
+  "status": "10 extended-font full-text static plans completed; native acceptance pending",
+  "locales": {
+    "ru": {
+      "path": "evidence/ru/full-text-extended-font-layout-001.json",
+      "sha256": "cfe5c08014bc1c1a69ff7d363ad4798bea59b352ad845632c5fd2a9e054f662b",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "overflow": {}
+    },
+    "uk": {
+      "path": "evidence/uk/full-text-extended-font-layout-001.json",
+      "sha256": "f31a35816cab7844dbf5662b49ac6d558961e76679f15c18efa98fb520b1ddb1",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "overflow": {}
+    },
+    "bg": {
+      "path": "evidence/bg/full-text-extended-font-layout-001.json",
+      "sha256": "3dfee22c97942d92631b0c170dd27448721ad1f84f2e712e1542c5806e8841db",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 401,
+        "overflow": 1,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "overflow": {
+        "level4:691:dialogueArray[0]": {
+          "sourceIds": [
+            "local/4.json:L0002",
+            "local/4.json:L0003"
+          ],
+          "reason": "No permitted size fits the complete block: [{'fontSizePx': 36, 'status': 'rejected', 'reason': 'Composed dialogue exceeds height budget at record: local/4.json:L0003'}, {'fontSizePx': 34, 'status': 'rejected', 'reason': 'Composed dialogue exceeds height budget at record: local/4.json:L0003'}, {'fontSizePx': 32, 'status': 'rejected', 'reason': 'Composed dialogue exceeds height budget at record: local/4.json:L0003'}, {'fontSizePx': 30, 'status': 'rejected', 'reason': 'Composed dialogue exceeds height budget at record: local/4.json:L0003'}, {'fontSizePx': 28, 'status': 'rejected', 'reason': 'Composed dialogue exceeds height budget at record: local/4.json:L0003'}]"
+        }
+      }
+    },
+    "sr": {
+      "path": "evidence/sr/full-text-extended-font-layout-001.json",
+      "sha256": "ffa5adc0f745513494534015877644f30d0a370d01d04aaad8929971759d0bdf",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "overflow": {}
+    },
+    "el": {
+      "path": "evidence/el/full-text-extended-font-layout-001.json",
+      "sha256": "0feb19da5706d9a64e92a3cb8651f387e1af2481ea5bbd3cb15997d2ffbb06d9",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "overflow": {}
+    },
+    "vi": {
+      "path": "evidence/vi/full-text-extended-font-layout-001.json",
+      "sha256": "7231d10e62593a270c31b6e84e067939cf047de87a9616c364da3d760ea06775",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "overflow": {}
+    },
+    "zh": {
+      "path": "evidence/zh/full-text-extended-font-layout-001.json",
+      "sha256": "ca3b8b36b303503133fe9cd446c706d82a0370c3b5deca2f8469d4742a28497c",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "overflow": {}
+    },
+    "zh-TW": {
+      "path": "evidence/zh-TW/full-text-extended-font-layout-001.json",
+      "sha256": "5f9e70e65e77830ea0aca6203d24cd0e1de04b21ceae3d9d28e6c2d9f0f3fadb",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "overflow": {}
+    },
+    "ja": {
+      "path": "evidence/ja/full-text-extended-font-layout-001.json",
+      "sha256": "92901f5e175e0f5d57b081bd7bd41e3527aa5e8f0950b11f6b4120dc65c567b8",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "overflow": {}
+    },
+    "ko": {
+      "path": "evidence/ko/full-text-extended-font-layout-001.json",
+      "sha256": "7c2f58b62af02c1e44062c76de8481b52271da20a00b6dafb9e08920254071bb",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "overflow": {}
+    }
+  },
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false
+}

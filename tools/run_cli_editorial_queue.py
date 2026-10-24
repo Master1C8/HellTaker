@@ -3,6 +3,7 @@
 Never retries submissions, kills reviewers, or changes their pinned launch helper.
 Existing running receipts retain ownership even when their observer is elsewhere.
 """
+import argparse
 import os
 from pathlib import Path
 import subprocess
@@ -12,15 +13,54 @@ import time
 from helltaker_localization import core
 
 
-def run():
+def reconciled_job_state(path):
+    current = core.read_json(path)
+    if current['status'] not in ('running', 'preparing'):
+        return current
+    try:
+        os.kill(current.get('pid', current['parentPid']), 0)
+        return current
+    except ProcessLookupError:
+        # The CLI can exit between our receipt read and PID check. Its owning
+        # wrapper still needs to flush report usage and the final receipt.
+        current = core.read_json(path)
+        if current['status'] not in ('running', 'preparing'):
+            return current
+        try:
+            os.kill(current['parentPid'], 0)
+            return current
+        except ProcessLookupError:
+            time.sleep(0.2)
+            current = core.read_json(path)
+            core.require(current['status'] not in ('running', 'preparing'),
+                         'Lost CLI and wrapper PIDs; reconcile existing submission: ' + str(path.parent))
+            return current
+
+
+def run(resume=False):
     root = core.PROJECT
     receipt = root / 'evidence/cli-editorial-review-001/queue-job.json'
-    core.require(not receipt.exists(), 'Existing queue submission must be reconciled')
+    prior = None
+    if receipt.exists():
+        core.require(resume, 'Existing queue submission must be reconciled')
+        prior = core.read_json(receipt)
+        try:
+            os.kill(prior['pid'], 0)
+        except ProcessLookupError:
+            pass
+        else:
+            raise core.LocalizationError('Existing queue owner is still live')
+        archive = receipt.with_name('queue-job-before-resume-001.json')
+        core.require(not archive.exists(), 'Existing resume needs reconciliation')
+        archive.write_bytes(receipt.read_bytes())
+    else:
+        core.require(not resume, 'No prior queue to resume')
     initial = ['fr', 'tr', 'pl']
     remaining = ['zh-TW', 'it', 'th', 'vi', 'uk', 'ar', 'cs', 'hu', 'nl', 'fa', 'ro',
                  'hi', 'fil', 'el', 'bg', 'sr', 'sw', 'he']
     jobs = [root / 'evidence/cli-editorial-review-001' / l for l in initial]
     jobs += [root / 'evidence/cli-editorial-review-002' / l for l in ['id', 'zh']]
+    jobs += [root / 'evidence/cli-editorial-review-002' / l for l in ['fr', 'ko', 'pl']]
     jobs += [root / 'evidence/cli-editorial-review-001' / l for l in remaining]
     launcher = root / 'tools/run_cli_editorial_review.py'
     launcher_hash = core.sha(launcher.read_bytes())
@@ -28,6 +68,9 @@ def run():
     state = {'status': 'running', 'pid': os.getpid(), 'jobs': [str(p.relative_to(root)) for p in jobs],
              'limit': 3, 'launcherSha256': launcher_hash, 'failures': [],
              'policy': 'Prepared owner-authorized CLI reviews only. No retries or process termination.'}
+    if prior:
+        state['resumedFrom'] = {'pid': prior['pid'], 'receipt': 'queue-job-before-resume-001.json',
+                                'reason': 'Completed original jobs reconciled; repair exit-before-final-receipt race.'}
     core.atomic_write(receipt, core.json_bytes(state))
     while True:
         active, pending, finished, failures = [], [], [], []
@@ -41,13 +84,8 @@ def run():
                     core.require(child.poll() is None, 'Launched reviewer exited without a receipt: ' + str(job))
                     active.append(job)
                 continue
-            current = core.read_json(path)
+            current = reconciled_job_state(path)
             if current['status'] in ('running', 'preparing'):
-                pid = current.get('pid', current['parentPid'])
-                try:
-                    os.kill(pid, 0)
-                except ProcessLookupError:
-                    raise core.LocalizationError('Lost reviewer PID; reconcile existing submission: ' + str(job))
                 active.append(job)
             elif current['status'] == 'finished':
                 finished.append(job)
@@ -75,4 +113,6 @@ def run():
 
 
 if __name__ == '__main__':
-    run()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--resume', action='store_true')
+    run(parser.parse_args().resume)

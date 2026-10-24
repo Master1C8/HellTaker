@@ -1,0 +1,54 @@
+{
+  "locale": "ko",
+  "job": "evidence/cli-editorial-review-001/ko",
+  "reportSha256": "8120020af47cfd9b143e0e6786897fc06934151991962fc34c027de054660c8a",
+  "targetSha256": "ffa633e98a2ac5760b10be39e455aa5bc4ba87fc67f886d1087e1979a48af77f",
+  "glossarySha256": "329995d7a4f8149a4e63ea57e9ea6aa7a0ccd0c952c4421205dd0edcc6d462e4",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "cycle": "evidence/ko/cycle-002",
+  "accepted": [
+    {
+      "id": "local/6h.json:L0018",
+      "source": "You had enough. You decided to follow Zdrada's advice and killed yourself on the spikes.",
+      "before": "당신은 참을 만큼 참았어요. 즈드라다의 조언에 따라 가시 위에서 목숨을 끊기로 했죠.",
+      "after": "당신은 참을 만큼 참았어요. 즈드라다의 조언을 따르기로 하고 가시 위에서 목숨을 끊었죠.",
+      "reason": "The source explicitly says the player followed the advice and killed himself on the spikes. ‘목숨을 끊기로 했죠’ reports only a decision, omitting the completed death. The serialized consumer ends this narration with the death/restart outcome."
+    }
+  ],
+  "reviewedSceneIds": [
+    "local/6h.json:L0001",
+    "local/6h.json:L0002",
+    "local/6h.json:L0003",
+    "local/6h.json:L0004",
+    "local/6h.json:L0005",
+    "local/6h.json:L0006",
+    "local/6h.json:L0007",
+    "local/6h.json:L0008",
+    "local/6h.json:L0009",
+    "local/6h.json:L0010",
+    "local/6h.json:L0011",
+    "local/6h.json:L0012",
+    "local/6h.json:L0013",
+    "local/6h.json:L0014",
+    "local/6h.json:L0015",
+    "local/6h.json:L0016",
+    "local/6h.json:L0017",
+    "local/6h.json:L0018"
+  ],
+  "authorMethod": "Coordinator read all 72 approved glossary entries and the complete affected scene against English. Source death/restart boundary confirmed; Polish cohabitation idiom corrected without dropping the immortal avatar, blood vow or torturous murder. Proposals are full replacement units.",
+  "resourcePreflight": "French/Polish complete proposed blocks fit 36px two-line static original-font model. Korean font/shaping acceptance remains pending; source tokens and authored structure validated.",
+  "status": "Explicit author corrections applied; independent delta pending",
+  "priorReview": {
+    "semanticReview": "evidence/ko/cycle-001/semantic-review.json",
+    "closureManifest": "evidence/ko/cycle-001/closure-refresh-001/manifest.json",
+    "independentReport": "evidence/cli-editorial-review-001/ko/report.json",
+    "translationSnapshot": "evidence/ko/cycle-002/prior-target.json",
+    "wordingSnapshot": "evidence/ko/cycle-002/prior-wording.json",
+    "semanticReviewSha256": "09d106e6973c0d047d169b0e7cd27e49c2b3f336decc3bed46c160c4dfb5ab6b",
+    "closureManifestSha256": "3df5f3c6e3ca199826a2ea62f978e02eb914ec946bd8a09660b9871b1e9427fc",
+    "independentReportSha256": "8120020af47cfd9b143e0e6786897fc06934151991962fc34c027de054660c8a",
+    "translationSnapshotSha256": "ffa633e98a2ac5760b10be39e455aa5bc4ba87fc67f886d1087e1979a48af77f",
+    "wordingSnapshotSha256": "8ac05d1c53a76d3622e3617a57855683a09cc898541e00644bd0d44edf54d5ec"
+  },
+  "writeBoundary": "Per-file atomic replacements, caught failures restore both originals. Hard termination is not a transaction; exact before images retained. Pair recompiled after writes."
+}

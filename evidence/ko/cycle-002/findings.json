@@ -1,0 +1,59 @@
+{
+  "locale": "ko",
+  "reviewedRowsSha256": "c8a484494fc50e66861ae8b93ba242f52578b39810017c7b67ebb3533ff1b733",
+  "findings": [
+    {
+      "id": "local/6h.json:L0018",
+      "source": "You had enough. You decided to follow Zdrada's advice and killed yourself on the spikes.",
+      "before": "당신은 참을 만큼 참았어요. 즈드라다의 조언에 따라 가시 위에서 목숨을 끊기로 했죠.",
+      "after": "당신은 참을 만큼 참았어요. 즈드라다의 조언을 따르기로 하고 가시 위에서 목숨을 끊었죠.",
+      "reason": "The source explicitly says the player followed the advice and killed himself on the spikes. ‘목숨을 끊기로 했죠’ reports only a decision, omitting the completed death. The serialized consumer ends this narration with the death/restart outcome."
+    }
+  ],
+  "conceptContextIds": [
+    "local/6h.json:L0001",
+    "local/6h.json:L0002",
+    "local/6h.json:L0003",
+    "local/6h.json:L0004",
+    "local/6h.json:L0005",
+    "local/6h.json:L0006",
+    "local/6h.json:L0007",
+    "local/6h.json:L0008",
+    "local/6h.json:L0009",
+    "local/6h.json:L0010",
+    "local/6h.json:L0011",
+    "local/6h.json:L0012",
+    "local/6h.json:L0013",
+    "local/6h.json:L0014",
+    "local/6h.json:L0015",
+    "local/6h.json:L0016",
+    "local/6h.json:L0017",
+    "local/6h.json:L0018",
+    "local/7.json:L0001",
+    "local/7.json:L0002",
+    "local/7.json:L0003",
+    "local/7.json:L0004",
+    "local/7.json:L0005",
+    "local/7.json:L0006",
+    "local/7.json:L0007",
+    "local/m.json:L0003",
+    "local/m.json:L0004",
+    "local/m.json:L0005",
+    "local/m.json:L0006",
+    "local/m.json:L0007",
+    "local/m.json:L0008",
+    "local/m.json:L0009",
+    "local/m.json:L0010",
+    "localHM/hm_5.json:L0004",
+    "localHM/hm_5.json:L0005",
+    "localHM/hm_m.json:L0001",
+    "localHM/hm_m.json:L0002",
+    "localHM/hm_m.json:L0003"
+  ],
+  "nontranslatableContextIds": [],
+  "affectedCases": [
+    "skip-meta"
+  ],
+  "decision": "evidence/cli-editorial-review-001/ko/author-decision.json",
+  "decisionSha256": "c8b6da08fcc1043115843f06755cef108479f5e279997f1a578b3f4afbcd068f"
+}

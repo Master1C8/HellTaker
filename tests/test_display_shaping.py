@@ -4,7 +4,7 @@ from pathlib import Path
 import UnityPy
 from fontTools.ttLib import TTFont
 from helltaker_localization import core
-from helltaker_localization.display_shaping import IcuBidi, shape_arabic_runs
+from helltaker_localization.display_shaping import IcuBidi, shape_arabic_runs, script_runs, SCRIPT_SETS
 
 
 class DisplayShapingTests(unittest.TestCase):
@@ -57,6 +57,24 @@ class DisplayShapingTests(unittest.TestCase):
             shape_arabic_runs('a', self.font, 'hi')
         with self.assertRaisesRegex(ValueError, 'Unsupported script'):
             shape_arabic_runs('漢', self.font, 'ar')
+
+
+class JapaneseScriptContractTests(unittest.TestCase):
+    def test_mixed_japanese_retains_scripts_punctuation_and_complete_spans(self):
+        text = 'VN 漢字・かな カナ!'
+        source = dict(logical=text, direction='ltr', startUtf16=0)
+        runs = script_runs(source, 'Hani', SCRIPT_SETS['ja'])
+        self.assertEqual([r['script'] for r in runs], ['Latn', 'Hani', 'Hira', 'Kana'])
+        self.assertEqual(''.join(r['logical'] for r in runs), text)
+        self.assertEqual(runs[-1]['endUtf16'], len(text.encode('utf-16-le')) // 2)
+        self.assertTrue(all(a['endUtf16'] == b['startUtf16'] for a, b in zip(runs, runs[1:])))
+
+    def test_japanese_exception_does_not_expand_other_locale_script_contracts(self):
+        source = dict(logical='かな', direction='ltr', startUtf16=0)
+        with self.assertRaisesRegex(ValueError, 'Unsupported script'):
+            script_runs(source, 'Hani')
+        with self.assertRaisesRegex(ValueError, 'Unsupported script'):
+            script_runs(dict(source, logical='Ж'), 'Arab', SCRIPT_SETS['ja'])
 
 
 if __name__ == '__main__':

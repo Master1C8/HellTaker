@@ -1,0 +1,47 @@
+{
+  "locale": "sw",
+  "job": "evidence/cli-editorial-review-001/sw",
+  "reportSha256": "fb869197d5d60ef16cdd161e8d7ef8e08578b0b78f9f5a8b206443a635205fb1",
+  "targetSha256": "a2485bebd21b724f7554eceab5ee51c930f98ad4ba09943a692713305ad111cb",
+  "glossarySha256": "74f4b64e14ac0bc225f92c9d7408d8414937039bba1f1c1c03401820d5f784c9",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "cycle": "evidence/sw/cycle-003",
+  "accepted": [
+    {
+      "id": "local/9_2.json:L0006",
+      "source": "YOUR EGO. YOUR GREED. YOUR LUST. YOU ARE YOUR OWN TORTURER.",
+      "before": "NAFSI YAKO. UCHOYO WAKO. TAMAA ZAKO ZA NGONO. WEWE NDIWE MTESEJI WAKO MWENYEWE.",
+      "after": "NAFSI YAKO. UCHOYO WAKO. TAMAA ZAKO ZA NGONO. WEWE NDIWE MTESAJI WAKO MWENYEWE.",
+      "reason": "The source says “your own torturer.” The agent noun derived from tesa is mtesaji; MTESEJI is misspelled. Correcting it also agrees with the established glossary spelling."
+    }
+  ],
+  "reviewedSceneIds": [
+    "local/9_2.json:L0001",
+    "local/9_2.json:L0002",
+    "local/9_2.json:L0003",
+    "local/9_2.json:L0004",
+    "local/9_2.json:L0005",
+    "local/9_2.json:L0006",
+    "local/9_2.json:L0007",
+    "local/9_2.json:L0008",
+    "local/9_2.json:L0009",
+    "local/9_2.json:L0010",
+    "local/9_2.json:L0011"
+  ],
+  "authorMethod": "Approved glossary reused on unchanged hash, including ht-019 Pepo Mtesaji; complete chain explanation exchange read. Correct the agent noun tesa -> mtesaji while preserving all other clauses and uppercase voice.",
+  "resourcePreflight": "All complete affected dialogue consumer blocks passed current static font budgets; final native/readability acceptance remains pending.",
+  "status": "Explicit author corrections applied; independent delta pending",
+  "priorReview": {
+    "semanticReview": "evidence/sw/cycle-002/semantic-review.json",
+    "closureManifest": "evidence/sw/cycle-002/closure/manifest.json",
+    "independentReport": "evidence/cli-editorial-review-001/sw/report.json",
+    "translationSnapshot": "evidence/sw/cycle-003/prior-target.json",
+    "wordingSnapshot": "evidence/sw/cycle-003/prior-wording.json",
+    "semanticReviewSha256": "24f81fa16357853abb039d70fbe4487641e8482c288af209eabc5ed2802a52bb",
+    "closureManifestSha256": "49dad0a9c010a497a6a5b8527afc3693e5e686e4c5a0bbd6f74db2ac804e815b",
+    "independentReportSha256": "fb869197d5d60ef16cdd161e8d7ef8e08578b0b78f9f5a8b206443a635205fb1",
+    "translationSnapshotSha256": "a2485bebd21b724f7554eceab5ee51c930f98ad4ba09943a692713305ad111cb",
+    "wordingSnapshotSha256": "467a7e064b94c75821b0f6e6c28ec135c89fd60c0d530ad1634d19f1067706ec"
+  },
+  "writeBoundary": "Per-file atomic replacements, caught failures restore both originals. Hard termination is not a transaction; exact before images retained. Pair recompiled after writes."
+}

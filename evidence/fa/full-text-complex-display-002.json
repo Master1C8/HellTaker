@@ -1,0 +1,137 @@
+{
+  "locale": "fa",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "inputs": {
+    "resources/source.json": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
+    "translations/fa/translation.json": "0d913fc0088a6010b204ab918556fe1307e10fde0a086f6bd1d3e7c8e1d5a639",
+    "translations/fa/wording.json": "7e0467e68d3655d79b0d4f23ea8ee5dc647f52cc8af9b17019862b4a6d0a5085",
+    "translations/fa/initial-translation.json": "42ec8473c57c3bd49f9138630eb0b4dcb10048ff3ed2cb634fc1bb6ff2fbff34",
+    "translations/fa/initial-wording.json": "e027e354d0e4bcf8704cd9ec4c4b8bff22a4ab0222860a7e0a6cb79207394064",
+    "data/games/helltaker/locales/fa.json": "2e37fe360265024f87217e67cc51a07ec2680e0e740fd55e35547cc157de6d40",
+    "resources/initial-text-classification.json": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+    "evidence/display-consumer-bindings-04.json": "3d9b1dc125fbf66c642d2b9eebd5c39d2d94ebfbf6d2c9402093b3275ab35ba6",
+    "evidence/native-layout-inventory-01.json": "fb9738909fe6942e6dc29516bbe9d23dd1bc09aab7601aaae886afd4dea9ee5c",
+    "evidence/unity-discovery-v2/source-files.json": "5e6fbe473234e9185e41a6cb497c6536be799525121742d984bc8e37ae0c9863",
+    "tools/prepare_full_text_complex_display.py": "8e45b0ced084c40d02300722efaa46574dbba1452fbb037e57af8be624c24c82",
+    "helltaker_localization/display_compiler.py": "ed2b012d4fb07bc3f1276854f2f7999b500fb85bcc75c2208a9467a1f646a235",
+    "helltaker_localization/display_layout.py": "2a2934e9a3b9483bc978a825b7f8d5d6ff0db9de1c8b6803bc26df5529681d74",
+    "helltaker_localization/display_shaping.py": "fc6c8d3fa1356bec878560de79283912c7d8f52fc3ed04dcdedbea05d566b460",
+    "helltaker_localization/display_baking.py": "4fa117db6dcad137ea73e70a9cb4dc964b1fe26de61033c6659116fd2fc42d55",
+    "helltaker_localization/font_normalization.py": "51ad232b28145b629599f3068579aaec7b0b831b7533f23efd195a14f3cc735c",
+    "helltaker_localization/core.py": "4e7c92db6e262cdff588dbb99cfbb0c85e955d91d0553cd7231f90a2de9e071b",
+    "requirements-native.lock": "a889025a862a2f2b15ee5cf83a2a7642bc6fd4222116c398cb8a1cf9863e0322",
+    "tools/compile_translation.py": "3b4027fbb8e1a972353fe03efee03ae51013c0bb6de73e6ca260d6c5101a3da8",
+    "tools/compile_initial_wording.py": "3ae4dffb3f76d841dd964c671e6c36b99e5ac26987f584b582df0c874cd38c11",
+    "tools/classify_initial_text.py": "fa202dc3b8288b7a95c06d809a97fc087a65a0d1d9911407921b13b2e047637e"
+  },
+  "runtimeVersions": {
+    "python": "3.14.6",
+    "UnityPy": "1.25.4",
+    "fontTools": "4.60.2",
+    "uharfbuzz": "0.57.0",
+    "harfbuzz": "15.0.0",
+    "icu": [
+      78,
+      1,
+      0,
+      0
+    ],
+    "unicode": [
+      17,
+      0,
+      0,
+      0
+    ]
+  },
+  "status": "All bound text compiled to font-specific shaped carriers; static only, no native acceptance",
+  "counts": {
+    "externalLogical": 565,
+    "boundExternal": 562,
+    "unboundLogical": 3,
+    "bodyBlocks": 402,
+    "initialDisplay": 404,
+    "initialProtected": 331,
+    "initialRenderingGroups": 11,
+    "inlineFields": 169
+  },
+  "fontFamilies": {
+    "358": "VN Full fa Body",
+    "359": "VN Full fa Display"
+  },
+  "fontMetrics": {
+    "358": {
+      "ascent": 1035,
+      "descent": -587,
+      "lineGap": 0
+    },
+    "359": {
+      "ascent": 2300,
+      "descent": -1300,
+      "lineGap": 0
+    }
+  },
+  "donorNormalization": {
+    "358": {
+      "sourceSha256": "f3615b08cc3d78409474c28ed7c9e0fb5cc42435e12080a385e1a4163ab46708",
+      "targetSha256": "e9dcb2b502a53610381e2c55b2b5e334ba7ebb3a11da6210ab772f8ab814d21e",
+      "targetCapHeight": 587,
+      "targetUnitsPerEm": 1024,
+      "donorCapHeight": 1334,
+      "donorUnitsPerEm": 2048,
+      "requestedScale": 0.8800599700149925,
+      "actualScale": 0.8798828125,
+      "method": "Scale all glyph outlines, advances and layout positioning tables together; restore donor unitsPerEm so shaping uses the normalized proportions.",
+      "changed": true,
+      "normalizedSha256": "d9aab631a79585e16928a70be3f6dde6062a4fcd936daf165c29a4930616822a",
+      "capErrorTargetUnits": 0.0
+    },
+    "359": {
+      "sourceSha256": "f3615b08cc3d78409474c28ed7c9e0fb5cc42435e12080a385e1a4163ab46708",
+      "targetSha256": "f3615b08cc3d78409474c28ed7c9e0fb5cc42435e12080a385e1a4163ab46708",
+      "targetCapHeight": 1334,
+      "targetUnitsPerEm": 2048,
+      "donorCapHeight": 1334,
+      "donorUnitsPerEm": 2048,
+      "requestedScale": 1.0,
+      "actualScale": 1.0,
+      "method": "Scale all glyph outlines, advances and layout positioning tables together; restore donor unitsPerEm so shaping uses the normalized proportions.",
+      "changed": false,
+      "normalizedSha256": "f3615b08cc3d78409474c28ed7c9e0fb5cc42435e12080a385e1a4163ab46708",
+      "capErrorTargetUnits": 0
+    }
+  },
+  "fontSha256": {
+    "358": "5f84a5468eb148a24521b8a6a8abc03f3bbdfd184f352855e35f5548430b79f3",
+    "359": "8ef8540ab20570492cf19c844250e44a8c6a55539c9bb39095cc698ea54c8353"
+  },
+  "donor": "Original embedded Amiri font 359",
+  "budgets": {
+    "body": "960x120, two explicit 60px cells; existing complex-script sizes 36..24",
+    "other": "Intrinsic whole-string measurement at actual serialized size; no screen-fit claim"
+  },
+  "files": {
+    "preserved-nodes.json": "05f1c5a49532d6da71b0a8af2edc91fb4b9148d309f9ef7f39918e7d416b8d59",
+    "body-blocks.json": "53c62d9a4bca8005ac028bbf91316c004cb5f467c70b0089765087a6c6efa2db",
+    "inline-bindings.json": "87dc166a9d52acf2b3946a2e73463295fa20f4d0b5728ea280620a3c3b270286",
+    "inline-encoded.json": "7242132ef084864d56b28ecf22e7ecfe63510e4e8ea59fe7b8c72564c84cebff",
+    "unbound-logical.json": "16f1b65bda5e24b3512597a05be50416b0ff862bfd9239d238e86b93059a9268",
+    "control-nodes.json": "da90191ce88959c14d7769cb13faf79e83cf20a517b6bd805cc154494345b725",
+    "body-encoded.json": "af9803e3b755e7e0f56180ca627d3b3c9d2049498ca0848a5543d7f89b6c1466",
+    "compilation.json": "5e9ce091c4e3c85a5f00c03ededc1968ac49ed4732ad708fe2dee193390dcf56",
+    "initial-bindings.json": "04e9f9434f2fdadab3bc8a4668bb6a90e4578f18aecc631b8f0094e86206e3b8",
+    "initial-encoded.json": "03b508fb72b46ca87ce18e7d24e9b89490a5f10facba232104ede27faf548691",
+    "donor-358.ttf": "d9aab631a79585e16928a70be3f6dde6062a4fcd936daf165c29a4930616822a",
+    "donor-359.ttf": "f3615b08cc3d78409474c28ed7c9e0fb5cc42435e12080a385e1a4163ab46708",
+    "font-359.ttf": "8ef8540ab20570492cf19c844250e44a8c6a55539c9bb39095cc698ea54c8353",
+    "font-358.ttf": "5f84a5468eb148a24521b8a6a8abc03f3bbdfd184f352855e35f5548430b79f3"
+  },
+  "limits": [
+    "Original outlines, advances and cmap entries preserved; added positioned PUA clusters are font-bound.",
+    "No native bold, non-body effective UI budget, readability, platform or release acceptance.",
+    "Three unbound source rows retained logically; no renderer or default font guessed.",
+    "Repeated initial renderings share compilation, every one of the 404 stable IDs stays explicitly mapped."
+  ],
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false
+}

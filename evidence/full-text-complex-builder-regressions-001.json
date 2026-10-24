@@ -1,0 +1,30 @@
+{
+  "status": "passed actual full-corpus deterministic display/native rebuilds and boundary-specific negative controls",
+  "positive": {
+    "locale": "fa",
+    "display": "All files including both normalized donors, PUA fonts, logical maps and metadata equal a fresh full compilation byte-for-byte",
+    "native": "Every delivered payload and report equals a fresh native composition byte-for-byte",
+    "counts": {
+      "externalLogical": 565,
+      "boundExternal": 562,
+      "unboundLogical": 3,
+      "bodyBlocks": 402,
+      "initialDisplay": 404,
+      "initialProtected": 331,
+      "initialRenderingGroups": 11,
+      "inlineFields": 169,
+      "externalProtected": 21,
+      "tables": 47,
+      "nativeScenes": 30,
+      "verifiedInitialFields": 735,
+      "fontObjectsChanged": 2
+    }
+  },
+  "negativeTamper": "Candidate payload/report differs from verified rebuild: candidate.json",
+  "negativeWrongLocale": "Wrong corpus/pack identity",
+  "negativePartialDelivery": "Failure after external tables and before first native scene leaves no candidate.json success receipt. Partial files are not accepted; no cross-file rollback claim.",
+  "boundaries": "Actual source/glossary parsing, all 402 body blocks, all bound inline and 404 initial text encodings, full two-font preparation and native readback. Only final destination write replaced for fault injection. No game/runtime/visual acceptance.",
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false
+}

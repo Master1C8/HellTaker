@@ -12,7 +12,12 @@ from fontTools.unicodedata import script
 LOCALES = {'ar': ('rtl', 'Arab'), 'fa': ('rtl', 'Arab'),
            'he': ('rtl', 'Hebr'), 'hi': ('ltr', 'Deva'), 'th': ('ltr', 'Thai'),
            'ru': ('ltr', 'Cyrl'), 'fr': ('ltr', 'Latn'), 'es': ('ltr', 'Latn'), 'es-419': ('ltr', 'Latn'), 'de': ('ltr', 'Latn'), 'it': ('ltr', 'Latn'), 'pt-BR': ('ltr', 'Latn'), 'nl': ('ltr', 'Latn'), 'pl': ('ltr', 'Latn'), 'cs': ('ltr', 'Latn'), 'ro': ('ltr', 'Latn'), 'hu': ('ltr', 'Latn'), 'tr': ('ltr', 'Latn'),
-           'id': ('ltr', 'Latn'), 'fil': ('ltr', 'Latn'), 'sw': ('ltr', 'Latn')}
+           'id': ('ltr', 'Latn'), 'fil': ('ltr', 'Latn'), 'sw': ('ltr', 'Latn'),
+           'vi': ('ltr', 'Latn'), 'uk': ('ltr', 'Cyrl'), 'bg': ('ltr', 'Cyrl'),
+           'sr': ('ltr', 'Cyrl'), 'el': ('ltr', 'Grek'), 'zh': ('ltr', 'Hani'),
+           'zh-TW': ('ltr', 'Hani'), 'ja': ('ltr', 'Hani'), 'ko': ('ltr', 'Hang')}
+
+SCRIPT_SETS = {'ja': frozenset(('Latn', 'Hani', 'Hira', 'Kana'))}
 
 PARAGRAPH_SEPARATORS = '\n\r\v\f\x85\u2028\u2029\x1c\x1d\x1e'
 
@@ -103,7 +108,7 @@ class IcuBidi:
             self.lib.ubidi_close(handle)
 
 
-def script_runs(run, primary_script):
+def script_runs(run, primary_script, allowed_scripts=None):
     """Split one bidi run without dropping common/inherited characters.
 
     The bounded donor contract permits Latin plus the locale script. Common and
@@ -113,7 +118,8 @@ def script_runs(run, primary_script):
     text = run['logical']
     kinds = [script(c) for c in text]
     strong = [k for k in kinds if k not in ('Zyyy', 'Zinh')]
-    if any(k not in ('Latn', primary_script) for k in strong):
+    allowed = allowed_scripts if allowed_scripts is not None else ('Latn', primary_script)
+    if any(k not in allowed for k in strong):
         raise ValueError('Unsupported script in locale shaping run')
     current = strong[0] if strong else primary_script
     resolved = []
@@ -141,7 +147,7 @@ def shape_runs(text, font_bytes, locale, line_range=None):
     direction, primary = LOCALES[locale]
     icu = IcuBidi()
     bidi_runs = icu.runs(text, direction, line_range)
-    runs = [part for run in bidi_runs for part in script_runs(run, primary)]
+    runs = [part for run in bidi_runs for part in script_runs(run, primary, SCRIPT_SETS.get(locale))]
     face = hb.Face(font_bytes)
     font = hb.Font(face)
     font.scale = (face.upem, face.upem)

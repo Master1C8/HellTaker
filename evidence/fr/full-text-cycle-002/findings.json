@@ -1,0 +1,59 @@
+{
+  "locale": "fr",
+  "reviewedRowsSha256": "33b4202edaf3e4c097ac014d74fc2422d132033db47a7bce22a9fb71bdcc0c5f",
+  "findings": [
+    {
+      "id": "local/6h.json:L0018",
+      "source": "You had enough. You decided to follow Zdrada's advice and killed yourself on the spikes.",
+      "before": "Vous en aviez assez. Vous décidâtes de suivre le conseil de Zdrada et de vous tuer sur les pointes.",
+      "after": "Vous en aviez assez. Vous décidâtes de suivre le conseil de Zdrada et mîtes fin à vos jours sur les pointes.",
+      "reason": "The source explicitly narrates the completed suicide: “decided to follow Zdrada's advice and killed yourself”. The target places both actions under “décidâtes”, stating only a decision to kill yourself. Preserve the enacted lethal outcome, also confirmed by the branch's restart control 666."
+    }
+  ],
+  "conceptContextIds": [
+    "local/6h.json:L0001",
+    "local/6h.json:L0002",
+    "local/6h.json:L0003",
+    "local/6h.json:L0004",
+    "local/6h.json:L0005",
+    "local/6h.json:L0006",
+    "local/6h.json:L0007",
+    "local/6h.json:L0008",
+    "local/6h.json:L0009",
+    "local/6h.json:L0010",
+    "local/6h.json:L0011",
+    "local/6h.json:L0012",
+    "local/6h.json:L0013",
+    "local/6h.json:L0014",
+    "local/6h.json:L0015",
+    "local/6h.json:L0016",
+    "local/6h.json:L0017",
+    "local/6h.json:L0018",
+    "local/7.json:L0001",
+    "local/7.json:L0002",
+    "local/7.json:L0003",
+    "local/7.json:L0004",
+    "local/7.json:L0005",
+    "local/7.json:L0006",
+    "local/7.json:L0007",
+    "local/m.json:L0003",
+    "local/m.json:L0004",
+    "local/m.json:L0005",
+    "local/m.json:L0006",
+    "local/m.json:L0007",
+    "local/m.json:L0008",
+    "local/m.json:L0009",
+    "local/m.json:L0010",
+    "localHM/hm_5.json:L0004",
+    "localHM/hm_5.json:L0005",
+    "localHM/hm_m.json:L0001",
+    "localHM/hm_m.json:L0002",
+    "localHM/hm_m.json:L0003"
+  ],
+  "nontranslatableContextIds": [],
+  "affectedCases": [
+    "skip-meta"
+  ],
+  "decision": "evidence/cli-editorial-review-001/fr/author-decision.json",
+  "decisionSha256": "bf7acfd1cf694ca8598783f268fd57196b8082f0eb6889014e3f40dbfcc58158"
+}

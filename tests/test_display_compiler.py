@@ -65,6 +65,17 @@ class DisplayCompilerTests(unittest.TestCase):
         with self.assertRaisesRegex(LayoutOverflow,'Final shared font metrics exceed consumer height: node0'):
             compile_carrier(table,core.sha(table),blocks,self.target,self.arabic,'ar',changed)
 
+    def test_distinct_role_families_keep_identical_carrier_geometry(self):
+        blocks = [self.block('مرحبا')]
+        budgets = {'node0': [LayoutBudget(500, 200, 80, 36)]}
+        results = [compile_blocks(blocks, self.target, self.arabic, 'ar', budgets,
+                                  font_family=family)
+                   for family in ['VN Full ar Body', 'VN Full ar Display']]
+        names = [TTFont(BytesIO(r[2]))['name'].getDebugName(1) for r in results]
+        self.assertEqual(names, ['VN Full ar Body', 'VN Full ar Display'])
+        self.assertEqual(results[0][1], results[1][1])
+        self.assertEqual(results[0][3], results[1][3])
+
     def test_mixed_native_sizes_share_pool_and_check_each_cell(self):
         blocks=[self.block('ABC','header'),self.block('ABC','choice',1)]
         sizes={'header':40,'choice':30}
