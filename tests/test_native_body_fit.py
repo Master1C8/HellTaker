@@ -1,0 +1,37 @@
+from pathlib import Path
+import hashlib
+import unittest
+
+from tools.plan_native_body_fit import RasterAdvances, reflow
+
+ROOT = Path(__file__).resolve().parents[1]
+FONT = ROOT / 'build/ja-full-text-font-001/font-358.ttf'
+TEXT = 'みんな、あんたがサングラスを外すのを見たことがないってさ。どうして？'
+
+
+class NativeBodyFitTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.font = FONT.read_bytes()
+        cls.model = RasterAdvances(cls.font)
+
+    def test_bound_scale_exposes_overflow_hidden_by_local_unit_metrics(self):
+        self.assertLessEqual(self.model.width(TEXT, 36, 1), 960)
+        self.assertEqual(self.model.width(TEXT, 36, 2/3), 646)
+        self.assertGreater(self.model.width(TEXT, 36, 2/3), 960*2/3)
+
+    def test_reflow_preserves_full_text_and_font_and_keeps_punctuation_attached(self):
+        before = hashlib.sha256(self.font).hexdigest()
+        lines, size = reflow([{'id': 'question', 'text': TEXT}], self.font, 'ja', self.model, 2/3)
+        self.assertEqual(size, 36)
+        self.assertEqual(len(lines), 2)
+        self.assertEqual(''.join(x['logical'] for x in lines), TEXT)
+        self.assertTrue(all(x['nativeRasterWidthPx'] <= 640 for x in lines))
+        self.assertTrue(all(not x['logical'].startswith(('？', '?', '。', '！', '!', '、')) for x in lines))
+        self.assertEqual(hashlib.sha256(self.font).hexdigest(), before)
+
+    def test_short_positive_and_unbreakable_negative_keep_same_model(self):
+        lines, _ = reflow([{'id': 'short', 'text': 'どうして？'}], self.font, 'ja', self.model, 2/3)
+        self.assertEqual(len(lines), 1)
+        with self.assertRaisesRegex(ValueError, 'No permitted plain-text carrier fits'):
+            reflow([{'id': 'long', 'text': 'X'*200}], self.font, 'ja', self.model, 2/3)

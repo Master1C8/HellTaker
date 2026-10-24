@@ -26,3 +26,17 @@ Regression: with valid foreground authorization and an otherwise valid locale
 archive, a locked console rejects for that reason, creates no capture directory,
 does not launch Unity, and leaves all 79 preview files unchanged. An unlocked
 fixture tests the guard's positive path, not actual native runtime acceptance.
+
+For ordinary dialogue states, matching background artwork alone does not allow
+input. Require fresh visible body text and the native continuation prompt through
+`tools.screenshot_dialogue_readiness`, alongside the existing PID/window and
+scene guards. Keep menu/choice/puzzle checks separate. Regression: the saved
+German opening with artwork but no text rejects; its later complete opening
+passes. This saved-frame check does not establish a successful live transition.
+
+When rebuilding plain dialogue carriers, bind the CanvasScaler and raster scale
+as well as local rectangle size. `tools.plan_native_body_fit` handles normal
+legacy UI.Text without changing authored wording or font bytes. Regression: the
+Japanese Justice question fits the 960-unit outline model, but its integer glyph
+advances occupy 646 pixels in a 640-pixel native box at scale 2/3. Reflow the
+complete logical text; keep closing punctuation attached and verify native output.
