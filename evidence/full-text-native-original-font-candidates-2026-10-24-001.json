@@ -1,0 +1,219 @@
+{
+  "status": "15 full-text static native candidates composed and reopened; no runtime/release acceptance",
+  "recipeSha256": "31121b728b1e20b213d14f4c649fa25e158eb302da64104f97fc8501963879ed",
+  "locales": {
+    "es": {
+      "path": "build/es-full-text-native-001/candidate.json",
+      "sha256": "34a55c5d1ac74006099ebd8b217332162c8372452f24e33e5d4cffbd424f0e90",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735
+      }
+    },
+    "es-419": {
+      "path": "build/es-419-full-text-native-001/candidate.json",
+      "sha256": "0fae9c964890e376c5d5f693b8d38da0a01337456910a1904e44efe751d60f38",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735
+      }
+    },
+    "pt-BR": {
+      "path": "build/pt-BR-full-text-native-001/candidate.json",
+      "sha256": "d0ff42925e17cb3f59be48f2362c4af65e48b87f28275e9a7b6588f8ffcb25c7",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735
+      }
+    },
+    "de": {
+      "path": "build/de-full-text-native-001/candidate.json",
+      "sha256": "d5649125b4f140a4fe3b5fe725fb0cde20578592645d950147a4e6c00e88c582",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735
+      }
+    },
+    "fr": {
+      "path": "build/fr-full-text-native-001/candidate.json",
+      "sha256": "10b22e7c98ac7da4b113f24bfe6b583562181e7ffeadafb090e08ac24dee9d9d",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735
+      }
+    },
+    "tr": {
+      "path": "build/tr-full-text-native-001/candidate.json",
+      "sha256": "8efe2609df0b3212185db5b19ad6530a8b7f55b6d07e584d4e680a783ad58e47",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735
+      }
+    },
+    "pl": {
+      "path": "build/pl-full-text-native-001/candidate.json",
+      "sha256": "059e8a5b3c39dd32cd9f4f3937738b637da2c889aebb5117456e06a044c9f4bb",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735
+      }
+    },
+    "it": {
+      "path": "build/it-full-text-native-001/candidate.json",
+      "sha256": "d53550b8988e97d990584281178bc570f61469828929c267d82a368483380e2a",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735
+      }
+    },
+    "id": {
+      "path": "build/id-full-text-native-001/candidate.json",
+      "sha256": "78e4a7cf5de912e3a46fdda99fbd2623b7aabd89921d5dee4b108dca15498784",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735
+      }
+    },
+    "cs": {
+      "path": "build/cs-full-text-native-001/candidate.json",
+      "sha256": "44c0060f12299d21958b56adc949b6c5eda54be1870eac5faf4eb52e1b0b80a7",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735
+      }
+    },
+    "hu": {
+      "path": "build/hu-full-text-native-001/candidate.json",
+      "sha256": "1cbb2e15f6ae4aec83f79f0c1b13de2c546acc5d739dd355de241aca11c95bb6",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735
+      }
+    },
+    "nl": {
+      "path": "build/nl-full-text-native-001/candidate.json",
+      "sha256": "2a70a51d1be342ee01c9abf59eb9773e5af04372b18e50bf2082e9a92352e49e",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735
+      }
+    },
+    "ro": {
+      "path": "build/ro-full-text-native-001/candidate.json",
+      "sha256": "870b0ebdbc784fa955b3bb220f423984aa3767794a5af326c5bdfdd5a2980060",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735
+      }
+    },
+    "fil": {
+      "path": "build/fil-full-text-native-001/candidate.json",
+      "sha256": "7bc716a28ce0adfc6e3ce3886aa1feb5498bed78edb96e10bc5c329ec779da8f",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735
+      }
+    },
+    "sw": {
+      "path": "build/sw-full-text-native-001/candidate.json",
+      "sha256": "623b10f19dbb0cfa38f5cbce02739239e0ee49b164abee831820e59f1e562892",
+      "counts": {
+        "externalVisible": 565,
+        "externalProtected": 21,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "remappedBodies": 402,
+        "tables": 47,
+        "nativeScenes": 30,
+        "verifiedInitialFields": 735
+      }
+    }
+  },
+  "texturesChanged": false,
+  "gameLaunched": false,
+  "gameWrites": false
+}

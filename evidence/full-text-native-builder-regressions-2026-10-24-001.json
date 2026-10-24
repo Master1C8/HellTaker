@@ -1,0 +1,15 @@
+{
+  "status": "passed actual-data composition, rebuild, positive and negative controls",
+  "positive": "Spanish delivered candidate equals independent deterministic rebuild byte-for-byte including complete report",
+  "negativePayload": "Candidate payload/report differs from verified rebuild: files/local/m1.json",
+  "negativeWrongLocale": "Wrong draft pack",
+  "negativeSideEffects": "Wrong-locale guard rejected before creating output; no game files written",
+  "objectWriteRegression": "Initial attempts stopped before output on level21:62 old-reader bytes. save_typetree return bytes now bind expected mutation; full reopened typetree and all unselected objects verified. No check removed.",
+  "tests": "12 dialogue-row/scene/initial-text tests passed",
+  "versions": {
+    "UnityPy": "1.25.4",
+    "fontTools": "4.60.2"
+  },
+  "runtime": "not run",
+  "texturesChanged": false
+}

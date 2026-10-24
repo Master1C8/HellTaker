@@ -1,0 +1,386 @@
+{
+  "status": "All 6030 dialogue body blocks across 15 original-font locales fit the static model; not native acceptance.",
+  "inputs": {
+    "tools/plan_full_text_original_fonts.py": "9b85ca25f89c0da7886e14c7f621592dc64eb58c1d489734cfb115d866f5f24f",
+    "helltaker_localization/display_shaping.py": "394e8232cf97b071e6f506b038c03263cf5cd290e170d525eff13aaefb2700c7",
+    "helltaker_localization/display_layout.py": "2a2934e9a3b9483bc978a825b7f8d5d6ff0db9de1c8b6803bc26df5529681d74",
+    "helltaker_localization/core.py": "4e7c92db6e262cdff588dbb99cfbb0c85e955d91d0553cd7231f90a2de9e071b",
+    "requirements-native.lock": "a889025a862a2f2b15ee5cf83a2a7642bc6fd4222116c398cb8a1cf9863e0322"
+  },
+  "coverageInventory": "evidence/full-text-font-coverage-2026-10-24-003.json",
+  "coverageInventorySha256": "14c3486642031f257800d75cdd78b94eddc54ea99640933234ce1c8eec477263",
+  "runtimeVersions": {
+    "python": "3.14.6",
+    "uharfbuzz": "0.57.0",
+    "harfbuzz": "15.0.0",
+    "icu": [
+      78,
+      1,
+      0,
+      0
+    ],
+    "unicode": [
+      17,
+      0,
+      0,
+      0
+    ]
+  },
+  "tests": {
+    "command": ".venv-localization/bin/python -m unittest tests.test_display_shaping tests.test_display_layout",
+    "result": "passed",
+    "tests": 12,
+    "boundary": "Actual ICU/HarfBuzz/embedded-font shaping and explicit layout budgets; no Unity launch."
+  },
+  "locales": {
+    "es": {
+      "path": "evidence/es/full-text-original-font-layout-002.json",
+      "sha256": "a04c0a0a5e24703259309af80c909ce3b89e7d23bbe5fa24b8d13bc104b8fad0",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "bodySizeDistribution": {
+        "36": 399,
+        "30": 1,
+        "34": 2
+      },
+      "status": "all bodies fit static model; other roles measured only"
+    },
+    "es-419": {
+      "path": "evidence/es-419/full-text-original-font-layout-002.json",
+      "sha256": "5f26f5e1b21a0a0af64e92e66fc8f5c5e61942c48621af633213e14a599e9470",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "bodySizeDistribution": {
+        "36": 400,
+        "30": 1,
+        "34": 1
+      },
+      "status": "all bodies fit static model; other roles measured only"
+    },
+    "pt-BR": {
+      "path": "evidence/pt-BR/full-text-original-font-layout-002.json",
+      "sha256": "ea74cd52d2be9008be36b6407ab992cecb7de3b8f0a0c1f9e128f62a2accd048",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "bodySizeDistribution": {
+        "36": 400,
+        "32": 1,
+        "34": 1
+      },
+      "status": "all bodies fit static model; other roles measured only"
+    },
+    "de": {
+      "path": "evidence/de/full-text-original-font-layout-002.json",
+      "sha256": "e741b368bd4a1f72d4b563a7e8537d45db8ecd9b62a32b490c2ef4c30657838b",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "bodySizeDistribution": {
+        "36": 398,
+        "34": 3,
+        "32": 1
+      },
+      "status": "all bodies fit static model; other roles measured only"
+    },
+    "fr": {
+      "path": "evidence/fr/full-text-original-font-layout-002.json",
+      "sha256": "b50330881fea7ca7b07a56594bc49ddd4b115226f83698d7e321625697fa2fec",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "bodySizeDistribution": {
+        "36": 391,
+        "30": 4,
+        "34": 5,
+        "32": 2
+      },
+      "status": "all bodies fit static model; other roles measured only"
+    },
+    "tr": {
+      "path": "evidence/tr/full-text-original-font-layout-002.json",
+      "sha256": "394062cf9b7d9135f129b1171e491857ac32a59d857b80672c2acfe66cc8706a",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "bodySizeDistribution": {
+        "36": 400,
+        "32": 1,
+        "30": 1
+      },
+      "status": "all bodies fit static model; other roles measured only"
+    },
+    "pl": {
+      "path": "evidence/pl/full-text-original-font-layout-002.json",
+      "sha256": "6f78084550118b8102e3d648c29c20a09fd7904982b888876eb69267dc2987db",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "bodySizeDistribution": {
+        "36": 399,
+        "34": 2,
+        "28": 1
+      },
+      "status": "all bodies fit static model; other roles measured only"
+    },
+    "it": {
+      "path": "evidence/it/full-text-original-font-layout-002.json",
+      "sha256": "d7f5a1a07bbce2cdee809ae8b481fa1e27ebeb3f95c876f23b921ad83f583333",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "bodySizeDistribution": {
+        "36": 399,
+        "32": 1,
+        "30": 1,
+        "34": 1
+      },
+      "status": "all bodies fit static model; other roles measured only"
+    },
+    "id": {
+      "path": "evidence/id/full-text-original-font-layout-003.json",
+      "sha256": "d1801ccc6fdb85eaaccf145298ac2e9309e7b6942f9967cb436d4cafb4feb53c",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "bodySizeDistribution": {
+        "36": 395,
+        "32": 2,
+        "30": 1,
+        "34": 3,
+        "28": 1
+      },
+      "status": "all bodies fit static model; other roles measured only"
+    },
+    "cs": {
+      "path": "evidence/cs/full-text-original-font-layout-002.json",
+      "sha256": "af537903f597d26a719f8d8037e3e05eb7f7ac852df5876000831c95310d626a",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "bodySizeDistribution": {
+        "36": 401,
+        "32": 1
+      },
+      "status": "all bodies fit static model; other roles measured only"
+    },
+    "hu": {
+      "path": "evidence/hu/full-text-original-font-layout-002.json",
+      "sha256": "623c84576c685834f70640623fb7d6eab5b911c0c4727a192529fe0ac256b9ea",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "bodySizeDistribution": {
+        "36": 401,
+        "32": 1
+      },
+      "status": "all bodies fit static model; other roles measured only"
+    },
+    "nl": {
+      "path": "evidence/nl/full-text-original-font-layout-002.json",
+      "sha256": "2856e63573bca35f02b8c200f1927298a524e0f75b87273cda70f82a12c3d974",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "bodySizeDistribution": {
+        "36": 400,
+        "34": 1,
+        "28": 1
+      },
+      "status": "all bodies fit static model; other roles measured only"
+    },
+    "ro": {
+      "path": "evidence/ro/full-text-original-font-layout-002.json",
+      "sha256": "01286a9bcdf6b2f286fc292fa09d687e30a2b0793b47c8554c663772b0e6c606",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "bodySizeDistribution": {
+        "36": 399,
+        "34": 2,
+        "32": 1
+      },
+      "status": "all bodies fit static model; other roles measured only"
+    },
+    "fil": {
+      "path": "evidence/fil/full-text-original-font-layout-003.json",
+      "sha256": "01615f7d375a78fd8d9c2e3d72fa3d7f8b359158f4661cb7e4ccf056598f8756",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "bodySizeDistribution": {
+        "36": 389,
+        "28": 2,
+        "30": 5,
+        "34": 6
+      },
+      "status": "all bodies fit static model; other roles measured only"
+    },
+    "sw": {
+      "path": "evidence/sw/full-text-original-font-layout-003.json",
+      "sha256": "d66f96220eb134a97147198d118197bab599ff37bab78dd0bfa0d3e9b2a0e5a1",
+      "counts": {
+        "externalRecords": 565,
+        "initialDisplay": 404,
+        "initialPreserved": 331,
+        "bodyBlocks": 402,
+        "planned": 402,
+        "overflow": 0,
+        "measuredOtherConsumers": 1634,
+        "controlOnlyNodes": 18,
+        "preservedNodes": 19
+      },
+      "bodySizeDistribution": {
+        "36": 400,
+        "32": 1,
+        "34": 1
+      },
+      "status": "all bodies fit static model; other roles measured only"
+    }
+  },
+  "unresolved": [],
+  "totals": {
+    "locales": 15,
+    "authoredOccurrences": 14535,
+    "bodyBlocks": 6030,
+    "plannedBodyBlocks": 6030,
+    "overflowBodyBlocks": 0,
+    "measuredOtherConsumers": 24510
+  },
+  "checks": [
+    "All body/control/preserved nodes accounted for.",
+    "Every planned record and complete UTF-16 line span reproduces unchanged source-aligned authored text.",
+    "All 735 initial objects and every non-body external consumer measured with its bound original font.",
+    "No native bold, non-body screen fit, 3D scale, fallback or readability acceptance inferred."
+  ],
+  "next": "Complete remaining font-role extensions, compose full packages, and continue independent CLI reviews. Native UI/readability acceptance pending.",
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false,
+  "environmentRecovery": {
+    "initialFailure": "Project environment lacked uharfbuzz; initial test/planner imports failed before workload or report writes.",
+    "repair": "Installed one package, uharfbuzz 0.57.0, using uv in .venv-localization; pinned it in requirements-native.lock. Actual linked HarfBuzz is 15.0.0.",
+    "verificationInterpreter": ".venv-localization/bin/python (CPython 3.14.6)",
+    "summaryAttempt": "A summary script first used system python3 and failed on import before writing. It was rerun successfully with the project interpreter.",
+    "completedWorkload": "12 shaping/layout tests and all 15 complete corpus plans ran with the verified project interpreter."
+  },
+  "priorSummary": {
+    "path": "evidence/full-text-original-font-layout-2026-10-24-002.json",
+    "sha256": "08d91103cd41a0c7221a9f8008043c121ddf257c22137f8359b81ec8b9ff977f"
+  },
+  "reuseBoundary": "Fourteen unchanged own-locale plans retained; Indonesian replanned after accepted independent wording corrections."
+}

@@ -1,0 +1,40 @@
+{
+  "locale": "id",
+  "status": "clean",
+  "source_fingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "closure_manifest_sha256": "bb89ff6a33573b780d4dcd8623ce719bfc41e7ced6c93d636435482530b3c29b",
+  "review_rows_sha256": "c1b49a956a6223192d2b596c412e8c052ffd9dbaec42fd10af840a3273d2f81b",
+  "glossary_sha256": "582f2a18d6f60377e52dcd3b51034cc35b2c571e28736f2881d2df18efdae0b7",
+  "reviewed_count": 144,
+  "reviewed_ranges": [
+    {
+      "start_index": 0,
+      "end_index": 47,
+      "notes": "Complete English/current-target semantic read."
+    },
+    {
+      "start_index": 48,
+      "end_index": 95,
+      "notes": "Complete English/current-target semantic read, including corrected address and immediate dependencies."
+    },
+    {
+      "start_index": 96,
+      "end_index": 143,
+      "notes": "Complete English/current-target semantic read; corrected narrator greeting also checked as assembled consumer output."
+    }
+  ],
+  "extra_reviewed_ids": [],
+  "unread_ids": [],
+  "findings": [],
+  "needs_context": [],
+  "glossary_notes": "Read all 72 compact entries once, retaining character facts, collective agreement, address rules and reveal boundaries. No glossary corrections proposed.",
+  "regression_notes": [
+    "All manifest input and payload hashes verified before review and rechecked unchanged afterward. Locale-decision input hashes and target bindings also match.",
+    "Verified exact delta union, canonical row order and every assigned source/current-target value. All 144 assigned rows were read without truncation.",
+    "Only the two accepted address corrections differ from the prior target. Both preserve the diminutive without adding childhood; their complete consumer blocks remain coherent.",
+    "Verified prior evidence hashes and exact previous/current closure differences. Retained 638 unchanged rows without rereading the prior full closure; 30 removed dependencies remain recorded.",
+    "Read all 15 compact special-case invariants and locale decisions. Verified all 54 explicit mandatory regression rows remain unchanged and retain prior independent evidence. Source, glossary and consumer topology remain hash-bound.",
+    "Initial targets remain unchanged; all 735 classified occurrences are covered and all 331 protected initial values remain exact. Prior semantic evidence for distinct labels, inactive duplicates and leet substitutions is retained.",
+    "Read-only independent editorial delta review of build 6791993 only. Original textures excluded; font, layout, runtime, platform and release acceptance remain pending."
+  ]
+}
