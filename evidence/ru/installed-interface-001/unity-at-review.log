@@ -1,0 +1,15 @@
+Mono path[0] = '/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/MonoBleedingEdge/etc'
+Initialize engine version: 2019.2.9f1 (ebce4d76e6e8)
+[XR] Discovering subsystems at path /Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1
+Initializing Metal device caps: Apple M1
+Begin MonoManager ReloadAssembly
+- Completed reload, in  0.703 seconds
+UnloadTime: 13.204334 ms
+Curl error 7: Failed to connect to config.uca.cloud.unity3d.com port 443: Connection refused
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused

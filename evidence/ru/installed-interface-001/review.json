@@ -1,0 +1,59 @@
+{
+  "locale": "ru",
+  "steamBuildId": "6791993",
+  "authorization": "Owner explicitly requested installing Russian and launching the actual game; leave installed and running",
+  "installedPayloadVerification": "All 79 files match the delivered Russian ZIP after launch",
+  "archiveSha256": "c4fc450cab94996e5e6442a190705d532595919f996af3b8e97e3250ffc635ab",
+  "backup": "build/ru-installed-backup-001",
+  "process": "57256 57164 /Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/MacOS/Helltaker -show-screen-selector 0 -screen-fullscreen 0 -screen-width 1280 -screen-height 720 -logFile /Users/antonkrutov/Desktop/HellTaker/evidence/ru/installed-interface-001/unity.log",
+  "automatedResult": "pass",
+  "visualReview": {
+    "status": "pass",
+    "scope": "Opening prompt, Beelzebub introduction and main-menu buttons only",
+    "screens": {
+      "ru-01-opening.png": {
+        "sha256": "e3596458b464c7f51cac68eefffcdd568d48c510eaaa9f1a5cc617fafcea5e26",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "visualReview": "pass: readable Cyrillic, spaces and complete visible lines; no clipped text or missing-glyph boxes; no Steam notification in accepted frame"
+      },
+      "ru-02-introduction.png": {
+        "sha256": "60f53bbd9db403d020012ef139a879d0337f136e774a1c74cae5bb92244f9e76",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "visualReview": "pass: readable Cyrillic, spaces and complete visible lines; no clipped text or missing-glyph boxes; no Steam notification in accepted frame"
+      },
+      "ru-03-main-menu.png": {
+        "sha256": "ac9305278b64ad64485d74107ca74cf571c0684dc62512c28a50d31f58cb7f5e",
+        "dimensions": [
+          1280,
+          776
+        ],
+        "visualReview": "pass: readable Cyrillic, spaces and complete visible lines; no clipped text or missing-glyph boxes; no Steam notification in accepted frame"
+      }
+    }
+  },
+  "navigation": "Return advanced Russian opening to introduction and introduction to main menu; stopped with New Game selected without starting gameplay",
+  "initialLaunch": "Original PID handed launch to Steam; reconciled new exact executable PID before further interaction; no duplicate launch submitted",
+  "configurationDialog": "Original Unity launcher is English; Play clicked; no claim that this external launcher is localized",
+  "captureExceptions": "First Beelzebub observation contained transient Steam overlay; excluded and recaptured after it disappeared",
+  "saveProtection": "Installer writes only the 79 declared payload files; no new game, chapter selection or save editing performed. Ordinary game startup preference writes were not independently audited.",
+  "result": "pass for three observed screens; full Russian UI/gameplay, Examtaker and other locales remain unverified",
+  "selectionRestored": false,
+  "gameStopped": false,
+  "reason": "Owner expressly asked to install Russian and launch for use; Russian remains installed and game remains open in main menu",
+  "texturesChanged": false,
+  "logSnapshotSha256": "160e2f70625b1c5e680c34dd986a592e69181ac7479610e47158f16ce8f35d42",
+  "logErrors": [
+    "Curl error 7: Failed to connect to config.uca.cloud.unity3d.com port 443: Connection refused",
+    "Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused",
+    "Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused",
+    "Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused",
+    "Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused",
+    "Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused"
+  ]
+}

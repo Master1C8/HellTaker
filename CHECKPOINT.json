@@ -3233,7 +3233,15 @@
         "resourceMechanism": "original glyphs retained with full-role missing-glyph extensions",
         "currentLayout": "evidence/ru/full-text-extended-font-layout-001.json",
         "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-ru-text-draft.zip",
-        "archiveSha256": "c4fc450cab94996e5e6442a190705d532595919f996af3b8e97e3250ffc635ab"
+        "archiveSha256": "c4fc450cab94996e5e6442a190705d532595919f996af3b8e97e3250ffc635ab",
+        "runtimeObservation": {
+          "report": "evidence/ru/installed-interface-001/review.json",
+          "status": "Three actual installed-game screens visually passed; full-corpus acceptance remains pending",
+          "installedLocale": "ru",
+          "ownerAuthorizedForeground": true,
+          "gameLeftRunning": true,
+          "backup": "build/ru-installed-backup-001"
+        }
       }
     },
     "legacyDialogueEvidence": "dialogueLocalization retains earlier subset-specific evidence; it does not establish menu/settings or full-text release acceptance.",
