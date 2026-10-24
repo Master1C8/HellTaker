@@ -1,0 +1,37 @@
+{
+  "locale": "th",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "354c19aa4053fbccb2a2ab80422b48041ab1e07bb2034306e63467e7c7cb3741",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "บทที่ II - ปีศาจโหยหาความรัก",
+    "•  paus  •": "•  พักเกม  •",
+    "High": "สูง",
+    "res": "เล่นต่อ",
+    "•  REST4RT [R or RB]  •": "•  เริ่มใหม่ [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  คำแนะนำชีวิต [L or LB]  •",
+    "rest": "ข้าม",
+    "ext": "เมนูหลัก",
+    "mus": "เพลง",
+    "snd": "เสียง",
+    "XX. Chains of X": "XX. โซ่แห่ง X"
+  },
+  "decisions": {
+    "initialTitle": "Love-starved seeks affection, distinct from runtime approved lust epithet.",
+    "placeholders": "Verified native res/rest/ext consumers become resume/skip/main menu; all 150 High duplicates localized.",
+    "leet": "Two classified Latin letter/digit jokes use exact target-bound natural Thai adaptations; original controls and real quantities stay unchanged.",
+    "protected": "All 331 protected values and Roman II/XX/X preserved. Logical Unicode only; Thai shaping/marks, dictionary breaks and all font roles remain resource/runtime gates."
+  },
+  "leetAdaptations": {
+    "•  REST4RT [R or RB]  •": {
+      "status": "author-reviewed",
+      "target": "•  เริ่มใหม่ [R or RB]  •",
+      "reason": "Classified Latin letter/digit joke has no natural counterpart in this approved Thai label. Preserve reviewed meaning and exact original controls; the placeholder is not a quantity or puzzle code."
+    },
+    "•  LIF3 ADVICE [L or LB]  •": {
+      "status": "author-reviewed",
+      "target": "•  คำแนะนำชีวิต [L or LB]  •",
+      "reason": "Classified Latin letter/digit joke has no natural counterpart in this approved Thai label. Preserve reviewed meaning and exact original controls; the placeholder is not a quantity or puzzle code."
+    }
+  },
+  "editorial": "Author-reviewed wording; independent/native acceptance pending."
+}

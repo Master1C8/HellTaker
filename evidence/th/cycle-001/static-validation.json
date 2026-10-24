@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "tablePack": {
+    "path": "build/th-full-text-draft-001",
+    "verification": "python3 -m helltaker_localization verify build/th-full-text-draft-001",
+    "files": 47,
+    "status": "passed",
+    "manifestPath": "build/th-full-text-draft-001/pack.json",
+    "manifestSha256": "913045fe0c6f1b1515689188437618d1a818aa4877e3f8fcdeb8ba23cff2f3be"
+  },
+  "nativeReceipt": "evidence/th/initial-ui-draft-001.json",
+  "nativeReceiptSha256": "71f05862dd13b086b5aa5acf2aea64ccdef75752684072d577e17c6c7d4ca0e0",
+  "closure": {
+    "coverage": 969,
+    "changed": 9,
+    "pending": 883,
+    "manifestSha256": "3a05f4b361719e5403297a6ba0da367cdfce14331ada880e14cbc7bc8ffb5a7a"
+  },
+  "boundaries": [
+    "Compile complete external and native targets against source and approved glossary",
+    "Build and verify all 47 UTF-16 tables with exact protected rows",
+    "Roundtrip 404 native display changes and 331 protected values; unselected objects byte-exact",
+    "Reconcile seven author semantic groups to 969 unique reviewed rows and nine exact corrections"
+  ],
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false,
+  "limits": "Logical Thai Unicode and structural serialization only. Full Thai shaping, upper/lower mark stacking, dictionary word breaks, font roles and composed resources not established."
+}

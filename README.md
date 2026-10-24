@@ -6,17 +6,17 @@ Draft translation and static builds are authorized with native acceptance pendin
 do not launch or activate the game. Earlier dialogue-only evidence below applies
 only to its pinned subset, not to the newly included interface surfaces.
 
-Current authoring coverage is 18,411 of 29,070 required text occurrences,
-bound in `evidence/all-locales-static-inventory-2026-10-24-011.json`.
+Current authoring coverage is 19,380 of 29,070 required text occurrences,
+bound in `evidence/all-locales-static-inventory-2026-10-24-012.json`.
 Complete 969-occurrence author drafts exist for `ru`, `id`, `zh`, `es`,
-`es-419`, `pt-BR`, `it`, `nl`, `pl`, `cs`, `ro`, `hu`, `tr`, `he`, `fr`, `de`, `ja`, `ko` and `zh-TW`.
+`es-419`, `pt-BR`, `it`, `nl`, `pl`, `cs`, `ro`, `hu`, `tr`, `he`, `fr`, `de`, `ja`, `ko`, `zh-TW` and `th`.
 Independent review, full resource
 composition and native acceptance remain separate pending gates.
 
 Japanese now has complete 969-occurrence author coverage and verified static
 table/native-UI builds. Seven bounded semantic groups produced eight corrections;
 the 927-row independent closure remains pending, as do full CJK fonts/layout
-and native acceptance. The remaining 11 locales begin with Thai.
+and native acceptance. The remaining 10 locales begin with Vietnamese.
 
 Korean has complete 969-occurrence author coverage and verified static table and
 native-UI drafts. Three semantic corrections preserve exact tenfold repetition,
@@ -28,6 +28,11 @@ static table and native-UI drafts. Eight author corrections include actual-scene
 male addressee bindings, knife depth, sexual meaning and fate. Independent review
 of the 809-row closure, full TC CJK resources and native acceptance remain pending.
 Names retain the approved Latin spelling; wording was authored directly from English.
+
+Thai has complete 969-occurrence author coverage, nine semantic corrections and
+verified static table/native-UI drafts. The 883-row independent closure remains
+pending. Its bounded prior dialogue sample does not establish full-corpus shaping,
+mark stacking, dictionary word breaks, all menu font roles or native acceptance.
 
 The Russian initial-UI draft covers all 404 display occurrences and preserves all
 331 protected fields. Compile it with `python3 tools/compile_initial_wording.py
