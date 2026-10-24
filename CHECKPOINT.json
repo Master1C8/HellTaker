@@ -179,7 +179,7 @@
       "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
     }
   },
-  "activeWork": "All 30 locales have complete 969-occurrence author drafts and current verified independent-review closures. Russian full-scope author evidence reconciled; 20 older closures refreshed with identical pending IDs. Independent review, full font/layout/resources, combined packaging and native acceptance remain pending. Original textures preserved; no native launches.",
+  "activeWork": "All 30 locale author drafts and current independent-review closures ready. Full-text original-font cmap inventory covers all 735 native renderers: 15 locales have no missing codepoints, 15 need extensions; Vietnamese gaps occur only in display font. Independent delegation authorization is pending. Continue full font/layout resources and combined packages without native launch or texture changes.",
   "glossaryLocaleStatus": {
     "status": "passed",
     "source": "en",
@@ -2837,10 +2837,12 @@
       "unstarted": [],
       "method": "One locale at a time; complete target-bound special decisions before ordinary new UI or dialogue batches.",
       "nextLocale": null,
-      "nextAction": "All 30 author drafts and current independent-review closures ready; complete required independent reading, full font/layout/resources, combined packaging and native acceptance."
+      "nextAction": "Complete independent review when separate reviewers are authorized; retain original fonts where full-role cmap coverage permits, prepare exact missing glyph resources for the other locales, then validate all roles/layout and combined packages."
     },
     "independentReviewQueue": "evidence/independent-review-queue-2026-10-24-001.json",
-    "closureRefreshReceipt": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
+    "closureRefreshReceipt": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
+    "fontCoverageInventory": "evidence/full-text-font-coverage-2026-10-24-001.json",
+    "fontCoverageVerification": "evidence/full-text-font-coverage-check-2026-10-24-001.json"
   },
   "validatorRepair": {
     "evidence": "evidence/zh/static-validation-001/report.json",

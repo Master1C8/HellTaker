@@ -32,6 +32,25 @@ compare exact IDs/components and input hashes, then update the queue. Regression
 old generator hashes must not silently pass as current evidence merely because the
 pending counts match; retain prior evidence and account for every added/removed ID.
 
+Full-text font preflight: `evidence/full-text-font-coverage-2026-10-24-001.json`
+and its `full-text-font-coverage-check-2026-10-24-001.json` receipt bind all current
+corpora to actual font consumers. Fifteen locales need no added cmap codepoints;
+15 need font extensions. Vietnamese is complete in body font 358 but misses four
+characters in display font 359. This is cmap/space coverage, not glyph-shape,
+shaping, wrapping, fallback or native acceptance. The three unbound external IDs
+remain explicitly listed with their source review references.
+
+Reproduce without launching or writing to the game:
+
+```sh
+.venv-localization/bin/python -m tools.inventory_full_text_font_coverage --data-root "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data" --output evidence/full-text-font-coverage-NEW.json
+```
+
+The recipe distinguishes 728 UI.Text objects from seven TextMesh objects. Read
+TextMesh size/style/characterSize from verified original scenes; do not infer UI
+rectangles or discard those renderers. Regression: a body-only Vietnamese check
+passes while the full-role inventory must still report its four display-font gaps.
+
 Japanese now has complete 969-occurrence author coverage and verified static
 table/native-UI builds. Seven bounded semantic groups produced eight corrections;
 the 927-row independent closure remains pending, as do full CJK fonts/layout
