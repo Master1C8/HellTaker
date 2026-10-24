@@ -1,0 +1,26 @@
+{
+  "status": "static draft verification passed; independent, font/layout and runtime acceptance pending",
+  "tablePack": {
+    "path": "build/fil-full-text-draft-001",
+    "manifestSha256": "4c74493026931589979448c08653b05fa5cf5ad0136b5c5250c6827469cff8f0",
+    "files": 47,
+    "verification": "python3 -m helltaker_localization verify build/fil-full-text-draft-001 passed"
+  },
+  "nativeReceipt": "evidence/fil/initial-ui-draft-001.json",
+  "nativeReceiptSha256": "7d8f24057b18c287059a6c56d47ee525d41bd7174fc89dba604fbba6bef10be6",
+  "closure": {
+    "path": "evidence/fil/cycle-001/closure/manifest.json",
+    "sha256": "9c0a040cbf105fd705916365a5b5032b8ffdff02f55c84896125c69803dba7c5",
+    "pending": 945
+  },
+  "boundaries": [
+    "Full UTF-16 table build validates 565 translated and 21 protected records across all 47 pinned tables.",
+    "UnityPy native serialization roundtrip verifies 404 selected fields and 331 exact protected fields across 30 files; all unselected objects are byte exact.",
+    "Dependency closure binds every correction and complete dependent concept/scene/renderer context for an independent reviewer.",
+    "Static checks do not establish full Filipino glyphs, fonts, assembled block width/height, wrapping or runtime behavior. The known shared dense-sample truncation remains a layout regression to address."
+  ],
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false,
+  "limits": "Separate static draft components, not an accepted combined final package. Native-focus restriction remains in force."
+}

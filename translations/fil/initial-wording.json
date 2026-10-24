@@ -1,0 +1,25 @@
+{
+  "locale": "fil",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "24247744bc86654e06cfb725adffc071af078aa51aca35a374ac512e4f6316f0",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "Kabanata II - Ang Demonyong Kulang sa Pag-ibig",
+    "•  paus  •": "•  pahinga  •",
+    "High": "Malakas",
+    "res": "ITULOY",
+    "•  REST4RT [R or RB]  •": "•  M4GSIMULANG MULI [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  PAYO SA BUHAY [L or LB]  •",
+    "rest": "LAMPASAN ANG PALAISIPAN",
+    "ext": "PANGUNAHING MENU",
+    "mus": "MUSIKA",
+    "snd": "TUNOG",
+    "XX. Chains of X": "XX. Mga Tanikala ng X"
+  },
+  "leetAdaptations": {
+    "•  LIF3 ADVICE [L or LB]  •": {
+      "status": "author-reviewed",
+      "target": "•  PAYO SA BUHAY [L or LB]  •",
+      "reason": "Approved PAYO SA BUHAY has no E that could carry the source 3/E letter joke. Use the natural label with exact controller token instead of adding a false quantity. Restart separately retains 4/A as M4GSIMULANG MULI."
+    }
+  }
+}

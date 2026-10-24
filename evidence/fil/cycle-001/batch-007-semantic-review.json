@@ -1,0 +1,37 @@
+{
+  "locale": "fil",
+  "status": "complete author semantic review for bounded special-preparation group; not independent acceptance",
+  "reviewedCount": 17,
+  "reviewedIds": [
+    "local/m.json:L0001",
+    "local/m.json:L0024",
+    "local/m.json:L0025",
+    "local/m.json:L0026",
+    "local/m.json:L0027",
+    "local/m.json:L0028",
+    "local/m.json:L0029",
+    "local/m.json:L0030",
+    "local/m.json:L0031",
+    "localHM/hm_m.json:L0004",
+    "localHM/hm_m.json:L0005",
+    "localHM/hm_m.json:L0006",
+    "localHM/hm_m.json:L0007",
+    "localHM/hm_m.json:L0008",
+    "localHM/hm_m.json:L0009",
+    "localHM/hm_m.json:L0010",
+    "localHM/hm_m.json:L0013"
+  ],
+  "reviewedRowsSha256": "75a749bf8f23e289eaee39eb958f1bbe91d416556f4cca6204e346549d5cbcaf",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "glossarySha256": "24247744bc86654e06cfb725adffc071af078aa51aca35a374ac512e4f6316f0",
+  "findings": [],
+  "notes": [
+    "Read all 17 English/Filipino version, credit and thanks pairs in their complete credit-block order after the 15-case gate.",
+    "Version explicitly names Filipino. Laro ni, sound-design attribution and mula kay retain contributor roles without assigning gender.",
+    "All contributor names, URLs, Mittsies and original track names are exact; main and DLC track lists remain different and ordered.",
+    "Lists use Filipino at while keeping each Latin track title separated. Unchanged names/links retain explicit compiler attribution reasons.",
+    "Thanks is natural player-facing Filipino. No objective correction found in this bounded author group.",
+    "Independent review, full font/diacritic/wrapping and credit/menu native acceptance remain pending."
+  ],
+  "finalTargetSha256": "6e291a686e3ecf0ac2303e374aaf6a17148bf0a5c1aed886c100ebd8c9328fd2"
+}
