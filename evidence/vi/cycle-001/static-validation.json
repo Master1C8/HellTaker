@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "tablePack": {
+    "path": "build/vi-full-text-draft-001",
+    "verification": "python3 -m helltaker_localization verify build/vi-full-text-draft-001",
+    "files": 47,
+    "status": "passed",
+    "manifestPath": "build/vi-full-text-draft-001/pack.json",
+    "manifestSha256": "b56ea6184b6d7e0408eed4cc89bb814d5e9eba6d2fa1b4bbfd43344f7959fa7c"
+  },
+  "nativeReceipt": "evidence/vi/initial-ui-draft-001.json",
+  "nativeReceiptSha256": "34c2b69f2218ae0c2a12e3fa27e7d406a7ecbf8fe0d6ca4ee7c264d1943c056e",
+  "closure": {
+    "coverage": 969,
+    "changed": 9,
+    "pending": 877,
+    "manifestSha256": "2a4f3f3149cc48539e2c85eb3da76c0611311f4b5f30c3c429de48c12d0940cb"
+  },
+  "unicodeNormalization": {
+    "form": "NFC",
+    "checked": 969,
+    "nonmatching": 0,
+    "boundary": "Authored logical text only; no proof of font loading or rendered diacritic placement"
+  },
+  "boundaries": [
+    "Compile complete external and native targets against source and approved glossary",
+    "Build and verify all 47 UTF-16 tables with protected rows exact",
+    "Roundtrip 404 native display changes and 331 protected values; every unselected object byte-exact",
+    "Reconcile seven author semantic groups to 969 unique rows and nine exact corrections"
+  ],
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false,
+  "limits": "Full Vietnamese glyph/diacritic coverage, every menu/header font role, wrapping and combined resources remain pending."
+}

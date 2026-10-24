@@ -1,0 +1,5264 @@
+[
+  {
+    "id": "local/1.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "before": "•  Pandemonica, Ác quỷ Mệt mỏi  •",
+    "target": "•  Pandemonica, Ác quỷ Mệt mỏi  •"
+  },
+  {
+    "id": "local/1.json:L0004",
+    "source": "We can figure something out at my place.",
+    "before": "Về nhà tôi rồi cùng tính nhé.",
+    "target": "Về nhà tôi rồi cùng tính nhé."
+  },
+  {
+    "id": "local/1.json:L0005",
+    "source": "Maybe I can serve YOU instead?",
+    "before": "Hay để tôi phục vụ cô?",
+    "target": "Hay để tôi phục vụ cô?"
+  },
+  {
+    "id": "local/1.json:L0007",
+    "source": "She took your face in her hands and snapped your neck with professional gentleness.",
+    "before": "Cô ấy nâng mặt bạn trong hai bàn tay rồi bẻ gãy cổ bạn bằng sự dịu dàng chuyên nghiệp.",
+    "target": "Cô ấy nâng mặt bạn trong hai bàn tay rồi bẻ gãy cổ bạn bằng sự dịu dàng chuyên nghiệp."
+  },
+  {
+    "id": "local/10_az.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "before": "•  Azazel, Thiên thần Tò mò  •",
+    "target": "•  Azazel, Thiên thần Tò mò  •"
+  },
+  {
+    "id": "local/10_az.json:L0002",
+    "source": "•  Helltaker  •",
+    "before": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_az.json:L0003",
+    "source": "Pancakes.",
+    "before": "Bánh kếp.",
+    "target": "Bánh kếp."
+  },
+  {
+    "id": "local/10_az.json:L0004",
+    "source": "How long have I been here?",
+    "before": "Tôi ở đây bao lâu rồi?",
+    "target": "Tôi ở đây bao lâu rồi?"
+  },
+  {
+    "id": "local/10_az.json:L0005",
+    "source": "A few weeks.",
+    "before": "Vài tuần.",
+    "target": "Vài tuần."
+  },
+  {
+    "id": "local/10_az.json:L0006",
+    "source": "It feels like forever.",
+    "before": "Cứ như cả đời vậy.",
+    "target": "Cứ như cả đời vậy."
+  },
+  {
+    "id": "local/10_az.json:L0007",
+    "source": "The things I've seen...",
+    "before": "Những điều tôi đã thấy...",
+    "target": "Những điều tôi đã thấy..."
+  },
+  {
+    "id": "local/10_az.json:L0008",
+    "source": "The things I've done...",
+    "before": "Những việc tôi đã làm...",
+    "target": "Những việc tôi đã làm..."
+  },
+  {
+    "id": "local/10_az.json:L0009",
+    "source": "I could write a spectacular paper on this, but nobody would believe me. It's just too surreal.",
+    "before": "Tôi có thể viết một công trình tuyệt vời về chuyện này, nhưng chẳng ai tin đâu. Nó quá siêu thực.",
+    "target": "Tôi có thể viết một công trình tuyệt vời về chuyện này, nhưng chẳng ai tin đâu. Nó quá siêu thực."
+  },
+  {
+    "id": "local/10_az.json:L0010",
+    "source": "Oh...",
+    "before": "Ồ...",
+    "target": "Ồ..."
+  },
+  {
+    "id": "local/10_az.json:L0011",
+    "source": "And my research has barely scratched the surface. Want to join me in my studies today?",
+    "before": "Mà nghiên cứu của tôi mới chỉ chạm bề mặt. Hôm nay muốn cùng nghiên cứu với tôi không?",
+    "target": "Mà nghiên cứu của tôi mới chỉ chạm bề mặt. Hôm nay muốn cùng nghiên cứu với tôi không?"
+  },
+  {
+    "id": "local/10_az.json:L0012",
+    "source": "You study too much. Eat your pancakes.",
+    "before": "Cô học nhiều quá rồi. Ăn bánh kếp đi.",
+    "target": "Cô học nhiều quá rồi. Ăn bánh kếp đi."
+  },
+  {
+    "id": "local/10_ce.json:L0001",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "before": "•  Cerberus, Ác quỷ Tam thể  •",
+    "target": "•  Cerberus, Ác quỷ Tam thể  •"
+  },
+  {
+    "id": "local/10_ce.json:L0002",
+    "source": "•  Helltaker  •",
+    "before": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_ce.json:L0003",
+    "source": "Pancakes.",
+    "before": "Bánh kếp.",
+    "target": "Bánh kếp."
+  },
+  {
+    "id": "local/10_ce.json:L0004",
+    "source": "We messed up.",
+    "before": "Chúng tôi gây chuyện rồi.",
+    "target": "Chúng tôi gây chuyện rồi."
+  },
+  {
+    "id": "local/10_ce.json:L0005",
+    "source": "Harrasing neighbors again? What did you do? ",
+    "before": "Lại quấy rầy hàng xóm à? Các cô làm gì vậy?",
+    "target": "Lại quấy rầy hàng xóm à? Các cô làm gì vậy?"
+  },
+  {
+    "id": "local/10_ce.json:L0006",
+    "source": "...",
+    "before": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/10_ce.json:L0007",
+    "source": "Why is there police at the door?",
+    "before": "Sao cảnh sát đứng ngoài cửa?",
+    "target": "Sao cảnh sát đứng ngoài cửa?"
+  },
+  {
+    "id": "local/10_ed.json:L0001",
+    "source": "•  Police  •",
+    "before": "•  Cảnh sát  •",
+    "target": "•  Cảnh sát  •"
+  },
+  {
+    "id": "local/10_ed.json:L0002",
+    "source": "•  Helltaker  •",
+    "before": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_ed.json:L0003",
+    "source": "Police! Open the door.",
+    "before": "Cảnh sát! Mở cửa.",
+    "target": "Cảnh sát! Mở cửa."
+  },
+  {
+    "id": "local/10_ed.json:L0004",
+    "source": "Open. (end of the game)",
+    "before": "Mở. (kết thúc trò chơi)",
+    "target": "Mở. (kết thúc trò chơi)"
+  },
+  {
+    "id": "local/10_ed.json:L0005",
+    "source": "Don't open.",
+    "before": "Không mở.",
+    "target": "Không mở."
+  },
+  {
+    "id": "local/10_ed.json:L0006",
+    "source": "We know you're in there! Open the door NOW!",
+    "before": "Chúng tôi biết anh ở trong đó! Mở cửa NGAY!",
+    "target": "Chúng tôi biết anh ở trong đó! Mở cửa NGAY!"
+  },
+  {
+    "id": "local/10_ed.json:L0007",
+    "source": "Pancakes?",
+    "before": "Bánh kếp nhé?",
+    "target": "Bánh kếp nhé?"
+  },
+  {
+    "id": "local/10_ed.json:L0008",
+    "source": "Oh, thanks. We still have questions though.",
+    "before": "Ồ, cảm ơn. Nhưng chúng tôi vẫn có chuyện muốn hỏi.",
+    "target": "Ồ, cảm ơn. Nhưng chúng tôi vẫn có chuyện muốn hỏi."
+  },
+  {
+    "id": "local/10_ed.json:L0009",
+    "source": "...",
+    "before": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/10_ed.json:L0010",
+    "source": "And that was the story of the Helltaker.",
+    "before": "Và đó là câu chuyện về Helltaker.",
+    "target": "Và đó là câu chuyện về Helltaker."
+  },
+  {
+    "id": "local/10_ed.json:L0011",
+    "source": "Narrated for you by good old Beelzebub.",
+    "before": "Do Beelzebub thân quen kể cho bạn nghe.",
+    "target": "Do Beelzebub thân quen kể cho bạn nghe."
+  },
+  {
+    "id": "local/10_ed.json:L0012",
+    "source": "Quite a silly tale, I know.",
+    "before": "Tôi biết, một chuyện khá ngớ ngẩn.",
+    "target": "Tôi biết, một chuyện khá ngớ ngẩn."
+  },
+  {
+    "id": "local/10_ed.json:L0013",
+    "source": "To be honest... downright abhorrent, actually.",
+    "before": "Thật lòng mà nói... đúng là đáng ghê tởm.",
+    "target": "Thật lòng mà nói... đúng là đáng ghê tởm."
+  },
+  {
+    "id": "local/10_ed.json:L0014",
+    "source": "Horrible story about horrible people.",
+    "before": "Câu chuyện kinh khủng về những kẻ kinh khủng.",
+    "target": "Câu chuyện kinh khủng về những kẻ kinh khủng."
+  },
+  {
+    "id": "local/10_ed.json:L0015",
+    "source": "But perhaps... you found some joy in it.",
+    "before": "Nhưng có lẽ... bạn đã tìm thấy chút niềm vui trong đó.",
+    "target": "Nhưng có lẽ... bạn đã tìm thấy chút niềm vui trong đó."
+  },
+  {
+    "id": "local/10_ed.json:L0016",
+    "source": "Maybe a laugh or two?",
+    "before": "Biết đâu đã cười một hai lần?",
+    "target": "Biết đâu đã cười một hai lần?"
+  },
+  {
+    "id": "local/10_ed.json:L0017",
+    "source": "Still... thank you for keeping this old fly some company.",
+    "before": "Dù sao... cảm ơn đã bầu bạn với con ruồi già này.",
+    "target": "Dù sao... cảm ơn đã bầu bạn với con ruồi già này."
+  },
+  {
+    "id": "local/10_ed.json:L0018",
+    "source": "Until next.",
+    "before": "Hẹn lần sau.",
+    "target": "Hẹn lần sau."
+  },
+  {
+    "id": "local/10_ed.json:L0019",
+    "source": "THE END",
+    "before": "HẾT",
+    "target": "HẾT"
+  },
+  {
+    "id": "local/10_ju.json:L0001",
+    "source": "•  Justice, the Awesome Demon  •",
+    "before": "•  Justice, Ác quỷ Tuyệt đỉnh  •",
+    "target": "•  Justice, Ác quỷ Tuyệt đỉnh  •"
+  },
+  {
+    "id": "local/10_ju.json:L0002",
+    "source": "•  Helltaker  •",
+    "before": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_ju.json:L0003",
+    "source": "Pancakes.",
+    "before": "Bánh kếp.",
+    "target": "Bánh kếp."
+  },
+  {
+    "id": "local/10_ju.json:L0004",
+    "source": "Awesome. I have a question though.",
+    "before": "Tuyệt đỉnh. Nhưng tôi có một câu hỏi.",
+    "target": "Tuyệt đỉnh. Nhưng tôi có một câu hỏi."
+  },
+  {
+    "id": "local/10_ju.json:L0005",
+    "source": "Shoot.",
+    "before": "Hỏi đi.",
+    "target": "Hỏi đi."
+  },
+  {
+    "id": "local/10_ju.json:L0006",
+    "source": "The girls say you never take off your shades. Why is that?",
+    "before": "Mấy cô gái nói anh không bao giờ tháo kính râm. Sao vậy?",
+    "target": "Mấy cô gái nói anh không bao giờ tháo kính râm. Sao vậy?"
+  },
+  {
+    "id": "local/10_ju.json:L0007",
+    "source": "I could ask you the same.",
+    "before": "Tôi cũng có thể hỏi cô câu đó.",
+    "target": "Tôi cũng có thể hỏi cô câu đó."
+  },
+  {
+    "id": "local/10_ju.json:L0008",
+    "source": "Oh, me? It's 'cause I'm blind.",
+    "before": "Ồ, tôi à? Vì tôi mù mà.",
+    "target": "Ồ, tôi à? Vì tôi mù mà."
+  },
+  {
+    "id": "local/10_ju.json:L0009",
+    "source": "That's my story. Care to share yours?",
+    "before": "Chuyện của tôi là thế. Muốn kể chuyện của anh không?",
+    "target": "Chuyện của tôi là thế. Muốn kể chuyện của anh không?"
+  },
+  {
+    "id": "local/10_ju.json:L0010",
+    "source": "Maybe one day...",
+    "before": "Có lẽ một ngày nào đó...",
+    "target": "Có lẽ một ngày nào đó..."
+  },
+  {
+    "id": "local/10_ju.json:L0011",
+    "source": "Oh, come on. The girls are already taking bets.",
+    "before": "Thôi nào. Các cô ấy đã bắt đầu cá cược rồi.",
+    "target": "Thôi nào. Các cô ấy đã bắt đầu cá cược rồi."
+  },
+  {
+    "id": "local/10_ju.json:L0012",
+    "source": "I'm losing 10 bucks if you don't have laser vision.",
+    "before": "Nếu anh không có mắt laser, tôi mất 10 đô đấy.",
+    "target": "Nếu anh không có mắt laser, tôi mất 10 đô đấy."
+  },
+  {
+    "id": "local/10_lu.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "before": "•  Lucifer, Giám đốc điều hành Địa ngục  •",
+    "target": "•  Lucifer, Giám đốc điều hành Địa ngục  •"
+  },
+  {
+    "id": "local/10_lu.json:L0002",
+    "source": "•  Helltaker  •",
+    "before": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_lu.json:L0003",
+    "source": "Another batch of pancakes done, I see.",
+    "before": "Lại xong một mẻ bánh kếp rồi nhỉ.",
+    "target": "Lại xong một mẻ bánh kếp rồi nhỉ."
+  },
+  {
+    "id": "local/10_lu.json:L0004",
+    "source": "And it's soooooo good...",
+    "before": "Mà ngon quááááá...",
+    "target": "Mà ngon quááááá..."
+  },
+  {
+    "id": "local/10_lu.json:L0005",
+    "source": "Thanks for the help.",
+    "before": "Cảm ơn đã giúp.",
+    "target": "Cảm ơn đã giúp."
+  },
+  {
+    "id": "local/10_lu.json:L0006",
+    "source": "Don't mention it. It's the least I can do.",
+    "before": "Đừng khách sáo. Đó là điều nhỏ nhất ta có thể làm.",
+    "target": "Đừng khách sáo. Đó là điều nhỏ nhất ta có thể làm."
+  },
+  {
+    "id": "local/10_lu.json:L0007",
+    "source": "Though I have to say, I still can't figure out how you get them perfectly thin every time.",
+    "before": "Nhưng phải nói rằng ta vẫn không hiểu sao lần nào ngươi cũng làm được bánh mỏng hoàn hảo đến thế.",
+    "target": "Nhưng phải nói rằng ta vẫn không hiểu sao lần nào ngươi cũng làm được bánh mỏng hoàn hảo đến thế."
+  },
+  {
+    "id": "local/10_lu.json:L0008",
+    "source": "And the way you spin them in the air. There must be some sorcery involved.",
+    "before": "Còn cách ngươi xoay bánh trên không nữa. Chắc chắn có phép thuật gì đó.",
+    "target": "Còn cách ngươi xoay bánh trên không nữa. Chắc chắn có phép thuật gì đó."
+  },
+  {
+    "id": "local/10_lu.json:L0009",
+    "source": "Experience.",
+    "before": "Kinh nghiệm.",
+    "target": "Kinh nghiệm."
+  },
+  {
+    "id": "local/10_lu.json:L0010",
+    "source": "Yeah sure. Better go give everyone their pancakes.",
+    "before": "Ừ, chắc rồi. Mau mang bánh kếp cho mọi người đi.",
+    "target": "Ừ, chắc rồi. Mau mang bánh kếp cho mọi người đi."
+  },
+  {
+    "id": "local/10_ma.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "before": "•  Malina, Ác quỷ Cáu kỉnh  •",
+    "target": "•  Malina, Ác quỷ Cáu kỉnh  •"
+  },
+  {
+    "id": "local/10_ma.json:L0002",
+    "source": "•  Helltaker  •",
+    "before": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_ma.json:L0003",
+    "source": "Pancakes.",
+    "before": "Bánh kếp.",
+    "target": "Bánh kếp."
+  },
+  {
+    "id": "local/10_ma.json:L0004",
+    "source": "Do you know how hard it is to find new turn based strategies we could play?",
+    "before": "Mày có biết tìm game chiến thuật theo lượt mới cho cả hai chơi khó thế nào không?",
+    "target": "Mày có biết tìm game chiến thuật theo lượt mới cho chúng ta cùng chơi khó thế nào không?"
+  },
+  {
+    "id": "local/10_ma.json:L0005",
+    "source": "Almost everything mankind produced is either a half-assed sequel or a shitty ripoff.",
+    "before": "Gần như mọi thứ loài người làm ra đều là phần tiếp theo nửa mùa hoặc đồ nhái như cứt.",
+    "target": "Gần như mọi thứ loài người làm ra đều là phần tiếp theo nửa mùa hoặc đồ nhái như cứt."
+  },
+  {
+    "id": "local/10_ma.json:L0006",
+    "source": "I would like to play them anyway.",
+    "before": "Tôi vẫn muốn chơi chúng.",
+    "target": "Tôi vẫn muốn chơi chúng."
+  },
+  {
+    "id": "local/10_ma.json:L0007",
+    "source": "Same here, unfortunately.",
+    "before": "Tiếc thay, tao cũng thế.",
+    "target": "Tiếc thay, tao cũng thế."
+  },
+  {
+    "id": "local/10_ma.json:L0008",
+    "source": "We will need a lot of alcohol.",
+    "before": "Sẽ cần nhiều rượu lắm đây.",
+    "target": "Sẽ cần nhiều rượu lắm đây."
+  },
+  {
+    "id": "local/10_mo.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "before": "•  Modeus, Ác quỷ Dâm dục  •",
+    "target": "•  Modeus, Ác quỷ Dâm dục  •"
+  },
+  {
+    "id": "local/10_mo.json:L0002",
+    "source": "•  Helltaker  •",
+    "before": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_mo.json:L0003",
+    "source": "Pancakes.",
+    "before": "Bánh kếp.",
+    "target": "Bánh kếp."
+  },
+  {
+    "id": "local/10_mo.json:L0004",
+    "source": "...",
+    "before": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/10_mo.json:L0005",
+    "source": "You're reading... romantic comedy?",
+    "before": "Cô đang đọc... hài lãng mạn?",
+    "target": "Cô đang đọc... hài lãng mạn?"
+  },
+  {
+    "id": "local/10_mo.json:L0006",
+    "source": "Never heard of this \"romance\" stuff before. It's the kinkiest thing I've ever seen.",
+    "before": "Chưa nghe thứ \"tình cảm lãng mạn\" này bao giờ. Đây là thứ lệch lạc nhất tôi từng thấy.",
+    "target": "Chưa nghe thứ \"tình cảm lãng mạn\" này bao giờ. Đây là thứ lệch lạc nhất tôi từng thấy."
+  },
+  {
+    "id": "local/10_mo.json:L0007",
+    "source": "Maybe I've been doing things wrong all this time?",
+    "before": "Chẳng lẽ trước giờ tôi toàn làm sai?",
+    "target": "Chẳng lẽ trước giờ tôi toàn làm sai?"
+  },
+  {
+    "id": "local/10_mo.json:L0008",
+    "source": "What, wanna go on a date?",
+    "before": "Sao, muốn hẹn hò à?",
+    "target": "Sao, muốn hẹn hò à?"
+  },
+  {
+    "id": "local/10_mo.json:L0009",
+    "source": "I've always known you were a perverted degenerate.",
+    "before": "Tôi luôn biết anh là đồ biến thái đồi trụy.",
+    "target": "Tôi luôn biết anh là đồ biến thái đồi trụy."
+  },
+  {
+    "id": "local/10_pm.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "before": "•  Pandemonica, Ác quỷ Mệt mỏi  •",
+    "target": "•  Pandemonica, Ác quỷ Mệt mỏi  •"
+  },
+  {
+    "id": "local/10_pm.json:L0002",
+    "source": "•  Pandemonica, the Sadistic Demon  •",
+    "before": "•  Pandemonica, Ác quỷ Bạo dâm  •",
+    "target": "•  Pandemonica, Ác quỷ Bạo dâm  •"
+  },
+  {
+    "id": "local/10_pm.json:L0003",
+    "source": "•  Helltaker  •",
+    "before": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_pm.json:L0004",
+    "source": "Pancakes and coffee.",
+    "before": "Bánh kếp và cà phê.",
+    "target": "Bánh kếp và cà phê."
+  },
+  {
+    "id": "local/10_pm.json:L0005",
+    "source": "...",
+    "before": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/10_pm.json:L0006",
+    "source": "Ah! The \"Tired Demon\" no longer.",
+    "before": "À! Không còn là \"Ác quỷ Mệt mỏi\" nữa.",
+    "target": "À! Không còn là \"Ác quỷ Mệt mỏi\" nữa."
+  },
+  {
+    "id": "local/10_pm.json:L0007",
+    "source": "Is it over-extracted again?",
+    "before": "Lại chiết xuất quá mức à?",
+    "target": "Lại chiết xuất quá mức à?"
+  },
+  {
+    "id": "local/10_pm.json:L0008",
+    "source": "Oh no... It's quite alright actually. You even filtered it properely this time.",
+    "before": "Ồ không... Thật ra khá ổn. Lần này anh còn lọc đúng nữa.",
+    "target": "Ồ không... Thật ra khá ổn. Lần này anh còn lọc đúng nữa."
+  },
+  {
+    "id": "local/10_pm.json:L0009",
+    "source": "Keep it up and you might still survive the day with no fingers broken.",
+    "before": "Cứ thế này thì anh vẫn có thể sống hết hôm nay mà không gãy ngón tay nào.",
+    "target": "Cứ thế này thì anh vẫn có thể sống hết hôm nay mà không gãy ngón tay nào."
+  },
+  {
+    "id": "local/10_pm.json:L0010",
+    "source": "Yeah...",
+    "before": "Ừ...",
+    "target": "Ừ..."
+  },
+  {
+    "id": "local/10_pm.json:L0011",
+    "source": "But do feel free to mess it up. The local hospital proved quite competent so far.",
+    "before": "Nhưng cứ tự nhiên làm hỏng nhé. Đến giờ bệnh viện địa phương tỏ ra khá giỏi.",
+    "target": "Nhưng cứ tự nhiên làm hỏng nhé. Đến giờ bệnh viện địa phương tỏ ra khá giỏi."
+  },
+  {
+    "id": "local/10_pm.json:L0012",
+    "source": "Next one at 5:15pm, double espresso, yes?",
+    "before": "Cốc sau lúc 5:15pm, espresso kép, đúng không?",
+    "target": "Cốc sau lúc 5:15pm, espresso kép, đúng không?"
+  },
+  {
+    "id": "local/10_pm.json:L0013",
+    "source": "It's your job to remember. Not mine.",
+    "before": "Nhớ là việc của anh. Không phải của tôi.",
+    "target": "Nhớ là việc của anh. Không phải của tôi."
+  },
+  {
+    "id": "local/10_xx.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "before": "•  Judgement, Đại Công tố viên  •",
+    "target": "•  Judgement, Đại Công tố viên  •"
+  },
+  {
+    "id": "local/10_xx.json:L0002",
+    "source": "•  Helltaker  •",
+    "before": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_xx.json:L0003",
+    "source": "Pancakes.",
+    "before": "Bánh kếp.",
+    "target": "Bánh kếp."
+  },
+  {
+    "id": "local/10_xx.json:L0004",
+    "source": "TRESPASSERS SEEK TO INVADE OUR DOMAIN! SHOULD I DISPOSE OF THEM?",
+    "before": "KẺ XÂM NHẬP ĐỊNH TIẾN VÀO LÃNH ĐỊA CHÚNG TA! TÔI CÓ NÊN XỬ CHÚNG KHÔNG?",
+    "target": "KẺ XÂM NHẬP ĐỊNH TIẾN VÀO LÃNH ĐỊA CHÚNG TA! TÔI CÓ NÊN XỬ CHÚNG KHÔNG?"
+  },
+  {
+    "id": "local/10_xx.json:L0005",
+    "source": "No need. I'll take care of this.",
+    "before": "Không cần. Tôi lo được.",
+    "target": "Không cần. Tôi lo được."
+  },
+  {
+    "id": "local/10_xx.json:L0006",
+    "source": "Sure, have fun.",
+    "before": "Được, chúc vui nhé.",
+    "target": "Được, chúc vui nhé."
+  },
+  {
+    "id": "local/10_zd.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "before": "•  Zdrada, Ác quỷ Khốn nạn  •",
+    "target": "•  Zdrada, Ác quỷ Khốn nạn  •"
+  },
+  {
+    "id": "local/10_zd.json:L0002",
+    "source": "•  Helltaker  •",
+    "before": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_zd.json:L0003",
+    "source": "Pancakes.",
+    "before": "Bánh kếp.",
+    "target": "Bánh kếp."
+  },
+  {
+    "id": "local/10_zd.json:L0004",
+    "source": "Sure. But I could use some fire.",
+    "before": "Được. Nhưng cho xin chút lửa.",
+    "target": "Được. Nhưng cho xin chút lửa."
+  },
+  {
+    "id": "local/10_zd.json:L0005",
+    "source": "No smoking in the house.",
+    "before": "Không hút thuốc trong nhà.",
+    "target": "Không hút thuốc trong nhà."
+  },
+  {
+    "id": "local/10_zd.json:L0006",
+    "source": "Or what? You'll punish me? Go ahead, I've been a very bad girl.",
+    "before": "Không thì sao? Mày phạt tao à? Cứ thử đi, tao hư lắm đấy.",
+    "target": "Không thì sao? Mày phạt tao à? Cứ thử đi, tao hư lắm đấy."
+  },
+  {
+    "id": "local/10_zd.json:L0007",
+    "source": "You'd enjoy that, wouldn't you?",
+    "before": "Cô sẽ thích thế chứ gì?",
+    "target": "Cô sẽ thích thế chứ gì?"
+  },
+  {
+    "id": "local/10_zd.json:L0008",
+    "source": "Go screw yourself.",
+    "before": "Tự đi mà địt mình đi.",
+    "target": "Tự đi mà địt mình đi."
+  },
+  {
+    "id": "local/11.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "before": "•  Lucifer, Giám đốc điều hành Địa ngục  •",
+    "target": "•  Lucifer, Giám đốc điều hành Địa ngục  •"
+  },
+  {
+    "id": "local/11.json:L0002",
+    "source": "•  Justice, the Awesome Demon  •",
+    "before": "•  Justice, Ác quỷ Tuyệt đỉnh  •",
+    "target": "•  Justice, Ác quỷ Tuyệt đỉnh  •"
+  },
+  {
+    "id": "local/11.json:L0003",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "before": "•  Beelzebub, Ruồi Vĩ đại  •",
+    "target": "•  Beelzebub, Ruồi Vĩ đại  •"
+  },
+  {
+    "id": "local/11.json:L0004",
+    "source": "•  Helltaker  •",
+    "before": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/11.json:L0005",
+    "source": "What is this? Did someone opened a portal at last?",
+    "before": "Gì đây? Cuối cùng cũng có người mở cổng rồi sao?",
+    "target": "Gì đây? Cuối cùng cũng có người mở cổng rồi sao?"
+  },
+  {
+    "id": "local/11.json:L0006",
+    "source": "Greetings little one. I am Beelzebub.",
+    "before": "Xin chào, bé nhỏ. Tôi là Beelzebub.",
+    "target": "Xin chào, bé nhỏ. Tôi là Beelzebub."
+  },
+  {
+    "id": "local/11.json:L0007",
+    "source": "And you must be the chosen one. The King of Hell.",
+    "before": "Và hẳn bạn là người được chọn. Vua Địa ngục.",
+    "target": "Và hẳn bạn là người được chọn. Vua Địa ngục."
+  },
+  {
+    "id": "local/11.json:L0008",
+    "source": "That means... I am nothing, but your humble servant.",
+    "before": "Nghĩa là... tôi chỉ là kẻ hầu hèn mọn của bạn.",
+    "target": "Nghĩa là... tôi chỉ là kẻ hầu hèn mọn của bạn."
+  },
+  {
+    "id": "local/11.json:L0009",
+    "source": "Enter this gateway and take your rightful throne.",
+    "before": "Hãy qua cổng này và nhận ngai vàng chính đáng của bạn.",
+    "target": "Hãy qua cổng này và nhận ngai vàng chính đáng của bạn."
+  },
+  {
+    "id": "local/11.json:L0010",
+    "source": "Hey. Is this a one-way banishment portal?",
+    "before": "Này. Đây là cổng lưu đày một chiều à?",
+    "target": "Này. Đây là cổng lưu đày một chiều à?"
+  },
+  {
+    "id": "local/11.json:L0011",
+    "source": "Fuck.",
+    "before": "Đệch.",
+    "target": "Đệch."
+  },
+  {
+    "id": "local/11.json:L0012",
+    "source": "Beel! And here I hoped I'd never see your face again.",
+    "before": "Beel! Ta đã mong không bao giờ phải thấy mặt cô nữa.",
+    "target": "Beel! Ta đã mong không bao giờ phải thấy mặt cô nữa."
+  },
+  {
+    "id": "local/11.json:L0013",
+    "source": "Feeling's mutual, my dear Lucy.",
+    "before": "Tôi cũng thế, Lucy thân mến.",
+    "target": "Tôi cũng thế, Lucy thân mến."
+  },
+  {
+    "id": "local/11.json:L0014",
+    "source": "Old friend of yours?",
+    "before": "Bạn cũ của cô à?",
+    "target": "Bạn cũ của cô à?"
+  },
+  {
+    "id": "local/11.json:L0015",
+    "source": "Don't believe a single word from Beelzebub The Exiled.",
+    "before": "Đừng tin một lời nào của Beelzebub Lưu đày.",
+    "target": "Đừng tin một lời nào của Beelzebub Lưu đày."
+  },
+  {
+    "id": "local/11.json:L0016",
+    "source": "Most dangerous kind of demon. Forever sealed inside the Abyss.",
+    "before": "Loại ác quỷ nguy hiểm nhất. Bị phong ấn vĩnh viễn trong Vực thẳm.",
+    "target": "Loại ác quỷ nguy hiểm nhất. Bị phong ấn vĩnh viễn trong Vực thẳm."
+  },
+  {
+    "id": "local/11.json:L0017",
+    "source": "Ask Justice. She was the High Prosecutor back then.",
+    "before": "Hỏi Justice đi. Lúc ấy cô ấy là Đại Công tố viên.",
+    "target": "Hỏi Justice đi. Lúc ấy cô ấy là Đại Công tố viên."
+  },
+  {
+    "id": "local/11.json:L0018",
+    "source": "It was awesome. Wish you've seen that epic battle.",
+    "before": "Tuyệt đỉnh luôn. Ước gì anh được thấy trận chiến hùng tráng ấy.",
+    "target": "Tuyệt đỉnh luôn. Ước gì anh được thấy trận chiến hùng tráng ấy."
+  },
+  {
+    "id": "local/11.json:L0019",
+    "source": "If you step through the portal, your soul will get imprisoned too. Only madness waits for you there.",
+    "before": "Nếu bước qua cổng, linh hồn ngươi cũng sẽ bị giam. Chỉ có điên loạn chờ ngươi ở đó.",
+    "target": "Nếu bước qua cổng, linh hồn ngươi cũng sẽ bị giam. Chỉ có điên loạn chờ ngươi ở đó."
+  },
+  {
+    "id": "local/11.json:L0020",
+    "source": "I've been here for quite some time and found no madness yet. Quite disappointing really.",
+    "before": "Tôi đã ở đây khá lâu mà vẫn chưa tìm thấy sự điên loạn nào. Thật đáng thất vọng.",
+    "target": "Tôi đã ở đây khá lâu mà vẫn chưa tìm thấy sự điên loạn nào. Thật đáng thất vọng."
+  },
+  {
+    "id": "local/11.json:L0021",
+    "source": "A bit of mad would be refreshing. All you can find here is darkness and loneliness.",
+    "before": "Điên một chút cũng mới mẻ đấy. Ở đây chỉ có bóng tối và cô độc.",
+    "target": "Điên một chút cũng mới mẻ đấy. Ở đây chỉ có bóng tối và cô độc."
+  },
+  {
+    "id": "local/11.json:L0022",
+    "source": "Just ignore this pest. I'll close the portal after dinner.",
+    "before": "Kệ con sâu bọ này đi. Ta sẽ đóng cổng sau bữa tối.",
+    "target": "Kệ con sâu bọ này đi. Ta sẽ đóng cổng sau bữa tối."
+  },
+  {
+    "id": "local/11.json:L0023",
+    "source": "I'll get out one day.",
+    "before": "Một ngày tôi sẽ thoát ra.",
+    "target": "Một ngày tôi sẽ thoát ra."
+  },
+  {
+    "id": "local/11.json:L0024",
+    "source": "We'll be ready.",
+    "before": "Chúng ta sẽ sẵn sàng.",
+    "target": "Bọn ta sẽ sẵn sàng."
+  },
+  {
+    "id": "local/11_1.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "before": "•  Beelzebub, Ruồi Vĩ đại  •",
+    "target": "•  Beelzebub, Ruồi Vĩ đại  •"
+  },
+  {
+    "id": "local/11_1.json:L0002",
+    "source": "You find yourself surrounded by the void.",
+    "before": "Bạn thấy mình bị hư vô vây quanh.",
+    "target": "Bạn thấy mình bị hư vô vây quanh."
+  },
+  {
+    "id": "local/11_1.json:L0003",
+    "source": "Shades of darkness you never knew existed.",
+    "before": "Những sắc độ bóng tối bạn chưa từng biết tồn tại.",
+    "target": "Những sắc độ bóng tối bạn chưa từng biết tồn tại."
+  },
+  {
+    "id": "local/11_1.json:L0004",
+    "source": "You feel them rather than see them. Sight is no longer a concept.",
+    "before": "Bạn cảm nhận hơn là nhìn thấy chúng. Thị giác không còn là một khái niệm.",
+    "target": "Bạn cảm nhận hơn là nhìn thấy chúng. Thị giác không còn là một khái niệm."
+  },
+  {
+    "id": "local/11_1.json:L0005",
+    "source": "Then, you are suddenly sick. With every illness known to man.",
+    "before": "Rồi bỗng nhiên bạn đổ bệnh. Mắc mọi căn bệnh loài người từng biết.",
+    "target": "Rồi bỗng nhiên bạn đổ bệnh. Mắc mọi căn bệnh loài người từng biết."
+  },
+  {
+    "id": "local/11_1.json:L0006",
+    "source": "But you are not dying. Death is no longer a concept either.",
+    "before": "Nhưng bạn không chết. Cái chết cũng không còn là một khái niệm nữa.",
+    "target": "Nhưng bạn không chết. Cái chết cũng không còn là một khái niệm nữa."
+  },
+  {
+    "id": "local/11_1.json:L0007",
+    "source": "You hear the buzzing. Thousands of flies swarm around you.",
+    "before": "Bạn nghe tiếng vo ve. Hàng nghìn con ruồi bu quanh bạn.",
+    "target": "Bạn nghe tiếng vo ve. Hàng nghìn con ruồi bu quanh bạn."
+  },
+  {
+    "id": "local/11_1.json:L0008",
+    "source": "Then, a cloying wave hits you. The sweet smell is overwhelming. Unbearable...",
+    "before": "Rồi một làn sóng ngọt lợ ập tới. Mùi ngọt lấn át tất cả. Không thể chịu nổi...",
+    "target": "Rồi một làn sóng ngọt lợ ập tới. Mùi ngọt lấn át tất cả. Không thể chịu nổi..."
+  },
+  {
+    "id": "local/11_1.json:L0009",
+    "source": "Yet over the years to come, you'll learn to love it.",
+    "before": "Nhưng qua những năm sắp tới, bạn sẽ học cách yêu nó.",
+    "target": "Nhưng qua những năm sắp tới, bạn sẽ học cách yêu nó."
+  },
+  {
+    "id": "local/11_1.json:L0010",
+    "source": "What is it now...",
+    "before": "Lại gì nữa đây...",
+    "target": "Lại gì nữa đây..."
+  },
+  {
+    "id": "local/11_1.json:L0011",
+    "source": "Wait, what...?",
+    "before": "Khoan, gì cơ...?",
+    "target": "Khoan, gì cơ...?"
+  },
+  {
+    "id": "local/11_1.json:L0012",
+    "source": "You? How did you...",
+    "before": "Bạn? Sao bạn lại...",
+    "target": "Bạn? Sao bạn lại..."
+  },
+  {
+    "id": "local/11_1.json:L0013",
+    "source": "...",
+    "before": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/11_1.json:L0014",
+    "source": "I simply can't believe you just did that.",
+    "before": "Tôi không thể tin bạn vừa làm thế thật.",
+    "target": "Tôi không thể tin bạn vừa làm thế thật."
+  },
+  {
+    "id": "local/11_1.json:L0015",
+    "source": "Have you really bought that King of Hell crap? No, that simply can't be it. So why...",
+    "before": "Bạn tin cái chuyện Vua Địa ngục nhảm nhí đó thật à? Không, không thể nào. Vậy tại sao...",
+    "target": "Bạn tin cái chuyện Vua Địa ngục nhảm nhí đó thật à? Không, không thể nào. Vậy tại sao..."
+  },
+  {
+    "id": "local/11_1.json:L0016",
+    "source": "Wait. I don't think I really want to know.",
+    "before": "Khoan. Tôi nghĩ mình không muốn biết đâu.",
+    "target": "Khoan. Tôi nghĩ mình không muốn biết đâu."
+  },
+  {
+    "id": "local/11_1.json:L0017",
+    "source": "Since we find ourselves stuck here for the foreseeable future...",
+    "before": "Vì xem ra chúng ta sẽ mắc kẹt ở đây khá lâu...",
+    "target": "Vì xem ra chúng ta sẽ mắc kẹt ở đây khá lâu..."
+  },
+  {
+    "id": "local/11_1.json:L0018",
+    "source": "I think a proper introduction should be made?",
+    "before": "Có lẽ nên giới thiệu cho đàng hoàng nhỉ?",
+    "target": "Có lẽ nên giới thiệu cho đàng hoàng nhỉ?"
+  },
+  {
+    "id": "local/11_1.json:L0019",
+    "source": "I have many names. The Sovereign of Pestilence, The Warden of Decay, The Mistress of the Flies, The...",
+    "before": "Tôi có nhiều danh xưng. Nữ chúa Dịch bệnh, Người canh giữ Suy tàn, Nữ chủ nhân Bầy ruồi, và...",
+    "target": "Tôi có nhiều danh xưng. Nữ chúa Dịch bệnh, Người canh giữ Suy tàn, Nữ chủ nhân Bầy ruồi, và..."
+  },
+  {
+    "id": "local/11_1.json:L0020",
+    "source": "Wait, where are my manners? I have a guest. I should make myself more presentable.",
+    "before": "Khoan, phép lịch sự của tôi đâu mất rồi? Tôi có khách. Phải chỉnh tề hơn chút chứ.",
+    "target": "Khoan, phép lịch sự của tôi đâu mất rồi? Tôi có khách. Phải chỉnh tề hơn chút chứ."
+  },
+  {
+    "id": "local/11_1.json:L0021",
+    "source": "Here. I think you will find this form a little more comfortable to converse with.",
+    "before": "Đây. Tôi nghĩ bạn sẽ thấy trò chuyện với hình dạng này thoải mái hơn.",
+    "target": "Đây. Tôi nghĩ bạn sẽ thấy trò chuyện với hình dạng này thoải mái hơn."
+  },
+  {
+    "id": "local/11_1.json:L0022",
+    "source": "Where was I? Ah yes...",
+    "before": "Tôi nói đến đâu rồi? À, phải...",
+    "target": "Tôi nói đến đâu rồi? À, phải..."
+  },
+  {
+    "id": "local/11_1.json:L0023",
+    "source": "...also known as The Mistress of the Flies and The Queen Crimson. Pleased to meet your acquaintance.",
+    "before": "...còn được biết đến là Nữ chủ nhân Bầy ruồi và Nữ hoàng Đỏ thẫm. Rất hân hạnh được làm quen.",
+    "target": "...còn được biết đến là Nữ chủ nhân Bầy ruồi và Nữ hoàng Đỏ thẫm. Rất hân hạnh được làm quen."
+  },
+  {
+    "id": "local/11_1.json:L0024",
+    "source": "Welcome to the Abyss. Make yourself at home.",
+    "before": "Chào mừng đến Vực thẳm. Cứ tự nhiên như ở nhà.",
+    "target": "Chào mừng đến Vực thẳm. Cứ tự nhiên như ở nhà."
+  },
+  {
+    "id": "local/11_1.json:L0025",
+    "source": "Here's an idea! I'll show you around my castle. I think you'll love what I did with the place.",
+    "before": "Có ý này! Tôi sẽ dẫn bạn đi thăm lâu đài. Chắc bạn sẽ thích cách tôi trang hoàng nơi này.",
+    "target": "Có ý này! Tôi sẽ dẫn bạn đi thăm lâu đài. Chắc bạn sẽ thích cách tôi trang hoàng nơi này."
+  },
+  {
+    "id": "local/11_1.json:L0026",
+    "source": "Why yes, I've built it myself. You'd be surprised what kind of stuff can be made from the very fabric of darkness.",
+    "before": "Vâng, chính tôi xây nó. Bạn sẽ ngạc nhiên với những gì có thể làm từ chính chất liệu bóng tối.",
+    "target": "Vâng, chính tôi xây nó. Bạn sẽ ngạc nhiên với những gì có thể làm từ chính chất liệu bóng tối."
+  },
+  {
+    "id": "local/11_1.json:L0027",
+    "source": "Abyssal exile makes you seek the weirdest hobbies.",
+    "before": "Bị lưu đày xuống Vực thẳm khiến ta tìm đến những thú vui kì quặc nhất.",
+    "target": "Bị lưu đày xuống Vực thẳm khiến ta tìm đến những thú vui kì quặc nhất."
+  },
+  {
+    "id": "local/11_1.json:L0028",
+    "source": "Hey, I just noticed.",
+    "before": "Này, tôi vừa nhận ra.",
+    "target": "Này, tôi vừa nhận ra."
+  },
+  {
+    "id": "local/11_1.json:L0029",
+    "source": "You brought something with you. If I knew you could do that, I'd ask for some sweets. Demons love sugar.",
+    "before": "Bạn mang theo thứ gì đó. Nếu biết có thể làm thế, tôi đã xin ít đồ ngọt. Ác quỷ thích đường.",
+    "target": "Bạn mang theo thứ gì đó. Nếu biết có thể làm thế, tôi đã xin ít đồ ngọt. Ác quỷ thích đường."
+  },
+  {
+    "id": "local/11_1.json:L0030",
+    "source": "Chocolate pancakes.",
+    "before": "Bánh kếp sô-cô-la.",
+    "target": "Bánh kếp sô-cô-la."
+  },
+  {
+    "id": "local/11_1.json:L0031",
+    "source": "Chocolate pancakes.",
+    "before": "Bánh kếp sô-cô-la.",
+    "target": "Bánh kếp sô-cô-la."
+  },
+  {
+    "id": "local/11_1.json:L0032",
+    "source": "...",
+    "before": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/11_1.json:L0033",
+    "source": "This is the best day of my life.",
+    "before": "Đây là ngày đẹp nhất đời tôi.",
+    "target": "Đây là ngày đẹp nhất đời tôi."
+  },
+  {
+    "id": "local/11_1.json:L0034",
+    "source": "...",
+    "before": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/11_1.json:L0035",
+    "source": "And that was the story of the Helltaker.",
+    "before": "Và đó là câu chuyện về Helltaker.",
+    "target": "Và đó là câu chuyện về Helltaker."
+  },
+  {
+    "id": "local/11_1.json:L0036",
+    "source": "Narrated for you by good old Beelzebub.",
+    "before": "Do Beelzebub thân quen kể cho bạn nghe.",
+    "target": "Do Beelzebub thân quen kể cho bạn nghe."
+  },
+  {
+    "id": "local/11_1.json:L0037",
+    "source": "Please, forgive this little... self-insert at the end.",
+    "before": "Xin thứ lỗi vì chút... tự đưa mình vào truyện ở đoạn cuối.",
+    "target": "Xin thứ lỗi vì chút... tự đưa mình vào truyện ở đoạn cuối."
+  },
+  {
+    "id": "local/11_1.json:L0038",
+    "source": "I know, I know... It was not supposed to be a story about me. But I just couldn't help myself.",
+    "before": "Tôi biết, tôi biết... Đây không phải câu chuyện về tôi mới đúng. Nhưng tôi không nhịn được.",
+    "target": "Tôi biết, tôi biết... Đây không phải câu chuyện về tôi mới đúng. Nhưng tôi không nhịn được."
+  },
+  {
+    "id": "local/11_1.json:L0039",
+    "source": "You may have questions, I assume. Had this really happened? Where is the Helltaker now?",
+    "before": "Hẳn bạn có thắc mắc. Chuyện này thật sự xảy ra sao? Helltaker giờ ở đâu?",
+    "target": "Hẳn bạn có thắc mắc. Chuyện này thật sự xảy ra sao? Helltaker giờ ở đâu?"
+  },
+  {
+    "id": "local/11_1.json:L0040",
+    "source": "Maybe YOU are the Helltaker?",
+    "before": "Biết đâu BẠN chính là Helltaker?",
+    "target": "Biết đâu BẠN chính là Helltaker?"
+  },
+  {
+    "id": "local/11_1.json:L0041",
+    "source": "You just forgot after all those years in the Abyss.",
+    "before": "Chỉ là đã quên sau bao năm ở Vực thẳm.",
+    "target": "Chỉ là đã quên sau bao năm ở Vực thẳm."
+  },
+  {
+    "id": "local/11_1.json:L0042",
+    "source": "Or maybe YOU don't even exist?",
+    "before": "Hay BẠN vốn không tồn tại?",
+    "target": "Hay BẠN vốn không tồn tại?"
+  },
+  {
+    "id": "local/11_1.json:L0043",
+    "source": "And I'm just a poor old fly talking to herself.",
+    "before": "Và tôi chỉ là con ruồi già đáng thương tự nói một mình.",
+    "target": "Và tôi chỉ là con ruồi già đáng thương tự nói một mình."
+  },
+  {
+    "id": "local/11_1.json:L0044",
+    "source": "Hoho. For the sake of the story, some questions are better left unanswered.",
+    "before": "Hô hô. Vì câu chuyện, có những câu hỏi tốt hơn cứ để ngỏ.",
+    "target": "Hô hô. Vì câu chuyện, có những câu hỏi mà tốt hơn là cứ để ngỏ."
+  },
+  {
+    "id": "local/11_1.json:L0045",
+    "source": "Until next.",
+    "before": "Hẹn lần sau.",
+    "target": "Hẹn lần sau."
+  },
+  {
+    "id": "local/11_1.json:L0046",
+    "source": "THE END",
+    "before": "HẾT",
+    "target": "HẾT"
+  },
+  {
+    "id": "local/1h.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "before": "•  Beelzebub, Ruồi Vĩ đại  •",
+    "target": "•  Beelzebub, Ruồi Vĩ đại  •"
+  },
+  {
+    "id": "local/1h.json:L0002",
+    "source": "You want advice, but you have nobody to ask.",
+    "before": "Bạn muốn xin lời khuyên, nhưng chẳng có ai để hỏi.",
+    "target": "Bạn muốn xin lời khuyên, nhưng chẳng có ai để hỏi."
+  },
+  {
+    "id": "local/1h.json:L0003",
+    "source": "You haven't found any cute demons yet.",
+    "before": "Bạn vẫn chưa tìm thấy ác quỷ dễ thương nào.",
+    "target": "Bạn vẫn chưa tìm thấy ác quỷ dễ thương nào."
+  },
+  {
+    "id": "local/1h.json:L0004",
+    "source": "And no matter how cute I might be, I'm but a narrator.",
+    "before": "Dù tôi có dễ thương đến đâu, tôi cũng chỉ là người kể chuyện.",
+    "target": "Dù tôi có dễ thương đến đâu, tôi cũng chỉ là người kể chuyện."
+  },
+  {
+    "id": "local/1h.json:L0005",
+    "source": "Go find some harem worthy maidens so you can pester them for advice to your heart's content.",
+    "before": "Hãy tìm vài cô gái xứng đáng vào hậu cung để tha hồ quấy rầy họ xin lời khuyên nhé.",
+    "target": "Hãy tìm vài cô gái xứng đáng vào hậu cung để tha hồ quấy rầy họ xin lời khuyên nhé."
+  },
+  {
+    "id": "local/2.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "before": "•  Modeus, Ác quỷ Dâm dục  •",
+    "target": "•  Modeus, Ác quỷ Dâm dục  •"
+  },
+  {
+    "id": "local/2.json:L0003",
+    "source": "Deal. No questions asked.",
+    "before": "Đồng ý. Không hỏi han gì hết.",
+    "target": "Đồng ý. Không hỏi han gì hết."
+  },
+  {
+    "id": "local/2.json:L0004",
+    "source": "No time. Busy gathering girls.",
+    "before": "Không có thời gian. Bận tập hợp các cô gái.",
+    "target": "Không có thời gian. Bận tập hợp các cô gái."
+  },
+  {
+    "id": "local/2h.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "before": "•  Pandemonica, Ác quỷ Mệt mỏi  •",
+    "target": "•  Pandemonica, Ác quỷ Mệt mỏi  •"
+  },
+  {
+    "id": "local/2h.json:L0007",
+    "source": "How would you rate your overall satisfaction with provided help, on a scale from 1 to 10?",
+    "before": "Trên thang điểm từ 1 đến 10, anh hài lòng đến mức nào với sự trợ giúp nói chung?",
+    "target": "Trên thang điểm từ 1 đến 10, anh hài lòng đến mức nào với sự trợ giúp nói chung?"
+  },
+  {
+    "id": "local/3.json:L0001",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "before": "•  Cerberus, Ác quỷ Tam thể  •",
+    "target": "•  Cerberus, Ác quỷ Tam thể  •"
+  },
+  {
+    "id": "local/3.json:L0003",
+    "source": "Deal. No questions asked.",
+    "before": "Đồng ý. Không hỏi han gì hết.",
+    "target": "Đồng ý. Không hỏi han gì hết."
+  },
+  {
+    "id": "local/3.json:L0004",
+    "source": "This is getting too easy. I have questions.",
+    "before": "Dễ quá mức rồi đấy. Tôi có câu hỏi.",
+    "target": "Dễ quá mức rồi đấy. Tôi có câu hỏi."
+  },
+  {
+    "id": "local/3.json:L0006",
+    "source": "We need a human to cross the hell's gate. You don't have to be in one piece, though.",
+    "before": "Chúng tôi cần một con người để qua cổng Địa ngục. Nhưng anh không cần nguyên vẹn đâu.",
+    "target": "Chúng tôi cần một con người để qua cổng Địa ngục. Nhưng anh không cần nguyên vẹn đâu."
+  },
+  {
+    "id": "local/3.json:L0007",
+    "source": "They jumped you like rabid dogs. Canine sounds included. The cuteness of it all gave you a heart attack.",
+    "before": "Họ lao vào bạn như chó dại, kèm đủ cả tiếng chó. Dễ thương đến mức bạn lên cơn đau tim.",
+    "target": "Họ lao vào bạn như chó dại, kèm đủ cả tiếng chó. Dễ thương đến mức bạn lên cơn đau tim."
+  },
+  {
+    "id": "local/3h.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "before": "•  Modeus, Ác quỷ Dâm dục  •",
+    "target": "•  Modeus, Ác quỷ Dâm dục  •"
+  },
+  {
+    "id": "local/3h.json:L0002",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "before": "•  Pandemonica, Ác quỷ Mệt mỏi  •",
+    "target": "•  Pandemonica, Ác quỷ Mệt mỏi  •"
+  },
+  {
+    "id": "local/4.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "before": "•  Malina, Ác quỷ Cáu kỉnh  •",
+    "target": "•  Malina, Ác quỷ Cáu kỉnh  •"
+  },
+  {
+    "id": "local/4.json:L0002",
+    "source": "Great, more braindead idiots... Never seen your ugly face before.",
+    "before": "Hay thật, lại thêm thằng đần mất não... Chưa thấy cái mặt xấu xí của mày bao giờ.",
+    "target": "Hay thật, lại thêm thằng đần mất não... Chưa thấy cái mặt xấu xí của mày bao giờ."
+  },
+  {
+    "id": "local/4.json:L0003",
+    "source": "What are you playing at?",
+    "before": "Cô đang giở trò gì?",
+    "target": "Cô đang giở trò gì?"
+  },
+  {
+    "id": "local/4.json:L0004",
+    "source": "I'd sure love to play with you.",
+    "before": "Tôi rất muốn chơi cùng cô.",
+    "target": "Tôi rất muốn chơi cùng cô."
+  },
+  {
+    "id": "local/4.json:L0005",
+    "source": "This is delicious. Please, insult me more.",
+    "before": "Đã quá. Xin hãy chửi tôi nữa đi.",
+    "target": "Đã quá. Xin hãy chửi tôi nữa đi."
+  },
+  {
+    "id": "local/4.json:L0006",
+    "source": "Like what... video games? Sure, why not. As long as you're okay with turn based strategies.",
+    "before": "Chơi gì... điện tử à? Được thôi, sao không. Miễn mày chịu được chiến thuật theo lượt.",
+    "target": "Chơi gì... điện tử à? Được thôi, sao không. Miễn mày chịu được chiến thuật theo lượt."
+  },
+  {
+    "id": "local/4.json:L0007",
+    "source": "Fantastic. Just my luck to find another masochist creep.",
+    "before": "Tuyệt vời. Đúng là số tao, lại gặp thêm thằng biến thái thích bị hành hạ.",
+    "target": "Tuyệt vời. Đúng là số tao, lại gặp thêm thằng biến thái thích bị hành hạ."
+  },
+  {
+    "id": "local/4.json:L0008",
+    "source": "She made a swiping motion and a fountain of blood exploded from your devastated throat.",
+    "before": "Cô ấy vung tay, máu phun thành vòi từ cổ họng nát bấy của bạn.",
+    "target": "Cô ấy vung tay, máu phun thành vòi từ cổ họng nát bấy của bạn."
+  },
+  {
+    "id": "local/4h.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "before": "•  Pandemonica, Ác quỷ Mệt mỏi  •",
+    "target": "•  Pandemonica, Ác quỷ Mệt mỏi  •"
+  },
+  {
+    "id": "local/4h.json:L0002",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "before": "•  Cerberus, Ác quỷ Tam thể  •",
+    "target": "•  Cerberus, Ác quỷ Tam thể  •"
+  },
+  {
+    "id": "local/4h.json:L0003",
+    "source": "You don't look like you need help with this one.",
+    "before": "Có vẻ câu này anh đâu cần giúp.",
+    "target": "Có vẻ câu này anh đâu cần giúp."
+  },
+  {
+    "id": "local/4h.json:L0004",
+    "source": "Or you just wanted to talk?",
+    "before": "Hay anh chỉ muốn trò chuyện?",
+    "target": "Hay anh chỉ muốn trò chuyện?"
+  },
+  {
+    "id": "local/4h.json:L0005",
+    "source": "Hey, do you smell that? Orange, berries and... vodka?",
+    "before": "Này, ngửi thấy không? Cam, quả mọng và... vodka?",
+    "target": "Này, ngửi thấy không? Cam, quả mọng và... vodka?"
+  },
+  {
+    "id": "local/4h.json:L0006",
+    "source": "There's no doubt. That's got to be Malina.",
+    "before": "Không nhầm được. Chắc chắn là Malina.",
+    "target": "Không nhầm được. Chắc chắn là Malina."
+  },
+  {
+    "id": "local/4h.json:L0007",
+    "source": "She acts hard to get, but maybe you'll figure her out.",
+    "before": "Cô ấy tỏ ra khó gần, nhưng biết đâu anh hiểu được cô ấy.",
+    "target": "Cô ấy tỏ ra khó gần, nhưng biết đâu anh hiểu được cô ấy."
+  },
+  {
+    "id": "local/4h.json:L0008",
+    "source": "Then we will all hang out and it's gonna be FUN!",
+    "before": "Rồi chúng ta sẽ cùng chơi, VUI lắm cho xem!",
+    "target": "Rồi chúng ta sẽ cùng chơi, VUI lắm cho xem!"
+  },
+  {
+    "id": "local/5.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "before": "•  Zdrada, Ác quỷ Khốn nạn  •",
+    "target": "•  Zdrada, Ác quỷ Khốn nạn  •"
+  },
+  {
+    "id": "local/5.json:L0002",
+    "source": "Yo. I've heard about your harem. I'm in.",
+    "before": "Ê. Nghe chuyện hậu cung của mày rồi. Tao tham gia.",
+    "target": "Ê. Nghe chuyện hậu cung của mày rồi. Tao tham gia."
+  },
+  {
+    "id": "local/5.json:L0003",
+    "source": "Wait. I have a feeling I'll regret it.",
+    "before": "Khoan. Tôi có cảm giác mình sẽ hối hận.",
+    "target": "Khoan. Tôi có cảm giác mình sẽ hối hận."
+  },
+  {
+    "id": "local/5.json:L0004",
+    "source": "It's not really a harem anymore. We just play turn based strategies.",
+    "before": "Giờ chẳng còn thật sự là hậu cung nữa. Chúng tôi chỉ chơi chiến thuật theo lượt.",
+    "target": "Giờ chẳng còn thật sự là hậu cung nữa. Chúng tôi chỉ chơi chiến thuật theo lượt."
+  },
+  {
+    "id": "local/5.json:L0005",
+    "source": "Holy shit. Let me put you out of your misery.",
+    "before": "Đù má. Để tao giúp mày hết khổ.",
+    "target": "Đù má. Để tao giúp mày hết khổ."
+  },
+  {
+    "id": "local/5.json:L0006",
+    "source": "Your vision swam. The last thing you noticed was a knife buried hilt deep between your ribs.",
+    "before": "Mắt bạn hoa đi. Điều cuối cùng bạn nhận ra là con dao cắm ngập tới chuôi giữa các xương sườn.",
+    "target": "Mắt bạn hoa đi. Điều cuối cùng bạn nhận ra là con dao cắm ngập tới chuôi giữa các xương sườn."
+  },
+  {
+    "id": "local/5.json:L0007",
+    "source": "Too bad, I'm coming anyway. Go ahead, try to stop me.",
+    "before": "Tiếc quá, tao vẫn đi. Cứ thử cản xem.",
+    "target": "Tiếc quá, tao vẫn đi. Cứ thử cản xem."
+  },
+  {
+    "id": "local/5h.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "before": "•  Malina, Ác quỷ Cáu kỉnh  •",
+    "target": "•  Malina, Ác quỷ Cáu kỉnh  •"
+  },
+  {
+    "id": "local/5h.json:L0002",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "before": "•  Cerberus, Ác quỷ Tam thể  •",
+    "target": "•  Cerberus, Ác quỷ Tam thể  •"
+  },
+  {
+    "id": "local/5h.json:L0003",
+    "source": "What? Never played rhythm based dungeon crawlers, have you?",
+    "before": "Gì? Chưa chơi trò thám hiểm hầm ngục theo nhịp bao giờ à?",
+    "target": "Gì? Chưa chơi trò thám hiểm hầm ngục theo nhịp bao giờ à?"
+  },
+  {
+    "id": "local/5h.json:L0004",
+    "source": "If the rhythm of the spikes is not to your liking, just kick some rocks around until it does.",
+    "before": "Không thích nhịp chông thì cứ đá mấy tảng đá cho đến khi vừa ý.",
+    "target": "Không thích nhịp chông thì cứ đá mấy tảng đá cho đến khi vừa ý."
+  },
+  {
+    "id": "local/5h.json:L0005",
+    "source": "This place stinks of smoke. Zdrada must be close by.",
+    "before": "Chỗ này nồng nặc mùi khói. Chắc Zdrada ở gần.",
+    "target": "Chỗ này nồng nặc mùi khói. Chắc Zdrada ở gần."
+  },
+  {
+    "id": "local/5h.json:L0006",
+    "source": "Oh no... Please no...",
+    "before": "Ôi không... Xin đừng...",
+    "target": "Ôi không... Xin đừng..."
+  },
+  {
+    "id": "local/6.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "before": "•  Azazel, Thiên thần Tò mò  •",
+    "target": "•  Azazel, Thiên thần Tò mò  •"
+  },
+  {
+    "id": "local/6.json:L0002",
+    "source": "Oh my heavens! What would a living human be doing in hell? Most unusual.",
+    "before": "Ôi trời! Một người còn sống làm gì ở Địa ngục thế này? Thật khác thường.",
+    "target": "Ôi trời! Một người còn sống làm gì ở Địa ngục thế này? Thật khác thường."
+  },
+  {
+    "id": "local/6.json:L0003",
+    "source": "Looking for demons.",
+    "before": "Tìm ác quỷ.",
+    "target": "Tìm ác quỷ."
+  },
+  {
+    "id": "local/6.json:L0004",
+    "source": "Looking for angels.",
+    "before": "Tìm thiên thần.",
+    "target": "Tìm thiên thần."
+  },
+  {
+    "id": "local/6.json:L0005",
+    "source": "You won't find many here. Lucky for you, I know a better place.",
+    "before": "Ở đây không có mấy đâu. May cho anh, tôi biết nơi phù hợp hơn.",
+    "target": "Ở đây không có mấy đâu. May cho anh, tôi biết nơi phù hợp hơn."
+  },
+  {
+    "id": "local/6.json:L0006",
+    "source": "Please, hold my hand.",
+    "before": "Xin hãy nắm tay tôi.",
+    "target": "Xin hãy nắm tay tôi."
+  },
+  {
+    "id": "local/6.json:L0007",
+    "source": "Who would've guessed that lying will get you into heaven.",
+    "before": "Ai mà ngờ nói dối lại đưa bạn lên thiên đường.",
+    "target": "Ai mà ngờ nói dối lại đưa bạn lên thiên đường."
+  },
+  {
+    "id": "local/6.json:L0008",
+    "source": "Say goodbye to your demon harem, though.",
+    "before": "Nhưng phải chào tạm biệt hậu cung ác quỷ thôi.",
+    "target": "Nhưng phải chào tạm biệt hậu cung ác quỷ thôi."
+  },
+  {
+    "id": "local/6.json:L0009",
+    "source": "Oh, you too? Let me guess, thesis on Modern Sin? Or is it Demonology? We should join forces.",
+    "before": "Ồ, anh cũng thế à? Để đoán nhé, luận văn về Tội lỗi Hiện đại? Hay Quỷ học? Chúng ta nên hợp tác.",
+    "target": "Ồ, anh cũng thế à? Để đoán nhé, luận văn về Tội lỗi Hiện đại? Hay Quỷ học? Chúng ta nên hợp tác."
+  },
+  {
+    "id": "local/6h.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "before": "•  Zdrada, Ác quỷ Khốn nạn  •",
+    "target": "•  Zdrada, Ác quỷ Khốn nạn  •"
+  },
+  {
+    "id": "local/6h.json:L0002",
+    "source": "•  Malina, the Sour Demon  •",
+    "before": "•  Malina, Ác quỷ Cáu kỉnh  •",
+    "target": "•  Malina, Ác quỷ Cáu kỉnh  •"
+  },
+  {
+    "id": "local/6h.json:L0003",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "before": "•  Pandemonica, Ác quỷ Mệt mỏi  •",
+    "target": "•  Pandemonica, Ác quỷ Mệt mỏi  •"
+  },
+  {
+    "id": "local/6h.json:L0004",
+    "source": "Don't look at me for puzzle hints. I'm not a nerd.",
+    "before": "Đừng hỏi tao gợi ý câu đố. Tao có phải mọt game đâu.",
+    "target": "Đừng hỏi tao gợi ý câu đố. Tao có phải mọt game đâu."
+  },
+  {
+    "id": "local/6h.json:L0005",
+    "source": "Maybe go kill yourself on some spikes. It'll be amusing.",
+    "before": "Hay đi tự sát trên chông đi. Chắc vui lắm.",
+    "target": "Hay đi tự sát trên chông đi. Chắc vui lắm."
+  },
+  {
+    "id": "local/6h.json:L0006",
+    "source": "My sister's always like that. I can't believe you invited her...",
+    "before": "Chị em nhà tao lúc nào cũng thế. Không tin nổi mày mời cô ta đi cùng...",
+    "target": "Cô ta là chị em với tao, mà lúc nào cũng thế. Không tin nổi mày mời cô ta đi cùng..."
+  },
+  {
+    "id": "local/6h.json:L0007",
+    "source": "Yeah. What were you thinking, man?",
+    "before": "Ờ. Mày nghĩ gì thế hả?",
+    "target": "Ờ. Mày nghĩ gì thế hả?"
+  },
+  {
+    "id": "local/6h.json:L0008",
+    "source": "Glad you invited Malinka, though.",
+    "before": "Nhưng mày mời Malinka thì tao mừng.",
+    "target": "Nhưng mày mời Malinka thì tao mừng."
+  },
+  {
+    "id": "local/6h.json:L0009",
+    "source": "She spends too much time, all alone, playing the most nerdy video games I've ever seen.",
+    "before": "Cô ta dành quá nhiều thời gian một mình, chơi toàn mấy trò điện tử mọt game nhất tao từng thấy.",
+    "target": "Cô ta dành quá nhiều thời gian một mình, chơi mấy trò điện tử đậm chất mọt game nhất tao từng thấy."
+  },
+  {
+    "id": "local/6h.json:L0010",
+    "source": "Can you please shut up?",
+    "before": "Làm ơn câm miệng được không?",
+    "target": "Làm ơn câm miệng được không?"
+  },
+  {
+    "id": "local/6h.json:L0011",
+    "source": "Do you know how turned on she gets while playing them?",
+    "before": "Mày biết chơi mấy trò đó làm cô ta nứng đến mức nào không?",
+    "target": "Mày biết chơi mấy trò đó làm cô ta nứng đến mức nào không?"
+  },
+  {
+    "id": "local/6h.json:L0012",
+    "source": "That one time when she...",
+    "before": "Có lần cô ta...",
+    "target": "Có lần cô ta..."
+  },
+  {
+    "id": "local/6h.json:L0013",
+    "source": "Kill one of us. Me or her. Please. Fast.",
+    "before": "Giết một trong hai đứa đi. Tao hay cô ta cũng được. Xin đấy. Nhanh lên.",
+    "target": "Giết một trong hai đứa đi. Tao hay cô ta cũng được. Xin đấy. Nhanh lên."
+  },
+  {
+    "id": "local/6h.json:L0014",
+    "source": "*KILL THEM BOTH*",
+    "before": "*GIẾT CẢ HAI*",
+    "target": "*GIẾT CẢ HAI*"
+  },
+  {
+    "id": "local/6h.json:L0015",
+    "source": "*KILL YOURSELF*",
+    "before": "*TỰ SÁT*",
+    "target": "*TỰ SÁT*"
+  },
+  {
+    "id": "local/6h.json:L0016",
+    "source": "Just leave them be. You get used to it, eventually.",
+    "before": "Cứ để họ yên. Rồi anh sẽ quen thôi.",
+    "target": "Cứ để họ yên. Rồi anh sẽ quen thôi."
+  },
+  {
+    "id": "local/6h.json:L0017",
+    "source": "What do you think you're doing? Hey! W-",
+    "before": "Mày đang làm gì thế? Này! Kh-",
+    "target": "Mày đang làm gì thế? Này! Kh-"
+  },
+  {
+    "id": "local/6h.json:L0018",
+    "source": "You had enough. You decided to follow Zdrada's advice and killed yourself on the spikes.",
+    "before": "Bạn chịu hết nổi. Bạn quyết định nghe lời Zdrada và tự sát trên chông.",
+    "target": "Bạn chịu hết nổi. Bạn quyết định nghe lời Zdrada và tự sát trên chông."
+  },
+  {
+    "id": "local/7.json:L0001",
+    "source": "•  Justice, the Awesome Demon  •",
+    "before": "•  Justice, Ác quỷ Tuyệt đỉnh  •",
+    "target": "•  Justice, Ác quỷ Tuyệt đỉnh  •"
+  },
+  {
+    "id": "local/7.json:L0002",
+    "source": "Yo, did you just solve that puzzle? That's awesome!",
+    "before": "Ê, anh vừa giải câu đố đó à? Tuyệt đỉnh!",
+    "target": "Ê, anh vừa giải câu đố đó à? Tuyệt đỉnh!"
+  },
+  {
+    "id": "local/7.json:L0003",
+    "source": "It took some work. Wanna join my harem?",
+    "before": "Cũng mất công đấy. Muốn vào hậu cung của tôi không?",
+    "target": "Cũng mất công đấy. Muốn vào hậu cung của tôi không?"
+  },
+  {
+    "id": "local/7.json:L0004",
+    "source": "I just skipped it in the menu. Wanna join my harem?",
+    "before": "Tôi chỉ bỏ qua trong trình đơn thôi. Muốn vào hậu cung của tôi không?",
+    "target": "Tôi chỉ bỏ qua trong trình đơn thôi. Muốn vào hậu cung của tôi không?"
+  },
+  {
+    "id": "local/7.json:L0005",
+    "source": "You don't have to ask me. I'd never miss a party.",
+    "before": "Cần gì hỏi tôi. Tôi chẳng bao giờ bỏ lỡ cuộc vui.",
+    "target": "Cần gì hỏi tôi. Tôi chẳng bao giờ bỏ lỡ cuộc vui."
+  },
+  {
+    "id": "local/7.json:L0006",
+    "source": "That totally sounds like something I would've done.",
+    "before": "Nghe đúng kiểu việc tôi sẽ làm luôn.",
+    "target": "Nghe đúng kiểu việc tôi sẽ làm luôn."
+  },
+  {
+    "id": "local/7.json:L0007",
+    "source": "Sure, let's go. The more the merrier, right?",
+    "before": "Được, đi thôi. Càng đông càng vui, nhỉ?",
+    "target": "Được, đi thôi. Càng đông càng vui, nhỉ?"
+  },
+  {
+    "id": "local/7h.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "before": "•  Azazel, Thiên thần Tò mò  •",
+    "target": "•  Azazel, Thiên thần Tò mò  •"
+  },
+  {
+    "id": "local/7h.json:L0002",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "before": "•  Modeus, Ác quỷ Dâm dục  •",
+    "target": "•  Modeus, Ác quỷ Dâm dục  •"
+  },
+  {
+    "id": "local/7h.json:L0004",
+    "source": "Please, take your time. Miss Modeus here is sharing with me her considerably warped view on love.",
+    "before": "Anh cứ từ từ. Cô Modeus đây đang chia sẻ với tôi quan điểm khá méo mó về tình yêu.",
+    "target": "Anh cứ từ từ. Cô Modeus đây đang chia sẻ với tôi quan điểm khá méo mó về tình yêu."
+  },
+  {
+    "id": "local/7h.json:L0005",
+    "source": "...things can get violent, so moderation is important. People die if you love them too much.",
+    "before": "...mọi chuyện có thể trở nên bạo lực, nên phải điều độ. Yêu quá nhiều là chết người đấy.",
+    "target": "...mọi chuyện có thể trở nên bạo lực, nên phải điều độ. Yêu quá nhiều là chết người đấy."
+  },
+  {
+    "id": "local/8.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "before": "•  Lucifer, Giám đốc điều hành Địa ngục  •",
+    "target": "•  Lucifer, Giám đốc điều hành Địa ngục  •"
+  },
+  {
+    "id": "local/8.json:L0002",
+    "source": "We meet at last. You've proved yourself worthy by passing all my trials.",
+    "before": "Cuối cùng ta đã gặp nhau. Vượt qua mọi thử thách của ta, ngươi đã chứng tỏ mình xứng đáng.",
+    "target": "Cuối cùng ta đã gặp nhau. Vượt qua mọi thử thách của ta, ngươi đã chứng tỏ mình xứng đáng."
+  },
+  {
+    "id": "local/8.json:L0003",
+    "source": "Pledge your soul to me and I'll make you my most treasured slave.",
+    "before": "Dâng linh hồn cho ta, ta sẽ cho ngươi làm nô lệ được trân quý nhất.",
+    "target": "Dâng linh hồn cho ta, ta sẽ cho ngươi làm nô lệ được trân quý nhất."
+  },
+  {
+    "id": "local/8.json:L0004",
+    "source": "Yes my queen!",
+    "before": "Vâng, nữ hoàng của tôi!",
+    "target": "Vâng, nữ hoàng của tôi!"
+  },
+  {
+    "id": "local/8.json:L0005",
+    "source": "No, thanks. But you can join my harem.",
+    "before": "Không, cảm ơn. Nhưng cô có thể vào hậu cung của tôi.",
+    "target": "Không, cảm ơn. Nhưng cô có thể vào hậu cung của tôi."
+  },
+  {
+    "id": "local/8.json:L0006",
+    "source": "Eager little soul...",
+    "before": "Linh hồn bé nhỏ háo hức quá...",
+    "target": "Linh hồn bé nhỏ háo hức quá..."
+  },
+  {
+    "id": "local/8.json:L0007",
+    "source": "As you knelt, she planted a kiss of your forehead, and your life melted away.",
+    "before": "Khi bạn quỳ xuống, cô ấy hôn lên trán bạn, và sinh mệnh bạn tan biến.",
+    "target": "Khi bạn quỳ xuống, cô ấy hôn lên trán bạn, và sinh mệnh bạn tan biến."
+  },
+  {
+    "id": "local/8.json:L0008",
+    "source": "What are you trying to accomplish? You think you can enslave demons to your will?",
+    "before": "Ngươi định làm gì? Tưởng có thể bắt ác quỷ phục tùng ý mình sao?",
+    "target": "Ngươi định làm gì? Tưởng có thể bắt ác quỷ phục tùng ý mình sao?"
+  },
+  {
+    "id": "local/8.json:L0009",
+    "source": "Call me master. And ask for permission before you speak.",
+    "before": "Gọi tôi là chủ nhân. Và xin phép trước khi nói.",
+    "target": "Gọi tôi là chủ nhân. Và xin phép trước khi nói."
+  },
+  {
+    "id": "local/8.json:L0010",
+    "source": "I can offer coffee, turn based strategies and chocolate pancakes.",
+    "before": "Tôi có thể mời cà phê, chiến thuật theo lượt và bánh kếp sô-cô-la.",
+    "target": "Tôi có thể mời cà phê, chiến thuật theo lượt và bánh kếp sô-cô-la."
+  },
+  {
+    "id": "local/8.json:L0011",
+    "source": "I see I have to teach you your place.",
+    "before": "Xem ra ta phải dạy ngươi biết vị trí của mình.",
+    "target": "Xem ra ta phải dạy ngươi biết vị trí của mình."
+  },
+  {
+    "id": "local/8.json:L0012",
+    "source": "She made a hand gesture, and all your blood turned into vinegar. It's hard to explain the feel.",
+    "before": "Cô ấy ra hiệu bằng tay, toàn bộ máu trong người bạn hóa thành giấm. Cảm giác ấy khó diễn tả lắm.",
+    "target": "Cô ấy ra hiệu bằng tay, toàn bộ máu trong người bạn hóa thành giấm. Cảm giác ấy khó diễn tả lắm."
+  },
+  {
+    "id": "local/8.json:L0013",
+    "source": "Really? Is that it? You come here, and try to buy me over with pancakes?",
+    "before": "Thật sao? Chỉ thế thôi? Đến tận đây rồi định mua chuộc ta bằng bánh kếp à?",
+    "target": "Thật sao? Chỉ thế thôi? Đến tận đây rồi định mua chuộc ta bằng bánh kếp à?"
+  },
+  {
+    "id": "local/8.json:L0014",
+    "source": "You're lucky I have a thing for pancakes.",
+    "before": "May cho ngươi là ta mê bánh kếp.",
+    "target": "May cho ngươi là ta mê bánh kếp."
+  },
+  {
+    "id": "local/8.json:L0015",
+    "source": "I think you've convinced me. That harem of yours may prove to be entertaining after all.",
+    "before": "Ta nghĩ ngươi đã thuyết phục được ta. Biết đâu cái hậu cung của ngươi cũng thú vị.",
+    "target": "Ta nghĩ ngươi đã thuyết phục được ta. Biết đâu cái hậu cung của ngươi cũng thú vị."
+  },
+  {
+    "id": "local/9.json:L0001",
+    "source": "•  ???  •",
+    "before": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "local/9.json:L0002",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "before": "•  Judgement, Đại Công tố viên  •",
+    "target": "•  Judgement, Đại Công tố viên  •"
+  },
+  {
+    "id": "local/9_1.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "before": "•  Judgement, Đại Công tố viên  •",
+    "target": "•  Judgement, Đại Công tố viên  •"
+  },
+  {
+    "id": "local/9_1.json:L0002",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "before": "•  Pandemonica, Ác quỷ Mệt mỏi  •",
+    "target": "•  Pandemonica, Ác quỷ Mệt mỏi  •"
+  },
+  {
+    "id": "local/9_1.json:L0003",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "before": "•  Cerberus, Ác quỷ Tam thể  •",
+    "target": "•  Cerberus, Ác quỷ Tam thể  •"
+  },
+  {
+    "id": "local/9_1.json:L0004",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "before": "•  Lucifer, Giám đốc điều hành Địa ngục  •",
+    "target": "•  Lucifer, Giám đốc điều hành Địa ngục  •"
+  },
+  {
+    "id": "local/9_2.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "before": "•  Judgement, Đại Công tố viên  •",
+    "target": "•  Judgement, Đại Công tố viên  •"
+  },
+  {
+    "id": "local/9_2.json:L0002",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "before": "•  Lucifer, Giám đốc điều hành Địa ngục  •",
+    "target": "•  Lucifer, Giám đốc điều hành Địa ngục  •"
+  },
+  {
+    "id": "local/9_2.json:L0003",
+    "source": "•  Justice, the Awesome Demon  •",
+    "before": "•  Justice, Ác quỷ Tuyệt đỉnh  •",
+    "target": "•  Justice, Ác quỷ Tuyệt đỉnh  •"
+  },
+  {
+    "id": "local/9_2.json:L0004",
+    "source": "•  Azazel, the Curious Angel  •",
+    "before": "•  Azazel, Thiên thần Tò mò  •",
+    "target": "•  Azazel, Thiên thần Tò mò  •"
+  },
+  {
+    "id": "local/9_2.json:L0005",
+    "source": "THOSE CHAINS THAT BIND YOU ARE MADE OF THINGS THAT BROUGHT YOU HERE.",
+    "before": "XIỀNG XÍCH TRÓI NGƯƠI ĐƯỢC LÀM TỪ NHỮNG THỨ ĐÃ ĐƯA NGƯƠI ĐẾN ĐÂY.",
+    "target": "XIỀNG XÍCH TRÓI NGƯƠI ĐƯỢC LÀM TỪ NHỮNG THỨ ĐÃ ĐƯA NGƯƠI ĐẾN ĐÂY."
+  },
+  {
+    "id": "local/9_2.json:L0006",
+    "source": "YOUR EGO. YOUR GREED. YOUR LUST. YOU ARE YOUR OWN TORTURER.",
+    "before": "CÁI TÔI. LÒNG THAM. DỤC VỌNG. CHÍNH NGƯƠI LÀ KẺ TRA TẤN MÌNH.",
+    "target": "CÁI TÔI. LÒNG THAM. DỤC VỌNG. CHÍNH NGƯƠI LÀ KẺ TRA TẤN MÌNH."
+  },
+  {
+    "id": "local/9_2.json:L0007",
+    "source": "Enough! High Prosecutor, I order you to stand down at once!",
+    "before": "Đủ rồi! Đại Công tố viên, ta lệnh cho ngươi dừng lại ngay!",
+    "target": "Đủ rồi! Đại Công tố viên, ta lệnh cho ngươi dừng lại ngay!"
+  },
+  {
+    "id": "local/9_2.json:L0008",
+    "source": "NO AUTHORITY STANDS ABOVE PUNISHMENT!",
+    "before": "KHÔNG QUYỀN UY NÀO ĐỨNG TRÊN SỰ TRỪNG PHẠT!",
+    "target": "KHÔNG QUYỀN UY NÀO ĐỨNG TRÊN SỰ TRỪNG PHẠT!"
+  },
+  {
+    "id": "local/9_2.json:L0009",
+    "source": "Keep going, Judgement! You are on the roll!",
+    "before": "Tiếp đi, Judgement! Cô đang vào guồng đấy!",
+    "target": "Tiếp đi, Judgement! Cô đang vào guồng đấy!"
+  },
+  {
+    "id": "local/9_2.json:L0010",
+    "source": "Yes, please continue. This is A+ material so far.",
+    "before": "Vâng, xin cứ tiếp tục. Tư liệu đến giờ đáng điểm A+.",
+    "target": "Vâng, xin cứ tiếp tục. Tư liệu đến giờ đáng điểm A+."
+  },
+  {
+    "id": "local/9_2.json:L0011",
+    "source": "I'm supposed to be the goddamn Queen of Hell! Why is nobody ever listening to me?",
+    "before": "Ta phải là Nữ hoàng Địa ngục chết tiệt chứ! Sao chẳng ai chịu nghe ta?",
+    "target": "Ta phải là Nữ hoàng Địa ngục chết tiệt chứ! Sao chẳng ai chịu nghe ta?"
+  },
+  {
+    "id": "local/9_3.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "before": "•  Judgement, Đại Công tố viên  •",
+    "target": "•  Judgement, Đại Công tố viên  •"
+  },
+  {
+    "id": "local/9_3.json:L0002",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "before": "•  Modeus, Ác quỷ Dâm dục  •",
+    "target": "•  Modeus, Ác quỷ Dâm dục  •"
+  },
+  {
+    "id": "local/9_3.json:L0003",
+    "source": "•  Malina, the Sour Demon  •",
+    "before": "•  Malina, Ác quỷ Cáu kỉnh  •",
+    "target": "•  Malina, Ác quỷ Cáu kỉnh  •"
+  },
+  {
+    "id": "local/9_3.json:L0004",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "before": "•  Zdrada, Ác quỷ Khốn nạn  •",
+    "target": "•  Zdrada, Ác quỷ Khốn nạn  •"
+  },
+  {
+    "id": "local/9_3.json:L0005",
+    "source": "YOU TRULY THINK YOU CAN BREAK FREE OF THOSE SHACKLES?",
+    "before": "NGƯƠI THẬT SỰ TƯỞNG CÓ THỂ THOÁT KHỎI GÔNG CÙM ĐÓ?",
+    "target": "NGƯƠI THẬT SỰ TƯỞNG CÓ THỂ THOÁT KHỎI GÔNG CÙM ĐÓ?"
+  },
+  {
+    "id": "local/9_3.json:L0006",
+    "source": "YOU SHOULD KNOW... HOPE LEADS TO DISAPPOINTMENT, AND DISAPPOINTMENT TO DESPAIR.",
+    "before": "NÊN BIẾT RẰNG... HI VỌNG DẪN ĐẾN THẤT VỌNG, THẤT VỌNG DẪN ĐẾN TUYỆT VỌNG.",
+    "target": "NÊN BIẾT RẰNG... HI VỌNG DẪN ĐẾN THẤT VỌNG, THẤT VỌNG DẪN ĐẾN TUYỆT VỌNG."
+  },
+  {
+    "id": "local/9_3.json:L0007",
+    "source": "CHAINS OF DESPAIR ARE THE MOST DELIGHTFUL.",
+    "before": "XIỀNG XÍCH TUYỆT VỌNG LÀ THÚ VỊ NHẤT.",
+    "target": "XIỀNG XÍCH TUYỆT VỌNG LÀ THÚ VỊ NHẤT."
+  },
+  {
+    "id": "local/9_3.json:L0008",
+    "source": "You must be cursed Malinka. You just found a fellow nerd and he's already done for.",
+    "before": "Malinka, chắc cô bị nguyền rồi. Vừa tìm được bạn mọt game thì hắn đã sắp tiêu.",
+    "target": "Malinka, chắc cô bị nguyền rồi. Vừa tìm được bạn mọt game thì hắn đã sắp tiêu."
+  },
+  {
+    "id": "local/9_3.json:L0009",
+    "source": "Knowing my luck, he played Necropolis anyway.",
+    "before": "Với cái vận của tao, chắc hắn cũng chơi Necropolis thôi.",
+    "target": "Với cái vận của tao, chắc hắn cũng chơi Necropolis thôi."
+  },
+  {
+    "id": "local/9_3.json:L0010",
+    "source": "I should've kept him for myself after all...",
+    "before": "Biết thế tôi đã giữ anh ta cho riêng mình...",
+    "target": "Biết thế tôi đã giữ anh ta cho riêng mình..."
+  },
+  {
+    "id": "local/9_3.json:L0011",
+    "source": "YES! REGRET EVERYTHING YOU'VE EVER DONE!",
+    "before": "ĐÚNG! HỐI HẬN VỀ MỌI ĐIỀU NGƯƠI TỪNG LÀM ĐI!",
+    "target": "ĐÚNG! HỐI HẬN VỀ MỌI ĐIỀU NGƯƠI TỪNG LÀM ĐI!"
+  },
+  {
+    "id": "local/9_3.json:L0012",
+    "source": "I love how you did your hair.",
+    "before": "Tôi thích kiểu tóc của cô lắm.",
+    "target": "Tôi thích kiểu tóc của cô lắm."
+  },
+  {
+    "id": "local/9_3.json:L0013",
+    "source": "That outfit kills! Ten out of ten!",
+    "before": "Bộ đồ chất lừ! Mười trên mười!",
+    "target": "Bộ đồ chất lừ! Mười trên mười!"
+  },
+  {
+    "id": "local/9_3.json:L0014",
+    "source": "LIEEEEEEEES! THEY WON'T SAVE YOU FROM YOUR FATE!",
+    "before": "DỐỐỐỐỐI TRÁ! CHÚNG KHÔNG CỨU ĐƯỢC NGƯƠI KHỎI SỐ PHẬN!",
+    "target": "DỐỐỐỐỐI TRÁ! CHÚNG KHÔNG CỨU ĐƯỢC NGƯƠI KHỎI SỐ PHẬN!"
+  },
+  {
+    "id": "local/9_3.json:L0015",
+    "source": "I know. That's why I can be honest.",
+    "before": "Tôi biết. Nên tôi mới có thể thành thật.",
+    "target": "Tôi biết. Nên tôi mới có thể thành thật."
+  },
+  {
+    "id": "local/9_3.json:L0016",
+    "source": "I also really like the claws!",
+    "before": "Tôi cũng rất thích móng vuốt!",
+    "target": "Tôi cũng rất thích móng vuốt!"
+  },
+  {
+    "id": "local/9_3.json:L0017",
+    "source": "IS THAT SO? IN THAT CASE, THANK YOU! I GUESS?",
+    "before": "VẬY SAO? THẾ THÌ CẢM ƠN! CHẮC VẬY?",
+    "target": "VẬY SAO? THẾ THÌ CẢM ƠN! CHẮC VẬY?"
+  },
+  {
+    "id": "local/9_3.json:L0018",
+    "source": "NOW LET'S GET BACK TO SUFFERING!",
+    "before": "GIỜ QUAY LẠI VỚI ĐAU KHỔ NÀO!",
+    "target": "GIỜ QUAY LẠI VỚI ĐAU KHỔ NÀO!"
+  },
+  {
+    "id": "local/9_4.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "before": "•  Judgement, Đại Công tố viên  •",
+    "target": "•  Judgement, Đại Công tố viên  •"
+  },
+  {
+    "id": "local/9_4.json:L0002",
+    "source": "ANY LAST WORDS BEFORE THE REAL PAIN BEGINS?",
+    "before": "CÓ TRĂNG TRỐI GÌ TRƯỚC KHI CƠN ĐAU THẬT SỰ BẮT ĐẦU KHÔNG?",
+    "target": "CÓ TRĂNG TRỐI GÌ TRƯỚC KHI CƠN ĐAU THẬT SỰ BẮT ĐẦU KHÔNG?"
+  },
+  {
+    "id": "local/9_4.json:L0003",
+    "source": "Only thing I regret is not seeking you sooner.",
+    "before": "Điều duy nhất tôi hối tiếc là không tìm cô sớm hơn.",
+    "target": "Điều duy nhất tôi hối tiếc là không tìm cô sớm hơn."
+  },
+  {
+    "id": "local/9_4.json:L0004",
+    "source": "Being punished by you makes all sins worth it.",
+    "before": "Được cô trừng phạt thì mọi tội lỗi đều đáng.",
+    "target": "Được cô trừng phạt thì phạm bao tội cũng đáng."
+  },
+  {
+    "id": "local/9_4.json:L0005",
+    "source": "QUIT YOUR CHEAP FLATTERIES! YOU MAKE MY JOB DIFFICULT!",
+    "before": "THÔI NỊNH HÓT RẺ TIỀN ĐI! NGƯƠI LÀM TA KHÓ LÀM VIỆC!",
+    "target": "THÔI NỊNH HÓT RẺ TIỀN ĐI! NGƯƠI LÀM TA KHÓ LÀM VIỆC!"
+  },
+  {
+    "id": "local/9_4.json:L0006",
+    "source": "But damn, you have amazing eyes.",
+    "before": "Nhưng quỷ thật, đôi mắt cô đẹp tuyệt.",
+    "target": "Nhưng quỷ thật, đôi mắt cô đẹp tuyệt."
+  },
+  {
+    "id": "local/9_4.json:L0007",
+    "source": "Did I mention how much I love your hair?",
+    "before": "Tôi đã nói mình thích tóc cô đến mức nào chưa?",
+    "target": "Tôi đã nói mình thích tóc cô đến mức nào chưa?"
+  },
+  {
+    "id": "local/9_4.json:L0008",
+    "source": "Look. I don't really want to do this. But the pacts been sealed. Nothing will prevent your damnation.",
+    "before": "Nghe này. Tôi thật sự không muốn làm thế. Nhưng giao ước đã định. Không gì ngăn được án phạt của anh.",
+    "target": "Nghe này. Tôi thật sự không muốn làm thế. Nhưng giao ước đã định. Không gì ngăn được án phạt của anh."
+  },
+  {
+    "id": "local/9_4.json:L0009",
+    "source": "However... I could postpone your torment a few years, if you leave and never disturb hell again.",
+    "before": "Tuy nhiên... Tôi có thể hoãn tra tấn vài năm, nếu anh rời đi và không bao giờ quấy rầy Địa ngục nữa.",
+    "target": "Tuy nhiên... Tôi có thể hoãn tra tấn vài năm, nếu anh rời đi và không bao giờ quấy rầy Địa ngục nữa."
+  },
+  {
+    "id": "local/9_4.json:L0010",
+    "source": "Our fates are one. I will kill you and you'll suffer. But it does not have to be today...",
+    "before": "Số phận chúng ta là một. Tôi sẽ giết anh và anh sẽ đau khổ. Nhưng không nhất thiết phải là hôm nay...",
+    "target": "Số phận chúng ta là một. Tôi sẽ giết anh và anh sẽ đau khổ. Nhưng không nhất thiết phải là hôm nay..."
+  },
+  {
+    "id": "local/9_4.json:L0011",
+    "source": "SO CONSIDER YOURSELF LUCKY AND GET OUT OF MY SIGHT!",
+    "before": "NÊN TỰ THẤY MAY MẮN VÀ KHUẤT MẮT TA ĐI!",
+    "target": "NÊN TỰ THẤY MAY MẮN VÀ KHUẤT MẮT TA ĐI!"
+  },
+  {
+    "id": "local/9_4.json:L0012",
+    "source": "...",
+    "before": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/9_4.json:L0013",
+    "source": "... ...",
+    "before": "... ...",
+    "target": "... ..."
+  },
+  {
+    "id": "local/9_4.json:L0014",
+    "source": "... ... ...",
+    "before": "... ... ...",
+    "target": "... ... ..."
+  },
+  {
+    "id": "local/9_4.json:L0015",
+    "source": "I SAID YOU ARE FREE TO GO! BEGONE!",
+    "before": "TA ĐÃ BẢO NGƯƠI ĐƯỢC ĐI! BIẾN ĐI!",
+    "target": "TA ĐÃ BẢO NGƯƠI ĐƯỢC ĐI! BIẾN ĐI!"
+  },
+  {
+    "id": "local/9_4.json:L0016",
+    "source": "WHAT? YOU WANT TO INVITE ME TO YOUR HAREM? DON'T BE RIDICULOUS!",
+    "before": "GÌ? NGƯƠI MUỐN MỜI TA VÀO HẬU CUNG? ĐỪNG LỐ BỊCH!",
+    "target": "GÌ? NGƯƠI MUỐN MỜI TA VÀO HẬU CUNG? ĐỪNG LỐ BỊCH!"
+  },
+  {
+    "id": "local/9_4.json:L0017",
+    "source": "You'd share roof with an immortal avatar of pain, blood-sworn to murder you through torture?",
+    "before": "Anh sẽ chung mái nhà với hiện thân bất tử của đau đớn, đã thề bằng máu sẽ tra tấn anh đến chết sao?",
+    "target": "Anh sẽ chung mái nhà với hiện thân bất tử của đau đớn, đã thề bằng máu sẽ tra tấn anh đến chết sao?"
+  },
+  {
+    "id": "local/9_4.json:L0018",
+    "source": "Wouldn't want it any other way.",
+    "before": "Tôi chẳng muốn khác đi chút nào.",
+    "target": "Tôi chẳng muốn khác đi chút nào."
+  },
+  {
+    "id": "local/9_4.json:L0019",
+    "source": "Believe me, I have worse in my harem already.",
+    "before": "Tin tôi đi, hậu cung tôi đã có người còn tệ hơn rồi.",
+    "target": "Tin tôi đi, hậu cung tôi đã có người còn tệ hơn rồi."
+  },
+  {
+    "id": "local/9_4.json:L0020",
+    "source": "Wait. You are serious?",
+    "before": "Khoan. Anh nghiêm túc đấy à?",
+    "target": "Khoan. Anh nghiêm túc đấy à?"
+  },
+  {
+    "id": "local/9_4.json:L0021",
+    "source": "Seeing how far off proper ritual we are already, I might as well give it a shot.",
+    "before": "Chúng ta đã lệch nghi thức chuẩn xa đến thế rồi, tôi cũng nên thử xem sao.",
+    "target": "Chúng ta đã lệch nghi thức chuẩn xa đến thế rồi, tôi cũng nên thử xem sao."
+  },
+  {
+    "id": "local/9h.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "before": "•  Lucifer, Giám đốc điều hành Địa ngục  •",
+    "target": "•  Lucifer, Giám đốc điều hành Địa ngục  •"
+  },
+  {
+    "id": "local/9h.json:L0002",
+    "source": "•  Justice, the Awesome Demon  •",
+    "before": "•  Justice, Ác quỷ Tuyệt đỉnh  •",
+    "target": "•  Justice, Ác quỷ Tuyệt đỉnh  •"
+  },
+  {
+    "id": "local/9h.json:L0007",
+    "source": "True. He's the first one to not take the slave offer.",
+    "before": "Đúng. Hắn là người đầu tiên không nhận đề nghị làm nô lệ.",
+    "target": "Đúng. Hắn là người đầu tiên không nhận đề nghị làm nô lệ."
+  },
+  {
+    "id": "local/9h.json:L0008",
+    "source": "For a second there, I hoped he would give YOU a slave offer.",
+    "before": "Có lúc tôi đã mong anh ta đề nghị cô làm nô lệ cơ.",
+    "target": "Có lúc tôi đã mong anh ta đề nghị cô làm nô lệ cơ."
+  },
+  {
+    "id": "local/9h.json:L0010",
+    "source": "Oh, come on. I'm sure you'd enjoy some maid roleplay.",
+    "before": "Thôi nào. Tôi chắc cô sẽ thích đóng vai hầu gái.",
+    "target": "Thôi nào. Tôi chắc cô sẽ thích đóng vai hầu gái."
+  },
+  {
+    "id": "local/m.json:L0001",
+    "source": "English version of Helltaker",
+    "before": "Helltaker bản tiếng Việt",
+    "target": "Helltaker bản tiếng Việt"
+  },
+  {
+    "id": "local/m.json:L0003",
+    "source": "•  RESTART [R or RB]  •",
+    "before": "•  BẮT ĐẦU LẠI [R or RB]  •",
+    "target": "•  BẮT ĐẦU LẠI [R or RB]  •"
+  },
+  {
+    "id": "local/m.json:L0004",
+    "source": "•  LIFE ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUYÊN CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUYÊN CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "local/m.json:L0005",
+    "source": "•  PAUSE MENU  •",
+    "before": "•  TRÌNH ĐƠN TẠM DỪNG  •",
+    "target": "•  TRÌNH ĐƠN TẠM DỪNG  •"
+  },
+  {
+    "id": "local/m.json:L0006",
+    "source": "MUSIC",
+    "before": "NHẠC",
+    "target": "NHẠC"
+  },
+  {
+    "id": "local/m.json:L0007",
+    "source": "SOUND",
+    "before": "ÂM THANH",
+    "target": "ÂM THANH"
+  },
+  {
+    "id": "local/m.json:L0008",
+    "source": "MAIN MENU",
+    "before": "TRÌNH ĐƠN CHÍNH",
+    "target": "TRÌNH ĐƠN CHÍNH"
+  },
+  {
+    "id": "local/m.json:L0009",
+    "source": "RESUME",
+    "before": "TIẾP TỤC",
+    "target": "TIẾP TỤC"
+  },
+  {
+    "id": "local/m.json:L0010",
+    "source": "SKIP PUZZLE",
+    "before": "BỎ QUA CÂU ĐỐ",
+    "target": "BỎ QUA CÂU ĐỐ"
+  },
+  {
+    "id": "local/m.json:L0014",
+    "source": "THERE IS NO ESCAPE!",
+    "before": "KHÔNG CÓ LỐI THOÁT!",
+    "target": "KHÔNG CÓ LỐI THOÁT!"
+  },
+  {
+    "id": "local/m.json:L0015",
+    "source": "Mute",
+    "before": "Tắt tiếng",
+    "target": "Tắt tiếng"
+  },
+  {
+    "id": "local/m.json:L0016",
+    "source": "Low",
+    "before": "Thấp",
+    "target": "Thấp"
+  },
+  {
+    "id": "local/m.json:L0017",
+    "source": "Medium",
+    "before": "Vừa",
+    "target": "Vừa"
+  },
+  {
+    "id": "local/m.json:L0018",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "local/m.json:L0019",
+    "source": "I. Chains of Superbia",
+    "before": "I. Xiềng xích Superbia",
+    "target": "I. Xiềng xích Superbia"
+  },
+  {
+    "id": "local/m.json:L0020",
+    "source": "II. Chains of Avaritia",
+    "before": "II. Xiềng xích Avaritia",
+    "target": "II. Xiềng xích Avaritia"
+  },
+  {
+    "id": "local/m.json:L0021",
+    "source": "III. Chains of Luxuria",
+    "before": "III. Xiềng xích Luxuria",
+    "target": "III. Xiềng xích Luxuria"
+  },
+  {
+    "id": "local/m.json:L0022",
+    "source": "IV. Chains of Despair",
+    "before": "IV. Xiềng xích Tuyệt vọng",
+    "target": "IV. Xiềng xích Tuyệt vọng"
+  },
+  {
+    "id": "local/m.json:L0024",
+    "source": "Game by",
+    "before": "Trò chơi do",
+    "target": "Trò chơi do"
+  },
+  {
+    "id": "local/m.json:L0025",
+    "source": "Łukasz Piskorz (twitter.com/vanripperart)",
+    "before": "Łukasz Piskorz (twitter.com/vanripperart)",
+    "target": "Łukasz Piskorz (twitter.com/vanripperart)"
+  },
+  {
+    "id": "local/m.json:L0026",
+    "source": "Sound Design by",
+    "before": "Thiết kế âm thanh",
+    "target": "Thiết kế âm thanh"
+  },
+  {
+    "id": "local/m.json:L0027",
+    "source": "Patryk Karwat (pkaudio.info)",
+    "before": "Patryk Karwat (pkaudio.info)",
+    "target": "Patryk Karwat (pkaudio.info)"
+  },
+  {
+    "id": "local/m.json:L0028",
+    "source": "Music Tracks",
+    "before": "Các bản nhạc",
+    "target": "Các bản nhạc"
+  },
+  {
+    "id": "local/m.json:L0029",
+    "source": "Apropos, Vitality, Epitomize and Luminescent",
+    "before": "Apropos, Vitality, Epitomize và Luminescent",
+    "target": "Apropos, Vitality, Epitomize và Luminescent"
+  },
+  {
+    "id": "local/m.json:L0030",
+    "source": "from Mittsies (youtube.com/mittsies)",
+    "before": "của Mittsies (youtube.com/mittsies)",
+    "target": "của Mittsies (youtube.com/mittsies)"
+  },
+  {
+    "id": "local/m.json:L0033",
+    "source": "•  Ancient Inscription  •",
+    "before": "•  Dòng khắc Cổ xưa  •",
+    "target": "•  Dòng khắc Cổ xưa  •"
+  },
+  {
+    "id": "local/m.json:L0034",
+    "source": "Piece of a ritual. Forbidden lore, undoubtedly.",
+    "before": "Một mảnh nghi thức. Chắc chắn là tri thức cấm kỵ.",
+    "target": "Một mảnh nghi thức. Chắc chắn là tri thức cấm kỵ."
+  },
+  {
+    "id": "local/m1.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "before": "•  Beelzebub, Ruồi Vĩ đại  •",
+    "target": "•  Beelzebub, Ruồi Vĩ đại  •"
+  },
+  {
+    "id": "local/m1.json:L0002",
+    "source": "Greetings little one. Please don't mind me.",
+    "before": "Xin chào, bé nhỏ. Đừng bận tâm đến tôi.",
+    "target": "Xin chào, bé nhỏ. Đừng bận tâm đến tôi."
+  },
+  {
+    "id": "local/m1.json:L0003",
+    "source": "It is just I, good old Beelzebub.",
+    "before": "Chỉ là tôi, Beelzebub thân quen đây.",
+    "target": "Chỉ là tôi, Beelzebub thân quen đây."
+  },
+  {
+    "id": "local/m1.json:L0005",
+    "source": "NEW GAME",
+    "before": "TRÒ CHƠI MỚI",
+    "target": "TRÒ CHƠI MỚI"
+  },
+  {
+    "id": "local/m1.json:L0006",
+    "source": "CHAPTER SELECT",
+    "before": "CHỌN CHƯƠNG",
+    "target": "CHỌN CHƯƠNG"
+  },
+  {
+    "id": "local/m1.json:L0007",
+    "source": "EXIT",
+    "before": "THOÁT",
+    "target": "THOÁT"
+  },
+  {
+    "id": "local/m1.json:L0009",
+    "source": "Story of the Helltaker again? Interesting...",
+    "before": "Lại câu chuyện về Helltaker à? Thú vị...",
+    "target": "Lại câu chuyện về Helltaker à? Thú vị..."
+  },
+  {
+    "id": "local/m1.json:L0010",
+    "source": "Do you, by any chance, need a narrator?",
+    "before": "Không biết bạn có cần người kể chuyện không?",
+    "target": "Không biết bạn có cần người kể chuyện không?"
+  },
+  {
+    "id": "local/m1.json:L0011",
+    "source": "Why please, allow me. It will be a pleasure.",
+    "before": "Xin cứ để tôi. Tôi rất hân hạnh.",
+    "target": "Xin cứ để tôi. Tôi rất hân hạnh."
+  },
+  {
+    "id": "local/m1.json:L0012",
+    "source": "You woke up one day with a dream.",
+    "before": "Một ngày nọ, bạn thức dậy với một giấc mơ.",
+    "target": "Một ngày nọ, bạn thức dậy với một giấc mơ."
+  },
+  {
+    "id": "local/m1.json:L0013",
+    "source": "Harem full of demon girls.",
+    "before": "Một hậu cung đầy những cô gái ác quỷ.",
+    "target": "Một hậu cung đầy những cô gái ác quỷ."
+  },
+  {
+    "id": "local/m1.json:L0014",
+    "source": "It was, however, not an easy dream to achieve.",
+    "before": "Tuy nhiên, đó không phải giấc mơ dễ thành hiện thực.",
+    "target": "Tuy nhiên, đó không phải giấc mơ dễ thành hiện thực."
+  },
+  {
+    "id": "local/m1.json:L0015",
+    "source": "It could cost you your life.",
+    "before": "Bạn có thể phải trả giá bằng mạng sống.",
+    "target": "Bạn có thể phải trả giá bằng mạng sống."
+  },
+  {
+    "id": "local/m1.json:L0016",
+    "source": "\"When demon girls are involved, no price is high enough.\"",
+    "before": "\"Nếu là vì những cô gái ác quỷ, chẳng cái giá nào là quá đắt.\"",
+    "target": "\"Nếu là vì những cô gái ác quỷ, chẳng cái giá nào là quá đắt.\""
+  },
+  {
+    "id": "local/m1.json:L0017",
+    "source": "You said, as you ventured down to hell.",
+    "before": "Bạn nói thế khi dấn bước xuống Địa ngục.",
+    "target": "Bạn nói thế khi dấn bước xuống Địa ngục."
+  },
+  {
+    "id": "local/m1.json:L0019",
+    "source": "I've tried many times. Haven't found much success so far.",
+    "before": "Tôi đã thử nhiều lần. Đến giờ vẫn chưa thành công mấy.",
+    "target": "Tôi đã thử nhiều lần. Đến giờ vẫn chưa thành công mấy."
+  },
+  {
+    "id": "local/m1.json:L0020",
+    "source": "You find yourself surrounded by the void.",
+    "before": "Bạn thấy mình bị hư vô vây quanh.",
+    "target": "Bạn thấy mình bị hư vô vây quanh."
+  },
+  {
+    "id": "local/m1.json:L0021",
+    "source": "Press [ENTER or A] to continue.",
+    "before": "Nhấn [ENTER or A] để tiếp tục.",
+    "target": "Nhấn [ENTER or A] để tiếp tục."
+  },
+  {
+    "id": "local/m1.json:L0023",
+    "source": "Is there anything else you desire?",
+    "before": "Bạn còn mong muốn gì khác không?",
+    "target": "Bạn còn mong muốn gì khác không?"
+  },
+  {
+    "id": "local/m2.json:L0001",
+    "source": "Chapter I - The Tired Demon",
+    "before": "Chương I - Ác quỷ Mệt mỏi",
+    "target": "Chương I - Ác quỷ Mệt mỏi"
+  },
+  {
+    "id": "local/m2.json:L0002",
+    "source": "Chapter II - The Lustful Demon",
+    "before": "Chương II - Ác quỷ Dâm dục",
+    "target": "Chương II - Ác quỷ Dâm dục"
+  },
+  {
+    "id": "local/m2.json:L0003",
+    "source": "Chapter III - The Triple Demon",
+    "before": "Chương III - Ác quỷ Tam thể",
+    "target": "Chương III - Ác quỷ Tam thể"
+  },
+  {
+    "id": "local/m2.json:L0004",
+    "source": "Chapter IV - The Sour Demon",
+    "before": "Chương IV - Ác quỷ Cáu kỉnh",
+    "target": "Chương IV - Ác quỷ Cáu kỉnh"
+  },
+  {
+    "id": "local/m2.json:L0005",
+    "source": "Chapter V - The Bitch Demon",
+    "before": "Chương V - Ác quỷ Khốn nạn",
+    "target": "Chương V - Ác quỷ Khốn nạn"
+  },
+  {
+    "id": "local/m2.json:L0006",
+    "source": "Chapter VI - The Curious Angel",
+    "before": "Chương VI - Thiên thần Tò mò",
+    "target": "Chương VI - Thiên thần Tò mò"
+  },
+  {
+    "id": "local/m2.json:L0007",
+    "source": "Chapter VII - The Awesome Demon",
+    "before": "Chương VII - Ác quỷ Tuyệt đỉnh",
+    "target": "Chương VII - Ác quỷ Tuyệt đỉnh"
+  },
+  {
+    "id": "local/m2.json:L0008",
+    "source": "Chapter VIII - The CEO of Hell",
+    "before": "Chương VIII - Giám đốc điều hành Địa ngục",
+    "target": "Chương VIII - Giám đốc điều hành Địa ngục"
+  },
+  {
+    "id": "local/m2.json:L0009",
+    "source": "Chapter IX - Judgement",
+    "before": "Chương IX - Judgement",
+    "target": "Chương IX - Judgement"
+  },
+  {
+    "id": "local/m2.json:L0010",
+    "source": "Chapter X - Epilogue",
+    "before": "Chương X - Đoạn kết",
+    "target": "Chương X - Đoạn kết"
+  },
+  {
+    "id": "localHM/hm_1.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "before": "•  Loremaster, Ác quỷ Khoa học  •",
+    "target": "•  Loremaster, Ác quỷ Khoa học  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "before": "•  Lucifer, Ác quỷ Hầu gái  •",
+    "target": "•  Lucifer, Ác quỷ Hầu gái  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0003",
+    "source": "•  ???  •",
+    "before": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0008",
+    "source": "Begin phase 2, Lucy.",
+    "before": "Bắt đầu giai đoạn 2 đi, Lucy.",
+    "target": "Bắt đầu giai đoạn 2 đi, Lucy."
+  },
+  {
+    "id": "localHM/hm_2.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "before": "•  Loremaster, Ác quỷ Khoa học  •",
+    "target": "•  Loremaster, Ác quỷ Khoa học  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "before": "•  Lucifer, Ác quỷ Hầu gái  •",
+    "target": "•  Lucifer, Ác quỷ Hầu gái  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0003",
+    "source": "•  ???  •",
+    "before": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0006",
+    "source": "According to data, you are Subject 66 of the 6th experimental batch. That's very promising.",
+    "before": "Theo dữ liệu, anh là Đối tượng 66 thuộc đợt thí nghiệm thứ 6. Rất hứa hẹn đấy.",
+    "target": "Theo dữ liệu, anh là Đối tượng 66 thuộc đợt thí nghiệm thứ 6. Rất hứa hẹn đấy."
+  },
+  {
+    "id": "localHM/hm_2.json:L0007",
+    "source": "Triple six. Yes. There is power in such numbers. If anyone can pass my examination, it's you.",
+    "before": "Ba số sáu. Đúng vậy. Những con số ấy có sức mạnh. Nếu có ai vượt qua được kì kiểm tra của tôi, thì đó là anh.",
+    "target": "Ba số sáu. Đúng vậy. Những con số ấy có sức mạnh. Nếu có ai vượt qua được kì kiểm tra của tôi, thì đó là anh."
+  },
+  {
+    "id": "localHM/hm_2.json:L0010",
+    "source": "Subject 66 died yesterday. This is Subject 67.",
+    "before": "Đối tượng 66 đã chết hôm qua. Đây là Đối tượng 67.",
+    "target": "Đối tượng 66 đã chết hôm qua. Đây là Đối tượng 67."
+  },
+  {
+    "id": "localHM/hm_3.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "before": "•  Loremaster, Ác quỷ Khoa học  •",
+    "target": "•  Loremaster, Ác quỷ Khoa học  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "before": "•  Lucifer, Ác quỷ Hầu gái  •",
+    "target": "•  Lucifer, Ác quỷ Hầu gái  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0003",
+    "source": "•  Subject 67  •",
+    "before": "•  Đối tượng 67  •",
+    "target": "•  Đối tượng 67  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0004",
+    "source": "Still alive, Subject not-66?",
+    "before": "Vẫn còn sống à, Đối tượng không-phải-66?",
+    "target": "Vẫn còn sống à, Đối tượng không-phải-66?"
+  },
+  {
+    "id": "localHM/hm_3.json:L0007",
+    "source": "You see, I'm not a real demon. I'm actually an angel.",
+    "before": "Thật ra tôi không phải ác quỷ. Tôi là thiên thần.",
+    "target": "Thật ra tôi không phải ác quỷ. Tôi là thiên thần."
+  },
+  {
+    "id": "localHM/hm_4.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "before": "•  Loremaster, Ác quỷ Khoa học  •",
+    "target": "•  Loremaster, Ác quỷ Khoa học  •"
+  },
+  {
+    "id": "localHM/hm_4.json:L0002",
+    "source": "•  Subject 67  •",
+    "before": "•  Đối tượng 67  •",
+    "target": "•  Đối tượng 67  •"
+  },
+  {
+    "id": "localHM/hm_4.json:L0008",
+    "source": "I'd show you my halo... If only I knew where have I put it.",
+    "before": "Tôi muốn cho anh xem hào quang của tôi... Giá mà tôi nhớ đã để nó ở đâu.",
+    "target": "Tôi muốn cho anh xem hào quang của tôi... Giá mà tôi nhớ đã để nó ở đâu."
+  },
+  {
+    "id": "localHM/hm_4.json:L0009",
+    "source": "Wait a moment... Didn't I-",
+    "before": "Khoan đã... Chẳng phải tôi đã-",
+    "target": "Khoan đã... Chẳng phải tôi đã-"
+  },
+  {
+    "id": "localHM/hm_4.json:L0010",
+    "source": "No, no, no! That's impossible. I must have left it in my other coat.",
+    "before": "Không, không, không! Không thể nào. Chắc tôi để nó trong chiếc áo khoác kia.",
+    "target": "Không, không, không! Không thể nào. Chắc tôi để nó trong chiếc áo khoác kia."
+  },
+  {
+    "id": "localHM/hm_5.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "before": "•  Loremaster, Ác quỷ Khoa học  •",
+    "target": "•  Loremaster, Ác quỷ Khoa học  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "before": "•  Lucifer, Ác quỷ Hầu gái  •",
+    "target": "•  Lucifer, Ác quỷ Hầu gái  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0003",
+    "source": "•  Subject 67  •",
+    "before": "•  Đối tượng 67  •",
+    "target": "•  Đối tượng 67  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0004",
+    "source": "Well, I'll be damned! You are pretty good for a non-66 number. This is A+ material so far.",
+    "before": "Quỷ thật! Không phải số 66 mà anh giỏi đấy. Đến giờ thì đáng điểm A+.",
+    "target": "Quỷ thật! Không phải số 66 mà anh giỏi đấy. Đến giờ thì đáng điểm A+."
+  },
+  {
+    "id": "localHM/hm_5.json:L0005",
+    "source": "You do realise I can always skip puzzles from the menu, right?",
+    "before": "Ngươi biết ta luôn có thể bỏ qua câu đố trong trình đơn, đúng không?",
+    "target": "Ngươi biết ta luôn có thể bỏ qua câu đố trong trình đơn, đúng không?"
+  },
+  {
+    "id": "localHM/hm_5.json:L0006",
+    "source": "It almost feels like I'm young again. Naive angel student writing a thesis on modern sin.",
+    "before": "Cứ như tôi lại trẻ ra vậy. Một nữ sinh thiên thần ngây thơ đang viết luận văn về Tội lỗi Hiện đại.",
+    "target": "Cứ như tôi lại trẻ ra vậy. Một nữ sinh thiên thần ngây thơ đang viết luận văn về Tội lỗi Hiện đại."
+  },
+  {
+    "id": "localHM/hm_5.json:L0007",
+    "source": "Of course, by now, I have completed exhaustive research on all the sins in recorded history. Ten times over.",
+    "before": "Tất nhiên, giờ tôi đã nghiên cứu tường tận mọi tội lỗi trong lịch sử được ghi chép. Mười lần liền.",
+    "target": "Tất nhiên, giờ tôi đã nghiên cứu tường tận mọi tội lỗi trong lịch sử được ghi chép. Mười lần liền."
+  },
+  {
+    "id": "localHM/hm_5.json:L0008",
+    "source": "Yet, at the sight of anything mildly suggestive, she's still sweating like a thirsty adolescent.",
+    "before": "Thế mà thấy thứ gì hơi gợi tình là cô ấy vẫn toát mồ hôi như một thiếu niên khát tình.",
+    "target": "Thế mà thấy thứ gì hơi gợi tình là cô ấy vẫn toát mồ hôi như một thiếu niên khát tình."
+  },
+  {
+    "id": "localHM/hm_5.json:L0009",
+    "source": "Lucy, please. I told you to ask for permission before you mock me.",
+    "before": "Lucy, làm ơn. Tôi đã bảo phải xin phép trước khi chế giễu tôi rồi mà.",
+    "target": "Lucy, làm ơn. Tôi đã bảo phải xin phép trước khi chế giễu tôi rồi mà."
+  },
+  {
+    "id": "localHM/hm_6.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "before": "•  Loremaster, Ác quỷ Khoa học  •",
+    "target": "•  Loremaster, Ác quỷ Khoa học  •"
+  },
+  {
+    "id": "localHM/hm_6.json:L0002",
+    "source": "•  Subject 67  •",
+    "before": "•  Đối tượng 67  •",
+    "target": "•  Đối tượng 67  •"
+  },
+  {
+    "id": "localHM/hm_6.json:L0003",
+    "source": "My heavens, I can't believe this. You've actually reached the final phase. No other subject got this far.",
+    "before": "Trời ơi, không thể tin nổi. Anh thật sự đã tới giai đoạn cuối. Chưa đối tượng nào đi xa đến thế.",
+    "target": "Trời ơi, không thể tin nổi. Anh thật sự đã tới giai đoạn cuối. Chưa đối tượng nào đi xa đến thế."
+  },
+  {
+    "id": "localHM/hm_6.json:L0004",
+    "source": "We have apple pies. Do you like apple pies? Pass this last trial and you can have all the apple pies!",
+    "before": "Chúng tôi có bánh táo. Anh thích bánh táo chứ? Qua thử thách cuối này, anh được lấy hết bánh táo!",
+    "target": "Chúng tôi có bánh táo. Anh thích bánh táo chứ? Qua thử thách cuối này, anh được lấy hết bánh táo!"
+  },
+  {
+    "id": "localHM/hm_6.json:L0005",
+    "source": "Is there any other reward you'd like? Just name it and it's yours!",
+    "before": "Anh còn muốn phần thưởng nào khác không? Cứ nói tên, nó sẽ là của anh!",
+    "target": "Anh còn muốn phần thưởng nào khác không? Cứ nói tên, nó sẽ là của anh!"
+  },
+  {
+    "id": "localHM/hm_6.json:L0006",
+    "source": "I'll take from you everything you hold dear. I think I'll start with your smug little demon maid.",
+    "before": "Ta sẽ cướp đi mọi thứ ngươi trân quý. Ta nghĩ sẽ bắt đầu với con hầu gái ác quỷ tự mãn của ngươi.",
+    "target": "Ta sẽ cướp đi mọi thứ ngươi trân quý. Ta nghĩ sẽ bắt đầu với con hầu gái ác quỷ tự mãn của ngươi."
+  },
+  {
+    "id": "localHM/hm_6.json:L0007",
+    "source": "Oh! I can see you know what's good in life!",
+    "before": "Ồ! Xem ra anh biết tận hưởng những điều tốt đẹp của cuộc sống!",
+    "target": "Ồ! Xem ra anh biết tận hưởng những điều tốt đẹp của cuộc sống!"
+  },
+  {
+    "id": "localHM/hm_6.json:L0008",
+    "source": "I can confirm that Lucy is the absolute best there is.",
+    "before": "Tôi có thể xác nhận Lucy tuyệt đối là số một.",
+    "target": "Tôi có thể xác nhận Lucy tuyệt đối là số một."
+  },
+  {
+    "id": "localHM/hm_6.json:L0009",
+    "source": "She's smart, diligent and tries to assassinate me only twice a week.",
+    "before": "Cô ấy thông minh, chăm chỉ, và chỉ tìm cách ám sát tôi hai lần mỗi tuần.",
+    "target": "Cô ấy thông minh, chăm chỉ, và chỉ tìm cách ám sát tôi hai lần mỗi tuần."
+  },
+  {
+    "id": "localHM/hm_6.json:L0010",
+    "source": "And don't even get me started on the quality of her pancakes.",
+    "before": "Còn chất lượng bánh kếp của cô ấy thì khỏi phải nói.",
+    "target": "Còn chất lượng bánh kếp của cô ấy thì khỏi phải nói."
+  },
+  {
+    "id": "localHM/hm_6.json:L0011",
+    "source": "But I'm afraid you can't have her. I'd never give away my best girl.",
+    "before": "Nhưng e là anh không có được cô ấy đâu. Tôi không bao giờ cho đi cô gái cưng nhất.",
+    "target": "Nhưng e là anh không có được cô ấy đâu. Tôi không bao giờ cho đi cô gái cưng nhất."
+  },
+  {
+    "id": "localHM/hm_7.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "before": "•  Loremaster, Ác quỷ Khoa học  •",
+    "target": "•  Loremaster, Ác quỷ Khoa học  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "before": "•  Lucifer, Ác quỷ Hầu gái  •",
+    "target": "•  Lucifer, Ác quỷ Hầu gái  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0003",
+    "source": "•  Justice, the Apple Pie Demon  •",
+    "before": "•  Justice, Ác quỷ Bánh táo  •",
+    "target": "•  Justice, Ác quỷ Bánh táo  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0004",
+    "source": "•  Subject 67  •",
+    "before": "•  Đối tượng 67  •",
+    "target": "•  Đối tượng 67  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0005",
+    "source": "You passed.",
+    "before": "Anh đỗ rồi.",
+    "target": "Anh đỗ rồi."
+  },
+  {
+    "id": "localHM/hm_7.json:L0006",
+    "source": "We've finally done it.",
+    "before": "Cuối cùng chúng ta đã làm được.",
+    "target": "Cuối cùng chúng ta đã làm được."
+  },
+  {
+    "id": "localHM/hm_7.json:L0007",
+    "source": "We've successfully committed sin against creation itself.",
+    "before": "Chúng ta đã thành công phạm tội chống lại chính sự tạo hóa.",
+    "target": "Chúng ta đã thành công phạm tội chống lại chính tạo hóa."
+  },
+  {
+    "id": "localHM/hm_7.json:L0008",
+    "source": "Fantastic. Now move to the part where you surrender the apple pies, will you?",
+    "before": "Tuyệt vời. Giờ đến đoạn ngươi giao bánh táo ra được chưa?",
+    "target": "Tuyệt vời. Giờ đến đoạn ngươi giao bánh táo ra được chưa?"
+  },
+  {
+    "id": "localHM/hm_7.json:L0009",
+    "source": "Those apple pies I promised you? We got a bit too excited and already ate them.",
+    "before": "Chỗ bánh táo tôi hứa với anh ấy à? Chúng tôi phấn khích quá nên ăn hết rồi.",
+    "target": "Chỗ bánh táo tôi đã hứa với anh à? Chúng tôi phấn khích quá nên ăn hết rồi."
+  },
+  {
+    "id": "localHM/hm_7.json:L0010",
+    "source": "And when I say \"we\", I mean Lucy.",
+    "before": "Và khi nói \"chúng tôi\", ý tôi là Lucy.",
+    "target": "Và khi nói \"chúng tôi\", ý tôi là Lucy."
+  },
+  {
+    "id": "localHM/hm_7.json:L0011",
+    "source": "...",
+    "before": "...",
+    "target": "..."
+  },
+  {
+    "id": "localHM/hm_7.json:L0012",
+    "source": "You'll have to wait until our chief apple pie scientist makes more.",
+    "before": "Anh phải đợi trưởng khoa học gia bánh táo của chúng tôi làm thêm đã.",
+    "target": "Anh phải đợi nhà khoa học trưởng về bánh táo của chúng tôi làm thêm đã."
+  },
+  {
+    "id": "localHM/hm_7.json:L0013",
+    "source": "Apple pie's ready!",
+    "before": "Bánh táo xong rồi!",
+    "target": "Bánh táo xong rồi!"
+  },
+  {
+    "id": "localHM/hm_7.json:L0014",
+    "source": "Speak of the devil. Justice is a blessing that keeps on giving.",
+    "before": "Vừa nhắc quỷ, quỷ đã tới. Justice đúng là phúc lành ban mãi không thôi.",
+    "target": "Vừa nhắc quỷ, quỷ đã tới. Justice đúng là phúc lành ban mãi không thôi."
+  },
+  {
+    "id": "localHM/hm_7.json:L0015",
+    "source": "I couldn't say it better.",
+    "before": "Không thể nói hay hơn được nữa.",
+    "target": "Không thể nói hay hơn được nữa."
+  },
+  {
+    "id": "localHM/hm_7.json:L0016",
+    "source": "Oh shucks, you guys.",
+    "before": "Ôi, các cô cứ khéo nói.",
+    "target": "Ôi, các cô cứ khéo nói."
+  },
+  {
+    "id": "localHM/hm_7.json:L0017",
+    "source": "I hope you choke on them, you crazy witches!",
+    "before": "Mong các ngươi ăn nghẹn mà chết, lũ phù thủy điên!",
+    "target": "Mong các ngươi ăn nghẹn mà chết, lũ phù thủy điên!"
+  },
+  {
+    "id": "localHM/hm_7.json:L0018",
+    "source": "Here's your apple pie. You deserved it.",
+    "before": "Bánh táo của ngươi đây. Ngươi xứng đáng được hưởng.",
+    "target": "Bánh táo của ngươi đây. Ngươi xứng đáng được hưởng."
+  },
+  {
+    "id": "localHM/hm_7.json:L0019",
+    "source": "Lucy, be a dear and fetch us some coffee too.",
+    "before": "Lucy, ngoan nào, lấy thêm cà phê cho chúng ta nữa nhé.",
+    "target": "Lucy, ngoan nào, lấy thêm cà phê cho chúng ta nữa nhé."
+  },
+  {
+    "id": "localHM/hm_7.json:L0020",
+    "source": "Subject 67, you are the first healthy and stable example of a new species of demon.",
+    "before": "Đối tượng 67, anh là cá thể khỏe mạnh và ổn định đầu tiên của một loài ác quỷ mới.",
+    "target": "Đối tượng 67, anh là cá thể khỏe mạnh và ổn định đầu tiên của một loài ác quỷ mới."
+  },
+  {
+    "id": "localHM/hm_7.json:L0021",
+    "source": "You have no idea how much we can learn from you.",
+    "before": "Anh không biết chúng tôi có thể học được bao nhiêu từ anh đâu.",
+    "target": "Anh không biết chúng tôi có thể học được bao nhiêu từ anh đâu."
+  },
+  {
+    "id": "localHM/hm_7.json:L0022",
+    "source": "And I want to learn EVERYTHING.",
+    "before": "Và tôi muốn biết TẤT CẢ.",
+    "target": "Và tôi muốn biết TẤT CẢ."
+  },
+  {
+    "id": "localHM/hm_8.json:L0001",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "before": "•  Lucifer, Ác quỷ Hầu gái  •",
+    "target": "•  Lucifer, Ác quỷ Hầu gái  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0002",
+    "source": "•  Subject 67  •",
+    "before": "•  Đối tượng 67  •",
+    "target": "•  Đối tượng 67  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0003",
+    "source": "•  ???  •",
+    "before": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0006",
+    "source": "Do you find my humiliation amusing, wretched imp?",
+    "before": "Ngươi thấy nỗi nhục của ta buồn cười lắm sao, đồ tiểu quỷ hèn hạ?",
+    "target": "Ngươi thấy nỗi nhục của ta buồn cười lắm sao, đồ tiểu quỷ hèn hạ?"
+  },
+  {
+    "id": "localHM/hm_8.json:L0008",
+    "source": "Not like you have much choice in how to dress. You're property of our little \"angel\" now.",
+    "before": "Mà ngươi cũng chẳng có mấy lựa chọn về ăn mặc. Giờ ngươi là tài sản của \"thiên thần\" bé nhỏ nhà ta rồi.",
+    "target": "Mà ngươi cũng chẳng có mấy lựa chọn về ăn mặc. Giờ ngươi là tài sản của \"thiên thần\" bé nhỏ nhà ta rồi."
+  },
+  {
+    "id": "localHM/hm_8.json:L0016",
+    "source": "You remind me of a man I once knew.",
+    "before": "Ngươi khiến ta nhớ đến một người đàn ông ta từng quen.",
+    "target": "Ngươi khiến ta nhớ đến một người đàn ông ta từng quen."
+  },
+  {
+    "id": "localHM/hm_m.json:L0001",
+    "source": "Bonus Chapter - Examtaker",
+    "before": "Chương bổ sung - Examtaker",
+    "target": "Chương bổ sung - Examtaker"
+  },
+  {
+    "id": "localHM/hm_m.json:L0002",
+    "source": "GOD MODE",
+    "before": "CHẾ ĐỘ THẦN THÁNH",
+    "target": "CHẾ ĐỘ THẦN THÁNH"
+  },
+  {
+    "id": "localHM/hm_m.json:L0003",
+    "source": "SKIP SUFFERING",
+    "before": "BỎ QUA ĐAU KHỔ",
+    "target": "BỎ QUA ĐAU KHỔ"
+  },
+  {
+    "id": "localHM/hm_m.json:L0004",
+    "source": "Game by",
+    "before": "Trò chơi do",
+    "target": "Trò chơi do"
+  },
+  {
+    "id": "localHM/hm_m.json:L0005",
+    "source": "Łukasz Piskorz (twitter.com/vanripperart)",
+    "before": "Łukasz Piskorz (twitter.com/vanripperart)",
+    "target": "Łukasz Piskorz (twitter.com/vanripperart)"
+  },
+  {
+    "id": "localHM/hm_m.json:L0006",
+    "source": "Sound Design by",
+    "before": "Thiết kế âm thanh",
+    "target": "Thiết kế âm thanh"
+  },
+  {
+    "id": "localHM/hm_m.json:L0007",
+    "source": "Patryk Karwat (pkaudio.info)",
+    "before": "Patryk Karwat (pkaudio.info)",
+    "target": "Patryk Karwat (pkaudio.info)"
+  },
+  {
+    "id": "localHM/hm_m.json:L0008",
+    "source": "Music Tracks",
+    "before": "Các bản nhạc",
+    "target": "Các bản nhạc"
+  },
+  {
+    "id": "localHM/hm_m.json:L0009",
+    "source": "Alchemy, Titanium and Luminescent",
+    "before": "Alchemy, Titanium và Luminescent",
+    "target": "Alchemy, Titanium và Luminescent"
+  },
+  {
+    "id": "localHM/hm_m.json:L0010",
+    "source": "from Mittsies (youtube.com/mittsies)",
+    "before": "của Mittsies (youtube.com/mittsies)",
+    "target": "của Mittsies (youtube.com/mittsies)"
+  },
+  {
+    "id": "localHM/hm_m.json:L0013",
+    "source": "Thanks for playing!",
+    "before": "Cảm ơn đã chơi!",
+    "target": "Cảm ơn đã chơi!"
+  },
+  {
+    "id": "level0:392:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "before": "Chương II - Ác quỷ Khát khao tình yêu",
+    "target": "Chương II - Ác quỷ Khát khao tình yêu"
+  },
+  {
+    "id": "level0:402:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level0:415:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level0:430:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level0:446:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level0:459:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level0:474:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level0:475:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level0:476:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level0:477:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level0:481:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level0:482:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level0:483:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level0:484:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level1:638:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level1:685:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level1:689:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level1:695:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level1:698:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level1:708:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level1:709:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level1:710:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level1:711:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level1:715:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level1:716:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level1:717:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level1:718:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level10:362:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "before": "Chương II - Ác quỷ Khát khao tình yêu",
+    "target": "Chương II - Ác quỷ Khát khao tình yêu"
+  },
+  {
+    "id": "level10:372:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level10:384:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level10:397:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level10:412:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level10:424:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level10:439:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level10:440:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level10:441:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level10:442:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level10:446:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level10:447:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level10:448:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level10:449:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level11:4101:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level11:4104:m_Text",
+    "source": "XX. Chains of X",
+    "before": "XX. Xiềng xích X",
+    "target": "XX. Xiềng xích X"
+  },
+  {
+    "id": "level11:4146:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level11:4155:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level11:4184:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level11:4267:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level11:4401:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level11:4402:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level11:4403:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level11:4404:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level11:4425:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level11:4426:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level11:4427:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level11:4428:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level12:4099:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level12:4141:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level12:4151:m_Text",
+    "source": "XX. Chains of X",
+    "before": "XX. Xiềng xích X",
+    "target": "XX. Xiềng xích X"
+  },
+  {
+    "id": "level12:4155:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level12:4184:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level12:4267:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level12:4401:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level12:4402:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level12:4403:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level12:4404:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level12:4425:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level12:4426:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level12:4427:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level12:4428:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level13:4099:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level13:4141:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level13:4150:m_Text",
+    "source": "XX. Chains of X",
+    "before": "XX. Xiềng xích X",
+    "target": "XX. Xiềng xích X"
+  },
+  {
+    "id": "level13:4155:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level13:4184:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level13:4267:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level13:4401:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level13:4402:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level13:4403:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level13:4404:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level13:4425:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level13:4426:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level13:4427:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level13:4428:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level14:4121:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level14:4163:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level14:4176:m_Text",
+    "source": "XX. Chains of X",
+    "before": "XX. Xiềng xích X",
+    "target": "XX. Xiềng xích X"
+  },
+  {
+    "id": "level14:4180:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level14:4209:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level14:4293:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level14:4429:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level14:4430:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level14:4431:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level14:4432:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level14:4454:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level14:4455:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level14:4456:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level14:4457:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level15:362:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "before": "Chương II - Ác quỷ Khát khao tình yêu",
+    "target": "Chương II - Ác quỷ Khát khao tình yêu"
+  },
+  {
+    "id": "level15:372:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level15:384:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level15:397:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level15:412:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level15:424:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level15:439:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level15:440:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level15:441:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level15:442:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level15:446:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level15:447:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level15:448:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level15:449:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level16:1605:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level16:1695:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level16:1721:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level16:1739:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level16:1754:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level16:1778:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level16:1779:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level16:1780:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level16:1781:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level16:1785:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level16:1786:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level16:1787:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level16:1788:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level17:390:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "before": "Chương II - Ác quỷ Khát khao tình yêu",
+    "target": "Chương II - Ác quỷ Khát khao tình yêu"
+  },
+  {
+    "id": "level17:402:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level17:414:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level17:427:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level17:442:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level17:456:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level17:471:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level17:472:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level17:473:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level17:474:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level17:478:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level17:479:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level17:480:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level17:481:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level18:419:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "before": "Chương II - Ác quỷ Khát khao tình yêu",
+    "target": "Chương II - Ác quỷ Khát khao tình yêu"
+  },
+  {
+    "id": "level18:434:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level18:450:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level18:467:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level18:482:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level18:498:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level18:519:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level18:520:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level18:521:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level18:522:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level18:526:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level18:527:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level18:528:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level18:529:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level19:389:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "before": "Chương II - Ác quỷ Khát khao tình yêu",
+    "target": "Chương II - Ác quỷ Khát khao tình yêu"
+  },
+  {
+    "id": "level19:399:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level19:411:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level19:428:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level19:443:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level19:459:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level19:480:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level19:481:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level19:482:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level19:483:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level19:487:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level19:488:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level19:489:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level19:490:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level2:661:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level2:707:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level2:711:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level2:717:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level2:720:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level2:736:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level2:737:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level2:738:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level2:739:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level2:743:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level2:744:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level2:745:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level2:746:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level20:375:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "before": "Chương II - Ác quỷ Khát khao tình yêu",
+    "target": "Chương II - Ác quỷ Khát khao tình yêu"
+  },
+  {
+    "id": "level20:385:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level20:397:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level20:410:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level20:429:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level20:441:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level20:456:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level20:457:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level20:458:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level20:459:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level20:463:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level20:464:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level20:465:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level20:466:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level21:876:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level21:911:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level21:915:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level21:924:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level21:927:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level21:942:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level21:943:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level21:944:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level21:945:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level21:949:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level21:950:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level21:951:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level21:952:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level22:1125:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level22:1166:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level22:1170:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level22:1182:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level22:1186:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level22:1203:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level22:1204:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level22:1205:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level22:1206:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level22:1210:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level22:1211:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level22:1212:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level22:1213:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level23:1027:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level23:1064:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level23:1068:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level23:1078:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level23:1082:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level23:1103:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level23:1104:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level23:1105:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level23:1106:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level23:1110:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level23:1111:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level23:1112:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level23:1113:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level24:1236:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level24:1276:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level24:1280:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level24:1295:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level24:1300:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level24:1326:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level24:1327:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level24:1328:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level24:1329:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level24:1333:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level24:1334:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level24:1335:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level24:1336:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level25:1045:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level25:1081:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level25:1085:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level25:1095:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level25:1099:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level25:1121:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level25:1122:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level25:1123:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level25:1124:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level25:1128:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level25:1129:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level25:1130:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level25:1131:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level26:1646:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level26:1700:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level26:1704:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level26:1720:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level26:1725:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level26:1754:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level26:1755:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level26:1756:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level26:1757:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level26:1761:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level26:1762:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level26:1763:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level26:1764:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level27:2819:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level27:2889:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level27:2895:m_Text",
+    "source": "XX. Chains of X",
+    "before": "XX. Xiềng xích X",
+    "target": "XX. Xiềng xích X"
+  },
+  {
+    "id": "level27:2899:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level27:3029:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level27:3034:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level27:3055:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level27:3056:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level27:3057:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level27:3058:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level27:3097:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level27:3098:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level27:3099:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level27:3100:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level28:375:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "before": "Chương II - Ác quỷ Khát khao tình yêu",
+    "target": "Chương II - Ác quỷ Khát khao tình yêu"
+  },
+  {
+    "id": "level28:385:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level28:397:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level28:410:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level28:429:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level28:441:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level28:456:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level28:457:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level28:458:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level28:459:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level28:463:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level28:464:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level28:465:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level28:466:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level29:419:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "before": "Chương II - Ác quỷ Khát khao tình yêu",
+    "target": "Chương II - Ác quỷ Khát khao tình yêu"
+  },
+  {
+    "id": "level29:429:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level29:441:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level29:467:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level29:482:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level29:498:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level29:519:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level29:520:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level29:521:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level29:522:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level29:526:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level29:527:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level29:528:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level29:529:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level3:790:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level3:841:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level3:847:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level3:855:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level3:859:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level3:877:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level3:878:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level3:879:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level3:880:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level3:884:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level3:885:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level3:886:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level3:887:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level4:644:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level4:693:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level4:697:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level4:703:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level4:707:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level4:719:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level4:720:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level4:721:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level4:722:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level4:727:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level4:728:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level4:729:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level4:730:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level5:669:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level5:716:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level5:720:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level5:726:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level5:736:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level5:746:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level5:747:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level5:748:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level5:749:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level5:753:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level5:754:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level5:755:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level5:756:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level6:753:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level6:811:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level6:815:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level6:821:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level6:827:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level6:837:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level6:838:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level6:839:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level6:840:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level6:844:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level6:845:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level6:846:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level6:847:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level7:701:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level7:751:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level7:755:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level7:761:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level7:768:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level7:778:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level7:779:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level7:780:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level7:781:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level7:785:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level7:786:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level7:787:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level7:788:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level8:950:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level8:1022:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level8:1026:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level8:1032:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level8:1039:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level8:1049:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level8:1050:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level8:1051:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level8:1052:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level8:1056:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level8:1057:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level8:1058:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level8:1059:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level9:762:m_Text",
+    "source": "•  paus  •",
+    "before": "•  TẠM DỪNG  •",
+    "target": "•  TẠM DỪNG  •"
+  },
+  {
+    "id": "level9:823:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level9:827:m_Text",
+    "source": "res",
+    "before": "Tiếp tục",
+    "target": "Tiếp tục"
+  },
+  {
+    "id": "level9:833:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "target": "•  BẮT ĐẦU L4I [R or RB]  •"
+  },
+  {
+    "id": "level9:837:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "target": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •"
+  },
+  {
+    "id": "level9:847:m_Text",
+    "source": "rest",
+    "before": "Bỏ qua",
+    "target": "Bỏ qua"
+  },
+  {
+    "id": "level9:848:m_Text",
+    "source": "ext",
+    "before": "Trình đơn chính",
+    "target": "Trình đơn chính"
+  },
+  {
+    "id": "level9:849:m_Text",
+    "source": "mus",
+    "before": "Nhạc",
+    "target": "Nhạc"
+  },
+  {
+    "id": "level9:850:m_Text",
+    "source": "snd",
+    "before": "Âm thanh",
+    "target": "Âm thanh"
+  },
+  {
+    "id": "level9:855:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level9:856:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level9:857:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  },
+  {
+    "id": "level9:858:m_Text",
+    "source": "High",
+    "before": "Cao",
+    "target": "Cao"
+  }
+]

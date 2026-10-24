@@ -1,0 +1,25 @@
+{
+  "locale": "vi",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "c58fd967df782a4d6a6407dc7b974f25d2240500b57d3188b389e31a29c5e31e",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "Chương II - Ác quỷ Khát khao tình yêu",
+    "•  paus  •": "•  TẠM DỪNG  •",
+    "High": "Cao",
+    "res": "Tiếp tục",
+    "•  REST4RT [R or RB]  •": "•  BẮT ĐẦU L4I [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  LỜI KHUY3N CUỘC SỐNG [L or LB]  •",
+    "rest": "Bỏ qua",
+    "ext": "Trình đơn chính",
+    "mus": "Nhạc",
+    "snd": "Âm thanh",
+    "XX. Chains of X": "XX. Xiềng xích X"
+  },
+  "decisions": {
+    "initialTitle": "Love-Starved seeks affection, distinct from runtime lust epithet.",
+    "placeholders": "Verified res/rest/ext consumers become resume/skip/main menu; all 150 High duplicates retained as high volume.",
+    "leet": "Preserve intentional Latin-script A/4 and E/3 cosmetic misspellings as L4I and KHUY3N in the classified initial-only labels; runtime external labels use standard accented Vietnamese. Digits are not quantities or puzzle inputs.",
+    "protected": "All 331 protected values, Roman II/XX/X and controller tokens preserved. Wording remains NFC; full glyph coverage/wrapping/native acceptance pending."
+  },
+  "editorial": "Author-reviewed wording; independent and native acceptance pending."
+}
