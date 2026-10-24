@@ -45,9 +45,12 @@ def build(candidate_dir, output):
         key = 'payload/'+relative
         core.require(key in entries, 'New candidate changes payload inventory')
         if name in source['files']:
-            count = old_candidate['tables'][name]['originalRows']
-            core.require(core.split_table(payload)[:count] == core.split_table(entries[key])[:count],
-                         'Authored table prefix changed')
+            if name in old_candidate['tables']:
+                count = old_candidate['tables'][name]['originalRows']
+                core.require(core.split_table(payload)[:count] == core.split_table(entries[key])[:count],
+                             'Authored table prefix changed')
+            else:
+                core.require(payload == entries[key], 'Non-carrier table changed')
         if entries[key] != payload:
             replaced.append(relative)
         entries[key] = payload
