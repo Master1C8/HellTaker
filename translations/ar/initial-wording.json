@@ -1,0 +1,30 @@
+{
+  "locale": "ar",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "32729d0c5f82c4281b3f4a557f4927ba06e411aeafe8e0ad9b8d124d7e2ec176",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "الفصل II - الشيطانة المتعطشة للحب",
+    "•  paus  •": "•  إيقاف مؤقت  •",
+    "High": "مرتفع",
+    "res": "متابعة",
+    "•  REST4RT [R or RB]  •": "•  إعادة البدء [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  نصيحة حياتية [L or LB]  •",
+    "rest": "تخطي اللغز",
+    "ext": "القائمة الرئيسية",
+    "mus": "الموسيقى",
+    "snd": "الصوت",
+    "XX. Chains of X": "XX. سلاسل X"
+  },
+  "leetAdaptations": {
+    "•  REST4RT [R or RB]  •": {
+      "status": "author-reviewed",
+      "target": "•  إعادة البدء [R or RB]  •",
+      "reason": "The Latin word-internal 4/A or 3/E substitution has no Arabic orthographic equivalent. Use the natural Arabic action label; retain the exact controller token. This is a declared cosmetic leet adaptation, not a change to a quantity or puzzle code."
+    },
+    "•  LIF3 ADVICE [L or LB]  •": {
+      "status": "author-reviewed",
+      "target": "•  نصيحة حياتية [L or LB]  •",
+      "reason": "The Latin word-internal 4/A or 3/E substitution has no Arabic orthographic equivalent. Use the natural Arabic action label; retain the exact controller token. This is a declared cosmetic leet adaptation, not a change to a quantity or puzzle code."
+    }
+  }
+}

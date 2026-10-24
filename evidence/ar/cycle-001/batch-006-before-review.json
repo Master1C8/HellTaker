@@ -1,0 +1,2252 @@
+[
+  {
+    "id": "local/m.json:L0006",
+    "source": "MUSIC",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "local/m.json:L0007",
+    "source": "SOUND",
+    "target": "الصوت"
+  },
+  {
+    "id": "local/m.json:L0008",
+    "source": "MAIN MENU",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "local/m.json:L0009",
+    "source": "RESUME",
+    "target": "متابعة"
+  },
+  {
+    "id": "local/m.json:L0010",
+    "source": "SKIP PUZZLE",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "local/m.json:L0014",
+    "source": "THERE IS NO ESCAPE!",
+    "target": "لا مهرب!"
+  },
+  {
+    "id": "local/m.json:L0015",
+    "source": "Mute",
+    "target": "كتم"
+  },
+  {
+    "id": "local/m.json:L0016",
+    "source": "Low",
+    "target": "منخفض"
+  },
+  {
+    "id": "local/m.json:L0017",
+    "source": "Medium",
+    "target": "متوسط"
+  },
+  {
+    "id": "local/m.json:L0018",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "local/m.json:L0019",
+    "source": "I. Chains of Superbia",
+    "target": "I. سلاسل Superbia"
+  },
+  {
+    "id": "local/m.json:L0020",
+    "source": "II. Chains of Avaritia",
+    "target": "II. سلاسل Avaritia"
+  },
+  {
+    "id": "local/m.json:L0021",
+    "source": "III. Chains of Luxuria",
+    "target": "III. سلاسل Luxuria"
+  },
+  {
+    "id": "local/m.json:L0022",
+    "source": "IV. Chains of Despair",
+    "target": "IV. سلاسل اليأس"
+  },
+  {
+    "id": "local/m.json:L0034",
+    "source": "Piece of a ritual. Forbidden lore, undoubtedly.",
+    "target": "جزء من طقس. معرفة محرمة بلا شك."
+  },
+  {
+    "id": "local/m1.json:L0002",
+    "source": "Greetings little one. Please don't mind me.",
+    "target": "تحياتي أيها الصغير. لا تكترث لوجودي."
+  },
+  {
+    "id": "local/m1.json:L0003",
+    "source": "It is just I, good old Beelzebub.",
+    "target": "إنها أنا وحسب، العجوز الطيبة Beelzebub."
+  },
+  {
+    "id": "local/m1.json:L0005",
+    "source": "NEW GAME",
+    "target": "لعبة جديدة"
+  },
+  {
+    "id": "local/m1.json:L0006",
+    "source": "CHAPTER SELECT",
+    "target": "اختيار الفصل"
+  },
+  {
+    "id": "local/m1.json:L0007",
+    "source": "EXIT",
+    "target": "خروج"
+  },
+  {
+    "id": "local/m1.json:L0009",
+    "source": "Story of the Helltaker again? Interesting...",
+    "target": "حكاية Helltaker مجددا؟ مثير للاهتمام..."
+  },
+  {
+    "id": "local/m1.json:L0010",
+    "source": "Do you, by any chance, need a narrator?",
+    "target": "أتحتاج إلى راوية، بالمصادفة؟"
+  },
+  {
+    "id": "local/m1.json:L0011",
+    "source": "Why please, allow me. It will be a pleasure.",
+    "target": "أرجوك، اسمح لي. سيسرني ذلك."
+  },
+  {
+    "id": "local/m1.json:L0012",
+    "source": "You woke up one day with a dream.",
+    "target": "استيقظت ذات يوم وفي نفسك حلم."
+  },
+  {
+    "id": "local/m1.json:L0013",
+    "source": "Harem full of demon girls.",
+    "target": "حريم يعج بالفتيات الشيطانات."
+  },
+  {
+    "id": "local/m1.json:L0014",
+    "source": "It was, however, not an easy dream to achieve.",
+    "target": "لكنه لم يكن حلما يسهل تحقيقه."
+  },
+  {
+    "id": "local/m1.json:L0015",
+    "source": "It could cost you your life.",
+    "target": "كان قد يكلفك حياتك."
+  },
+  {
+    "id": "local/m1.json:L0016",
+    "source": "\"When demon girls are involved, no price is high enough.\"",
+    "target": "«حين يتعلق الأمر بالفتيات الشيطانات، لا ثمن يعد باهظا.»"
+  },
+  {
+    "id": "local/m1.json:L0017",
+    "source": "You said, as you ventured down to hell.",
+    "target": "قلت ذلك وأنت تخوض رحلتك إلى الجحيم."
+  },
+  {
+    "id": "local/m1.json:L0019",
+    "source": "I've tried many times. Haven't found much success so far.",
+    "target": "حاولت مرات كثيرة. ولم أحقق نجاحا يذكر حتى الآن."
+  },
+  {
+    "id": "local/m1.json:L0020",
+    "source": "You find yourself surrounded by the void.",
+    "target": "تجد نفسك محاطا بالخلاء."
+  },
+  {
+    "id": "local/m1.json:L0021",
+    "source": "Press [ENTER or A] to continue.",
+    "target": "اضغط [ENTER or A] للمتابعة."
+  },
+  {
+    "id": "local/m1.json:L0023",
+    "source": "Is there anything else you desire?",
+    "target": "هل ترغب في شيء آخر؟"
+  },
+  {
+    "id": "local/m2.json:L0001",
+    "source": "Chapter I - The Tired Demon",
+    "target": "الفصل I - الشيطانة المرهقة"
+  },
+  {
+    "id": "local/m2.json:L0002",
+    "source": "Chapter II - The Lustful Demon",
+    "target": "الفصل II - الشيطانة الشهوانية"
+  },
+  {
+    "id": "local/m2.json:L0003",
+    "source": "Chapter III - The Triple Demon",
+    "target": "الفصل III - الشيطانة الثلاثية"
+  },
+  {
+    "id": "local/m2.json:L0004",
+    "source": "Chapter IV - The Sour Demon",
+    "target": "الفصل IV - الشيطانة المتجهمة"
+  },
+  {
+    "id": "local/m2.json:L0005",
+    "source": "Chapter V - The Bitch Demon",
+    "target": "الفصل V - الشيطانة الكلبة"
+  },
+  {
+    "id": "local/m2.json:L0006",
+    "source": "Chapter VI - The Curious Angel",
+    "target": "الفصل VI - الملاك الفضولي"
+  },
+  {
+    "id": "local/m2.json:L0007",
+    "source": "Chapter VII - The Awesome Demon",
+    "target": "الفصل VII - الشيطانة الرائعة"
+  },
+  {
+    "id": "local/m2.json:L0008",
+    "source": "Chapter VIII - The CEO of Hell",
+    "target": "الفصل VIII - الرئيسة التنفيذية للجحيم"
+  },
+  {
+    "id": "local/m2.json:L0009",
+    "source": "Chapter IX - Judgement",
+    "target": "الفصل IX - Judgement"
+  },
+  {
+    "id": "local/m2.json:L0010",
+    "source": "Chapter X - Epilogue",
+    "target": "الفصل X - الخاتمة"
+  },
+  {
+    "id": "localHM/hm_m.json:L0001",
+    "source": "Bonus Chapter - Examtaker",
+    "target": "الفصل الإضافي - Examtaker"
+  },
+  {
+    "id": "localHM/hm_m.json:L0002",
+    "source": "GOD MODE",
+    "target": "وضع الإله"
+  },
+  {
+    "id": "localHM/hm_m.json:L0003",
+    "source": "SKIP SUFFERING",
+    "target": "تخطي العذاب"
+  },
+  {
+    "id": "level0:392:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "الفصل II - الشيطانة المتعطشة للحب"
+  },
+  {
+    "id": "level0:402:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level0:415:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level0:430:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level0:446:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level0:459:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level0:474:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level0:475:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level0:476:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level0:477:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level0:481:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level0:482:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level0:483:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level0:484:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level1:638:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level1:685:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level1:689:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level1:695:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level1:698:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level1:708:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level1:709:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level1:710:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level1:711:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level1:715:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level1:716:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level1:717:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level1:718:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level10:362:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "الفصل II - الشيطانة المتعطشة للحب"
+  },
+  {
+    "id": "level10:372:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level10:384:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level10:397:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level10:412:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level10:424:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level10:439:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level10:440:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level10:441:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level10:442:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level10:446:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level10:447:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level10:448:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level10:449:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level11:4101:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level11:4104:m_Text",
+    "source": "XX. Chains of X",
+    "target": "XX. سلاسل X"
+  },
+  {
+    "id": "level11:4146:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level11:4155:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level11:4184:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level11:4267:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level11:4401:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level11:4402:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level11:4403:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level11:4404:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level11:4425:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level11:4426:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level11:4427:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level11:4428:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level12:4099:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level12:4141:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level12:4151:m_Text",
+    "source": "XX. Chains of X",
+    "target": "XX. سلاسل X"
+  },
+  {
+    "id": "level12:4155:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level12:4184:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level12:4267:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level12:4401:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level12:4402:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level12:4403:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level12:4404:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level12:4425:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level12:4426:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level12:4427:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level12:4428:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level13:4099:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level13:4141:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level13:4150:m_Text",
+    "source": "XX. Chains of X",
+    "target": "XX. سلاسل X"
+  },
+  {
+    "id": "level13:4155:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level13:4184:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level13:4267:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level13:4401:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level13:4402:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level13:4403:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level13:4404:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level13:4425:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level13:4426:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level13:4427:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level13:4428:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level14:4121:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level14:4163:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level14:4176:m_Text",
+    "source": "XX. Chains of X",
+    "target": "XX. سلاسل X"
+  },
+  {
+    "id": "level14:4180:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level14:4209:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level14:4293:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level14:4429:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level14:4430:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level14:4431:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level14:4432:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level14:4454:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level14:4455:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level14:4456:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level14:4457:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level15:362:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "الفصل II - الشيطانة المتعطشة للحب"
+  },
+  {
+    "id": "level15:372:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level15:384:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level15:397:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level15:412:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level15:424:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level15:439:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level15:440:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level15:441:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level15:442:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level15:446:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level15:447:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level15:448:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level15:449:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level16:1605:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level16:1695:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level16:1721:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level16:1739:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level16:1754:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level16:1778:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level16:1779:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level16:1780:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level16:1781:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level16:1785:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level16:1786:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level16:1787:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level16:1788:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level17:390:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "الفصل II - الشيطانة المتعطشة للحب"
+  },
+  {
+    "id": "level17:402:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level17:414:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level17:427:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level17:442:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level17:456:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level17:471:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level17:472:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level17:473:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level17:474:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level17:478:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level17:479:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level17:480:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level17:481:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level18:419:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "الفصل II - الشيطانة المتعطشة للحب"
+  },
+  {
+    "id": "level18:434:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level18:450:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level18:467:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level18:482:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level18:498:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level18:519:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level18:520:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level18:521:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level18:522:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level18:526:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level18:527:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level18:528:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level18:529:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level19:389:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "الفصل II - الشيطانة المتعطشة للحب"
+  },
+  {
+    "id": "level19:399:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level19:411:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level19:428:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level19:443:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level19:459:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level19:480:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level19:481:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level19:482:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level19:483:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level19:487:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level19:488:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level19:489:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level19:490:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level2:661:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level2:707:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level2:711:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level2:717:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level2:720:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level2:736:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level2:737:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level2:738:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level2:739:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level2:743:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level2:744:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level2:745:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level2:746:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level20:375:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "الفصل II - الشيطانة المتعطشة للحب"
+  },
+  {
+    "id": "level20:385:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level20:397:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level20:410:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level20:429:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level20:441:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level20:456:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level20:457:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level20:458:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level20:459:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level20:463:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level20:464:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level20:465:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level20:466:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level21:876:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level21:911:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level21:915:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level21:924:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level21:927:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level21:942:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level21:943:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level21:944:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level21:945:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level21:949:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level21:950:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level21:951:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level21:952:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level22:1125:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level22:1166:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level22:1170:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level22:1182:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level22:1186:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level22:1203:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level22:1204:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level22:1205:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level22:1206:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level22:1210:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level22:1211:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level22:1212:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level22:1213:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level23:1027:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level23:1064:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level23:1068:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level23:1078:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level23:1082:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level23:1103:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level23:1104:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level23:1105:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level23:1106:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level23:1110:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level23:1111:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level23:1112:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level23:1113:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level24:1236:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level24:1276:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level24:1280:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level24:1295:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level24:1300:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level24:1326:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level24:1327:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level24:1328:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level24:1329:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level24:1333:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level24:1334:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level24:1335:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level24:1336:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level25:1045:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level25:1081:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level25:1085:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level25:1095:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level25:1099:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level25:1121:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level25:1122:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level25:1123:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level25:1124:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level25:1128:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level25:1129:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level25:1130:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level25:1131:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level26:1646:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level26:1700:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level26:1704:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level26:1720:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level26:1725:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level26:1754:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level26:1755:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level26:1756:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level26:1757:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level26:1761:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level26:1762:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level26:1763:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level26:1764:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level27:2819:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level27:2889:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level27:2895:m_Text",
+    "source": "XX. Chains of X",
+    "target": "XX. سلاسل X"
+  },
+  {
+    "id": "level27:2899:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level27:3029:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level27:3034:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level27:3055:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level27:3056:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level27:3057:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level27:3058:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level27:3097:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level27:3098:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level27:3099:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level27:3100:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level28:375:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "الفصل II - الشيطانة المتعطشة للحب"
+  },
+  {
+    "id": "level28:385:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level28:397:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level28:410:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level28:429:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level28:441:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level28:456:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level28:457:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level28:458:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level28:459:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level28:463:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level28:464:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level28:465:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level28:466:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level29:419:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "الفصل II - الشيطانة المتعطشة للحب"
+  },
+  {
+    "id": "level29:429:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level29:441:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level29:467:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level29:482:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level29:498:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level29:519:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level29:520:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level29:521:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level29:522:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level29:526:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level29:527:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level29:528:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level29:529:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level3:790:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level3:841:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level3:847:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level3:855:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level3:859:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level3:877:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level3:878:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level3:879:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level3:880:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level3:884:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level3:885:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level3:886:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level3:887:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level4:644:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level4:693:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level4:697:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level4:703:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level4:707:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level4:719:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level4:720:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level4:721:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level4:722:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level4:727:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level4:728:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level4:729:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level4:730:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level5:669:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level5:716:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level5:720:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level5:726:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level5:736:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level5:746:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level5:747:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level5:748:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level5:749:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level5:753:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level5:754:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level5:755:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level5:756:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level6:753:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level6:811:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level6:815:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level6:821:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level6:827:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level6:837:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level6:838:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level6:839:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level6:840:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level6:844:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level6:845:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level6:846:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level6:847:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level7:701:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level7:751:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level7:755:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level7:761:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level7:768:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level7:778:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level7:779:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level7:780:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level7:781:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level7:785:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level7:786:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level7:787:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level7:788:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level8:950:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level8:1022:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level8:1026:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level8:1032:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level8:1039:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level8:1049:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level8:1050:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level8:1051:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level8:1052:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level8:1056:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level8:1057:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level8:1058:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level8:1059:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level9:762:m_Text",
+    "source": "•  paus  •",
+    "target": "•  إيقاف مؤقت  •"
+  },
+  {
+    "id": "level9:823:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level9:827:m_Text",
+    "source": "res",
+    "target": "متابعة"
+  },
+  {
+    "id": "level9:833:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  إعادة البدء [R or RB]  •"
+  },
+  {
+    "id": "level9:837:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصيحة حياتية [L or LB]  •"
+  },
+  {
+    "id": "level9:847:m_Text",
+    "source": "rest",
+    "target": "تخطي اللغز"
+  },
+  {
+    "id": "level9:848:m_Text",
+    "source": "ext",
+    "target": "القائمة الرئيسية"
+  },
+  {
+    "id": "level9:849:m_Text",
+    "source": "mus",
+    "target": "الموسيقى"
+  },
+  {
+    "id": "level9:850:m_Text",
+    "source": "snd",
+    "target": "الصوت"
+  },
+  {
+    "id": "level9:855:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level9:856:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level9:857:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  },
+  {
+    "id": "level9:858:m_Text",
+    "source": "High",
+    "target": "مرتفع"
+  }
+]

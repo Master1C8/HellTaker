@@ -1,0 +1,637 @@
+[
+  {
+    "id": "local/1.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Pandemonica، الشيطانة المرهقة  •"
+  },
+  {
+    "id": "local/1.json:L0002",
+    "source": "Name's Pandemonica, Hell's Customer Service.",
+    "target": "اسمي Pandemonica، من خدمة عملاء الجحيم."
+  },
+  {
+    "id": "local/1.json:L0003",
+    "source": "How may I serve you?",
+    "target": "كيف يمكنني خدمتك؟"
+  },
+  {
+    "id": "local/1.json:L0004",
+    "source": "We can figure something out at my place.",
+    "target": "يمكننا أن نجد ما نفعله في منزلي."
+  },
+  {
+    "id": "local/1.json:L0005",
+    "source": "Maybe I can serve YOU instead?",
+    "target": "ربما أخدمكِ أنا بدلا من ذلك؟"
+  },
+  {
+    "id": "local/1.json:L0006",
+    "source": "You thought you're leaving hell alive? How delusional.",
+    "target": "ظننت أنك ستخرج من الجحيم حيا؟ يا لوهمك."
+  },
+  {
+    "id": "local/1.json:L0007",
+    "source": "She took your face in her hands and snapped your neck with professional gentleness.",
+    "target": "أمسكت وجهك بين يديها ولوت عنقك برفق مهني."
+  },
+  {
+    "id": "local/1.json:L0008",
+    "source": "Sweet of you to offer. I could really use some coffee.",
+    "target": "ما ألطف عرضك. أحتاج حقا إلى بعض القهوة."
+  },
+  {
+    "id": "local/1.json:L0009",
+    "source": "I'm not myself without it.",
+    "target": "لست على طبيعتي من دونها."
+  },
+  {
+    "id": "local/1h.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "target": "•  Beelzebub، الذبابة العظيمة  •"
+  },
+  {
+    "id": "local/1h.json:L0002",
+    "source": "You want advice, but you have nobody to ask.",
+    "target": "تريد نصيحة، لكن ليس لديك من تسأله."
+  },
+  {
+    "id": "local/1h.json:L0003",
+    "source": "You haven't found any cute demons yet.",
+    "target": "لم تجد أي شيطانات لطيفات بعد."
+  },
+  {
+    "id": "local/1h.json:L0004",
+    "source": "And no matter how cute I might be, I'm but a narrator.",
+    "target": "ومهما كنت لطيفة، فأنا مجرد راوية."
+  },
+  {
+    "id": "local/1h.json:L0005",
+    "source": "Go find some harem worthy maidens so you can pester them for advice to your heart's content.",
+    "target": "اذهب وابحث عن فتيات جديرات بحريمك، ثم أزعجهن بطلب النصائح كما يحلو لك."
+  },
+  {
+    "id": "local/2.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  Modeus، الشيطانة الشهوانية  •"
+  },
+  {
+    "id": "local/2.json:L0002",
+    "source": "You and me. Now.",
+    "target": "أنا وأنت. الآن."
+  },
+  {
+    "id": "local/2.json:L0003",
+    "source": "Deal. No questions asked.",
+    "target": "اتفقنا. بلا أسئلة."
+  },
+  {
+    "id": "local/2.json:L0004",
+    "source": "No time. Busy gathering girls.",
+    "target": "لا وقت لدي. مشغول بجمع الفتيات."
+  },
+  {
+    "id": "local/2.json:L0005",
+    "source": "They always say that... and they always try to run away.",
+    "target": "دائما يقولون ذلك... ودائما يحاولون الهرب."
+  },
+  {
+    "id": "local/2.json:L0006",
+    "source": "I'll have to break your knees, just in case.",
+    "target": "سأضطر إلى كسر ركبتيك، احتياطا."
+  },
+  {
+    "id": "local/2.json:L0007",
+    "source": "She pulled out a sledgehammer. It was not going to be pretty.",
+    "target": "أخرجت مطرقة ثقيلة. لن يكون المنظر جميلا."
+  },
+  {
+    "id": "local/2.json:L0008",
+    "source": "Demon harem? You poor fool... They will rip you to shreds, and I HAVE to see this.",
+    "target": "حريم الشيطانات؟ أيها الأحمق المسكين... سيمزقنك إربا، ولا بد لي أن أشاهد ذلك."
+  },
+  {
+    "id": "local/2h.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Pandemonica، الشيطانة المرهقة  •"
+  },
+  {
+    "id": "local/2h.json:L0002",
+    "source": "Since we travel together, I might as well do my job.",
+    "target": "ما دمنا نسافر معا، فلا بأس أن أؤدي عملي."
+  },
+  {
+    "id": "local/2h.json:L0003",
+    "source": "You've noticed how exploring hell takes a lot of will? In hell, if you run out on will - you die.",
+    "target": "لاحظت أن استكشاف الجحيم يستهلك الكثير من الإرادة؟ في الجحيم، إن نفدت إرادتك، تموت."
+  },
+  {
+    "id": "local/2h.json:L0004",
+    "source": "Walking trough spikes takes twice the will.",
+    "target": "السير عبر الأشواك يستهلك ضعف الإرادة."
+  },
+  {
+    "id": "local/2h.json:L0005",
+    "source": "The trick is to spend as little time on spikes as possible.",
+    "target": "الحيلة هي أن تقضي أقل وقت ممكن فوق الأشواك."
+  },
+  {
+    "id": "local/2h.json:L0006",
+    "source": "Thank you for relying on Hell's Customer Service.",
+    "target": "شكرا لاعتمادك على خدمة عملاء الجحيم."
+  },
+  {
+    "id": "local/2h.json:L0007",
+    "source": "How would you rate your overall satisfaction with provided help, on a scale from 1 to 10?",
+    "target": "كيف تقيم رضاك العام عن المساعدة المقدمة، على مقياس من 1 إلى 10؟"
+  },
+  {
+    "id": "local/2h.json:L0008",
+    "source": "Thank you for your feedback. We are here to serve.",
+    "target": "شكرا لملاحظاتك. نحن هنا لخدمتك."
+  },
+  {
+    "id": "local/2h.json:L0009",
+    "source": "Whoa... Never got a ten before...",
+    "target": "واو... لم أحصل على عشرة من قبل..."
+  },
+  {
+    "id": "local/3.json:L0001",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  Cerberus، الشيطانة الثلاثية  •"
+  },
+  {
+    "id": "local/3.json:L0002",
+    "source": "Are you a human? A real human? Please, take us with you.",
+    "target": "أنت إنسان؟ إنسان حقيقي؟ أرجوك، خذنا معك."
+  },
+  {
+    "id": "local/3.json:L0003",
+    "source": "Deal. No questions asked.",
+    "target": "اتفقنا. بلا أسئلة."
+  },
+  {
+    "id": "local/3.json:L0004",
+    "source": "This is getting too easy. I have questions.",
+    "target": "بدأ الأمر يصبح سهلا أكثر من اللازم. لدي أسئلة."
+  },
+  {
+    "id": "local/3.json:L0005",
+    "source": "Yes! At last! It's time to corrupt the mortal realm!",
+    "target": "نعم! أخيرا! حان وقت إفساد عالم الفانين!"
+  },
+  {
+    "id": "local/3.json:L0006",
+    "source": "We need a human to cross the hell's gate. You don't have to be in one piece, though.",
+    "target": "نحتاج إلى إنسان لعبور بوابة الجحيم. لكن ليس بالضرورة أن يبقى جسدك قطعة واحدة."
+  },
+  {
+    "id": "local/3.json:L0007",
+    "source": "They jumped you like rabid dogs. Canine sounds included. The cuteness of it all gave you a heart attack.",
+    "target": "انقضضن عليك ككلاب مسعورة، حتى إنهن أصدرن أصوات كلاب. أصابتك لطافة المشهد بنوبة قلبية."
+  },
+  {
+    "id": "local/3h.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  Modeus، الشيطانة الشهوانية  •"
+  },
+  {
+    "id": "local/3h.json:L0002",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Pandemonica، الشيطانة المرهقة  •"
+  },
+  {
+    "id": "local/3h.json:L0003",
+    "source": "Advice? Easy. Skip all the puzzles, gather all the bitches and let's engage in proper harem activities.",
+    "target": "نصيحة؟ بسيطة. تخط كل الألغاز، واجمع كل الكلبات، ولنمارس أنشطة حريم حقيقية."
+  },
+  {
+    "id": "local/3h.json:L0004",
+    "source": "Please, forgive Modeus. Most demons are like her. Lust for sin is in our blood, hard to keep it in check.",
+    "target": "أرجو أن تسامح Modeus. معظم الشياطين مثلها. اشتهاء الخطيئة يسري في دمائنا، ومن الصعب كبحه."
+  },
+  {
+    "id": "local/3h.json:L0005",
+    "source": "As for the puzzle... Try to not spend too much time kicking around those undead slaves and you should be fine.",
+    "target": "أما اللغز... فحاول ألا تقضي وقتا طويلا في ركل أولئك العبيد الموتى الأحياء، وستكون بخير."
+  },
+  {
+    "id": "local/4.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  Malina، الشيطانة المتجهمة  •"
+  },
+  {
+    "id": "local/4.json:L0002",
+    "source": "Great, more braindead idiots... Never seen your ugly face before.",
+    "target": "رائع، المزيد من الحمقى عديمي العقل... لم أر وجهك القبيح من قبل."
+  },
+  {
+    "id": "local/4.json:L0003",
+    "source": "What are you playing at?",
+    "target": "أي ألعاب تلعبين؟"
+  },
+  {
+    "id": "local/4.json:L0004",
+    "source": "I'd sure love to play with you.",
+    "target": "أود حقا أن ألعب معكِ."
+  },
+  {
+    "id": "local/4.json:L0005",
+    "source": "This is delicious. Please, insult me more.",
+    "target": "هذا لذيذ. أرجوكِ، أهينيني أكثر."
+  },
+  {
+    "id": "local/4.json:L0006",
+    "source": "Like what... video games? Sure, why not. As long as you're okay with turn based strategies.",
+    "target": "مثل ماذا... ألعاب الفيديو؟ طبعا، لم لا. ما دمت لا تمانع ألعاب الاستراتيجية القائمة على الأدوار."
+  },
+  {
+    "id": "local/4.json:L0007",
+    "source": "Fantastic. Just my luck to find another masochist creep.",
+    "target": "رائع. يا لحظي، عثرت على منحرف مازوخي آخر."
+  },
+  {
+    "id": "local/4.json:L0008",
+    "source": "She made a swiping motion and a fountain of blood exploded from your devastated throat.",
+    "target": "لوحت بيدها بحركة خاطفة، فانفجر الدم نافورة من حلقك الممزق."
+  },
+  {
+    "id": "local/4h.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Pandemonica، الشيطانة المرهقة  •"
+  },
+  {
+    "id": "local/4h.json:L0002",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  Cerberus، الشيطانة الثلاثية  •"
+  },
+  {
+    "id": "local/4h.json:L0003",
+    "source": "You don't look like you need help with this one.",
+    "target": "لا يبدو أنك تحتاج إلى مساعدة في هذا اللغز."
+  },
+  {
+    "id": "local/4h.json:L0004",
+    "source": "Or you just wanted to talk?",
+    "target": "أم أنك أردت التحدث وحسب؟"
+  },
+  {
+    "id": "local/4h.json:L0005",
+    "source": "Hey, do you smell that? Orange, berries and... vodka?",
+    "target": "مهلا، أتشم هذه الرائحة؟ برتقال وتوت و... فودكا؟"
+  },
+  {
+    "id": "local/4h.json:L0006",
+    "source": "There's no doubt. That's got to be Malina.",
+    "target": "لا شك في ذلك. لا بد أنها Malina."
+  },
+  {
+    "id": "local/4h.json:L0007",
+    "source": "She acts hard to get, but maybe you'll figure her out.",
+    "target": "تتصنع التمنع، لكن ربما تفهم كيف تتعامل معها."
+  },
+  {
+    "id": "local/4h.json:L0008",
+    "source": "Then we will all hang out and it's gonna be FUN!",
+    "target": "ثم سنقضي الوقت معا، وسيكون ذلك ممتعا جدا!"
+  },
+  {
+    "id": "local/5.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  Zdrada، الشيطانة الكلبة  •"
+  },
+  {
+    "id": "local/5.json:L0002",
+    "source": "Yo. I've heard about your harem. I'm in.",
+    "target": "أهلا. سمعت بحريمك. أنا معكم."
+  },
+  {
+    "id": "local/5.json:L0003",
+    "source": "Wait. I have a feeling I'll regret it.",
+    "target": "لحظة. أشعر أنني سأندم على هذا."
+  },
+  {
+    "id": "local/5.json:L0004",
+    "source": "It's not really a harem anymore. We just play turn based strategies.",
+    "target": "لم يعد حريما حقا. نحن نلعب ألعاب الاستراتيجية القائمة على الأدوار وحسب."
+  },
+  {
+    "id": "local/5.json:L0005",
+    "source": "Holy shit. Let me put you out of your misery.",
+    "target": "تبا. دعني أخلصك من بؤسك."
+  },
+  {
+    "id": "local/5.json:L0006",
+    "source": "Your vision swam. The last thing you noticed was a knife buried hilt deep between your ribs.",
+    "target": "تراقصت الرؤية أمام عينيك. آخر ما لاحظته كان سكينا مغروسة حتى مقبضها بين أضلاعك."
+  },
+  {
+    "id": "local/5.json:L0007",
+    "source": "Too bad, I'm coming anyway. Go ahead, try to stop me.",
+    "target": "للأسف، سآتي على أي حال. هيا، حاول منعي."
+  },
+  {
+    "id": "local/5h.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  Malina، الشيطانة المتجهمة  •"
+  },
+  {
+    "id": "local/5h.json:L0002",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  Cerberus، الشيطانة الثلاثية  •"
+  },
+  {
+    "id": "local/5h.json:L0003",
+    "source": "What? Never played rhythm based dungeon crawlers, have you?",
+    "target": "ماذا؟ لم تلعب ألعاب استكشاف الزنازين القائمة على الإيقاع من قبل، أليس كذلك؟"
+  },
+  {
+    "id": "local/5h.json:L0004",
+    "source": "If the rhythm of the spikes is not to your liking, just kick some rocks around until it does.",
+    "target": "إن لم يعجبك إيقاع الأشواك، فاركل بعض الصخور حتى يصبح مناسبا."
+  },
+  {
+    "id": "local/5h.json:L0005",
+    "source": "This place stinks of smoke. Zdrada must be close by.",
+    "target": "تفوح رائحة الدخان من هذا المكان. لا بد أن Zdrada قريبة."
+  },
+  {
+    "id": "local/5h.json:L0006",
+    "source": "Oh no... Please no...",
+    "target": "أوه لا... أرجو ألا تكون هي..."
+  },
+  {
+    "id": "local/6.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  Azazel، الملاك الفضولي  •"
+  },
+  {
+    "id": "local/6.json:L0002",
+    "source": "Oh my heavens! What would a living human be doing in hell? Most unusual.",
+    "target": "يا إلهي! ما الذي يفعله إنسان حي في الجحيم؟ أمر غير مألوف حقا."
+  },
+  {
+    "id": "local/6.json:L0003",
+    "source": "Looking for demons.",
+    "target": "أبحث عن الشياطين."
+  },
+  {
+    "id": "local/6.json:L0004",
+    "source": "Looking for angels.",
+    "target": "أبحث عن الملائكة."
+  },
+  {
+    "id": "local/6.json:L0005",
+    "source": "You won't find many here. Lucky for you, I know a better place.",
+    "target": "لن تجد الكثير منهم هنا. لحسن حظك، أعرف مكانا أفضل."
+  },
+  {
+    "id": "local/6.json:L0006",
+    "source": "Please, hold my hand.",
+    "target": "أمسك يدي، من فضلك."
+  },
+  {
+    "id": "local/6.json:L0007",
+    "source": "Who would've guessed that lying will get you into heaven.",
+    "target": "من كان ليظن أن الكذب سيدخلك الفردوس."
+  },
+  {
+    "id": "local/6.json:L0008",
+    "source": "Say goodbye to your demon harem, though.",
+    "target": "لكن ودع حريم الشيطانات."
+  },
+  {
+    "id": "local/6.json:L0009",
+    "source": "Oh, you too? Let me guess, thesis on Modern Sin? Or is it Demonology? We should join forces.",
+    "target": "أوه، أنت أيضا؟ دعني أخمن، أطروحة عن الخطيئة الحديثة؟ أم عن علم الشياطين؟ علينا أن نتعاون."
+  },
+  {
+    "id": "local/6h.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  Zdrada، الشيطانة الكلبة  •"
+  },
+  {
+    "id": "local/6h.json:L0002",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  Malina، الشيطانة المتجهمة  •"
+  },
+  {
+    "id": "local/6h.json:L0003",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Pandemonica، الشيطانة المرهقة  •"
+  },
+  {
+    "id": "local/6h.json:L0004",
+    "source": "Don't look at me for puzzle hints. I'm not a nerd.",
+    "target": "لا تنظر إلي طلبا لتلميحات عن الألغاز. لست مهووسة بها."
+  },
+  {
+    "id": "local/6h.json:L0005",
+    "source": "Maybe go kill yourself on some spikes. It'll be amusing.",
+    "target": "ربما تذهب وتقتل نفسك فوق بعض الأشواك. سيكون ذلك مسليا."
+  },
+  {
+    "id": "local/6h.json:L0006",
+    "source": "My sister's always like that. I can't believe you invited her...",
+    "target": "أختي هكذا دائما. لا أصدق أنك دعوتها..."
+  },
+  {
+    "id": "local/6h.json:L0007",
+    "source": "Yeah. What were you thinking, man?",
+    "target": "أجل. بم كنت تفكر يا رجل؟"
+  },
+  {
+    "id": "local/6h.json:L0008",
+    "source": "Glad you invited Malinka, though.",
+    "target": "لكنني سعيدة لأنك دعوت Malinka."
+  },
+  {
+    "id": "local/6h.json:L0009",
+    "source": "She spends too much time, all alone, playing the most nerdy video games I've ever seen.",
+    "target": "تقضي وقتا طويلا بمفردها، تلعب أكثر ألعاب الفيديو التي رأيتها هوسا وتعقيدا."
+  },
+  {
+    "id": "local/6h.json:L0010",
+    "source": "Can you please shut up?",
+    "target": "هلا أغلقت فمكِ؟"
+  },
+  {
+    "id": "local/6h.json:L0011",
+    "source": "Do you know how turned on she gets while playing them?",
+    "target": "أتعرف كم تثار جنسيا وهي تلعبها؟"
+  },
+  {
+    "id": "local/6h.json:L0012",
+    "source": "That one time when she...",
+    "target": "في تلك المرة حين..."
+  },
+  {
+    "id": "local/6h.json:L0013",
+    "source": "Kill one of us. Me or her. Please. Fast.",
+    "target": "اقتل إحدانا. أنا أو هي. أرجوك. بسرعة."
+  },
+  {
+    "id": "local/6h.json:L0014",
+    "source": "*KILL THEM BOTH*",
+    "target": "*اقتلهما كلتيهما*"
+  },
+  {
+    "id": "local/6h.json:L0015",
+    "source": "*KILL YOURSELF*",
+    "target": "*اقتل نفسك*"
+  },
+  {
+    "id": "local/6h.json:L0016",
+    "source": "Just leave them be. You get used to it, eventually.",
+    "target": "دعهما وشأنهما. ستعتاد الأمر في النهاية."
+  },
+  {
+    "id": "local/6h.json:L0017",
+    "source": "What do you think you're doing? Hey! W-",
+    "target": "ماذا تظن أنك تفعل؟ مهلا! مـ-"
+  },
+  {
+    "id": "local/6h.json:L0018",
+    "source": "You had enough. You decided to follow Zdrada's advice and killed yourself on the spikes.",
+    "target": "طفح بك الكيل. قررت اتباع نصيحة Zdrada وقتلت نفسك فوق الأشواك."
+  },
+  {
+    "id": "local/7.json:L0001",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  Justice، الشيطانة الرائعة  •"
+  },
+  {
+    "id": "local/7.json:L0002",
+    "source": "Yo, did you just solve that puzzle? That's awesome!",
+    "target": "أهلا، هل حللت ذلك اللغز للتو؟ هذا رائع!"
+  },
+  {
+    "id": "local/7.json:L0003",
+    "source": "It took some work. Wanna join my harem?",
+    "target": "تطلب بعض الجهد. أتريدين الانضمام إلى حريمي؟"
+  },
+  {
+    "id": "local/7.json:L0004",
+    "source": "I just skipped it in the menu. Wanna join my harem?",
+    "target": "تخطيته من القائمة وحسب. أتريدين الانضمام إلى حريمي؟"
+  },
+  {
+    "id": "local/7.json:L0005",
+    "source": "You don't have to ask me. I'd never miss a party.",
+    "target": "لا داعي لأن تسألني. لا يمكن أن أفوت حفلة."
+  },
+  {
+    "id": "local/7.json:L0006",
+    "source": "That totally sounds like something I would've done.",
+    "target": "هذا بالضبط ما كنت سأفعله."
+  },
+  {
+    "id": "local/7.json:L0007",
+    "source": "Sure, let's go. The more the merrier, right?",
+    "target": "طبعا، هيا بنا. كلما زاد العدد زادت المتعة، صحيح؟"
+  },
+  {
+    "id": "local/7h.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  Azazel، الملاك الفضولي  •"
+  },
+  {
+    "id": "local/7h.json:L0002",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  Modeus، الشيطانة الشهوانية  •"
+  },
+  {
+    "id": "local/7h.json:L0003",
+    "source": "This one looks tricky. Might require some testing to find the perfect order of moves.",
+    "target": "يبدو هذا اللغز صعبا. قد يتطلب بعض التجارب لإيجاد الترتيب الأمثل للحركات."
+  },
+  {
+    "id": "local/7h.json:L0004",
+    "source": "Please, take your time. Miss Modeus here is sharing with me her considerably warped view on love.",
+    "target": "خذ وقتك، من فضلك. الآنسة Modeus هنا تشرح لي نظرتها المشوهة للغاية إلى الحب."
+  },
+  {
+    "id": "local/7h.json:L0005",
+    "source": "...things can get violent, so moderation is important. People die if you love them too much.",
+    "target": "...قد تصبح الأمور عنيفة، لذا فالاعتدال مهم. يموت الناس إن أحببتهم أكثر من اللازم."
+  },
+  {
+    "id": "local/7h.json:L0006",
+    "source": "How fascinating. Please expand on that. I want to know all the details.",
+    "target": "كم هذا مثير للاهتمام. أرجوكِ، توسعي في الشرح. أريد معرفة كل التفاصيل."
+  },
+  {
+    "id": "local/8.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  Lucifer، الرئيسة التنفيذية للجحيم  •"
+  },
+  {
+    "id": "local/8.json:L0002",
+    "source": "We meet at last. You've proved yourself worthy by passing all my trials.",
+    "target": "نلتقي أخيرا. أثبت جدارتك باجتياز كل اختباراتي."
+  },
+  {
+    "id": "local/8.json:L0003",
+    "source": "Pledge your soul to me and I'll make you my most treasured slave.",
+    "target": "هب لي روحك، وسأجعلك أعز عبيدي."
+  },
+  {
+    "id": "local/8.json:L0004",
+    "source": "Yes my queen!",
+    "target": "نعم يا ملكتي!"
+  },
+  {
+    "id": "local/8.json:L0005",
+    "source": "No, thanks. But you can join my harem.",
+    "target": "لا، شكرا. لكن يمكنكِ الانضمام إلى حريمي."
+  },
+  {
+    "id": "local/8.json:L0006",
+    "source": "Eager little soul...",
+    "target": "يا لها من روح صغيرة متلهفة..."
+  },
+  {
+    "id": "local/8.json:L0007",
+    "source": "As you knelt, she planted a kiss of your forehead, and your life melted away.",
+    "target": "حين جثوت على ركبتيك، طبعت قبلة على جبينك، فتلاشت حياتك."
+  },
+  {
+    "id": "local/8.json:L0008",
+    "source": "What are you trying to accomplish? You think you can enslave demons to your will?",
+    "target": "ما الذي تحاول تحقيقه؟ أتظن أنك تستطيع إخضاع الشيطانات لإرادتك؟"
+  },
+  {
+    "id": "local/8.json:L0009",
+    "source": "Call me master. And ask for permission before you speak.",
+    "target": "ناديني بسيدتي. واطلب الإذن قبل الكلام."
+  },
+  {
+    "id": "local/8.json:L0010",
+    "source": "I can offer coffee, turn based strategies and chocolate pancakes.",
+    "target": "يمكنني تقديم القهوة وألعاب الاستراتيجية القائمة على الأدوار وبانكيك الشوكولاتة."
+  },
+  {
+    "id": "local/8.json:L0011",
+    "source": "I see I have to teach you your place.",
+    "target": "أرى أن علي تعليمك مقامك."
+  },
+  {
+    "id": "local/8.json:L0012",
+    "source": "She made a hand gesture, and all your blood turned into vinegar. It's hard to explain the feel.",
+    "target": "أشارت بيدها، فتحول دمك كله إلى خل. يصعب وصف ذلك الشعور."
+  },
+  {
+    "id": "local/8.json:L0013",
+    "source": "Really? Is that it? You come here, and try to buy me over with pancakes?",
+    "target": "حقا؟ هذا كل شيء؟ تأتي إلى هنا وتحاول استمالتي بالبانكيك؟"
+  },
+  {
+    "id": "local/8.json:L0014",
+    "source": "You're lucky I have a thing for pancakes.",
+    "target": "لحسن حظك أنني مولعة بالبانكيك."
+  },
+  {
+    "id": "local/8.json:L0015",
+    "source": "I think you've convinced me. That harem of yours may prove to be entertaining after all.",
+    "target": "أظن أنك أقنعتني. قد يكون حريمك هذا مسليا في نهاية المطاف."
+  }
+]
