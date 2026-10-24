@@ -6,17 +6,17 @@ Draft translation and static builds are authorized with native acceptance pendin
 do not launch or activate the game. Earlier dialogue-only evidence below applies
 only to its pinned subset, not to the newly included interface surfaces.
 
-Current authoring coverage is 23,256 of 29,070 required text occurrences,
-bound in `evidence/all-locales-static-inventory-2026-10-24-016.json`.
+Current authoring coverage is 24,225 of 29,070 required text occurrences,
+bound in `evidence/all-locales-static-inventory-2026-10-24-017.json`.
 Complete 969-occurrence author drafts exist for `ru`, `id`, `zh`, `es`,
-`es-419`, `pt-BR`, `it`, `nl`, `pl`, `cs`, `ro`, `hu`, `tr`, `he`, `fr`, `de`, `ja`, `ko`, `zh-TW`, `th`, `vi`, `uk`, `ar` and `fa`.
+`es-419`, `pt-BR`, `it`, `nl`, `pl`, `cs`, `ro`, `hu`, `tr`, `he`, `fr`, `de`, `ja`, `ko`, `zh-TW`, `th`, `vi`, `uk`, `ar`, `fa` and `hi`.
 Independent review, full resource
 composition and native acceptance remain separate pending gates.
 
 Japanese now has complete 969-occurrence author coverage and verified static
 table/native-UI builds. Seven bounded semantic groups produced eight corrections;
 the 927-row independent closure remains pending, as do full CJK fonts/layout
-and native acceptance. The remaining 6 locales begin with Hindi.
+and native acceptance. The remaining 5 locales begin with Filipino.
 
 Korean has complete 969-occurrence author coverage and verified static table and
 native-UI drafts. Three semantic corrections preserve exact tenfold repetition,
@@ -54,6 +54,12 @@ and verified static table/native-UI drafts. The 941-row independent closure and
 full Persian ZWNJ/joining/diacritic, Latin-name/numeric bidi, font-role, layout and
 native acceptance remain pending. Source ASCII quantities remain exact; prior
 sample evidence applies only to its pinned strings and resources.
+
+Hindi has complete 969-occurrence author coverage, 16 semantic corrections and
+verified static table/native-UI drafts. The 935-row independent closure remains
+pending, as do full Devanagari prebase-vowel/conjunct/nukta/mark coverage, every
+font role, wrapping and native acceptance. Prior sample evidence proves only its
+pinned strings/resources; source ASCII quantities remain exact.
 
 The full-text closure selector now handles serialized `Credits` components and
 direct `m_Text` fields as well as dialogue nodes. Credit corrections retain the

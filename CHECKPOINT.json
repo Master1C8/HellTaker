@@ -179,7 +179,7 @@
       "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
     }
   },
-  "activeWork": "24 locales have complete 969-occurrence author drafts and verified static table/initial-UI components, including Persian. Continue 6 unstarted locales, beginning with hi. Independent review, full font/shaping/ZWNJ/bidi/layout composition, combined packaging and native acceptance remain pending. No textures or native launches.",
+  "activeWork": "25 locales have complete 969-occurrence author drafts and verified static table/initial-UI components, including Hindi. Continue 5 unstarted locales, beginning with fil. Independent review, full font/shaping/layout composition, combined packaging and native acceptance remain pending. No textures or native launches.",
   "glossaryLocaleStatus": {
     "status": "passed",
     "source": "en",
@@ -1882,6 +1882,17 @@
         "editorial": "complete author semantic coverage; independent review pending",
         "runtime": "not-run",
         "release": "not-ready; full Persian joining/ZWNJ/bidi/font/layout composition pending"
+      },
+      "hi": {
+        "authored": 404,
+        "required": 404,
+        "wording": "translations/hi/initial-wording.json",
+        "target": "translations/hi/initial-translation.json",
+        "staticBuild": "build/hi-initial-ui-draft-001",
+        "evidence": "evidence/hi/initial-ui-draft-001.json",
+        "editorial": "complete author semantic coverage; independent review pending",
+        "runtime": "not-run",
+        "release": "not-ready; full Devanagari glyph/shaping/font/layout composition pending"
       }
     }
   },
@@ -1924,11 +1935,11 @@
       "initial": 404,
       "total": 969
     },
-    "currentCoverageReceipt": "evidence/all-locales-static-inventory-2026-10-24-016.json",
+    "currentCoverageReceipt": "evidence/all-locales-static-inventory-2026-10-24-017.json",
     "coverage": {
-      "externalAuthored": 13560,
+      "externalAuthored": 14125,
       "externalRequired": 16950,
-      "initialAuthored": 9696,
+      "initialAuthored": 10100,
       "initialRequired": 12120
     },
     "locales": {
@@ -2552,13 +2563,39 @@
         "independentReviewClosure": "evidence/fa/cycle-001/closure/manifest.json",
         "tablePack": "build/fa-full-text-draft-001",
         "next": "Continue remaining 6 locales, beginning with hi; finish Persian independent review, full shaping/ZWNJ/bidi/font/layout resources and native acceptance."
+      },
+      "hi": {
+        "processBinding": "processBinding",
+        "stage": "editorial/resources; author draft complete, independent and full Hindi resource acceptance pending",
+        "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+        "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
+        "glossarySha256": "58b900fcb2591abc7ae7526806ab872382d1ee1a689a287cab93f2e50dce9bf0",
+        "stages": {
+          "scope": "passed",
+          "probe": "Owner authorized static drafts; prior bounded Hindi prebase-vowel/conjunct composition/continuation sample passed, full-corpus/menu acceptance pending",
+          "source": "reuse unchanged shared 969-text-occurrence inventory; original textures preserved",
+          "glossary": "passed author review on matching 72-entry Hindi snapshot",
+          "translate-edit": "passed author draft for all 969 visible text occurrences",
+          "editorial": "969-row author semantic coverage; 16 corrections applied; 935-row independent closure pending",
+          "resources": "47-table draft and 30-file initial UI draft verified; full Devanagari glyph/conjunct/nukta/mark/font-role/layout composition pending",
+          "package": "separate draft components; final package not ready",
+          "runtime": "not-run for this corpus; authorization withheld",
+          "delivery": "in-progress; no release acceptance"
+        },
+        "wording": "translations/hi/wording.json",
+        "target": "translations/hi/translation.json",
+        "initial": "translations/hi/initial-translation.json",
+        "specialDecisions": "translations/hi/full-text-decisions.json",
+        "semanticReview": "evidence/hi/cycle-001/semantic-review.json",
+        "independentReviewClosure": "evidence/hi/cycle-001/closure/manifest.json",
+        "tablePack": "build/hi-full-text-draft-001",
+        "next": "Continue remaining 5 locales, beginning with fil; finish Hindi independent review, full Devanagari font/shaping/layout resources and native acceptance."
       }
     },
     "legacyDialogueEvidence": "dialogueLocalization retains earlier subset-specific evidence; it does not establish menu/settings or full-text release acceptance.",
     "authoringQueue": {
       "existingDialogueNeedingFullScope": [],
       "unstarted": [
-        "hi",
         "fil",
         "el",
         "bg",
@@ -2566,7 +2603,7 @@
         "sw"
       ],
       "method": "One locale at a time; complete target-bound special decisions before ordinary new UI or dialogue batches.",
-      "nextLocale": "hi"
+      "nextLocale": "fil"
     }
   },
   "validatorRepair": {

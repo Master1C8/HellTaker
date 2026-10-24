@@ -1,0 +1,1762 @@
+{
+  "nodes": {
+    "level12:4139:dialogueArray[0]": {
+      "talkText": [
+        4
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 0,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 8,
+        "pathId": 4
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        1
+      ]
+    },
+    "level12:4139:dialogueArray[1]": {
+      "talkText": [
+        5
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        2
+      ]
+    },
+    "level12:4139:dialogueArray[2]": {
+      "talkText": [
+        6
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 1,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 9,
+        "pathId": 49
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        3
+      ]
+    },
+    "level14:4161:dialogueArray[11]": {
+      "talkText": [
+        16
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 5,
+        "pathId": 67
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        12
+      ]
+    },
+    "level14:4161:dialogueArray[12]": {
+      "talkText": [
+        -1
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [
+        17,
+        18
+      ],
+      "outcome": [
+        13,
+        13
+      ]
+    },
+    "level14:4161:dialogueArray[16]": {
+      "talkText": [
+        15
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        11
+      ]
+    },
+    "level15:383:dialogueArray[1]": {
+      "talkText": [
+        1,
+        2
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 617
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 7
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        2
+      ]
+    },
+    "level15:383:dialogueArray[2]": {
+      "talkText": [
+        3,
+        4
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 619
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 6
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        3
+      ]
+    },
+    "level15:383:dialogueArray[3]": {
+      "talkText": [
+        5,
+        6
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 617
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 5
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        104
+      ]
+    },
+    "level16:1700:dialogueArray[2]": {
+      "talkText": [
+        4
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 1,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 160
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        3
+      ]
+    },
+    "level16:1700:dialogueArray[3]": {
+      "talkText": [
+        5
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 0,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 153
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        4
+      ]
+    },
+    "level16:1700:dialogueArray[4]": {
+      "talkText": [
+        6
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        5
+      ]
+    },
+    "level16:1704:dialogueArray[3]": {
+      "talkText": [
+        5
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 186
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        4
+      ]
+    },
+    "level16:1704:dialogueArray[4]": {
+      "talkText": [
+        6
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 2,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 160
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        5
+      ]
+    },
+    "level16:1704:dialogueArray[5]": {
+      "talkText": [
+        7
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 1,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 155
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        6
+      ]
+    },
+    "level16:1706:dialogueArray[7]": {
+      "talkText": [
+        9
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 1,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 160
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        8
+      ]
+    },
+    "level16:1706:dialogueArray[8]": {
+      "talkText": [
+        10
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 0,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 7,
+        "pathId": 39
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        9
+      ]
+    },
+    "level16:1706:dialogueArray[9]": {
+      "talkText": [
+        11
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 1,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 160
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        888
+      ]
+    },
+    "level17:413:dialogueArray[24]": {
+      "talkText": [
+        25
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 0,
+      "newChara": {
+        "fileId": 5,
+        "pathId": 32
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        41
+      ]
+    },
+    "level17:413:dialogueArray[25]": {
+      "talkText": [
+        27
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 0,
+      "newChara": {
+        "fileId": 5,
+        "pathId": 33
+      },
+      "newSprite": {
+        "fileId": 5,
+        "pathId": 21
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        26
+      ]
+    },
+    "level17:413:dialogueArray[41]": {
+      "talkText": [
+        26
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        25
+      ]
+    },
+    "level17:413:dialogueArray[5]": {
+      "talkText": [
+        6
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        6
+      ]
+    },
+    "level17:413:dialogueArray[6]": {
+      "talkText": [
+        7
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        7
+      ]
+    },
+    "level17:413:dialogueArray[7]": {
+      "talkText": [
+        8
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        1008
+      ]
+    },
+    "level27:2887:dialogueArray[15]": {
+      "talkText": [
+        19
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 617
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 278
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        16
+      ]
+    },
+    "level27:2887:dialogueArray[16]": {
+      "talkText": [
+        20
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        17
+      ]
+    },
+    "level27:2887:dialogueArray[17]": {
+      "talkText": [
+        21
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        104
+      ]
+    },
+    "level27:2887:dialogueArray[3]": {
+      "talkText": [
+        7
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 3,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 5,
+        "pathId": 158
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        4
+      ]
+    },
+    "level27:2887:dialogueArray[4]": {
+      "talkText": [
+        8
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 0,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 7,
+        "pathId": 8
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        5
+      ]
+    },
+    "level27:2887:dialogueArray[5]": {
+      "talkText": [
+        9
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        6
+      ]
+    },
+    "level3:839:dialogueArray[0]": {
+      "talkText": [
+        2
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 0,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 5,
+        "pathId": 39
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        1
+      ]
+    },
+    "level3:839:dialogueArray[1]": {
+      "talkText": [
+        3
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 1,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 2,
+        "pathId": 139
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        2
+      ]
+    },
+    "level4:690:dialogueArray[0]": {
+      "talkText": [
+        2,
+        3
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 0,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 2,
+        "pathId": 124
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        1
+      ]
+    },
+    "level4:690:dialogueArray[1]": {
+      "talkText": [
+        4
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 1,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 5,
+        "pathId": 63
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        2
+      ]
+    },
+    "level4:690:dialogueArray[2]": {
+      "talkText": [
+        5,
+        6
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 5,
+        "pathId": 50
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        3
+      ]
+    },
+    "level4:690:dialogueArray[3]": {
+      "talkText": [
+        7
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 5,
+        "pathId": 50
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        888
+      ]
+    },
+    "level4:691:dialogueArray[0]": {
+      "talkText": [
+        1,
+        2
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 0,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 40
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        1
+      ]
+    },
+    "level4:691:dialogueArray[1]": {
+      "talkText": [
+        -1
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [
+        3,
+        4
+      ],
+      "outcome": [
+        4,
+        2
+      ]
+    },
+    "level6:810:dialogueArray[3]": {
+      "talkText": [
+        6
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 618
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        5
+      ]
+    },
+    "level6:810:dialogueArray[5]": {
+      "talkText": [
+        7
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 617
+      },
+      "newSprite": {
+        "fileId": 6,
+        "pathId": 24
+      },
+      "animationTime": 0.0,
+      "achiev": "achiev_02",
+      "oneliner": [],
+      "outcome": [
+        666
+      ]
+    }
+  },
+  "fields": {
+    "level0:481:m_Text": {
+      "id": "level0:481:m_Text",
+      "source": "High",
+      "rawSha256": "34565f069e4e573f20189ea08dd56fd493bceedc217093dea9e75c14354e602f",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level0:482:m_Text": {
+      "id": "level0:482:m_Text",
+      "source": "High",
+      "rawSha256": "6395ff19bcb845c0901bfa7a76a05bafe7bc7bf83325a8d328192e99bf221ce7",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level10:446:m_Text": {
+      "id": "level10:446:m_Text",
+      "source": "High",
+      "rawSha256": "45e594aad9282e154b6fad0029452caf01c9f44d2f39c03648e128a2776d7bb8",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level10:447:m_Text": {
+      "id": "level10:447:m_Text",
+      "source": "High",
+      "rawSha256": "17625b7b21aa7e82e506fbe8a398d207393a518bde5fa3cf64c50ac72b196ff1",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level11:4425:m_Text": {
+      "id": "level11:4425:m_Text",
+      "source": "High",
+      "rawSha256": "c142cefa0dcc626b36168643ea4557421374125cea068848d8617743314ec71a",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level11:4426:m_Text": {
+      "id": "level11:4426:m_Text",
+      "source": "High",
+      "rawSha256": "1a1228f26cd15721c8e78b791ad8d61f3d3587a0e7760157526693bd67ec2397",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level12:4425:m_Text": {
+      "id": "level12:4425:m_Text",
+      "source": "High",
+      "rawSha256": "c142cefa0dcc626b36168643ea4557421374125cea068848d8617743314ec71a",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level12:4426:m_Text": {
+      "id": "level12:4426:m_Text",
+      "source": "High",
+      "rawSha256": "1a1228f26cd15721c8e78b791ad8d61f3d3587a0e7760157526693bd67ec2397",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level13:4425:m_Text": {
+      "id": "level13:4425:m_Text",
+      "source": "High",
+      "rawSha256": "c142cefa0dcc626b36168643ea4557421374125cea068848d8617743314ec71a",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level13:4426:m_Text": {
+      "id": "level13:4426:m_Text",
+      "source": "High",
+      "rawSha256": "1a1228f26cd15721c8e78b791ad8d61f3d3587a0e7760157526693bd67ec2397",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level14:4454:m_Text": {
+      "id": "level14:4454:m_Text",
+      "source": "High",
+      "rawSha256": "94ed3029a4edf1d57751e83f4a3b94ddc1e4a55239386c1fbf5ea889a3640c68",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level14:4455:m_Text": {
+      "id": "level14:4455:m_Text",
+      "source": "High",
+      "rawSha256": "8fd6b1501986f079c3b422975cdd763c764d530a44394b9af67dbd5917b5caaf",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level15:446:m_Text": {
+      "id": "level15:446:m_Text",
+      "source": "High",
+      "rawSha256": "45e594aad9282e154b6fad0029452caf01c9f44d2f39c03648e128a2776d7bb8",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level15:447:m_Text": {
+      "id": "level15:447:m_Text",
+      "source": "High",
+      "rawSha256": "17625b7b21aa7e82e506fbe8a398d207393a518bde5fa3cf64c50ac72b196ff1",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level16:1785:m_Text": {
+      "id": "level16:1785:m_Text",
+      "source": "High",
+      "rawSha256": "1404b4f24ee3b338544f858b35304b999f14afd8c49aa0e883eda31a38349144",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level16:1786:m_Text": {
+      "id": "level16:1786:m_Text",
+      "source": "High",
+      "rawSha256": "c964eef5fc82e36a3d7694b889f12fcc0f5695fca998a7f433faebd83b9e8709",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level17:478:m_Text": {
+      "id": "level17:478:m_Text",
+      "source": "High",
+      "rawSha256": "a22071dd3be59e1242707c4a255047e31551b66e00dac1c00eeef90b465b2bed",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level17:479:m_Text": {
+      "id": "level17:479:m_Text",
+      "source": "High",
+      "rawSha256": "c36ffd125964126dc9a2621c8067d7b239edb6e6d6d95250f257e26631e165b7",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level18:526:m_Text": {
+      "id": "level18:526:m_Text",
+      "source": "High",
+      "rawSha256": "8f720fb21cb9b2cfb73f0a7cbba452ccb19d1cf962ebc1a7aead631e87290e85",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level18:527:m_Text": {
+      "id": "level18:527:m_Text",
+      "source": "High",
+      "rawSha256": "4bf4581ce20b5adaf2dbef7c0acce523590ce63cd75017f13c8c4ed22b6d0c11",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level19:487:m_Text": {
+      "id": "level19:487:m_Text",
+      "source": "High",
+      "rawSha256": "34565f069e4e573f20189ea08dd56fd493bceedc217093dea9e75c14354e602f",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level19:488:m_Text": {
+      "id": "level19:488:m_Text",
+      "source": "High",
+      "rawSha256": "6395ff19bcb845c0901bfa7a76a05bafe7bc7bf83325a8d328192e99bf221ce7",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level1:715:m_Text": {
+      "id": "level1:715:m_Text",
+      "source": "High",
+      "rawSha256": "57338a25062fb75cbf88f8ba80bd8702c32f56e149a53d9d261bd5967426ef23",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level1:716:m_Text": {
+      "id": "level1:716:m_Text",
+      "source": "High",
+      "rawSha256": "b32f9910d98cb79dad61a094ce4f3ed24de9d610cd738213f5f4aee29e32d0d8",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level20:463:m_Text": {
+      "id": "level20:463:m_Text",
+      "source": "High",
+      "rawSha256": "4cfcedfa647622ad9938f5cb77c57d57df84e06de476f3dc17cdd91ed2075cc2",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level20:464:m_Text": {
+      "id": "level20:464:m_Text",
+      "source": "High",
+      "rawSha256": "a61290e829477b44a97d15a8590fa15ebcd1bd7021f9fdd5bbafe2568afcb97d",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level21:949:m_Text": {
+      "id": "level21:949:m_Text",
+      "source": "High",
+      "rawSha256": "d9e426cbad00e7c7721367645ba082d9becdd197069f635c30687ae562a53297",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level21:950:m_Text": {
+      "id": "level21:950:m_Text",
+      "source": "High",
+      "rawSha256": "ef24559b077ce8cdd1e36ed029e3270a74170d75eff2109e522960144b31d399",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level22:1210:m_Text": {
+      "id": "level22:1210:m_Text",
+      "source": "High",
+      "rawSha256": "f9650653cd027d82c41a95a15ee0a32600303453eaab37b0f8afc853c39d6236",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level22:1211:m_Text": {
+      "id": "level22:1211:m_Text",
+      "source": "High",
+      "rawSha256": "11776c5baa61979ff153266c8c09a313a2cf24c9c9cae418d1f3ae981b43fa09",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level23:1110:m_Text": {
+      "id": "level23:1110:m_Text",
+      "source": "High",
+      "rawSha256": "dd2d98d0332635679e2ef47e37add0cbf1d73866f3dc39e0a61dae4342a9c19f",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level23:1111:m_Text": {
+      "id": "level23:1111:m_Text",
+      "source": "High",
+      "rawSha256": "8bea357e6b999fbe11032ee711f9928eee4f3831787cd86ca830bb4c7edaf9fd",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level24:1333:m_Text": {
+      "id": "level24:1333:m_Text",
+      "source": "High",
+      "rawSha256": "ec73b39d4c0b5f0e7e258cfd90e6a0aa201684faa9afebc36085b47fc710601e",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level24:1334:m_Text": {
+      "id": "level24:1334:m_Text",
+      "source": "High",
+      "rawSha256": "68d0ff0b7510eb1abeaf13c6dbcd32a5f8438faaed2a12c198b3221c0f142234",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level25:1128:m_Text": {
+      "id": "level25:1128:m_Text",
+      "source": "High",
+      "rawSha256": "1d07107d241e68432efc24440e8a34e157fa36603fb1312101e87f1030e984f6",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level25:1129:m_Text": {
+      "id": "level25:1129:m_Text",
+      "source": "High",
+      "rawSha256": "4b9431cc690d57c4ac5a6666f05d2b9bca4d2b840f363f5fe519885aaabaa410",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level26:1761:m_Text": {
+      "id": "level26:1761:m_Text",
+      "source": "High",
+      "rawSha256": "c995b02c83dfc2a260c173b35999f4e1b9aed32e35747a84e05fef05a1c09400",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level26:1762:m_Text": {
+      "id": "level26:1762:m_Text",
+      "source": "High",
+      "rawSha256": "0fcdfd12345f2709fd8064e4c049a5c72f6e8a2db9162dffe115f3fb2f0d6d86",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level27:3097:m_Text": {
+      "id": "level27:3097:m_Text",
+      "source": "High",
+      "rawSha256": "6d9aa586c83a293367b63eae93661949d7126facda46a84612c4f1d6407838fd",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level27:3098:m_Text": {
+      "id": "level27:3098:m_Text",
+      "source": "High",
+      "rawSha256": "a9a624c2a1d8144d656f38cb6722dbc1bfa4acfb88f38bdc6676ed05e1376674",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level28:463:m_Text": {
+      "id": "level28:463:m_Text",
+      "source": "High",
+      "rawSha256": "4cfcedfa647622ad9938f5cb77c57d57df84e06de476f3dc17cdd91ed2075cc2",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level28:464:m_Text": {
+      "id": "level28:464:m_Text",
+      "source": "High",
+      "rawSha256": "a61290e829477b44a97d15a8590fa15ebcd1bd7021f9fdd5bbafe2568afcb97d",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level29:526:m_Text": {
+      "id": "level29:526:m_Text",
+      "source": "High",
+      "rawSha256": "8f720fb21cb9b2cfb73f0a7cbba452ccb19d1cf962ebc1a7aead631e87290e85",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level29:527:m_Text": {
+      "id": "level29:527:m_Text",
+      "source": "High",
+      "rawSha256": "4bf4581ce20b5adaf2dbef7c0acce523590ce63cd75017f13c8c4ed22b6d0c11",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level2:743:m_Text": {
+      "id": "level2:743:m_Text",
+      "source": "High",
+      "rawSha256": "0fd36c703f4630c26c45f5c365bdc7054541c3a730c309820ffa4c06feea9ebc",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level2:744:m_Text": {
+      "id": "level2:744:m_Text",
+      "source": "High",
+      "rawSha256": "25c0a3ae7644db88618a08ef6d42bb863e53e72b12b8fb02c152827be64ed30a",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level3:884:m_Text": {
+      "id": "level3:884:m_Text",
+      "source": "High",
+      "rawSha256": "2815dac9c9f729ad524787c5b8cc9884603b7cb9afbeebaede793228b163d2d9",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level3:885:m_Text": {
+      "id": "level3:885:m_Text",
+      "source": "High",
+      "rawSha256": "cccde0fed0da353aa840742701f09843202bdad85993a173e6296efa2e71a1b1",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level4:727:m_Text": {
+      "id": "level4:727:m_Text",
+      "source": "High",
+      "rawSha256": "09e20e954f16abf0f615be6e7dded6910970ef37d04be3403b1c33c3c77b23cc",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level4:728:m_Text": {
+      "id": "level4:728:m_Text",
+      "source": "High",
+      "rawSha256": "2ffd5d5b9ef4c3e6391944774cd2c153b9c2d03220c43453700e26ba6884f81a",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level5:753:m_Text": {
+      "id": "level5:753:m_Text",
+      "source": "High",
+      "rawSha256": "118695eaffec03bd3c0d8fe664ead1f54c12e708c3be41ba85936f6dfc887f68",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level5:754:m_Text": {
+      "id": "level5:754:m_Text",
+      "source": "High",
+      "rawSha256": "0fd36c703f4630c26c45f5c365bdc7054541c3a730c309820ffa4c06feea9ebc",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level6:844:m_Text": {
+      "id": "level6:844:m_Text",
+      "source": "High",
+      "rawSha256": "5b79930862a619e93f1a12f65d5d0421b58427478f7892d40f07158871849f0a",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level6:845:m_Text": {
+      "id": "level6:845:m_Text",
+      "source": "High",
+      "rawSha256": "4c2d872b481dc8bd20642d4d41e0c7c0432719d7bc3917c2ff6fa04f96ff60a5",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level7:785:m_Text": {
+      "id": "level7:785:m_Text",
+      "source": "High",
+      "rawSha256": "82f627c210653273e916f4aa43a2456280d12e839487b335af489490a8dd7a1d",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level7:786:m_Text": {
+      "id": "level7:786:m_Text",
+      "source": "High",
+      "rawSha256": "fd4ef0b2dd2d6648ca1f530f0c063f1bc84b4a8296b6e6ddfa8119b43c2a1f4a",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level8:1056:m_Text": {
+      "id": "level8:1056:m_Text",
+      "source": "High",
+      "rawSha256": "337bdffd9baa910275ae10084c0844448115fc9dc54ed6c64f642e4c6f7e4bde",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level8:1057:m_Text": {
+      "id": "level8:1057:m_Text",
+      "source": "High",
+      "rawSha256": "b316d1c238d0381d4d0451d28d2e59c22fbbda29ce4a6fb08ae8bb8044111c85",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level9:855:m_Text": {
+      "id": "level9:855:m_Text",
+      "source": "High",
+      "rawSha256": "098d81b75b301f58999c14f2212e73d06a012c78fe3f74260144bc7d346e1220",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    },
+    "level9:856:m_Text": {
+      "id": "level9:856:m_Text",
+      "source": "High",
+      "rawSha256": "40d25aacf30749a977efd2e5f901fa986c9458a774173fd0973e7dce209b5a50",
+      "role": "localize-display",
+      "reason": "Volume-level label, including disabled duplicates.",
+      "relatedExternalRecord": {
+        "id": "local/m.json:L0018",
+        "source": "High",
+        "sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
+      },
+      "mappingStatus": "Related runtime value, not an automatic replacement or claim of literal source equivalence."
+    }
+  },
+  "credits": {},
+  "note": "Protected original routing/component fields and initial text context; not translated coverage."
+}

@@ -1,0 +1,887 @@
+[
+  {
+    "id": "local/1.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Pandemonica, थकी हुई राक्षसी  •"
+  },
+  {
+    "id": "local/10_az.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  Azazel, जिज्ञासु देवदूत  •"
+  },
+  {
+    "id": "local/10_az.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_ce.json:L0001",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  Cerberus, त्रिरूपी राक्षसी  •"
+  },
+  {
+    "id": "local/10_ce.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_ed.json:L0001",
+    "source": "•  Police  •",
+    "target": "•  पुलिस  •"
+  },
+  {
+    "id": "local/10_ed.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_ju.json:L0001",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  Justice, शानदार राक्षसी  •"
+  },
+  {
+    "id": "local/10_ju.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_lu.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  Lucifer, नरक की मुख्य कार्यकारी अधिकारी  •"
+  },
+  {
+    "id": "local/10_lu.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_ma.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  Malina, चिड़चिड़ी राक्षसी  •"
+  },
+  {
+    "id": "local/10_ma.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_mo.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  Modeus, कामुक राक्षसी  •"
+  },
+  {
+    "id": "local/10_mo.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_pm.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Pandemonica, थकी हुई राक्षसी  •"
+  },
+  {
+    "id": "local/10_pm.json:L0002",
+    "source": "•  Pandemonica, the Sadistic Demon  •",
+    "target": "•  Pandemonica, परपीड़क राक्षसी  •"
+  },
+  {
+    "id": "local/10_pm.json:L0003",
+    "source": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_xx.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  Judgement, सर्वोच्च अभियोजक  •"
+  },
+  {
+    "id": "local/10_xx.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/10_zd.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  Zdrada, कुतिया राक्षसी  •"
+  },
+  {
+    "id": "local/10_zd.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/11.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  Lucifer, नरक की मुख्य कार्यकारी अधिकारी  •"
+  },
+  {
+    "id": "local/11.json:L0002",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  Justice, शानदार राक्षसी  •"
+  },
+  {
+    "id": "local/11.json:L0003",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "target": "•  Beelzebub, महान मक्खी  •"
+  },
+  {
+    "id": "local/11.json:L0004",
+    "source": "•  Helltaker  •",
+    "target": "•  Helltaker  •"
+  },
+  {
+    "id": "local/11_1.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "target": "•  Beelzebub, महान मक्खी  •"
+  },
+  {
+    "id": "local/1h.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "target": "•  Beelzebub, महान मक्खी  •"
+  },
+  {
+    "id": "local/2.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  Modeus, कामुक राक्षसी  •"
+  },
+  {
+    "id": "local/2h.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Pandemonica, थकी हुई राक्षसी  •"
+  },
+  {
+    "id": "local/3.json:L0001",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  Cerberus, त्रिरूपी राक्षसी  •"
+  },
+  {
+    "id": "local/3h.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  Modeus, कामुक राक्षसी  •"
+  },
+  {
+    "id": "local/3h.json:L0002",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Pandemonica, थकी हुई राक्षसी  •"
+  },
+  {
+    "id": "local/4.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  Malina, चिड़चिड़ी राक्षसी  •"
+  },
+  {
+    "id": "local/4h.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Pandemonica, थकी हुई राक्षसी  •"
+  },
+  {
+    "id": "local/4h.json:L0002",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  Cerberus, त्रिरूपी राक्षसी  •"
+  },
+  {
+    "id": "local/5.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  Zdrada, कुतिया राक्षसी  •"
+  },
+  {
+    "id": "local/5h.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  Malina, चिड़चिड़ी राक्षसी  •"
+  },
+  {
+    "id": "local/5h.json:L0002",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  Cerberus, त्रिरूपी राक्षसी  •"
+  },
+  {
+    "id": "local/6.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  Azazel, जिज्ञासु देवदूत  •"
+  },
+  {
+    "id": "local/6h.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  Zdrada, कुतिया राक्षसी  •"
+  },
+  {
+    "id": "local/6h.json:L0002",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  Malina, चिड़चिड़ी राक्षसी  •"
+  },
+  {
+    "id": "local/6h.json:L0003",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Pandemonica, थकी हुई राक्षसी  •"
+  },
+  {
+    "id": "local/7.json:L0001",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  Justice, शानदार राक्षसी  •"
+  },
+  {
+    "id": "local/7h.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  Azazel, जिज्ञासु देवदूत  •"
+  },
+  {
+    "id": "local/7h.json:L0002",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  Modeus, कामुक राक्षसी  •"
+  },
+  {
+    "id": "local/8.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  Lucifer, नरक की मुख्य कार्यकारी अधिकारी  •"
+  },
+  {
+    "id": "local/9.json:L0001",
+    "source": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "local/9.json:L0002",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  Judgement, सर्वोच्च अभियोजक  •"
+  },
+  {
+    "id": "local/9_1.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  Judgement, सर्वोच्च अभियोजक  •"
+  },
+  {
+    "id": "local/9_1.json:L0002",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Pandemonica, थकी हुई राक्षसी  •"
+  },
+  {
+    "id": "local/9_1.json:L0003",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  Cerberus, त्रिरूपी राक्षसी  •"
+  },
+  {
+    "id": "local/9_1.json:L0004",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  Lucifer, नरक की मुख्य कार्यकारी अधिकारी  •"
+  },
+  {
+    "id": "local/9_2.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  Judgement, सर्वोच्च अभियोजक  •"
+  },
+  {
+    "id": "local/9_2.json:L0002",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  Lucifer, नरक की मुख्य कार्यकारी अधिकारी  •"
+  },
+  {
+    "id": "local/9_2.json:L0003",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  Justice, शानदार राक्षसी  •"
+  },
+  {
+    "id": "local/9_2.json:L0004",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  Azazel, जिज्ञासु देवदूत  •"
+  },
+  {
+    "id": "local/9_3.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  Judgement, सर्वोच्च अभियोजक  •"
+  },
+  {
+    "id": "local/9_3.json:L0002",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  Modeus, कामुक राक्षसी  •"
+  },
+  {
+    "id": "local/9_3.json:L0003",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  Malina, चिड़चिड़ी राक्षसी  •"
+  },
+  {
+    "id": "local/9_3.json:L0004",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  Zdrada, कुतिया राक्षसी  •"
+  },
+  {
+    "id": "local/9_4.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  Judgement, सर्वोच्च अभियोजक  •"
+  },
+  {
+    "id": "local/9h.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  Lucifer, नरक की मुख्य कार्यकारी अधिकारी  •"
+  },
+  {
+    "id": "local/9h.json:L0002",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  Justice, शानदार राक्षसी  •"
+  },
+  {
+    "id": "local/m.json:L0003",
+    "source": "•  RESTART [R or RB]  •",
+    "target": "•  फिर शुरू करें [R or RB]  •"
+  },
+  {
+    "id": "local/m.json:L0004",
+    "source": "•  LIFE ADVICE [L or LB]  •",
+    "target": "•  जीवन की सलाह [L or LB]  •"
+  },
+  {
+    "id": "local/m.json:L0005",
+    "source": "•  PAUSE MENU  •",
+    "target": "•  विराम मेनू  •"
+  },
+  {
+    "id": "local/m.json:L0033",
+    "source": "•  Ancient Inscription  •",
+    "target": "•  प्राचीन अभिलेख  •"
+  },
+  {
+    "id": "local/m1.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "target": "•  Beelzebub, महान मक्खी  •"
+  },
+  {
+    "id": "localHM/hm_0.json:L0001",
+    "source": "Would you prefer to start from the beginning?",
+    "target": "क्या तुम शुरुआत से शुरू करना चाहोगे?"
+  },
+  {
+    "id": "localHM/hm_0.json:L0002",
+    "source": "Or shall I proceed to the later stages of the story?",
+    "target": "या मैं कहानी के आगे के हिस्सों पर आ जाऊँ?"
+  },
+  {
+    "id": "localHM/hm_0.json:L0003",
+    "source": "It starts like most tales do.",
+    "target": "यह भी ज़्यादातर कहानियों की तरह शुरू होती है।"
+  },
+  {
+    "id": "localHM/hm_0.json:L0004",
+    "source": "The protagonist wakes up one day with a dream.",
+    "target": "एक दिन नायक एक सपना लिए जागता है।"
+  },
+  {
+    "id": "localHM/hm_0.json:L0005",
+    "source": "But it is a feverish nightmare.",
+    "target": "लेकिन यह एक बुख़ार-सा तपता दुःस्वप्न है।"
+  },
+  {
+    "id": "localHM/hm_0.json:L0006",
+    "source": "His body and mind are no longer his own.",
+    "target": "उसका शरीर और मन अब उसके अपने नहीं रहे।"
+  },
+  {
+    "id": "localHM/hm_1.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  Loremaster, विज्ञान राक्षसी  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  Lucifer, दासी राक्षसी  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0003",
+    "source": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0004",
+    "source": "Another one's awake! And such a handsome specimen at that.",
+    "target": "एक और जाग गया! और कितना सुंदर नमूना है।"
+  },
+  {
+    "id": "localHM/hm_1.json:L0005",
+    "source": "Are you the one who did this to me? Explain yourself at once!",
+    "target": "तुमने ही मेरा यह हाल किया है? अभी जवाब दो!"
+  },
+  {
+    "id": "localHM/hm_1.json:L0006",
+    "source": "I'm trying to create a perfect fusion between human and demon.",
+    "target": "मैं मानव और राक्षस का एक संपूर्ण संकर बनाने की कोशिश कर रही हूँ।"
+  },
+  {
+    "id": "localHM/hm_1.json:L0007",
+    "source": "Let's put that delicious body through the next trial, shall we?",
+    "target": "चलो इस लज़ीज़ शरीर को अगले परीक्षण से गुज़ारें, क्या कहते हो?"
+  },
+  {
+    "id": "localHM/hm_1.json:L0008",
+    "source": "Begin phase 2, Lucy.",
+    "target": "चरण 2 शुरू करो, Lucy।"
+  },
+  {
+    "id": "localHM/hm_1.json:L0009",
+    "source": "As you wish, Loremaster.",
+    "target": "जैसी आपकी इच्छा, Loremaster।"
+  },
+  {
+    "id": "localHM/hm_2.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  Loremaster, विज्ञान राक्षसी  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  Lucifer, दासी राक्षसी  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0003",
+    "source": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0004",
+    "source": "Mortality rate of the next trial is quite brutal. But don't worry, I have high hopes for you.",
+    "target": "अगले परीक्षण की मृत्यु-दर काफ़ी भयानक है। लेकिन चिंता मत करो, मुझे तुमसे बहुत उम्मीदें हैं।"
+  },
+  {
+    "id": "localHM/hm_2.json:L0005",
+    "source": "Enough of this! Release me or I'll show you how REAL suffering looks like!",
+    "target": "बहुत हुआ! मुझे छोड़ दो, वरना दिखाऊँगा कि असली यातना कैसी होती है!"
+  },
+  {
+    "id": "localHM/hm_2.json:L0006",
+    "source": "According to data, you are Subject 66 of the 6th experimental batch. That's very promising.",
+    "target": "आँकड़ों के मुताबिक तुम प्रयोग-पात्र 66 हो, 6वीं प्रयोगात्मक खेप से। यह बहुत उम्मीद जगाता है।"
+  },
+  {
+    "id": "localHM/hm_2.json:L0007",
+    "source": "Triple six. Yes. There is power in such numbers. If anyone can pass my examination, it's you.",
+    "target": "तीन छक्के। हाँ। ऐसे अंकों में शक्ति होती है। अगर कोई मेरी परीक्षा पास कर सकता है, तो वह तुम हो।"
+  },
+  {
+    "id": "localHM/hm_2.json:L0008",
+    "source": "Permission to speak, Loremaster?",
+    "target": "बोलने की अनुमति है, Loremaster?"
+  },
+  {
+    "id": "localHM/hm_2.json:L0009",
+    "source": "Yes, Lucy? What is it?",
+    "target": "हाँ, Lucy? क्या बात है?"
+  },
+  {
+    "id": "localHM/hm_2.json:L0010",
+    "source": "Subject 66 died yesterday. This is Subject 67.",
+    "target": "प्रयोग-पात्र 66 कल मर गया। यह प्रयोग-पात्र 67 है।"
+  },
+  {
+    "id": "localHM/hm_2.json:L0011",
+    "source": "Why, thank you for ruining my hopes.",
+    "target": "वाह, मेरी उम्मीदों पर पानी फेरने के लिए शुक्रिया।"
+  },
+  {
+    "id": "localHM/hm_3.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  Loremaster, विज्ञान राक्षसी  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  Lucifer, दासी राक्षसी  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0003",
+    "source": "•  Subject 67  •",
+    "target": "•  प्रयोग-पात्र 67  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0004",
+    "source": "Still alive, Subject not-66?",
+    "target": "अभी भी ज़िंदा हो, प्रयोग-पात्र गैर-66?"
+  },
+  {
+    "id": "localHM/hm_3.json:L0005",
+    "source": "I'm coming for you, and if you think your toys will stop me, you're severely mistaken!",
+    "target": "मैं तुम्हारे पास आ रहा हूँ, और अगर तुम्हें लगता है कि तुम्हारे खिलौने मुझे रोक लेंगे, तो तुम बहुत बड़ी ग़लतफ़हमी में हो!"
+  },
+  {
+    "id": "localHM/hm_3.json:L0006",
+    "source": "Sure, whatever. Since your chances of survival are astronomically low, I might as well share with you a secret...",
+    "target": "हाँ, जो भी कहो। तुम्हारे ज़िंदा बचने की संभावना इतनी नगण्य है, तो क्यों न तुम्हें एक राज़ बता दूँ..."
+  },
+  {
+    "id": "localHM/hm_3.json:L0007",
+    "source": "You see, I'm not a real demon. I'm actually an angel.",
+    "target": "देखो, मैं असली राक्षसी नहीं हूँ। दरअसल मैं एक देवदूत हूँ।"
+  },
+  {
+    "id": "localHM/hm_3.json:L0008",
+    "source": "My research project required me to disguise as a demon and climb to the top of hell's hierarchy.",
+    "target": "मेरी शोध-परियोजना के लिए मुझे राक्षसी का भेस धरकर नरक के सत्ता-क्रम के शिखर तक पहुँचना था।"
+  },
+  {
+    "id": "localHM/hm_3.json:L0009",
+    "source": "You'd be surprised how easy taking hell over turned out to be.",
+    "target": "तुम हैरान हो जाओगे कि नरक पर कब्ज़ा करना कितना आसान निकला।"
+  },
+  {
+    "id": "localHM/hm_3.json:L0010",
+    "source": "They've underestimated my curiosity. Isn't that right, Lucy?",
+    "target": "उन्होंने मेरी जिज्ञासा को कम आँका। है न, Lucy?"
+  },
+  {
+    "id": "localHM/hm_3.json:L0011",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "localHM/hm_4.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  Loremaster, विज्ञान राक्षसी  •"
+  },
+  {
+    "id": "localHM/hm_4.json:L0002",
+    "source": "•  Subject 67  •",
+    "target": "•  प्रयोग-पात्र 67  •"
+  },
+  {
+    "id": "localHM/hm_4.json:L0003",
+    "source": "I've committed countless atrocities, true. But it was all in the name of science.",
+    "target": "सच है, मैंने अनगिनत अत्याचार किए हैं। लेकिन सब विज्ञान के नाम पर।"
+  },
+  {
+    "id": "localHM/hm_4.json:L0004",
+    "source": "So that all sin can be analysed, documented and archived... Maybe even cured one day...",
+    "target": "ताकि हर पाप का विश्लेषण हो सके, उसका दस्तावेज़ बने और वह संग्रहित हो... शायद एक दिन उसका इलाज भी हो सके..."
+  },
+  {
+    "id": "localHM/hm_4.json:L0005",
+    "source": "That's what makes angels different from demons. Motivation behind actions.",
+    "target": "यही देवदूतों को राक्षसों से अलग बनाता है। कर्मों के पीछे की प्रेरणा।"
+  },
+  {
+    "id": "localHM/hm_4.json:L0006",
+    "source": "Keep talking to yourself, fiend. I'll have my hands around your neck soon enough.",
+    "target": "खुद से बातें करती रहो, दुष्टा। जल्द ही मेरे हाथ तुम्हारी गर्दन पर होंगे।"
+  },
+  {
+    "id": "localHM/hm_4.json:L0007",
+    "source": "You don't believe I'm an angel, do you?",
+    "target": "तुम्हें विश्वास नहीं कि मैं देवदूत हूँ, है न?"
+  },
+  {
+    "id": "localHM/hm_4.json:L0008",
+    "source": "I'd show you my halo... If only I knew where have I put it.",
+    "target": "मैं तुम्हें अपना प्रभामंडल दिखाती... काश मुझे पता होता कि उसे कहाँ रख दिया।"
+  },
+  {
+    "id": "localHM/hm_4.json:L0009",
+    "source": "Wait a moment... Didn't I-",
+    "target": "एक मिनट... क्या मैंने-"
+  },
+  {
+    "id": "localHM/hm_4.json:L0010",
+    "source": "No, no, no! That's impossible. I must have left it in my other coat.",
+    "target": "नहीं, नहीं, नहीं! यह नामुमकिन है। ज़रूर अपने दूसरे कोट में छोड़ आई हूँ।"
+  },
+  {
+    "id": "localHM/hm_4.json:L0011",
+    "source": "The next test is particularly sadistic. Have fun.",
+    "target": "अगली परीक्षा ख़ास तौर पर परपीड़क है। मज़े करना।"
+  },
+  {
+    "id": "localHM/hm_5.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  Loremaster, विज्ञान राक्षसी  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  Lucifer, दासी राक्षसी  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0003",
+    "source": "•  Subject 67  •",
+    "target": "•  प्रयोग-पात्र 67  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0004",
+    "source": "Well, I'll be damned! You are pretty good for a non-66 number. This is A+ material so far.",
+    "target": "अरे, कमाल हो गया! 66 न होने के बावजूद तुम बहुत अच्छे हो। अब तक तो यह A+ वाला काम है।"
+  },
+  {
+    "id": "localHM/hm_5.json:L0005",
+    "source": "You do realise I can always skip puzzles from the menu, right?",
+    "target": "तुम जानती हो न कि मैं कभी भी मेनू से पहेलियाँ छोड़ सकता हूँ?"
+  },
+  {
+    "id": "localHM/hm_5.json:L0006",
+    "source": "It almost feels like I'm young again. Naive angel student writing a thesis on modern sin.",
+    "target": "लगभग लगता है जैसे मैं फिर जवान हो गई हूँ। एक भोली देवदूत छात्रा, आधुनिक पाप पर शोध-प्रबंध लिखती हुई।"
+  },
+  {
+    "id": "localHM/hm_5.json:L0007",
+    "source": "Of course, by now, I have completed exhaustive research on all the sins in recorded history. Ten times over.",
+    "target": "बेशक, अब तक मैं दर्ज इतिहास के हर पाप पर विस्तृत शोध कर चुकी हूँ। पूरे दस बार।"
+  },
+  {
+    "id": "localHM/hm_5.json:L0008",
+    "source": "Yet, at the sight of anything mildly suggestive, she's still sweating like a thirsty adolescent.",
+    "target": "फिर भी, ज़रा-सा यौन संकेत देखते ही यह आज भी किसी वासना से भरे किशोर की तरह पसीने-पसीने हो जाती है।"
+  },
+  {
+    "id": "localHM/hm_5.json:L0009",
+    "source": "Lucy, please. I told you to ask for permission before you mock me.",
+    "target": "Lucy, बस करो। मैंने कहा था कि मेरा मज़ाक उड़ाने से पहले अनुमति लिया करो।"
+  },
+  {
+    "id": "localHM/hm_6.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  Loremaster, विज्ञान राक्षसी  •"
+  },
+  {
+    "id": "localHM/hm_6.json:L0002",
+    "source": "•  Subject 67  •",
+    "target": "•  प्रयोग-पात्र 67  •"
+  },
+  {
+    "id": "localHM/hm_6.json:L0003",
+    "source": "My heavens, I can't believe this. You've actually reached the final phase. No other subject got this far.",
+    "target": "हे भगवान, मुझे यक़ीन नहीं हो रहा। तुम सचमुच अंतिम चरण तक पहुँच गए। कोई और प्रयोग-पात्र इतनी दूर नहीं आया।"
+  },
+  {
+    "id": "localHM/hm_6.json:L0004",
+    "source": "We have apple pies. Do you like apple pies? Pass this last trial and you can have all the apple pies!",
+    "target": "हमारे पास सेब पाई हैं। तुम्हें सेब पाई पसंद हैं? यह आख़िरी परीक्षण पार कर लो और सारी सेब पाई तुम्हारी!"
+  },
+  {
+    "id": "localHM/hm_6.json:L0005",
+    "source": "Is there any other reward you'd like? Just name it and it's yours!",
+    "target": "कोई और इनाम चाहिए? बस नाम लो, और वह तुम्हारा!"
+  },
+  {
+    "id": "localHM/hm_6.json:L0006",
+    "source": "I'll take from you everything you hold dear. I think I'll start with your smug little demon maid.",
+    "target": "मैं तुमसे वह सब छीन लूँगा जो तुम्हें प्यारा है। सोचता हूँ तुम्हारी उस छोटी, घमंडी दासी राक्षसी से शुरू करूँ।"
+  },
+  {
+    "id": "localHM/hm_6.json:L0007",
+    "source": "Oh! I can see you know what's good in life!",
+    "target": "ओह! लगता है तुम्हें जीवन की अच्छी चीज़ों की पहचान है!"
+  },
+  {
+    "id": "localHM/hm_6.json:L0008",
+    "source": "I can confirm that Lucy is the absolute best there is.",
+    "target": "मैं पुष्टि कर सकती हूँ कि Lucy सबसे बेहतरीन है।"
+  },
+  {
+    "id": "localHM/hm_6.json:L0009",
+    "source": "She's smart, diligent and tries to assassinate me only twice a week.",
+    "target": "वह होशियार है, मेहनती है और हफ़्ते में सिर्फ़ दो बार मेरी हत्या की कोशिश करती है।"
+  },
+  {
+    "id": "localHM/hm_6.json:L0010",
+    "source": "And don't even get me started on the quality of her pancakes.",
+    "target": "और उसके पैनकेक की ख़ूबी का तो ज़िक्र ही मत छेड़ो।"
+  },
+  {
+    "id": "localHM/hm_6.json:L0011",
+    "source": "But I'm afraid you can't have her. I'd never give away my best girl.",
+    "target": "लेकिन अफ़सोस, वह तुम्हें नहीं मिल सकती। अपनी सबसे अच्छी लड़की को मैं कभी नहीं दूँगी।"
+  },
+  {
+    "id": "localHM/hm_7.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  Loremaster, विज्ञान राक्षसी  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  Lucifer, दासी राक्षसी  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0003",
+    "source": "•  Justice, the Apple Pie Demon  •",
+    "target": "•  Justice, सेब पाई राक्षसी  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0004",
+    "source": "•  Subject 67  •",
+    "target": "•  प्रयोग-पात्र 67  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0005",
+    "source": "You passed.",
+    "target": "तुम पास हो गए।"
+  },
+  {
+    "id": "localHM/hm_7.json:L0006",
+    "source": "We've finally done it.",
+    "target": "आख़िर हमने कर दिखाया।"
+  },
+  {
+    "id": "localHM/hm_7.json:L0007",
+    "source": "We've successfully committed sin against creation itself.",
+    "target": "हमने सृष्टि के ही विरुद्ध पाप करने में सफलता पा ली।"
+  },
+  {
+    "id": "localHM/hm_7.json:L0008",
+    "source": "Fantastic. Now move to the part where you surrender the apple pies, will you?",
+    "target": "बहुत बढ़िया। अब उस हिस्से पर आओ जहाँ तुम सेब पाई मेरे हवाले करती हो, करोगी?"
+  },
+  {
+    "id": "localHM/hm_7.json:L0009",
+    "source": "Those apple pies I promised you? We got a bit too excited and already ate them.",
+    "target": "वे सेब पाई जिनका तुमसे वादा किया था? हम कुछ ज़्यादा उत्साहित हो गए और उन्हें खा चुके।"
+  },
+  {
+    "id": "localHM/hm_7.json:L0010",
+    "source": "And when I say \"we\", I mean Lucy.",
+    "target": "और «हम» से मेरा मतलब Lucy है।"
+  },
+  {
+    "id": "localHM/hm_7.json:L0011",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "localHM/hm_7.json:L0012",
+    "source": "You'll have to wait until our chief apple pie scientist makes more.",
+    "target": "जब तक हमारी मुख्य सेब पाई वैज्ञानिक और नहीं बना देती, तुम्हें इंतज़ार करना होगा।"
+  },
+  {
+    "id": "localHM/hm_7.json:L0013",
+    "source": "Apple pie's ready!",
+    "target": "सेब पाई तैयार है!"
+  },
+  {
+    "id": "localHM/hm_7.json:L0014",
+    "source": "Speak of the devil. Justice is a blessing that keeps on giving.",
+    "target": "शैतान का नाम लिया और हाज़िर। Justice तो ऐसी नेमत है जो देती ही जाती है।"
+  },
+  {
+    "id": "localHM/hm_7.json:L0015",
+    "source": "I couldn't say it better.",
+    "target": "इससे बेहतर मैं भी नहीं कह सकती थी।"
+  },
+  {
+    "id": "localHM/hm_7.json:L0016",
+    "source": "Oh shucks, you guys.",
+    "target": "अरे, तुम लोग भी न।"
+  },
+  {
+    "id": "localHM/hm_7.json:L0017",
+    "source": "I hope you choke on them, you crazy witches!",
+    "target": "उम्मीद है तुम्हारे गले में ही अटकें, पागल चुड़ैलों!"
+  },
+  {
+    "id": "localHM/hm_7.json:L0018",
+    "source": "Here's your apple pie. You deserved it.",
+    "target": "यह लो अपनी सेब पाई। तुम इसके हक़दार हो।"
+  },
+  {
+    "id": "localHM/hm_7.json:L0019",
+    "source": "Lucy, be a dear and fetch us some coffee too.",
+    "target": "Lucy, ज़रा हमारे लिए कुछ कॉफ़ी भी ले आओ।"
+  },
+  {
+    "id": "localHM/hm_7.json:L0020",
+    "source": "Subject 67, you are the first healthy and stable example of a new species of demon.",
+    "target": "प्रयोग-पात्र 67, तुम राक्षसों की एक नई प्रजाति के पहले स्वस्थ और स्थिर नमूने हो।"
+  },
+  {
+    "id": "localHM/hm_7.json:L0021",
+    "source": "You have no idea how much we can learn from you.",
+    "target": "तुम्हें अंदाज़ा नहीं कि हम तुमसे कितना सीख सकते हैं।"
+  },
+  {
+    "id": "localHM/hm_7.json:L0022",
+    "source": "And I want to learn EVERYTHING.",
+    "target": "और मैं सब कुछ सीखना चाहती हूँ।"
+  },
+  {
+    "id": "localHM/hm_8.json:L0001",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  Lucifer, दासी राक्षसी  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0002",
+    "source": "•  Subject 67  •",
+    "target": "•  प्रयोग-पात्र 67  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0003",
+    "source": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0004",
+    "source": "There you go.",
+    "target": "यह लो।"
+  },
+  {
+    "id": "localHM/hm_8.json:L0005",
+    "source": "Now you look like a proper handsome demon.",
+    "target": "अब तुम एक सही मायने में सुंदर राक्षस लग रहे हो।"
+  },
+  {
+    "id": "localHM/hm_8.json:L0006",
+    "source": "Do you find my humiliation amusing, wretched imp?",
+    "target": "मेरी बेइज़्ज़ती तुम्हें मज़ेदार लगती है, नीच पिशाच?"
+  },
+  {
+    "id": "localHM/hm_8.json:L0007",
+    "source": "Oh, come now. It looks good on you. Honest.",
+    "target": "अरे, छोड़ो भी। तुम पर अच्छा लगता है। सच में।"
+  },
+  {
+    "id": "localHM/hm_8.json:L0008",
+    "source": "Not like you have much choice in how to dress. You're property of our little \"angel\" now.",
+    "target": "वैसे भी कपड़ों के मामले में तुम्हारे पास ज़्यादा चारा नहीं है। अब तुम हमारी नन्ही «देवदूत» की मिल्कियत हो।"
+  },
+  {
+    "id": "localHM/hm_8.json:L0009",
+    "source": "Just like all of hell, actually. It's a bloody disgrace.",
+    "target": "दरअसल पूरे नरक की तरह। लानत है, कितनी शर्मनाक बात है।"
+  },
+  {
+    "id": "localHM/hm_8.json:L0010",
+    "source": "One day I'll have my crown back. Mark my words.",
+    "target": "एक दिन मैं अपना ताज वापस लूँगी। मेरी बात याद रखना।"
+  },
+  {
+    "id": "localHM/hm_8.json:L0011",
+    "source": "I wonder, though. When the time comes... Will you side with me, or will you side with her?",
+    "target": "लेकिन सोचती हूँ। जब वह वक़्त आएगा... तुम मेरा साथ दोगे या उसका?"
+  },
+  {
+    "id": "localHM/hm_8.json:L0012",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "localHM/hm_8.json:L0013",
+    "source": "She knows me well. But she does not know you.",
+    "target": "वह मुझे अच्छी तरह जानती है। लेकिन तुम्हें नहीं जानती।"
+  },
+  {
+    "id": "localHM/hm_8.json:L0014",
+    "source": "You can be unpredictable, and therefore, useful.",
+    "target": "तुम अप्रत्याशित हो सकते हो, और इसलिए काम के भी।"
+  },
+  {
+    "id": "localHM/hm_8.json:L0015",
+    "source": "Think about what I said, okay?",
+    "target": "मेरी बात पर सोचना, ठीक है?"
+  },
+  {
+    "id": "localHM/hm_8.json:L0016",
+    "source": "You remind me of a man I once knew.",
+    "target": "तुम मुझे एक आदमी की याद दिलाते हो जिसे मैं कभी जानती थी।"
+  },
+  {
+    "id": "localHM/hm_8.json:L0017",
+    "source": "I wonder how he's doing these days.",
+    "target": "पता नहीं इन दिनों उसका क्या हाल होगा।"
+  },
+  {
+    "id": "localHM/hm_8.json:L0018",
+    "source": "THE END",
+    "target": "समाप्त"
+  }
+]

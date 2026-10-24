@@ -1,0 +1,30 @@
+{
+  "locale": "hi",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "58b900fcb2591abc7ae7526806ab872382d1ee1a689a287cab93f2e50dce9bf0",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "अध्याय II - प्यार की भूखी राक्षसी",
+    "•  paus  •": "•  विराम  •",
+    "High": "ज़्यादा",
+    "res": "जारी रखें",
+    "•  REST4RT [R or RB]  •": "•  फिर शुरू करें [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  जीवन की सलाह [L or LB]  •",
+    "rest": "पहेली छोड़ें",
+    "ext": "मुख्य मेनू",
+    "mus": "संगीत",
+    "snd": "ध्वनि",
+    "XX. Chains of X": "XX. X की ज़ंजीरें"
+  },
+  "leetAdaptations": {
+    "•  REST4RT [R or RB]  •": {
+      "status": "author-reviewed",
+      "target": "•  फिर शुरू करें [R or RB]  •",
+      "reason": "Latin word-internal 4/A and 3/E have no Devanagari orthographic equivalent. Use the natural Hindi action label and preserve exact controller tokens. These classified substitutions are cosmetic, not quantities or puzzle codes."
+    },
+    "•  LIF3 ADVICE [L or LB]  •": {
+      "status": "author-reviewed",
+      "target": "•  जीवन की सलाह [L or LB]  •",
+      "reason": "Latin word-internal 4/A and 3/E have no Devanagari orthographic equivalent. Use the natural Hindi action label and preserve exact controller tokens. These classified substitutions are cosmetic, not quantities or puzzle codes."
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "static draft verification passed; independent, font/layout and runtime acceptance pending",
+  "tablePack": {
+    "path": "build/hi-full-text-draft-001",
+    "manifestSha256": "fd710da64aed198af6dd204b908b054b77d31eac7b1c73e9497c2984f504d169",
+    "files": 47,
+    "verification": "python3 -m helltaker_localization verify build/hi-full-text-draft-001 passed"
+  },
+  "nativeReceipt": "evidence/hi/initial-ui-draft-001.json",
+  "nativeReceiptSha256": "e3ac7e9478743e25b8d7a25ad666c9e7408a8fc93a56248525b4f78a1d335f7c",
+  "closure": {
+    "path": "evidence/hi/cycle-001/closure/manifest.json",
+    "sha256": "ec0c4b42174a1e26a5f12e914e4e73a5e4ae4a01d470aa050c3490e94a1fce84",
+    "pending": 935
+  },
+  "boundaries": [
+    "Full UTF-16 table build validates 565 translated and 21 protected records across all 47 pinned tables.",
+    "UnityPy native serialization roundtrip verifies 404 selected fields and 331 exact protected fields across 30 files; all unselected objects are byte exact.",
+    "Dependency closure binds every correction and complete dependent concept/scene/renderer context for an independent reviewer.",
+    "Static checks do not establish Devanagari prebase vowels, conjuncts, nukta/marks, final fonts/layout or runtime behavior."
+  ],
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false,
+  "limits": "Separate static draft components, not an accepted combined final package. Native-focus restriction remains in force."
+}
