@@ -1,0 +1,2252 @@
+[
+  {
+    "id": "local/m.json:L0006",
+    "source": "MUSIC",
+    "target": "موسیقی"
+  },
+  {
+    "id": "local/m.json:L0007",
+    "source": "SOUND",
+    "target": "صدا"
+  },
+  {
+    "id": "local/m.json:L0008",
+    "source": "MAIN MENU",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "local/m.json:L0009",
+    "source": "RESUME",
+    "target": "ادامه"
+  },
+  {
+    "id": "local/m.json:L0010",
+    "source": "SKIP PUZZLE",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "local/m.json:L0014",
+    "source": "THERE IS NO ESCAPE!",
+    "target": "راه فراری نیست!"
+  },
+  {
+    "id": "local/m.json:L0015",
+    "source": "Mute",
+    "target": "بی‌صدا"
+  },
+  {
+    "id": "local/m.json:L0016",
+    "source": "Low",
+    "target": "کم"
+  },
+  {
+    "id": "local/m.json:L0017",
+    "source": "Medium",
+    "target": "متوسط"
+  },
+  {
+    "id": "local/m.json:L0018",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "local/m.json:L0019",
+    "source": "I. Chains of Superbia",
+    "target": "I. زنجیرهای Superbia"
+  },
+  {
+    "id": "local/m.json:L0020",
+    "source": "II. Chains of Avaritia",
+    "target": "II. زنجیرهای Avaritia"
+  },
+  {
+    "id": "local/m.json:L0021",
+    "source": "III. Chains of Luxuria",
+    "target": "III. زنجیرهای Luxuria"
+  },
+  {
+    "id": "local/m.json:L0022",
+    "source": "IV. Chains of Despair",
+    "target": "IV. زنجیرهای نومیدی"
+  },
+  {
+    "id": "local/m.json:L0034",
+    "source": "Piece of a ritual. Forbidden lore, undoubtedly.",
+    "target": "بخشی از یک آیین. بی‌شک دانشی ممنوعه."
+  },
+  {
+    "id": "local/m1.json:L0002",
+    "source": "Greetings little one. Please don't mind me.",
+    "target": "درود، کوچولو. لطفاً به من توجه نکن."
+  },
+  {
+    "id": "local/m1.json:L0003",
+    "source": "It is just I, good old Beelzebub.",
+    "target": "فقط منم، Beelzebub، همین مگس پیر خودت."
+  },
+  {
+    "id": "local/m1.json:L0005",
+    "source": "NEW GAME",
+    "target": "بازی جدید"
+  },
+  {
+    "id": "local/m1.json:L0006",
+    "source": "CHAPTER SELECT",
+    "target": "انتخاب فصل"
+  },
+  {
+    "id": "local/m1.json:L0007",
+    "source": "EXIT",
+    "target": "خروج"
+  },
+  {
+    "id": "local/m1.json:L0009",
+    "source": "Story of the Helltaker again? Interesting...",
+    "target": "باز هم داستان Helltaker؟ جالب است..."
+  },
+  {
+    "id": "local/m1.json:L0010",
+    "source": "Do you, by any chance, need a narrator?",
+    "target": "احیاناً راوی لازم نداری؟"
+  },
+  {
+    "id": "local/m1.json:L0011",
+    "source": "Why please, allow me. It will be a pleasure.",
+    "target": "خواهش می‌کنم، اجازه بده. باعث خوشوقتی است."
+  },
+  {
+    "id": "local/m1.json:L0012",
+    "source": "You woke up one day with a dream.",
+    "target": "یک روز با رؤیایی از خواب بیدار شدی."
+  },
+  {
+    "id": "local/m1.json:L0013",
+    "source": "Harem full of demon girls.",
+    "target": "حرمسرایی پر از دخترهای دیو."
+  },
+  {
+    "id": "local/m1.json:L0014",
+    "source": "It was, however, not an easy dream to achieve.",
+    "target": "اما رسیدن به این رؤیا آسان نبود."
+  },
+  {
+    "id": "local/m1.json:L0015",
+    "source": "It could cost you your life.",
+    "target": "ممکن بود به قیمت جانت تمام شود."
+  },
+  {
+    "id": "local/m1.json:L0016",
+    "source": "\"When demon girls are involved, no price is high enough.\"",
+    "target": "«وقتی پای دخترهای دیو در میان باشد، هیچ بهایی زیادی نیست.»"
+  },
+  {
+    "id": "local/m1.json:L0017",
+    "source": "You said, as you ventured down to hell.",
+    "target": "این را گفتی و راهی دوزخ شدی."
+  },
+  {
+    "id": "local/m1.json:L0019",
+    "source": "I've tried many times. Haven't found much success so far.",
+    "target": "خیلی بار تلاش کرده‌ام. تا حالا موفقیت چندانی نداشته‌ام."
+  },
+  {
+    "id": "local/m1.json:L0020",
+    "source": "You find yourself surrounded by the void.",
+    "target": "خودت را در محاصرهٔ خلأ می‌یابی."
+  },
+  {
+    "id": "local/m1.json:L0021",
+    "source": "Press [ENTER or A] to continue.",
+    "target": "برای ادامه [ENTER or A] را بزن."
+  },
+  {
+    "id": "local/m1.json:L0023",
+    "source": "Is there anything else you desire?",
+    "target": "چیز دیگری هم می‌خواهی؟"
+  },
+  {
+    "id": "local/m2.json:L0001",
+    "source": "Chapter I - The Tired Demon",
+    "target": "فصل I - دیو خسته"
+  },
+  {
+    "id": "local/m2.json:L0002",
+    "source": "Chapter II - The Lustful Demon",
+    "target": "فصل II - دیو شهوت‌ران"
+  },
+  {
+    "id": "local/m2.json:L0003",
+    "source": "Chapter III - The Triple Demon",
+    "target": "فصل III - دیو سه‌گانه"
+  },
+  {
+    "id": "local/m2.json:L0004",
+    "source": "Chapter IV - The Sour Demon",
+    "target": "فصل IV - دیو ترش‌رو"
+  },
+  {
+    "id": "local/m2.json:L0005",
+    "source": "Chapter V - The Bitch Demon",
+    "target": "فصل V - دیو عوضی"
+  },
+  {
+    "id": "local/m2.json:L0006",
+    "source": "Chapter VI - The Curious Angel",
+    "target": "فصل VI - فرشتهٔ کنجکاو"
+  },
+  {
+    "id": "local/m2.json:L0007",
+    "source": "Chapter VII - The Awesome Demon",
+    "target": "فصل VII - دیو باحال"
+  },
+  {
+    "id": "local/m2.json:L0008",
+    "source": "Chapter VIII - The CEO of Hell",
+    "target": "فصل VIII - مدیرعامل دوزخ"
+  },
+  {
+    "id": "local/m2.json:L0009",
+    "source": "Chapter IX - Judgement",
+    "target": "فصل IX - Judgement"
+  },
+  {
+    "id": "local/m2.json:L0010",
+    "source": "Chapter X - Epilogue",
+    "target": "فصل X - مؤخره"
+  },
+  {
+    "id": "localHM/hm_m.json:L0001",
+    "source": "Bonus Chapter - Examtaker",
+    "target": "فصل اضافه - Examtaker"
+  },
+  {
+    "id": "localHM/hm_m.json:L0002",
+    "source": "GOD MODE",
+    "target": "حالت خدا"
+  },
+  {
+    "id": "localHM/hm_m.json:L0003",
+    "source": "SKIP SUFFERING",
+    "target": "رد کردن رنج"
+  },
+  {
+    "id": "level0:392:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "فصل II - دیو تشنهٔ عشق"
+  },
+  {
+    "id": "level0:402:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level0:415:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level0:430:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level0:446:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level0:459:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level0:474:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level0:475:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level0:476:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level0:477:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level0:481:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level0:482:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level0:483:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level0:484:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level1:638:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level1:685:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level1:689:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level1:695:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level1:698:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level1:708:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level1:709:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level1:710:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level1:711:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level1:715:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level1:716:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level1:717:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level1:718:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level10:362:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "فصل II - دیو تشنهٔ عشق"
+  },
+  {
+    "id": "level10:372:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level10:384:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level10:397:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level10:412:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level10:424:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level10:439:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level10:440:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level10:441:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level10:442:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level10:446:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level10:447:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level10:448:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level10:449:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level11:4101:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level11:4104:m_Text",
+    "source": "XX. Chains of X",
+    "target": "XX. زنجیرهای X"
+  },
+  {
+    "id": "level11:4146:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level11:4155:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level11:4184:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level11:4267:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level11:4401:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level11:4402:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level11:4403:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level11:4404:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level11:4425:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level11:4426:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level11:4427:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level11:4428:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level12:4099:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level12:4141:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level12:4151:m_Text",
+    "source": "XX. Chains of X",
+    "target": "XX. زنجیرهای X"
+  },
+  {
+    "id": "level12:4155:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level12:4184:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level12:4267:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level12:4401:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level12:4402:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level12:4403:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level12:4404:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level12:4425:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level12:4426:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level12:4427:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level12:4428:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level13:4099:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level13:4141:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level13:4150:m_Text",
+    "source": "XX. Chains of X",
+    "target": "XX. زنجیرهای X"
+  },
+  {
+    "id": "level13:4155:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level13:4184:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level13:4267:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level13:4401:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level13:4402:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level13:4403:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level13:4404:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level13:4425:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level13:4426:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level13:4427:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level13:4428:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level14:4121:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level14:4163:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level14:4176:m_Text",
+    "source": "XX. Chains of X",
+    "target": "XX. زنجیرهای X"
+  },
+  {
+    "id": "level14:4180:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level14:4209:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level14:4293:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level14:4429:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level14:4430:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level14:4431:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level14:4432:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level14:4454:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level14:4455:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level14:4456:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level14:4457:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level15:362:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "فصل II - دیو تشنهٔ عشق"
+  },
+  {
+    "id": "level15:372:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level15:384:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level15:397:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level15:412:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level15:424:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level15:439:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level15:440:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level15:441:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level15:442:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level15:446:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level15:447:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level15:448:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level15:449:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level16:1605:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level16:1695:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level16:1721:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level16:1739:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level16:1754:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level16:1778:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level16:1779:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level16:1780:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level16:1781:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level16:1785:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level16:1786:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level16:1787:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level16:1788:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level17:390:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "فصل II - دیو تشنهٔ عشق"
+  },
+  {
+    "id": "level17:402:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level17:414:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level17:427:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level17:442:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level17:456:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level17:471:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level17:472:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level17:473:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level17:474:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level17:478:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level17:479:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level17:480:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level17:481:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level18:419:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "فصل II - دیو تشنهٔ عشق"
+  },
+  {
+    "id": "level18:434:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level18:450:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level18:467:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level18:482:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level18:498:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level18:519:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level18:520:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level18:521:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level18:522:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level18:526:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level18:527:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level18:528:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level18:529:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level19:389:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "فصل II - دیو تشنهٔ عشق"
+  },
+  {
+    "id": "level19:399:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level19:411:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level19:428:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level19:443:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level19:459:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level19:480:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level19:481:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level19:482:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level19:483:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level19:487:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level19:488:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level19:489:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level19:490:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level2:661:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level2:707:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level2:711:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level2:717:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level2:720:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level2:736:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level2:737:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level2:738:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level2:739:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level2:743:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level2:744:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level2:745:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level2:746:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level20:375:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "فصل II - دیو تشنهٔ عشق"
+  },
+  {
+    "id": "level20:385:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level20:397:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level20:410:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level20:429:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level20:441:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level20:456:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level20:457:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level20:458:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level20:459:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level20:463:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level20:464:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level20:465:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level20:466:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level21:876:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level21:911:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level21:915:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level21:924:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level21:927:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level21:942:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level21:943:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level21:944:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level21:945:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level21:949:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level21:950:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level21:951:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level21:952:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level22:1125:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level22:1166:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level22:1170:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level22:1182:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level22:1186:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level22:1203:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level22:1204:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level22:1205:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level22:1206:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level22:1210:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level22:1211:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level22:1212:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level22:1213:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level23:1027:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level23:1064:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level23:1068:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level23:1078:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level23:1082:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level23:1103:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level23:1104:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level23:1105:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level23:1106:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level23:1110:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level23:1111:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level23:1112:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level23:1113:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level24:1236:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level24:1276:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level24:1280:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level24:1295:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level24:1300:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level24:1326:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level24:1327:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level24:1328:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level24:1329:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level24:1333:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level24:1334:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level24:1335:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level24:1336:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level25:1045:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level25:1081:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level25:1085:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level25:1095:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level25:1099:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level25:1121:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level25:1122:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level25:1123:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level25:1124:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level25:1128:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level25:1129:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level25:1130:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level25:1131:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level26:1646:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level26:1700:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level26:1704:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level26:1720:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level26:1725:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level26:1754:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level26:1755:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level26:1756:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level26:1757:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level26:1761:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level26:1762:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level26:1763:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level26:1764:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level27:2819:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level27:2889:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level27:2895:m_Text",
+    "source": "XX. Chains of X",
+    "target": "XX. زنجیرهای X"
+  },
+  {
+    "id": "level27:2899:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level27:3029:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level27:3034:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level27:3055:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level27:3056:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level27:3057:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level27:3058:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level27:3097:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level27:3098:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level27:3099:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level27:3100:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level28:375:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "فصل II - دیو تشنهٔ عشق"
+  },
+  {
+    "id": "level28:385:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level28:397:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level28:410:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level28:429:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level28:441:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level28:456:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level28:457:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level28:458:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level28:459:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level28:463:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level28:464:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level28:465:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level28:466:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level29:419:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "فصل II - دیو تشنهٔ عشق"
+  },
+  {
+    "id": "level29:429:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level29:441:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level29:467:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level29:482:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level29:498:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level29:519:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level29:520:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level29:521:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level29:522:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level29:526:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level29:527:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level29:528:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level29:529:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level3:790:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level3:841:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level3:847:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level3:855:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level3:859:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level3:877:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level3:878:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level3:879:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level3:880:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level3:884:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level3:885:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level3:886:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level3:887:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level4:644:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level4:693:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level4:697:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level4:703:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level4:707:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level4:719:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level4:720:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level4:721:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level4:722:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level4:727:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level4:728:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level4:729:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level4:730:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level5:669:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level5:716:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level5:720:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level5:726:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level5:736:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level5:746:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level5:747:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level5:748:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level5:749:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level5:753:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level5:754:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level5:755:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level5:756:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level6:753:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level6:811:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level6:815:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level6:821:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level6:827:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level6:837:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level6:838:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level6:839:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level6:840:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level6:844:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level6:845:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level6:846:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level6:847:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level7:701:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level7:751:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level7:755:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level7:761:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level7:768:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level7:778:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level7:779:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level7:780:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level7:781:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level7:785:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level7:786:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level7:787:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level7:788:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level8:950:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level8:1022:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level8:1026:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level8:1032:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level8:1039:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level8:1049:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level8:1050:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level8:1051:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level8:1052:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level8:1056:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level8:1057:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level8:1058:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level8:1059:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level9:762:m_Text",
+    "source": "•  paus  •",
+    "target": "•  مکث  •"
+  },
+  {
+    "id": "level9:823:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level9:827:m_Text",
+    "source": "res",
+    "target": "ادامه"
+  },
+  {
+    "id": "level9:833:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  شروع دوباره [R or RB]  •"
+  },
+  {
+    "id": "level9:837:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  نصیحت زندگی [L or LB]  •"
+  },
+  {
+    "id": "level9:847:m_Text",
+    "source": "rest",
+    "target": "رد کردن معما"
+  },
+  {
+    "id": "level9:848:m_Text",
+    "source": "ext",
+    "target": "منوی اصلی"
+  },
+  {
+    "id": "level9:849:m_Text",
+    "source": "mus",
+    "target": "موسیقی"
+  },
+  {
+    "id": "level9:850:m_Text",
+    "source": "snd",
+    "target": "صدا"
+  },
+  {
+    "id": "level9:855:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level9:856:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level9:857:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  },
+  {
+    "id": "level9:858:m_Text",
+    "source": "High",
+    "target": "زیاد"
+  }
+]

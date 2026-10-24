@@ -1,0 +1,37 @@
+{
+  "locale": "fa",
+  "status": "complete author semantic review for bounded special-preparation group; not independent acceptance",
+  "reviewedCount": 17,
+  "reviewedIds": [
+    "local/m.json:L0001",
+    "local/m.json:L0024",
+    "local/m.json:L0025",
+    "local/m.json:L0026",
+    "local/m.json:L0027",
+    "local/m.json:L0028",
+    "local/m.json:L0029",
+    "local/m.json:L0030",
+    "local/m.json:L0031",
+    "localHM/hm_m.json:L0004",
+    "localHM/hm_m.json:L0005",
+    "localHM/hm_m.json:L0006",
+    "localHM/hm_m.json:L0007",
+    "localHM/hm_m.json:L0008",
+    "localHM/hm_m.json:L0009",
+    "localHM/hm_m.json:L0010",
+    "localHM/hm_m.json:L0013"
+  ],
+  "reviewedRowsSha256": "28b452d82013eee0035c34c7f836ae43d01898e178b61758c187ed10e5f7cd2c",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "glossarySha256": "2e37fe360265024f87217e67cc51a07ec2680e0e740fd55e35547cc157de6d40",
+  "findings": [],
+  "notes": [
+    "Read all 17 English/Persian credit/version/thanks pairs and their Persian credit-block sequence after the 15-case preparation gate.",
+    "Version explicitly names Persian. Nominal/participle credit roles do not invent contributor gender.",
+    "Preserve Łukasz Piskorz, Patryk Karwat, Mittsies, URLs and every original track title exactly; main and DLC track lists remain different and in source order.",
+    "Arabic-script punctuation and separated Persian conjunction avoid attaching Latin titles to prefixes. Mixed-direction rendered credit layout remains unaccepted.",
+    "Unchanged contributor rows have explicit compiler attribution reasons. Thanks remains direct natural player address.",
+    "No objective finding in this bounded author pass. Independent review, final fonts/layout/packaging and runtime acceptance remain pending."
+  ],
+  "finalTargetSha256": "8145fb05aefc25d78d2d5f2815ed86d41459fb46813992763cfa0bd072158fb0"
+}

@@ -1,0 +1,30 @@
+{
+  "locale": "fa",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "2e37fe360265024f87217e67cc51a07ec2680e0e740fd55e35547cc157de6d40",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "فصل II - دیو تشنهٔ عشق",
+    "•  paus  •": "•  مکث  •",
+    "High": "زیاد",
+    "res": "ادامه",
+    "•  REST4RT [R or RB]  •": "•  شروع دوباره [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  نصیحت زندگی [L or LB]  •",
+    "rest": "رد کردن معما",
+    "ext": "منوی اصلی",
+    "mus": "موسیقی",
+    "snd": "صدا",
+    "XX. Chains of X": "XX. زنجیرهای X"
+  },
+  "leetAdaptations": {
+    "•  REST4RT [R or RB]  •": {
+      "status": "author-reviewed",
+      "target": "•  شروع دوباره [R or RB]  •",
+      "reason": "Latin word-internal 4/A and 3/E substitutions have no Persian orthographic equivalent. Use the natural Persian action label while retaining exact controller tokens. These classified substitutions are cosmetic, not quantities or puzzle codes."
+    },
+    "•  LIF3 ADVICE [L or LB]  •": {
+      "status": "author-reviewed",
+      "target": "•  نصیحت زندگی [L or LB]  •",
+      "reason": "Latin word-internal 4/A and 3/E substitutions have no Persian orthographic equivalent. Use the natural Persian action label while retaining exact controller tokens. These classified substitutions are cosmetic, not quantities or puzzle codes."
+    }
+  }
+}

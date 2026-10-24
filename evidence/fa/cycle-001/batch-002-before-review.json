@@ -1,0 +1,637 @@
+[
+  {
+    "id": "local/1.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Pandemonica، دیو خسته  •"
+  },
+  {
+    "id": "local/1.json:L0002",
+    "source": "Name's Pandemonica, Hell's Customer Service.",
+    "target": "اسمم Pandemonica است، از خدمات مشتریان دوزخ."
+  },
+  {
+    "id": "local/1.json:L0003",
+    "source": "How may I serve you?",
+    "target": "چطور می‌توانم خدمتتان کنم؟"
+  },
+  {
+    "id": "local/1.json:L0004",
+    "source": "We can figure something out at my place.",
+    "target": "می‌توانیم در خانهٔ من فکری بکنیم."
+  },
+  {
+    "id": "local/1.json:L0005",
+    "source": "Maybe I can serve YOU instead?",
+    "target": "شاید به‌جایش من به تو خدمت کنم؟"
+  },
+  {
+    "id": "local/1.json:L0006",
+    "source": "You thought you're leaving hell alive? How delusional.",
+    "target": "فکر کردی زنده از دوزخ بیرون می‌روی؟ چه خیال باطلی."
+  },
+  {
+    "id": "local/1.json:L0007",
+    "source": "She took your face in her hands and snapped your neck with professional gentleness.",
+    "target": "صورتت را میان دست‌هایش گرفت و با ملایمتی حرفه‌ای گردنت را شکست."
+  },
+  {
+    "id": "local/1.json:L0008",
+    "source": "Sweet of you to offer. I could really use some coffee.",
+    "target": "چه پیشنهاد مهربانانه‌ای. واقعاً به کمی قهوه نیاز دارم."
+  },
+  {
+    "id": "local/1.json:L0009",
+    "source": "I'm not myself without it.",
+    "target": "بدون آن خودم نیستم."
+  },
+  {
+    "id": "local/1h.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "target": "•  Beelzebub، مگس بزرگ  •"
+  },
+  {
+    "id": "local/1h.json:L0002",
+    "source": "You want advice, but you have nobody to ask.",
+    "target": "نصیحت می‌خواهی، ولی کسی را نداری که از او بپرسی."
+  },
+  {
+    "id": "local/1h.json:L0003",
+    "source": "You haven't found any cute demons yet.",
+    "target": "هنوز هیچ دیو نازی پیدا نکرده‌ای."
+  },
+  {
+    "id": "local/1h.json:L0004",
+    "source": "And no matter how cute I might be, I'm but a narrator.",
+    "target": "من هم هر چقدر ناز باشم، فقط راوی‌ام."
+  },
+  {
+    "id": "local/1h.json:L0005",
+    "source": "Go find some harem worthy maidens so you can pester them for advice to your heart's content.",
+    "target": "برو چند دوشیزهٔ لایق حرمسرا پیدا کن تا هر قدر دلت خواست برای نصیحت مزاحمشان بشوی."
+  },
+  {
+    "id": "local/2.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  Modeus، دیو شهوت‌ران  •"
+  },
+  {
+    "id": "local/2.json:L0002",
+    "source": "You and me. Now.",
+    "target": "من و تو. همین حالا."
+  },
+  {
+    "id": "local/2.json:L0003",
+    "source": "Deal. No questions asked.",
+    "target": "قبول. بدون هیچ سؤالی."
+  },
+  {
+    "id": "local/2.json:L0004",
+    "source": "No time. Busy gathering girls.",
+    "target": "وقت ندارم. مشغول جمع کردن دخترها هستم."
+  },
+  {
+    "id": "local/2.json:L0005",
+    "source": "They always say that... and they always try to run away.",
+    "target": "همیشه همین را می‌گویند... و همیشه سعی می‌کنند فرار کنند."
+  },
+  {
+    "id": "local/2.json:L0006",
+    "source": "I'll have to break your knees, just in case.",
+    "target": "محض احتیاط، باید زانوهایت را بشکنم."
+  },
+  {
+    "id": "local/2.json:L0007",
+    "source": "She pulled out a sledgehammer. It was not going to be pretty.",
+    "target": "پتکی بیرون کشید. قرار نبود منظرهٔ زیبایی باشد."
+  },
+  {
+    "id": "local/2.json:L0008",
+    "source": "Demon harem? You poor fool... They will rip you to shreds, and I HAVE to see this.",
+    "target": "حرمسرای دیوها؟ احمق بیچاره... تکه‌تکه‌ات می‌کنند، و من باید تماشایش کنم."
+  },
+  {
+    "id": "local/2h.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Pandemonica، دیو خسته  •"
+  },
+  {
+    "id": "local/2h.json:L0002",
+    "source": "Since we travel together, I might as well do my job.",
+    "target": "حالا که همسفریم، بد نیست کارم را هم انجام بدهم."
+  },
+  {
+    "id": "local/2h.json:L0003",
+    "source": "You've noticed how exploring hell takes a lot of will? In hell, if you run out on will - you die.",
+    "target": "متوجه شده‌ای گشتن در دوزخ کلی اراده مصرف می‌کند؟ در دوزخ اگر اراده‌ات تمام شود، می‌میری."
+  },
+  {
+    "id": "local/2h.json:L0004",
+    "source": "Walking trough spikes takes twice the will.",
+    "target": "راه رفتن روی میخ‌ها دو برابر اراده مصرف می‌کند."
+  },
+  {
+    "id": "local/2h.json:L0005",
+    "source": "The trick is to spend as little time on spikes as possible.",
+    "target": "فوت کار این است که تا می‌توانی کمتر روی میخ‌ها بمانی."
+  },
+  {
+    "id": "local/2h.json:L0006",
+    "source": "Thank you for relying on Hell's Customer Service.",
+    "target": "از اعتمادتان به خدمات مشتریان دوزخ سپاسگزاریم."
+  },
+  {
+    "id": "local/2h.json:L0007",
+    "source": "How would you rate your overall satisfaction with provided help, on a scale from 1 to 10?",
+    "target": "میزان رضایت کلی خود از کمک ارائه‌شده را از 1 تا 10 چقدر ارزیابی می‌کنید؟"
+  },
+  {
+    "id": "local/2h.json:L0008",
+    "source": "Thank you for your feedback. We are here to serve.",
+    "target": "از بازخوردتان متشکریم. ما اینجاییم تا خدمت کنیم."
+  },
+  {
+    "id": "local/2h.json:L0009",
+    "source": "Whoa... Never got a ten before...",
+    "target": "وای... تا حالا ده نگرفته بودم..."
+  },
+  {
+    "id": "local/3.json:L0001",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  Cerberus، دیو سه‌گانه  •"
+  },
+  {
+    "id": "local/3.json:L0002",
+    "source": "Are you a human? A real human? Please, take us with you.",
+    "target": "تو انسانی؟ یک انسان واقعی؟ خواهش می‌کنیم ما را با خودت ببر."
+  },
+  {
+    "id": "local/3.json:L0003",
+    "source": "Deal. No questions asked.",
+    "target": "قبول. بدون هیچ سؤالی."
+  },
+  {
+    "id": "local/3.json:L0004",
+    "source": "This is getting too easy. I have questions.",
+    "target": "دیگر زیادی آسان شده. سؤال دارم."
+  },
+  {
+    "id": "local/3.json:L0005",
+    "source": "Yes! At last! It's time to corrupt the mortal realm!",
+    "target": "آره! بالاخره! وقت فاسد کردن دنیای فانیان است!"
+  },
+  {
+    "id": "local/3.json:L0006",
+    "source": "We need a human to cross the hell's gate. You don't have to be in one piece, though.",
+    "target": "برای عبور از دروازهٔ دوزخ به یک انسان نیاز داریم. البته لازم نیست یک‌تکه باشی."
+  },
+  {
+    "id": "local/3.json:L0007",
+    "source": "They jumped you like rabid dogs. Canine sounds included. The cuteness of it all gave you a heart attack.",
+    "target": "مثل سگ‌های هار رویت پریدند. با صداهای سگی و همه‌چیز. نازیِ این صحنه سکتهٔ قلبی‌ات داد."
+  },
+  {
+    "id": "local/3h.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  Modeus، دیو شهوت‌ران  •"
+  },
+  {
+    "id": "local/3h.json:L0002",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Pandemonica، دیو خسته  •"
+  },
+  {
+    "id": "local/3h.json:L0003",
+    "source": "Advice? Easy. Skip all the puzzles, gather all the bitches and let's engage in proper harem activities.",
+    "target": "نصیحت؟ آسان است. همهٔ معماها را رد کن، همهٔ عوضی‌ها را جمع کن و برویم سراغ فعالیت‌های درست‌وحسابی حرمسرا."
+  },
+  {
+    "id": "local/3h.json:L0004",
+    "source": "Please, forgive Modeus. Most demons are like her. Lust for sin is in our blood, hard to keep it in check.",
+    "target": "لطفاً Modeus را ببخش. بیشتر دیوها مثل او هستند. شهوت گناه در خونمان است و مهارش سخت است."
+  },
+  {
+    "id": "local/3h.json:L0005",
+    "source": "As for the puzzle... Try to not spend too much time kicking around those undead slaves and you should be fine.",
+    "target": "دربارهٔ معما هم... سعی کن وقت زیادی صرف لگد زدن به آن بردگان نامرده نکنی، مشکلی پیش نمی‌آید."
+  },
+  {
+    "id": "local/4.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  Malina، دیو ترش‌رو  •"
+  },
+  {
+    "id": "local/4.json:L0002",
+    "source": "Great, more braindead idiots... Never seen your ugly face before.",
+    "target": "عالی شد، باز هم یک مشت احمق بی‌مغز... قیافهٔ زشت تو را قبلاً ندیده بودم."
+  },
+  {
+    "id": "local/4.json:L0003",
+    "source": "What are you playing at?",
+    "target": "چه بازی‌ای درمی‌آوری؟"
+  },
+  {
+    "id": "local/4.json:L0004",
+    "source": "I'd sure love to play with you.",
+    "target": "خیلی دوست دارم با تو بازی کنم."
+  },
+  {
+    "id": "local/4.json:L0005",
+    "source": "This is delicious. Please, insult me more.",
+    "target": "چه لذتی دارد. لطفاً بیشتر توهین کن."
+  },
+  {
+    "id": "local/4.json:L0006",
+    "source": "Like what... video games? Sure, why not. As long as you're okay with turn based strategies.",
+    "target": "مثلاً چی... بازی ویدیویی؟ باشد، چرا که نه. به شرطی که با بازی‌های راهبرد نوبتی مشکلی نداشته باشی."
+  },
+  {
+    "id": "local/4.json:L0007",
+    "source": "Fantastic. Just my luck to find another masochist creep.",
+    "target": "عالی است. از شانس من باز هم یک منحرف مازوخیست پیدا شد."
+  },
+  {
+    "id": "local/4.json:L0008",
+    "source": "She made a swiping motion and a fountain of blood exploded from your devastated throat.",
+    "target": "دستش را با حرکتی جاروب‌وار تکان داد و از گلوی متلاشی‌شده‌ات فوارهٔ خون فوران کرد."
+  },
+  {
+    "id": "local/4h.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Pandemonica، دیو خسته  •"
+  },
+  {
+    "id": "local/4h.json:L0002",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  Cerberus، دیو سه‌گانه  •"
+  },
+  {
+    "id": "local/4h.json:L0003",
+    "source": "You don't look like you need help with this one.",
+    "target": "به نظر نمی‌آید برای این یکی کمک لازم داشته باشی."
+  },
+  {
+    "id": "local/4h.json:L0004",
+    "source": "Or you just wanted to talk?",
+    "target": "یا فقط می‌خواستی حرف بزنیم؟"
+  },
+  {
+    "id": "local/4h.json:L0005",
+    "source": "Hey, do you smell that? Orange, berries and... vodka?",
+    "target": "هی، این بو را حس می‌کنی؟ پرتقال، توت و... ودکا؟"
+  },
+  {
+    "id": "local/4h.json:L0006",
+    "source": "There's no doubt. That's got to be Malina.",
+    "target": "شکی نیست. باید Malina باشد."
+  },
+  {
+    "id": "local/4h.json:L0007",
+    "source": "She acts hard to get, but maybe you'll figure her out.",
+    "target": "خودش را دور از دسترس نشان می‌دهد، ولی شاید قلقش را پیدا کنی."
+  },
+  {
+    "id": "local/4h.json:L0008",
+    "source": "Then we will all hang out and it's gonna be FUN!",
+    "target": "بعد همگی با هم وقت می‌گذرانیم و خیلی خوش می‌گذرد!"
+  },
+  {
+    "id": "local/5.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  Zdrada، دیو عوضی  •"
+  },
+  {
+    "id": "local/5.json:L0002",
+    "source": "Yo. I've heard about your harem. I'm in.",
+    "target": "هی. از حرمسرایت شنیده‌ام. من هم هستم."
+  },
+  {
+    "id": "local/5.json:L0003",
+    "source": "Wait. I have a feeling I'll regret it.",
+    "target": "صبر کن. حس می‌کنم از این کار پشیمان می‌شوم."
+  },
+  {
+    "id": "local/5.json:L0004",
+    "source": "It's not really a harem anymore. We just play turn based strategies.",
+    "target": "دیگر چندان حرمسرا نیست. فقط بازی‌های راهبرد نوبتی می‌کنیم."
+  },
+  {
+    "id": "local/5.json:L0005",
+    "source": "Holy shit. Let me put you out of your misery.",
+    "target": "گُه توش. بگذار از این فلاکت خلاصت کنم."
+  },
+  {
+    "id": "local/5.json:L0006",
+    "source": "Your vision swam. The last thing you noticed was a knife buried hilt deep between your ribs.",
+    "target": "تصویر جلوی چشمت موج برداشت. آخرین چیزی که دیدی، چاقویی بود که تا دسته بین دنده‌هایت فرو رفته بود."
+  },
+  {
+    "id": "local/5.json:L0007",
+    "source": "Too bad, I'm coming anyway. Go ahead, try to stop me.",
+    "target": "بد شد، چون به هر حال می‌آیم. بفرما، سعی کن جلویم را بگیری."
+  },
+  {
+    "id": "local/5h.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  Malina، دیو ترش‌رو  •"
+  },
+  {
+    "id": "local/5h.json:L0002",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  Cerberus، دیو سه‌گانه  •"
+  },
+  {
+    "id": "local/5h.json:L0003",
+    "source": "What? Never played rhythm based dungeon crawlers, have you?",
+    "target": "چی؟ هیچ‌وقت بازی سیاه‌چال‌گردی ریتمیک نکرده‌ای، نه؟"
+  },
+  {
+    "id": "local/5h.json:L0004",
+    "source": "If the rhythm of the spikes is not to your liking, just kick some rocks around until it does.",
+    "target": "اگر ریتم میخ‌ها به میلت نیست، به چند سنگ لگد بزن تا مطابق میلت شود."
+  },
+  {
+    "id": "local/5h.json:L0005",
+    "source": "This place stinks of smoke. Zdrada must be close by.",
+    "target": "اینجا بوی گند دود می‌دهد. Zdrada باید همین نزدیکی باشد."
+  },
+  {
+    "id": "local/5h.json:L0006",
+    "source": "Oh no... Please no...",
+    "target": "وای نه... خواهش می‌کنم نه..."
+  },
+  {
+    "id": "local/6.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  Azazel، فرشتهٔ کنجکاو  •"
+  },
+  {
+    "id": "local/6.json:L0002",
+    "source": "Oh my heavens! What would a living human be doing in hell? Most unusual.",
+    "target": "ای وای خدای من! یک انسان زنده در دوزخ چه می‌کند؟ خیلی غیرعادی است."
+  },
+  {
+    "id": "local/6.json:L0003",
+    "source": "Looking for demons.",
+    "target": "دنبال دیو می‌گردم."
+  },
+  {
+    "id": "local/6.json:L0004",
+    "source": "Looking for angels.",
+    "target": "دنبال فرشته می‌گردم."
+  },
+  {
+    "id": "local/6.json:L0005",
+    "source": "You won't find many here. Lucky for you, I know a better place.",
+    "target": "اینجا زیاد پیدا نمی‌کنی. شانس آورده‌ای، جای بهتری می‌شناسم."
+  },
+  {
+    "id": "local/6.json:L0006",
+    "source": "Please, hold my hand.",
+    "target": "لطفاً دستم را بگیر."
+  },
+  {
+    "id": "local/6.json:L0007",
+    "source": "Who would've guessed that lying will get you into heaven.",
+    "target": "چه کسی فکرش را می‌کرد دروغ گفتن تو را به بهشت برساند."
+  },
+  {
+    "id": "local/6.json:L0008",
+    "source": "Say goodbye to your demon harem, though.",
+    "target": "البته باید با حرمسرای دیوهایت خداحافظی کنی."
+  },
+  {
+    "id": "local/6.json:L0009",
+    "source": "Oh, you too? Let me guess, thesis on Modern Sin? Or is it Demonology? We should join forces.",
+    "target": "اوه، تو هم؟ بگذار حدس بزنم، پایان‌نامه دربارهٔ گناه مدرن؟ یا دیوشناسی؟ باید با هم همکاری کنیم."
+  },
+  {
+    "id": "local/6h.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  Zdrada، دیو عوضی  •"
+  },
+  {
+    "id": "local/6h.json:L0002",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  Malina، دیو ترش‌رو  •"
+  },
+  {
+    "id": "local/6h.json:L0003",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Pandemonica، دیو خسته  •"
+  },
+  {
+    "id": "local/6h.json:L0004",
+    "source": "Don't look at me for puzzle hints. I'm not a nerd.",
+    "target": "برای راهنمایی معما به من نگاه نکن. من خوره نیستم."
+  },
+  {
+    "id": "local/6h.json:L0005",
+    "source": "Maybe go kill yourself on some spikes. It'll be amusing.",
+    "target": "شاید بروی روی چند میخ خودت را بکشی. سرگرم‌کننده می‌شود."
+  },
+  {
+    "id": "local/6h.json:L0006",
+    "source": "My sister's always like that. I can't believe you invited her...",
+    "target": "خواهرم همیشه همین‌طور است. باورم نمی‌شود دعوتش کردی..."
+  },
+  {
+    "id": "local/6h.json:L0007",
+    "source": "Yeah. What were you thinking, man?",
+    "target": "آره. با خودت چه فکری کردی، مرد؟"
+  },
+  {
+    "id": "local/6h.json:L0008",
+    "source": "Glad you invited Malinka, though.",
+    "target": "ولی خوشحالم Malinka را دعوت کردی."
+  },
+  {
+    "id": "local/6h.json:L0009",
+    "source": "She spends too much time, all alone, playing the most nerdy video games I've ever seen.",
+    "target": "وقت زیادی را تنهایی صرف بازی کردن خوره‌پسندترین بازی‌های ویدیویی می‌کند که تا حالا دیده‌ام."
+  },
+  {
+    "id": "local/6h.json:L0010",
+    "source": "Can you please shut up?",
+    "target": "می‌شود لطفاً خفه شوی؟"
+  },
+  {
+    "id": "local/6h.json:L0011",
+    "source": "Do you know how turned on she gets while playing them?",
+    "target": "می‌دانی موقع بازی کردنشان چقدر تحریک می‌شود؟"
+  },
+  {
+    "id": "local/6h.json:L0012",
+    "source": "That one time when she...",
+    "target": "آن دفعه که او..."
+  },
+  {
+    "id": "local/6h.json:L0013",
+    "source": "Kill one of us. Me or her. Please. Fast.",
+    "target": "یکی از ما را بکش. من یا او. خواهش می‌کنم. زود."
+  },
+  {
+    "id": "local/6h.json:L0014",
+    "source": "*KILL THEM BOTH*",
+    "target": "*هر دو را بکش*"
+  },
+  {
+    "id": "local/6h.json:L0015",
+    "source": "*KILL YOURSELF*",
+    "target": "*خودت را بکش*"
+  },
+  {
+    "id": "local/6h.json:L0016",
+    "source": "Just leave them be. You get used to it, eventually.",
+    "target": "کاری به آن‌ها نداشته باش. بالاخره عادت می‌کنی."
+  },
+  {
+    "id": "local/6h.json:L0017",
+    "source": "What do you think you're doing? Hey! W-",
+    "target": "فکر می‌کنی داری چه کار می‌کنی؟ هی! صـ-"
+  },
+  {
+    "id": "local/6h.json:L0018",
+    "source": "You had enough. You decided to follow Zdrada's advice and killed yourself on the spikes.",
+    "target": "دیگر طاقتت تمام شد. تصمیم گرفتی به نصیحت Zdrada گوش کنی و روی میخ‌ها خودت را کشتی."
+  },
+  {
+    "id": "local/7.json:L0001",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  Justice، دیو باحال  •"
+  },
+  {
+    "id": "local/7.json:L0002",
+    "source": "Yo, did you just solve that puzzle? That's awesome!",
+    "target": "هی، همین الان آن معما را حل کردی؟ خیلی باحال است!"
+  },
+  {
+    "id": "local/7.json:L0003",
+    "source": "It took some work. Wanna join my harem?",
+    "target": "کمی زحمت داشت. می‌خواهی به حرمسرایم بپیوندی؟"
+  },
+  {
+    "id": "local/7.json:L0004",
+    "source": "I just skipped it in the menu. Wanna join my harem?",
+    "target": "فقط از منو ردش کردم. می‌خواهی به حرمسرایم بپیوندی؟"
+  },
+  {
+    "id": "local/7.json:L0005",
+    "source": "You don't have to ask me. I'd never miss a party.",
+    "target": "لازم نیست از من بپرسی. من که مهمانی را از دست نمی‌دهم."
+  },
+  {
+    "id": "local/7.json:L0006",
+    "source": "That totally sounds like something I would've done.",
+    "target": "کاملاً شبیه کاری است که خودم هم می‌کردم."
+  },
+  {
+    "id": "local/7.json:L0007",
+    "source": "Sure, let's go. The more the merrier, right?",
+    "target": "حتماً، برویم. هر چه بیشتر، خوش‌تر، نه؟"
+  },
+  {
+    "id": "local/7h.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  Azazel، فرشتهٔ کنجکاو  •"
+  },
+  {
+    "id": "local/7h.json:L0002",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  Modeus، دیو شهوت‌ران  •"
+  },
+  {
+    "id": "local/7h.json:L0003",
+    "source": "This one looks tricky. Might require some testing to find the perfect order of moves.",
+    "target": "این یکی پیچیده به نظر می‌رسد. شاید برای پیدا کردن ترتیب بی‌نقص حرکت‌ها کمی آزمایش لازم باشد."
+  },
+  {
+    "id": "local/7h.json:L0004",
+    "source": "Please, take your time. Miss Modeus here is sharing with me her considerably warped view on love.",
+    "target": "لطفاً عجله نکن. خانم Modeus دارد دیدگاه حسابی کج‌ومعوجش دربارهٔ عشق را با من در میان می‌گذارد."
+  },
+  {
+    "id": "local/7h.json:L0005",
+    "source": "...things can get violent, so moderation is important. People die if you love them too much.",
+    "target": "...ممکن است کار به خشونت بکشد، پس میانه‌روی مهم است. اگر زیادی دوستشان داشته باشی، آدم‌ها می‌میرند."
+  },
+  {
+    "id": "local/7h.json:L0006",
+    "source": "How fascinating. Please expand on that. I want to know all the details.",
+    "target": "چه جالب. لطفاً بیشتر توضیح بده. می‌خواهم همهٔ جزئیات را بدانم."
+  },
+  {
+    "id": "local/8.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  Lucifer، مدیرعامل دوزخ  •"
+  },
+  {
+    "id": "local/8.json:L0002",
+    "source": "We meet at last. You've proved yourself worthy by passing all my trials.",
+    "target": "بالاخره همدیگر را دیدیم. با گذراندن تمام آزمون‌هایم شایستگی‌ات را ثابت کردی."
+  },
+  {
+    "id": "local/8.json:L0003",
+    "source": "Pledge your soul to me and I'll make you my most treasured slave.",
+    "target": "روحت را به من بسپار تا عزیزترین برده‌ام شوی."
+  },
+  {
+    "id": "local/8.json:L0004",
+    "source": "Yes my queen!",
+    "target": "بله، ملکهٔ من!"
+  },
+  {
+    "id": "local/8.json:L0005",
+    "source": "No, thanks. But you can join my harem.",
+    "target": "نه، ممنون. ولی می‌توانی به حرمسرایم بپیوندی."
+  },
+  {
+    "id": "local/8.json:L0006",
+    "source": "Eager little soul...",
+    "target": "چه روح کوچک مشتاقی..."
+  },
+  {
+    "id": "local/8.json:L0007",
+    "source": "As you knelt, she planted a kiss of your forehead, and your life melted away.",
+    "target": "وقتی زانو زدی، بوسه‌ای روی پیشانی‌ات نشاند و زندگی‌ات آب شد و رفت."
+  },
+  {
+    "id": "local/8.json:L0008",
+    "source": "What are you trying to accomplish? You think you can enslave demons to your will?",
+    "target": "می‌خواهی به چه برسی؟ فکر می‌کنی می‌توانی دیوها را بردهٔ اراده‌ات کنی؟"
+  },
+  {
+    "id": "local/8.json:L0009",
+    "source": "Call me master. And ask for permission before you speak.",
+    "target": "من را ارباب صدا کن. و قبل از حرف زدن اجازه بگیر."
+  },
+  {
+    "id": "local/8.json:L0010",
+    "source": "I can offer coffee, turn based strategies and chocolate pancakes.",
+    "target": "می‌توانم قهوه، بازی‌های راهبرد نوبتی و پنکیک شکلاتی پیشنهاد کنم."
+  },
+  {
+    "id": "local/8.json:L0011",
+    "source": "I see I have to teach you your place.",
+    "target": "می‌بینم باید جایگاهت را یادت بدهم."
+  },
+  {
+    "id": "local/8.json:L0012",
+    "source": "She made a hand gesture, and all your blood turned into vinegar. It's hard to explain the feel.",
+    "target": "با دست اشاره‌ای کرد و تمام خونت به سرکه تبدیل شد. توصیف حسش سخت است."
+  },
+  {
+    "id": "local/8.json:L0013",
+    "source": "Really? Is that it? You come here, and try to buy me over with pancakes?",
+    "target": "واقعاً؟ همین؟ می‌آیی اینجا و سعی می‌کنی با پنکیک خرَم کنی؟"
+  },
+  {
+    "id": "local/8.json:L0014",
+    "source": "You're lucky I have a thing for pancakes.",
+    "target": "شانس آورده‌ای که عاشق پنکیکم."
+  },
+  {
+    "id": "local/8.json:L0015",
+    "source": "I think you've convinced me. That harem of yours may prove to be entertaining after all.",
+    "target": "فکر کنم قانعم کردی. شاید این حرمسرای تو آخرش سرگرم‌کننده از آب دربیاید."
+  }
+]

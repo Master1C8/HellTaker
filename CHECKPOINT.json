@@ -179,7 +179,7 @@
       "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
     }
   },
-  "activeWork": "23 locales have complete 969-occurrence author drafts and verified static table/initial-UI components, including Arabic. Continue 7 unstarted locales, beginning with fa. Independent review, full font/shaping/bidi/layout composition, combined packaging and native acceptance remain pending. No textures or native launches.",
+  "activeWork": "24 locales have complete 969-occurrence author drafts and verified static table/initial-UI components, including Persian. Continue 6 unstarted locales, beginning with hi. Independent review, full font/shaping/ZWNJ/bidi/layout composition, combined packaging and native acceptance remain pending. No textures or native launches.",
   "glossaryLocaleStatus": {
     "status": "passed",
     "source": "en",
@@ -1871,6 +1871,17 @@
         "editorial": "complete author semantic coverage; independent review pending",
         "runtime": "not-run",
         "release": "not-ready; full Arabic font/shaping/bidi/layout composition pending"
+      },
+      "fa": {
+        "authored": 404,
+        "required": 404,
+        "wording": "translations/fa/initial-wording.json",
+        "target": "translations/fa/initial-translation.json",
+        "staticBuild": "build/fa-initial-ui-draft-001",
+        "evidence": "evidence/fa/initial-ui-draft-001.json",
+        "editorial": "complete author semantic coverage; independent review pending",
+        "runtime": "not-run",
+        "release": "not-ready; full Persian joining/ZWNJ/bidi/font/layout composition pending"
       }
     }
   },
@@ -1913,11 +1924,11 @@
       "initial": 404,
       "total": 969
     },
-    "currentCoverageReceipt": "evidence/all-locales-static-inventory-2026-10-24-015.json",
+    "currentCoverageReceipt": "evidence/all-locales-static-inventory-2026-10-24-016.json",
     "coverage": {
-      "externalAuthored": 12995,
+      "externalAuthored": 13560,
       "externalRequired": 16950,
-      "initialAuthored": 9292,
+      "initialAuthored": 9696,
       "initialRequired": 12120
     },
     "locales": {
@@ -2514,13 +2525,39 @@
         "independentReviewClosure": "evidence/ar/cycle-001/closure/manifest.json",
         "tablePack": "build/ar-full-text-draft-001",
         "next": "Continue remaining 7 locales, beginning with fa; finish Arabic independent review, full shaping/bidi/font/layout resources and native acceptance."
+      },
+      "fa": {
+        "processBinding": "processBinding",
+        "stage": "editorial/resources; author draft complete, independent and full Persian resource acceptance pending",
+        "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+        "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
+        "glossarySha256": "2e37fe360265024f87217e67cc51a07ec2680e0e740fd55e35547cc157de6d40",
+        "stages": {
+          "scope": "passed",
+          "probe": "Owner authorized static drafts; prior bounded Persian ZWNJ/composition/continuation sample passed, full-corpus/menu acceptance pending",
+          "source": "reuse unchanged shared 969-text-occurrence inventory; original textures preserved",
+          "glossary": "passed author review on matching 72-entry Persian snapshot",
+          "translate-edit": "passed author draft for all 969 visible text occurrences",
+          "editorial": "969-row author semantic coverage; 14 corrections applied; 941-row independent closure pending",
+          "resources": "47-table draft and 30-file initial UI draft verified; full Persian joining/ZWNJ/bidi/font-role/layout composition pending",
+          "package": "separate draft components; final package not ready",
+          "runtime": "not-run for this corpus; authorization withheld",
+          "delivery": "in-progress; no release acceptance"
+        },
+        "wording": "translations/fa/wording.json",
+        "target": "translations/fa/translation.json",
+        "initial": "translations/fa/initial-translation.json",
+        "specialDecisions": "translations/fa/full-text-decisions.json",
+        "semanticReview": "evidence/fa/cycle-001/semantic-review.json",
+        "independentReviewClosure": "evidence/fa/cycle-001/closure/manifest.json",
+        "tablePack": "build/fa-full-text-draft-001",
+        "next": "Continue remaining 6 locales, beginning with hi; finish Persian independent review, full shaping/ZWNJ/bidi/font/layout resources and native acceptance."
       }
     },
     "legacyDialogueEvidence": "dialogueLocalization retains earlier subset-specific evidence; it does not establish menu/settings or full-text release acceptance.",
     "authoringQueue": {
       "existingDialogueNeedingFullScope": [],
       "unstarted": [
-        "fa",
         "hi",
         "fil",
         "el",
@@ -2529,7 +2566,7 @@
         "sw"
       ],
       "method": "One locale at a time; complete target-bound special decisions before ordinary new UI or dialogue batches.",
-      "nextLocale": "fa"
+      "nextLocale": "hi"
     }
   },
   "validatorRepair": {
