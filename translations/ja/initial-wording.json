@@ -1,0 +1,37 @@
+{
+  "locale": "ja",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "365dbcdd35283a26137cac56fd14cb725ace77782605ddc647ea0355a8903e64",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "第II章 - 愛に飢えた悪魔",
+    "•  paus  •": "•  ポーズ  •",
+    "High": "大",
+    "res": "再開",
+    "•  REST4RT [R or RB]  •": "•  やり直す [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  人生相談 [L or LB]  •",
+    "rest": "スキップ",
+    "ext": "メニュー",
+    "mus": "音楽",
+    "snd": "サウンド",
+    "XX. Chains of X": "XX. Xの鎖"
+  },
+  "decisions": {
+    "initialTitle": "Love-Starved becomes hungry for affection, distinct from the approved runtime lustful epithet.",
+    "placeholders": "Consumer-bound res=resume, rest=skip puzzle, ext=main menu. All 150 High duplicates included; native volume labels use small/medium/large.",
+    "leet": "Both classified Latin A/4 and E/3 jokes use explicit target-bound natural Japanese adaptations; input controls and actual quantities stay exact.",
+    "protected": "All 331 protected fields and Roman XX/X remain exact. Logical Unicode serialization only; final CJK fonts, layout and native acceptance pending."
+  },
+  "leetAdaptations": {
+    "•  REST4RT [R or RB]  •": {
+      "status": "author-reviewed",
+      "target": "•  やり直す [R or RB]  •",
+      "reason": "The Latin letter-to-digit joke has no natural counterpart in the approved Japanese label. Use the exact reviewed Japanese meaning with original controls; this classified placeholder is not a quantity or puzzle code."
+    },
+    "•  LIF3 ADVICE [L or LB]  •": {
+      "status": "author-reviewed",
+      "target": "•  人生相談 [L or LB]  •",
+      "reason": "The Latin letter-to-digit joke has no natural counterpart in the approved Japanese label. Use the exact reviewed Japanese meaning with original controls; this classified placeholder is not a quantity or puzzle code."
+    }
+  },
+  "editorial": "Author-reviewed wording; independent/native acceptance pending."
+}

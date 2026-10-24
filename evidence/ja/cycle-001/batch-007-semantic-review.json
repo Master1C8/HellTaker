@@ -1,0 +1,36 @@
+{
+  "locale": "ja",
+  "status": "complete author semantic review of ordinary rows after special gate; not independent",
+  "reviewedCount": 17,
+  "reviewedIds": [
+    "local/m.json:L0001",
+    "local/m.json:L0024",
+    "local/m.json:L0025",
+    "local/m.json:L0026",
+    "local/m.json:L0027",
+    "local/m.json:L0028",
+    "local/m.json:L0029",
+    "local/m.json:L0030",
+    "local/m.json:L0031",
+    "localHM/hm_m.json:L0004",
+    "localHM/hm_m.json:L0005",
+    "localHM/hm_m.json:L0006",
+    "localHM/hm_m.json:L0007",
+    "localHM/hm_m.json:L0008",
+    "localHM/hm_m.json:L0009",
+    "localHM/hm_m.json:L0010",
+    "localHM/hm_m.json:L0013"
+  ],
+  "reviewedRowsSha256": "214b144362d1ded13aa4a820e1c5f3118e5824395c95a43ae3a89f3becff615e",
+  "findings": [],
+  "finalTranslationSha256": "395297dcc609ae81bd4ca18b892c7853c91b2a7dd78e4e023f5013d2164ea487",
+  "fields": [
+    "Japanese version label",
+    "Complete attribution names, links, track names and list order retained",
+    "Both thanks-for-playing occurrences use the same natural Japanese wording"
+  ],
+  "pending": [
+    "Independent diff review",
+    "Full resource composition and native acceptance"
+  ]
+}

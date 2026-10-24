@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "tablePack": {
+    "path": "build/ja-full-text-draft-001",
+    "verification": "python3 -m helltaker_localization verify build/ja-full-text-draft-001",
+    "files": 47,
+    "status": "passed",
+    "manifestPath": "build/ja-full-text-draft-001/pack.json",
+    "manifestSha256": "a38dc1216a4ff5fe3b2e8f559e04cd07bc1b05cbfd007b9bbcab89f08217fe97"
+  },
+  "nativeReceipt": "evidence/ja/initial-ui-draft-001.json",
+  "nativeReceiptSha256": "448815895726839ef3dbe5a7d82ff04558cadf601895a15498da55986492c6cf",
+  "closure": {
+    "coverage": 969,
+    "changed": 8,
+    "pending": 927,
+    "manifestSha256": "d720ed188b724920da327f0f3e723157cdf41ea03e1e580ca7610fece9dae3aa"
+  },
+  "boundaries": [
+    "Recompile all 565 external and 735 native target fields against shared source and locale glossary",
+    "Build and verify 47 UTF-16 tables with protected rows retained",
+    "Roundtrip 404 native display changes and 331 protected values; unselected objects byte-exact",
+    "Bind seven bounded author review groups to 969 unique rows and eight exact corrections"
+  ],
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false
+}
