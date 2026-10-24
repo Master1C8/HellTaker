@@ -6,17 +6,17 @@ Draft translation and static builds are authorized with native acceptance pendin
 do not launch or activate the game. Earlier dialogue-only evidence below applies
 only to its pinned subset, not to the newly included interface surfaces.
 
-Current authoring coverage is 20,349 of 29,070 required text occurrences,
-bound in `evidence/all-locales-static-inventory-2026-10-24-013.json`.
+Current authoring coverage is 21,318 of 29,070 required text occurrences,
+bound in `evidence/all-locales-static-inventory-2026-10-24-014.json`.
 Complete 969-occurrence author drafts exist for `ru`, `id`, `zh`, `es`,
-`es-419`, `pt-BR`, `it`, `nl`, `pl`, `cs`, `ro`, `hu`, `tr`, `he`, `fr`, `de`, `ja`, `ko`, `zh-TW`, `th` and `vi`.
+`es-419`, `pt-BR`, `it`, `nl`, `pl`, `cs`, `ro`, `hu`, `tr`, `he`, `fr`, `de`, `ja`, `ko`, `zh-TW`, `th`, `vi` and `uk`.
 Independent review, full resource
 composition and native acceptance remain separate pending gates.
 
 Japanese now has complete 969-occurrence author coverage and verified static
 table/native-UI builds. Seven bounded semantic groups produced eight corrections;
 the 927-row independent closure remains pending, as do full CJK fonts/layout
-and native acceptance. The remaining 9 locales begin with Ukrainian.
+and native acceptance. The remaining 8 locales begin with Arabic.
 
 Korean has complete 969-occurrence author coverage and verified static table and
 native-UI drafts. Three semantic corrections preserve exact tenfold repetition,
@@ -38,6 +38,22 @@ Vietnamese has complete 969-occurrence author coverage and verified static table
 and native-UI drafts. All logical wording is NFC; nine semantic corrections cover
 referents, group inclusion, participant count and grammar. The 877-row independent
 closure and full glyph/diacritic/font-role/layout/native acceptance remain pending.
+
+Ukrainian has complete 969-occurrence author coverage, five semantic corrections
+and verified static table/native-UI drafts. The 748-row independent closure and
+full Ukrainian glyph/font-role/layout/native acceptance remain pending.
+
+The full-text closure selector now handles serialized `Credits` components and
+direct `m_Text` fields as well as dialogue nodes. Credit corrections retain the
+complete scene/table block, including unchanged contributor rows; component indices
+are checked against exact source bindings. Scalar context must exist in the shared
+initial inventory. Unknown topology still rejects before creating output.
+Regression: correcting both Game-by labels must retain all 21 credit components
+and author names across the three scenes; a music-label correction binds all 30
+initial fields. Invalid credit indices and unknown consumers reject after matching
+positive controls. The focused suite passed 15 tests; see
+`evidence/uk/cycle-001/consumer-topology-repair.json`. Old immutable closures remain
+pinned; new cycles bind the repaired selector.
 
 The Russian initial-UI draft covers all 404 display occurrences and preserves all
 331 protected fields. Compile it with `python3 tools/compile_initial_wording.py

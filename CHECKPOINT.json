@@ -179,7 +179,7 @@
       "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
     }
   },
-  "activeWork": "21 locales have complete 969-occurrence author drafts and verified static table/initial-UI components, including Vietnamese. Continue 9 unstarted locales, beginning with uk. Independent review, full font/shaping/layout composition, combined packaging and native acceptance remain pending. No textures or native launches.",
+  "activeWork": "22 locales have complete 969-occurrence author drafts and verified static table/initial-UI components, including Ukrainian. Continue 8 unstarted locales, beginning with ar. Credit/UI correction closure selector repaired and verified with 15 tests. Independent review, full font/shaping/layout composition, combined packaging and native acceptance remain pending. No textures or native launches.",
   "glossaryLocaleStatus": {
     "status": "passed",
     "source": "en",
@@ -1849,6 +1849,17 @@
         "editorial": "complete author semantic coverage; independent review pending",
         "runtime": "not-run",
         "release": "not-ready; full Vietnamese font/diacritic/layout composition pending"
+      },
+      "uk": {
+        "authored": 404,
+        "required": 404,
+        "wording": "translations/uk/initial-wording.json",
+        "target": "translations/uk/initial-translation.json",
+        "staticBuild": "build/uk-initial-ui-draft-001",
+        "evidence": "evidence/uk/initial-ui-draft-001.json",
+        "editorial": "complete author semantic coverage; independent review pending",
+        "runtime": "not-run",
+        "release": "not-ready; full Ukrainian font/glyph/layout composition pending"
       }
     }
   },
@@ -1891,11 +1902,11 @@
       "initial": 404,
       "total": 969
     },
-    "currentCoverageReceipt": "evidence/all-locales-static-inventory-2026-10-24-013.json",
+    "currentCoverageReceipt": "evidence/all-locales-static-inventory-2026-10-24-014.json",
     "coverage": {
-      "externalAuthored": 11865,
+      "externalAuthored": 12430,
       "externalRequired": 16950,
-      "initialAuthored": 8484,
+      "initialAuthored": 8888,
       "initialRequired": 12120
     },
     "locales": {
@@ -2438,13 +2449,39 @@
         "independentReviewClosure": "evidence/vi/cycle-001/closure/manifest.json",
         "tablePack": "build/vi-full-text-draft-001",
         "next": "Continue remaining 9 locales, beginning with uk; finish Vietnamese independent review, full font/diacritic/layout resources and native acceptance."
+      },
+      "uk": {
+        "processBinding": "processBinding",
+        "stage": "editorial/resources; author draft complete, independent and full Ukrainian resource acceptance pending",
+        "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+        "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
+        "glossarySha256": "95f11826c1d9caa68e6ea5fbfaf81dfd00bdf7d2d79dbe66589b01207a166394",
+        "stages": {
+          "scope": "passed",
+          "probe": "Owner authorized static drafts; bounded Ukrainian Cyrillic/header-body/continuation sample passed, full-corpus/menu acceptance pending",
+          "source": "reuse unchanged shared 969-text-occurrence inventory; original textures preserved",
+          "glossary": "passed author review on matching 72-entry Ukrainian snapshot",
+          "translate-edit": "passed author draft for all 969 visible text occurrences",
+          "editorial": "969-row author semantic coverage; five corrections applied; 748-row independent closure pending, including full credit blocks",
+          "resources": "47-table draft and 30-file initial UI draft verified; full Ukrainian glyph/diacritic/font-role/layout/composition pending",
+          "package": "separate draft components; final package not ready",
+          "runtime": "not-run for this corpus; authorization withheld",
+          "delivery": "in-progress; no release acceptance"
+        },
+        "wording": "translations/uk/wording.json",
+        "target": "translations/uk/translation.json",
+        "initial": "translations/uk/initial-translation.json",
+        "specialDecisions": "translations/uk/full-text-decisions.json",
+        "semanticReview": "evidence/uk/cycle-001/semantic-review.json",
+        "independentReviewClosure": "evidence/uk/cycle-001/closure/manifest.json",
+        "tablePack": "build/uk-full-text-draft-001",
+        "next": "Continue remaining 8 locales, beginning with ar; finish Ukrainian independent review, full font/glyph/layout resources and native acceptance."
       }
     },
     "legacyDialogueEvidence": "dialogueLocalization retains earlier subset-specific evidence; it does not establish menu/settings or full-text release acceptance.",
     "authoringQueue": {
       "existingDialogueNeedingFullScope": [],
       "unstarted": [
-        "uk",
         "ar",
         "fa",
         "hi",
@@ -2455,7 +2492,7 @@
         "sw"
       ],
       "method": "One locale at a time; complete target-bound special decisions before ordinary new UI or dialogue batches.",
-      "nextLocale": "uk"
+      "nextLocale": "ar"
     }
   },
   "validatorRepair": {

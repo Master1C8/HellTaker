@@ -1,0 +1,33 @@
+{
+  "trigger": "The two Ukrainian Game by credit-label corrections reached serialized Credits component origins, while the selector only classified dialogueArray nodes.",
+  "initialAttempt": {
+    "error": "Unclassified consumer topology",
+    "outputCreated": false,
+    "sourceOrGameWrites": false
+  },
+  "repair": "Classify Credits by actual class, scene and DLC table; verify txtNumber-to-source binding and retain full serialized scene blocks and all contributor rows. Classify direct m_Text origins only against the pinned complete initial-field inventory. Unknown topology still rejects before output creation.",
+  "dependenciesChanged": [
+    "tools/build_full_text_audit_closure.py",
+    "tests/test_full_text_audit_closure.py"
+  ],
+  "inputs": {
+    "tools/build_full_text_audit_closure.py": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+    "tests/test_full_text_audit_closure.py": "3087bdb2c61fb8cce3f36ed2bd5bdb0026773fa096b6330e9aa8e04dc82d46a5",
+    "evidence/display-consumer-bindings-04.json": "3d9b1dc125fbf66c642d2b9eebd5c39d2d94ebfbf6d2c9402093b3275ab35ba6",
+    "evidence/scene-fields-v2/objects.json": "820dde366944785b34a7ba5eaca0349e882afa40c33a3b883e08106224380f9c"
+  },
+  "tests": {
+    "command": "python3 -m unittest tests.test_full_text_audit_closure -v",
+    "finalPassed": 15,
+    "earlierSuitePassed": 14,
+    "log": "evidence/uk/cycle-001/closure-tests.log",
+    "logSha256": "567f84f8f8ad948a5aba0182e07b37133646ebe1188698a5f806ce4ab6762d80",
+    "boundaries": [
+      "Real inventory: all 21 credit components and unchanged author rows retained across three scenes",
+      "Synthetic scalar correction over real Ukrainian targets: all 30 native music label fields bound",
+      "Mocked consumer origin and credit index only: intended classification/binding guards reject after matching positive controls; no extraction or gameplay claim",
+      "Existing complete, legacy and resource-fit review chains retain prior pending sets"
+    ]
+  },
+  "invalidation": "Source inventory, parsing, text alignment and runtime bindings unchanged. This fixes closure context selection for previously unsupported UI/credit corrections. Prior unchanged dialogue-only selector results stay pinned and historical; new cycles bind the corrected selector. No prior independent acceptance is asserted."
+}

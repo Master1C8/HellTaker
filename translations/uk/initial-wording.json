@@ -1,0 +1,25 @@
+{
+  "locale": "uk",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "95f11826c1d9caa68e6ea5fbfaf81dfd00bdf7d2d79dbe66589b01207a166394",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "Розділ II - Спрагла кохання демонеса",
+    "•  paus  •": "•  ПАУЗА  •",
+    "High": "Висока",
+    "res": "Продовжити",
+    "•  REST4RT [R or RB]  •": "•  ПОЧАТИ З4НОВО [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  ЖИТТ3ВА ПОРАДА [L or LB]  •",
+    "rest": "Пропустити",
+    "ext": "Головне меню",
+    "mus": "Музика",
+    "snd": "Звук",
+    "XX. Chains of X": "XX. Ланцюги X"
+  },
+  "decisions": {
+    "initialTitle": "Love-Starved seeks affection, distinct from runtime Хтива.",
+    "placeholders": "Verified res/rest/ext consumers become resume/skip/main menu; all 150 High duplicates use feminine high-volume label matching гучність.",
+    "leet": "Initial-only З4НОВО and ЖИТТ3ВА retain classified cosmetic A/4 and E/3 wordplay, extended to Cyrillic А and Є. Runtime external labels use normal spelling. Preserve original digits and controls; these are not quantities or puzzle inputs.",
+    "protected": "All 331 protected values and Roman II/XX/X retained. Full Ukrainian glyph coverage/all font roles/wrapping/native acceptance pending."
+  },
+  "editorial": "Author-reviewed wording; independent/native acceptance pending."
+}

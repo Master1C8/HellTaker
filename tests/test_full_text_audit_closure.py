@@ -3,6 +3,7 @@ from pathlib import Path
 import shutil
 import tempfile
 import unittest
+from unittest.mock import patch
 from helltaker_localization import core
 from tools.build_full_text_audit_closure import build
 
@@ -29,6 +30,83 @@ class FullTextAuditClosureTests(unittest.TestCase):
         self.assertIn('localHM/hm_m.json:L0002', ids)
         with self.assertRaisesRegex(ValueError, 'output already exists'):
             build(self.cycle, 'id', self.root / 'closure')
+
+    def test_credit_correction_keeps_complete_scene_blocks(self):
+        result = build(core.PROJECT / 'evidence/uk/cycle-001', 'uk', self.root / 'credits')
+        self.assertEqual(5, result['changed'])
+        context = core.read_json(self.root / 'credits/runtime-context.json')
+        self.assertEqual(21, len(context['credits']))
+        expected = {row['id']: row for row in core.read_json(
+            core.PROJECT / 'evidence/scene-fields-v2/objects.json')}
+        ids = set(core.read_json(self.root / 'credits/components.json')['nativeExchange'])
+        for key, row in context['credits'].items():
+            self.assertEqual(expected[key], row['component'])
+            self.assertIn(row['sourceId'], ids)
+        for key in ('local/m.json:L0025', 'localHM/hm_m.json:L0005'):
+            self.assertIn(key, ids)  # The unchanged contributor follows its changed role.
+
+    def test_credit_component_index_mismatch_rejected(self):
+        cycle = core.PROJECT / 'evidence/uk/cycle-001'
+        build(cycle, 'uk', self.root / 'positive')
+        read_json = core.read_json
+
+        def wrong_credit_index(path):
+            value = read_json(path)
+            if Path(path).name == 'objects.json':
+                next(row for row in value if row['id'] == 'level18:452')['fields']['txtNumber'] += 1
+            return value
+
+        with patch.object(core, 'read_json', side_effect=wrong_credit_index):
+            with self.assertRaisesRegex(ValueError, 'Credit component binding differs: level18:452'):
+                build(cycle, 'uk', self.root / 'negative')
+        self.assertFalse((self.root / 'negative').exists())
+
+    def _menu_correction(self):
+        source = core.read_json(core.SOURCE)
+        target = core.read_json(core.PROJECT / 'translations/uk/translation.json')['translations']
+        initial = core.read_json(core.PROJECT / 'resources/initial-text-classification.json')
+        native = core.read_json(core.PROJECT / 'translations/uk/initial-translation.json')['values']
+        rows = [dict(id=key, source=source['records'][key]['text'], target=row['text'])
+                for key, row in target.items()]
+        rows += [dict(id=row['id'], source=row['source'], target=native[row['id']])
+                 for row in initial['records'] if row['role'] == 'localize-display']
+        row = next(row for row in rows if row['id'] == 'local/m.json:L0006')
+        after = row['target']; row['target'] = 'Попередня назва музики'
+        path = self.cycle / 'before-review-rows.json'
+        core.atomic_write(path, core.json_bytes(rows))
+        core.atomic_write(self.cycle / 'findings.json', core.json_bytes(dict(
+            reviewedRowsSha256=core.sha(path.read_bytes()), conceptContextIds=[], findings=[dict(
+                id=row['id'], before=row['target'], after=after, reason='Synthetic menu correction')]
+        )))
+
+    def test_menu_correction_binds_serialized_field_context(self):
+        self._menu_correction()
+        result = build(self.cycle, 'uk', self.root / 'menu')
+        self.assertEqual(1, result['changed'])
+        context = core.read_json(self.root / 'menu/runtime-context.json')
+        self.assertEqual(30, len(context['fields']))
+        initial = {row['id']: row for row in core.read_json(
+            core.PROJECT / 'resources/initial-text-classification.json')['records']}
+        for key, row in context['fields'].items():
+            self.assertEqual(initial[key], row)
+
+    def test_unknown_consumer_still_rejected_after_valid_menu_control(self):
+        self._menu_correction()
+        build(self.cycle, 'uk', self.root / 'positive')
+        read_json = core.read_json
+
+        def unknown_origin(path):
+            value = read_json(path)
+            if Path(path).name == 'display-consumer-bindings-04.json':
+                value['external']['local/m.json:L0006']['runtimeBindings'][0]['origin'] = 'unknown:consumer'
+            return value
+
+        # Only consumer inventory is replaced; real source/targets and earlier
+        # guards stay valid. This does not test extraction or runtime dispatch.
+        with patch.object(core, 'read_json', side_effect=unknown_origin):
+            with self.assertRaisesRegex(ValueError, 'Unclassified consumer topology: unknown:consumer'):
+                build(self.cycle, 'uk', self.root / 'negative')
+        self.assertFalse((self.root / 'negative').exists())
 
     def test_wrong_reviewed_source_is_rejected_even_with_valid_hash(self):
         # Positive control uses the same complete inputs; then change only source

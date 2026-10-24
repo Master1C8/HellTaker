@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "tablePack": {
+    "path": "build/uk-full-text-draft-001",
+    "verification": "python3 -m helltaker_localization verify build/uk-full-text-draft-001",
+    "files": 47,
+    "status": "passed",
+    "manifestPath": "build/uk-full-text-draft-001/pack.json",
+    "manifestSha256": "15ba1c791c8ed9ef9c00ddf69e0fc10890a72870d75be25dd2e41bfe78e2f4c0"
+  },
+  "nativeReceipt": "evidence/uk/initial-ui-draft-001.json",
+  "nativeReceiptSha256": "298817663d6c3c8150ba52fb1bdb8b253992edf16ff20060ec2444492bd6af05",
+  "closure": {
+    "coverage": 969,
+    "changed": 5,
+    "pending": 748,
+    "manifestSha256": "e03ac93de83763633b3eccb3323a6143ea7ff650a1bc7e6c56531ed1c93ed52c"
+  },
+  "selectorRepair": {
+    "path": "evidence/uk/cycle-001/consumer-topology-repair.json",
+    "sha256": "27da9d810a326d08acb86dff7af2b58050a3df46bb666df745b0bda7a1dd573c",
+    "testsPassed": 15
+  },
+  "boundaries": [
+    "Compile complete external and native targets against source and approved glossary",
+    "Build and verify 47 UTF-16 tables with protected rows exact",
+    "Roundtrip 404 display changes and 331 protected native values; unselected objects byte-exact",
+    "Reconcile seven author semantic groups to 969 unique rows and five exact corrections",
+    "Generate full independent closure including actual Credits components and contributor context"
+  ],
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false,
+  "limits": "Full Ukrainian glyph/diacritic coverage, all font roles, wrapping and composed resources not established."
+}

@@ -1,0 +1,581 @@
+{
+  "nodes": {
+    "level17:413:dialogueArray[14]": {
+      "talkText": [
+        15
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        15
+      ]
+    },
+    "level17:413:dialogueArray[15]": {
+      "talkText": [
+        16
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        16
+      ]
+    },
+    "level17:413:dialogueArray[16]": {
+      "talkText": [
+        17
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        17
+      ]
+    },
+    "level27:2887:dialogueArray[1]": {
+      "talkText": [
+        5
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        2
+      ]
+    },
+    "level27:2887:dialogueArray[2]": {
+      "talkText": [
+        6
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 30
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        3
+      ]
+    },
+    "level27:2887:dialogueArray[3]": {
+      "talkText": [
+        7
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 3,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 5,
+        "pathId": 158
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        4
+      ]
+    },
+    "level27:2887:dialogueArray[8]": {
+      "talkText": [
+        12
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 2,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 247
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        9
+      ]
+    },
+    "level27:2887:dialogueArray[9]": {
+      "talkText": [
+        13
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 0,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 220
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        10
+      ]
+    },
+    "level27:2887:dialogueArray[10]": {
+      "talkText": [
+        14
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 1,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 271
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        11
+      ]
+    }
+  },
+  "fields": {},
+  "credits": {
+    "level18:452": {
+      "component": {
+        "id": "level18:452",
+        "class": "Credits",
+        "sha256": "f91b211d664f8bbe9fc92ed0908c783a5d62ff2c43101293a4e65de4f4a45df5",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 484
+          },
+          "txtNumber": 23,
+          "dlc": false
+        }
+      },
+      "sourceId": "local/m.json:L0024"
+    },
+    "level18:464": {
+      "component": {
+        "id": "level18:464",
+        "class": "Credits",
+        "sha256": "31a4be6febd41edfe5325b202e948ae759374c7f3c84ba1d364f55a89ddd5a50",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 483
+          },
+          "txtNumber": 29,
+          "dlc": false
+        }
+      },
+      "sourceId": "local/m.json:L0030"
+    },
+    "level18:485": {
+      "component": {
+        "id": "level18:485",
+        "class": "Credits",
+        "sha256": "0e3abb37babae73617a51f327e9d43789f26b4362bb3f1279c2639467981ef0c",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 462
+          },
+          "txtNumber": 26,
+          "dlc": false
+        }
+      },
+      "sourceId": "local/m.json:L0027"
+    },
+    "level18:486": {
+      "component": {
+        "id": "level18:486",
+        "class": "Credits",
+        "sha256": "7efaf5b8a941e30c40f1aac6b39ee36c282caf0d1648c1288acedba864b2a441",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 463
+          },
+          "txtNumber": 28,
+          "dlc": false
+        }
+      },
+      "sourceId": "local/m.json:L0029"
+    },
+    "level18:511": {
+      "component": {
+        "id": "level18:511",
+        "class": "Credits",
+        "sha256": "ed66a72495a5a6ad0ed0c486b5890c9cd110bb222c709ef32af1d19313a18e60",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 515
+          },
+          "txtNumber": 24,
+          "dlc": false
+        }
+      },
+      "sourceId": "local/m.json:L0025"
+    },
+    "level18:513": {
+      "component": {
+        "id": "level18:513",
+        "class": "Credits",
+        "sha256": "ee29cdf6c0178c664570137420244df76912d8dae4ccabdddd27bc8effdbc4c2",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 508
+          },
+          "txtNumber": 25,
+          "dlc": false
+        }
+      },
+      "sourceId": "local/m.json:L0026"
+    },
+    "level18:514": {
+      "component": {
+        "id": "level18:514",
+        "class": "Credits",
+        "sha256": "8d3406b806767fcfb136137e9c481fd6341a4ee531cf9412b134566724beb1a5",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 509
+          },
+          "txtNumber": 27,
+          "dlc": false
+        }
+      },
+      "sourceId": "local/m.json:L0028"
+    },
+    "level19:413": {
+      "component": {
+        "id": "level19:413",
+        "class": "Credits",
+        "sha256": "07c470fabe47ef3778771bdc14eac92b91261084bc74d0f213c73b8d2b018af9",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 445
+          },
+          "txtNumber": 23,
+          "dlc": false
+        }
+      },
+      "sourceId": "local/m.json:L0024"
+    },
+    "level19:425": {
+      "component": {
+        "id": "level19:425",
+        "class": "Credits",
+        "sha256": "6338ad35ed7ec3589897904cb702b4e97711adc0546c1382011771e2c8677340",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 444
+          },
+          "txtNumber": 29,
+          "dlc": false
+        }
+      },
+      "sourceId": "local/m.json:L0030"
+    },
+    "level19:446": {
+      "component": {
+        "id": "level19:446",
+        "class": "Credits",
+        "sha256": "7aac6bfb63879ce893602cf4b2b82cc5b980984abd5d055305af40b5d2403435",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 423
+          },
+          "txtNumber": 26,
+          "dlc": false
+        }
+      },
+      "sourceId": "local/m.json:L0027"
+    },
+    "level19:447": {
+      "component": {
+        "id": "level19:447",
+        "class": "Credits",
+        "sha256": "3c7a0477e0bf48c1ed6befbca50a3e55ad4a07cdc34316d40123b3706bd28f27",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 424
+          },
+          "txtNumber": 28,
+          "dlc": false
+        }
+      },
+      "sourceId": "local/m.json:L0029"
+    },
+    "level19:472": {
+      "component": {
+        "id": "level19:472",
+        "class": "Credits",
+        "sha256": "28c75e5e78ef0c4f3b391ff598873cac97a93b756c8ed79f66527756de048ddc",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 476
+          },
+          "txtNumber": 24,
+          "dlc": false
+        }
+      },
+      "sourceId": "local/m.json:L0025"
+    },
+    "level19:474": {
+      "component": {
+        "id": "level19:474",
+        "class": "Credits",
+        "sha256": "51d80e66d004763e801febb816409c8eca7db75914b5a234658a4e30bc2af5ff",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 469
+          },
+          "txtNumber": 25,
+          "dlc": false
+        }
+      },
+      "sourceId": "local/m.json:L0026"
+    },
+    "level19:475": {
+      "component": {
+        "id": "level19:475",
+        "class": "Credits",
+        "sha256": "5f13ad9d8a2367db4e1428dc7af1d1c60cdec9409385c3c109c64622f244946b",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 470
+          },
+          "txtNumber": 27,
+          "dlc": false
+        }
+      },
+      "sourceId": "local/m.json:L0028"
+    },
+    "level29:452": {
+      "component": {
+        "id": "level29:452",
+        "class": "Credits",
+        "sha256": "aa49046b96ec25bc1fc82d2a8a60a068338656c852d7b586ca291cabfa41e176",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 484
+          },
+          "txtNumber": 3,
+          "dlc": true
+        }
+      },
+      "sourceId": "localHM/hm_m.json:L0004"
+    },
+    "level29:464": {
+      "component": {
+        "id": "level29:464",
+        "class": "Credits",
+        "sha256": "836237d6210cbb7f81f527afb7813faacc03004b3fac2e2c97d0b29c2e60c694",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 483
+          },
+          "txtNumber": 9,
+          "dlc": true
+        }
+      },
+      "sourceId": "localHM/hm_m.json:L0010"
+    },
+    "level29:485": {
+      "component": {
+        "id": "level29:485",
+        "class": "Credits",
+        "sha256": "8952f05d334772d5307e377d58c41e30ddd8bc4629de80d6b714982b38f78f27",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 462
+          },
+          "txtNumber": 6,
+          "dlc": true
+        }
+      },
+      "sourceId": "localHM/hm_m.json:L0007"
+    },
+    "level29:486": {
+      "component": {
+        "id": "level29:486",
+        "class": "Credits",
+        "sha256": "e6c4a05a154ab32b0650b8d2525f08500b62f4292c02afe2d4641969f7a876cc",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 463
+          },
+          "txtNumber": 8,
+          "dlc": true
+        }
+      },
+      "sourceId": "localHM/hm_m.json:L0009"
+    },
+    "level29:511": {
+      "component": {
+        "id": "level29:511",
+        "class": "Credits",
+        "sha256": "3b6dba7170120b1f15f7ce3f6301f2db6f9d5bd98ee8ba10633d96f757063431",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 515
+          },
+          "txtNumber": 4,
+          "dlc": true
+        }
+      },
+      "sourceId": "localHM/hm_m.json:L0005"
+    },
+    "level29:513": {
+      "component": {
+        "id": "level29:513",
+        "class": "Credits",
+        "sha256": "a8577580b90f722b86eb4b5119be8de20ac6abea4f9ba1a3810885ebee5c37c2",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 508
+          },
+          "txtNumber": 5,
+          "dlc": true
+        }
+      },
+      "sourceId": "localHM/hm_m.json:L0006"
+    },
+    "level29:514": {
+      "component": {
+        "id": "level29:514",
+        "class": "Credits",
+        "sha256": "d4924bdc615780a4753f543d56cfbe04e2adc551f88c575882ff858aad71f4df",
+        "bytes": 52,
+        "fields": {
+          "creditsText": {
+            "fileId": 0,
+            "pathId": 509
+          },
+          "txtNumber": 7,
+          "dlc": true
+        }
+      },
+      "sourceId": "localHM/hm_m.json:L0008"
+    }
+  },
+  "note": "Protected original routing/component fields and initial text context; not translated coverage."
+}

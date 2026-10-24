@@ -214,9 +214,36 @@ def build(cycle, locale, output):
     origins = {row['origin'] for key in changed if key in bindings for row in bindings[key]['runtimeBindings']}
     renderers = {row['renderer'] for key in changed if key in bindings for row in bindings[key]['runtimeBindings']}
     neighbors, context = set(origins), {}
+    field_context, credit_context = {}, {}
+    initial_fields = {row['id']: row for row in initial['records']}
     for origin in sorted(origins):
         match = re.fullmatch(r'(.+):dialogueArray\[(\d+)\]', origin)
-        core.require(match is not None, 'Unclassified consumer topology')
+        if match is None:
+            if origin.endswith(':m_Text'):
+                core.require(origin in initial_fields, 'Unknown native text field: ' + origin)
+                field_context[origin] = initial_fields[origin]
+                continue
+            component = objects.get(origin)
+            core.require(component is not None and component['class'] == 'Credits',
+                         'Unclassified consumer topology: ' + origin)
+            # Credits are separate serialized components, not dialogue nodes.
+            # Keep their complete scene/table block, including contributor rows.
+            scene = origin.split(':')[0]
+            dlc = component['fields']['dlc']
+            for key, entry in objects.items():
+                if (key.split(':')[0] != scene or entry['class'] != 'Credits' or
+                        entry['fields']['dlc'] != dlc):
+                    continue
+                line = entry['fields']['txtNumber'] + 1
+                table = 'localHM/hm_m.json' if dlc else 'local/m.json'
+                source_id = f'{table}:L{line:04d}'
+                core.require(source_id in bindings and any(
+                    row['origin'] == key and row['role'] == 'credit-line'
+                    for row in bindings[source_id]['runtimeBindings']),
+                    'Credit component binding differs: ' + key)
+                neighbors.add(key)
+                credit_context[key] = dict(component=entry, sourceId=source_id)
+            continue
         owner, index = match.groups(); index = int(index)
         nodes = objects[owner]['fields']['dialogueArray']
         related = {index} | {i for i, row in enumerate(nodes) if index in row['outcome']}
@@ -246,7 +273,9 @@ def build(cycle, locale, output):
         'components.json': {name: ordered(ids) for name, ids in components.items()},
         'review-rows.json': [{'id': key, 'source': source_rows[key], 'before': before[key]['target'], 'target': values[key]}
                              for key in ordered(closure)],
-        'runtime-context.json': {'nodes': context, 'note': 'Protected original routing fields; not translated coverage.'}}
+        'runtime-context.json': {'nodes': context, 'fields': field_context,
+            'credits': credit_context,
+            'note': 'Protected original routing/component fields and initial text context; not translated coverage.'}}
     encoded = {name: core.json_bytes(value) for name, value in payloads.items()}
     paths[str(Path(__file__).resolve().relative_to(core.PROJECT))] = core.sha(Path(__file__).read_bytes())
     manifest = dict(locale=locale, sourceFingerprint=source['fingerprint'], semanticCoverage=len(source_rows),
