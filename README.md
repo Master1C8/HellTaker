@@ -51,6 +51,28 @@ TextMesh size/style/characterSize from verified original scenes; do not infer UI
 rectangles or discard those renderers. Regression: a body-only Vietnamese check
 passes while the full-role inventory must still report its four display-font gaps.
 
+Full-text original-font layout planning now covers those 15 locales:
+`evidence/full-text-original-font-layout-2026-10-24-001.json` binds every locale plan
+and the actual Python/HarfBuzz/ICU environment. Thirteen locales fit all 402 body
+blocks in the existing 960x120/two-line model. Filipino has two rejected blocks and
+Swahili one; all remain explicit unresolved cases with complete source/target rows.
+No wording was changed or omitted. The other 1,634 consumer occurrences per locale
+(including all 735 native initial fields) are measurements only, without UI-visible
+budget, synthetic-bold or 3D screen-fit acceptance.
+
+Use the project interpreter, whose lock now includes `uharfbuzz==0.57.0` (linked
+HarfBuzz 15.0.0). The shaping helper adds explicit Latin mappings for `id`, `fil`
+and `sw`; existing locale mappings are unchanged. Twelve shaping/layout regression
+tests passed. Reproduce one plan with a new output path:
+
+```sh
+.venv-localization/bin/python -m tools.plan_full_text_original_fonts --locale sw --data-root "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/Helltaker/helltaker_osx.app/Contents/Resources/Data" --coverage evidence/full-text-font-coverage-2026-10-24-001.json --output evidence/sw/full-text-original-font-layout-NEW.json
+```
+
+A complete-record overflow must remain rejected; do not drop a source line, shorten
+meaning or infer native readability from model fitting. Adjudicate a complete
+correction batch per affected locale, then rebuild only its invalidated dependencies.
+
 Japanese now has complete 969-occurrence author coverage and verified static
 table/native-UI builds. Seven bounded semantic groups produced eight corrections;
 the 927-row independent closure remains pending, as do full CJK fonts/layout

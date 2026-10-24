@@ -179,7 +179,7 @@
       "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
     }
   },
-  "activeWork": "All 30 locale author drafts and current independent-review closures ready. Full-text original-font cmap inventory covers all 735 native renderers: 15 locales have no missing codepoints, 15 need extensions; Vietnamese gaps occur only in display font. Independent delegation authorization is pending. Continue full font/layout resources and combined packages without native launch or texture changes.",
+  "activeWork": "All 30 author drafts and independent closures ready. Fifteen original-font plans completed: 13 with zero modeled body overflow, Filipino 2 and Swahili 1. Owner authorized independent review via CLI, not agents. Next launch fresh read-only CLI reviews, repair the three blocks, prepare missing glyphs and compose packages. No native launch or texture changes.",
   "glossaryLocaleStatus": {
     "status": "passed",
     "source": "en",
@@ -2013,7 +2013,7 @@
           "glossary": "passed author review on matching 72-entry locale snapshot",
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "complete author semantic coverage, four corrections; independent 669-row closure pending",
-          "resources": "47-table draft and 30-file initial UI draft verified; full wrapping/font/composition pending",
+          "resources": "Full-text original-font cmap coverage verified; 402/402 body blocks fit the static model, 0 unresolved overflow; all other font consumers measured only. Native bold/UI budgets/readability, composition and final acceptance pending.",
           "package": "draft components only; final package not ready",
           "runtime": "not-run for this locale; authorization withheld",
           "delivery": "in-progress; no release acceptance"
@@ -2025,8 +2025,9 @@
         "semanticReview": "evidence/id/cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/id/cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/id-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
-        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
+        "next": "Compose original-font resources from the verified full-text body plan; finish other UI budgets/native bold and independent/native acceptance.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
+        "originalFontLayout": "evidence/id/full-text-original-font-layout-002.json"
       },
       "zh": {
         "processBinding": "processBinding",
@@ -2069,7 +2070,7 @@
           "glossary": "passed author review on matching 72-entry locale snapshot",
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "516 unchanged prior author-reviewed rows reused; 453 new UI occurrences author-reviewed; independent 823-row closure pending",
-          "resources": "47-table draft and 30-file initial UI draft verified; full wrapping/font/composition pending",
+          "resources": "Full-text original-font cmap coverage verified; 402/402 body blocks fit the static model, 0 unresolved overflow; all other font consumers measured only. Native bold/UI budgets/readability, composition and final acceptance pending.",
           "package": "draft components only; final package not ready",
           "runtime": "not-run for expanded full-text scope; authorization withheld",
           "delivery": "in-progress; no release acceptance"
@@ -2081,8 +2082,9 @@
         "semanticReview": "evidence/es/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/es/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/es-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
-        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
+        "next": "Compose original-font resources from the verified full-text body plan; finish other UI budgets/native bold and independent/native acceptance.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
+        "originalFontLayout": "evidence/es/full-text-original-font-layout-002.json"
       },
       "es-419": {
         "processBinding": "processBinding",
@@ -2097,7 +2099,7 @@
           "glossary": "passed author review on matching 72-entry locale snapshot",
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "516 unchanged prior author-reviewed rows reused; 453 new UI occurrences author-reviewed; independent 658-row closure pending",
-          "resources": "47-table draft and 30-file initial UI draft verified; full wrapping/font/composition pending",
+          "resources": "Full-text original-font cmap coverage verified; 402/402 body blocks fit the static model, 0 unresolved overflow; all other font consumers measured only. Native bold/UI budgets/readability, composition and final acceptance pending.",
           "package": "draft components only; final package not ready",
           "runtime": "not-run for expanded full-text scope; authorization withheld",
           "delivery": "in-progress; no release acceptance"
@@ -2109,8 +2111,9 @@
         "semanticReview": "evidence/es-419/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/es-419/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/es-419-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
-        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
+        "next": "Compose original-font resources from the verified full-text body plan; finish other UI budgets/native bold and independent/native acceptance.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
+        "originalFontLayout": "evidence/es-419/full-text-original-font-layout-002.json"
       },
       "pt-BR": {
         "processBinding": "processBinding",
@@ -2125,7 +2128,7 @@
           "glossary": "passed author review on matching 72-entry locale snapshot",
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "516 unchanged prior author-reviewed rows reused; 453 new UI occurrences author-reviewed; independent 757-row closure pending",
-          "resources": "47-table draft and 30-file initial UI draft verified; full wrapping/font/composition pending",
+          "resources": "Full-text original-font cmap coverage verified; 402/402 body blocks fit the static model, 0 unresolved overflow; all other font consumers measured only. Native bold/UI budgets/readability, composition and final acceptance pending.",
           "package": "draft components only; final package not ready",
           "runtime": "not-run for expanded full-text scope; authorization withheld",
           "delivery": "in-progress; no release acceptance"
@@ -2137,8 +2140,9 @@
         "semanticReview": "evidence/pt-BR/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/pt-BR/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/pt-BR-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
-        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
+        "next": "Compose original-font resources from the verified full-text body plan; finish other UI budgets/native bold and independent/native acceptance.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
+        "originalFontLayout": "evidence/pt-BR/full-text-original-font-layout-002.json"
       },
       "it": {
         "processBinding": "processBinding",
@@ -2153,7 +2157,7 @@
           "glossary": "passed author review on matching 72-entry locale snapshot",
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "516 unchanged prior author-reviewed rows reused; 453 new UI occurrences author-reviewed; independent 643-row closure pending",
-          "resources": "47-table draft and 30-file initial UI draft verified; full wrapping/font/composition pending",
+          "resources": "Full-text original-font cmap coverage verified; 402/402 body blocks fit the static model, 0 unresolved overflow; all other font consumers measured only. Native bold/UI budgets/readability, composition and final acceptance pending.",
           "package": "draft components only; final package not ready",
           "runtime": "not-run for expanded full-text scope; authorization withheld",
           "delivery": "in-progress; no release acceptance"
@@ -2165,8 +2169,9 @@
         "semanticReview": "evidence/it/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/it/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/it-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
-        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
+        "next": "Compose original-font resources from the verified full-text body plan; finish other UI budgets/native bold and independent/native acceptance.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
+        "originalFontLayout": "evidence/it/full-text-original-font-layout-002.json"
       },
       "nl": {
         "processBinding": "processBinding",
@@ -2181,7 +2186,7 @@
           "glossary": "passed author review on matching 72-entry locale snapshot",
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "516 unchanged prior author-reviewed rows reused; 453 new UI occurrences author-reviewed; independent 781-row closure pending",
-          "resources": "47-table draft and 30-file initial UI draft verified; full wrapping/font/composition pending",
+          "resources": "Full-text original-font cmap coverage verified; 402/402 body blocks fit the static model, 0 unresolved overflow; all other font consumers measured only. Native bold/UI budgets/readability, composition and final acceptance pending.",
           "package": "draft components only; final package not ready",
           "runtime": "not-run for expanded full-text scope; authorization withheld",
           "delivery": "in-progress; no release acceptance"
@@ -2193,8 +2198,9 @@
         "semanticReview": "evidence/nl/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/nl/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/nl-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
-        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
+        "next": "Compose original-font resources from the verified full-text body plan; finish other UI budgets/native bold and independent/native acceptance.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
+        "originalFontLayout": "evidence/nl/full-text-original-font-layout-002.json"
       },
       "pl": {
         "processBinding": "processBinding",
@@ -2209,7 +2215,7 @@
           "glossary": "passed author review on matching 72-entry locale snapshot",
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "516 unchanged prior author-reviewed rows reused; 453 new UI occurrences author-reviewed; independent 787-row closure pending",
-          "resources": "47-table draft and 30-file initial UI draft verified; full wrapping/font/composition pending",
+          "resources": "Full-text original-font cmap coverage verified; 402/402 body blocks fit the static model, 0 unresolved overflow; all other font consumers measured only. Native bold/UI budgets/readability, composition and final acceptance pending.",
           "package": "draft components only; final package not ready",
           "runtime": "not-run for expanded full-text scope; authorization withheld",
           "delivery": "in-progress; no release acceptance"
@@ -2221,8 +2227,9 @@
         "semanticReview": "evidence/pl/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/pl/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/pl-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
-        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
+        "next": "Compose original-font resources from the verified full-text body plan; finish other UI budgets/native bold and independent/native acceptance.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
+        "originalFontLayout": "evidence/pl/full-text-original-font-layout-002.json"
       },
       "cs": {
         "processBinding": "processBinding",
@@ -2237,7 +2244,7 @@
           "glossary": "passed author review on matching 72-entry locale snapshot",
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "516 unchanged prior author-reviewed rows reused; 453 new UI occurrences author-reviewed; independent 719-row closure pending",
-          "resources": "47-table draft and 30-file initial UI draft verified; full wrapping/font/composition pending",
+          "resources": "Full-text original-font cmap coverage verified; 402/402 body blocks fit the static model, 0 unresolved overflow; all other font consumers measured only. Native bold/UI budgets/readability, composition and final acceptance pending.",
           "package": "draft components only; final package not ready",
           "runtime": "not-run for expanded full-text scope; authorization withheld",
           "delivery": "in-progress; no release acceptance"
@@ -2249,8 +2256,9 @@
         "semanticReview": "evidence/cs/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/cs/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/cs-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
-        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
+        "next": "Compose original-font resources from the verified full-text body plan; finish other UI budgets/native bold and independent/native acceptance.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
+        "originalFontLayout": "evidence/cs/full-text-original-font-layout-002.json"
       },
       "ro": {
         "processBinding": "processBinding",
@@ -2265,7 +2273,7 @@
           "glossary": "passed author review on matching 72-entry locale snapshot",
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "516 unchanged prior author-reviewed rows reused; 453 new UI occurrences author-reviewed; independent 692-row closure pending",
-          "resources": "47-table draft and 30-file initial UI draft verified; full wrapping/font/composition pending",
+          "resources": "Full-text original-font cmap coverage verified; 402/402 body blocks fit the static model, 0 unresolved overflow; all other font consumers measured only. Native bold/UI budgets/readability, composition and final acceptance pending.",
           "package": "draft components only; final package not ready",
           "runtime": "not-run for expanded full-text scope; authorization withheld",
           "delivery": "in-progress; no release acceptance"
@@ -2277,8 +2285,9 @@
         "semanticReview": "evidence/ro/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/ro/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/ro-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
-        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
+        "next": "Compose original-font resources from the verified full-text body plan; finish other UI budgets/native bold and independent/native acceptance.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
+        "originalFontLayout": "evidence/ro/full-text-original-font-layout-002.json"
       },
       "hu": {
         "processBinding": "processBinding",
@@ -2293,7 +2302,7 @@
           "glossary": "passed author review on matching 72-entry locale snapshot",
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "516 unchanged prior author-reviewed rows reused; 453 new UI occurrences author-reviewed; independent 782-row closure pending",
-          "resources": "47-table draft and 30-file initial UI draft verified; full wrapping/font/composition pending",
+          "resources": "Full-text original-font cmap coverage verified; 402/402 body blocks fit the static model, 0 unresolved overflow; all other font consumers measured only. Native bold/UI budgets/readability, composition and final acceptance pending.",
           "package": "draft components only; final package not ready",
           "runtime": "not-run for expanded full-text scope; authorization withheld",
           "delivery": "in-progress; no release acceptance"
@@ -2305,8 +2314,9 @@
         "semanticReview": "evidence/hu/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/hu/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/hu-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
-        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
+        "next": "Compose original-font resources from the verified full-text body plan; finish other UI budgets/native bold and independent/native acceptance.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
+        "originalFontLayout": "evidence/hu/full-text-original-font-layout-002.json"
       },
       "tr": {
         "processBinding": "processBinding",
@@ -2321,7 +2331,7 @@
           "glossary": "passed author review on matching 72-entry locale snapshot",
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "516 unchanged prior author-reviewed rows reused; 453 new UI occurrences author-reviewed; independent 819-row closure pending",
-          "resources": "47-table draft and 30-file initial UI draft verified; full wrapping/font/composition pending",
+          "resources": "Full-text original-font cmap coverage verified; 402/402 body blocks fit the static model, 0 unresolved overflow; all other font consumers measured only. Native bold/UI budgets/readability, composition and final acceptance pending.",
           "package": "draft components only; final package not ready",
           "runtime": "not-run for expanded full-text scope; authorization withheld",
           "delivery": "in-progress; no release acceptance"
@@ -2333,8 +2343,9 @@
         "semanticReview": "evidence/tr/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/tr/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/tr-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
-        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
+        "next": "Compose original-font resources from the verified full-text body plan; finish other UI budgets/native bold and independent/native acceptance.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
+        "originalFontLayout": "evidence/tr/full-text-original-font-layout-002.json"
       },
       "he": {
         "processBinding": "processBinding",
@@ -2377,7 +2388,7 @@
           "glossary": "passed author review on matching 72-entry locale snapshot",
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "516 unchanged prior author-reviewed rows reused; 453 new UI occurrences author-reviewed; independent 728-row closure pending",
-          "resources": "47-table draft and 30-file initial UI draft verified; full wrapping/font/composition pending",
+          "resources": "Full-text original-font cmap coverage verified; 402/402 body blocks fit the static model, 0 unresolved overflow; all other font consumers measured only. Native bold/UI budgets/readability, composition and final acceptance pending.",
           "package": "draft components only; final package not ready",
           "runtime": "not-run for expanded full-text scope; authorization withheld",
           "delivery": "in-progress; no release acceptance"
@@ -2389,8 +2400,9 @@
         "semanticReview": "evidence/fr/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/fr/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/fr-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
-        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
+        "next": "Compose original-font resources from the verified full-text body plan; finish other UI budgets/native bold and independent/native acceptance.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
+        "originalFontLayout": "evidence/fr/full-text-original-font-layout-002.json"
       },
       "de": {
         "processBinding": "processBinding",
@@ -2405,7 +2417,7 @@
           "glossary": "passed author review on matching 72-entry locale snapshot",
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "516 unchanged prior author-reviewed rows reused; 453 new UI occurrences author-reviewed; independent 856-row closure pending",
-          "resources": "47-table draft and 30-file initial UI draft verified; full wrapping/font/composition pending",
+          "resources": "Full-text original-font cmap coverage verified; 402/402 body blocks fit the static model, 0 unresolved overflow; all other font consumers measured only. Native bold/UI budgets/readability, composition and final acceptance pending.",
           "package": "draft components only; final package not ready",
           "runtime": "not-run for expanded full-text scope; authorization withheld",
           "delivery": "in-progress; no release acceptance"
@@ -2417,8 +2429,9 @@
         "semanticReview": "evidence/de/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/de/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/de-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
-        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
+        "next": "Compose original-font resources from the verified full-text body plan; finish other UI budgets/native bold and independent/native acceptance.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
+        "originalFontLayout": "evidence/de/full-text-original-font-layout-002.json"
       },
       "ja": {
         "processBinding": "processBinding",
@@ -2681,7 +2694,7 @@
           "glossary": "passed author review on matching 72-entry Filipino snapshot",
           "translate-edit": "passed author draft for all 969 visible text occurrences",
           "editorial": "969-row author semantic coverage; 25 corrections applied; 945-row independent closure pending",
-          "resources": "47-table draft and 30-file initial UI draft verified; full Filipino glyph/diacritic/font-role/block-layout/wrapping composition pending",
+          "resources": "Full-text original-font cmap coverage verified; 400/402 body blocks fit the static model, 2 unresolved overflow; all other font consumers measured only. Native bold/UI budgets/readability, composition and final acceptance pending.",
           "package": "separate draft components; final package not ready",
           "runtime": "not-run for this corpus; authorization withheld",
           "delivery": "in-progress; no release acceptance"
@@ -2693,7 +2706,8 @@
         "semanticReview": "evidence/fil/cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/fil/cycle-001/closure/manifest.json",
         "tablePack": "build/fil-full-text-draft-001",
-        "next": "Continue remaining 4 locales, beginning with el; finish Filipino independent review, full font/block-layout/wrapping resources and native acceptance."
+        "next": "Repair the measured full-block overflow without omitting meaning, then refresh affected resources/closures and compose full native package.",
+        "originalFontLayout": "evidence/fil/full-text-original-font-layout-002.json"
       },
       "el": {
         "processBinding": "processBinding",
@@ -2789,7 +2803,7 @@
           "glossary": "passed author review on matching 72-entry Swahili snapshot",
           "translate-edit": "passed author draft for all 969 visible text occurrences",
           "editorial": "969-row author semantic coverage; 24 corrections applied; 966-row independent closure pending",
-          "resources": "47-table draft and 30-file initial UI draft verified; all authored text NFC, full Swahili glyph/font-role/layout composition pending",
+          "resources": "Full-text original-font cmap coverage verified; 401/402 body blocks fit the static model, 1 unresolved overflow; all other font consumers measured only. Native bold/UI budgets/readability, composition and final acceptance pending.",
           "package": "separate draft components; final package not ready",
           "runtime": "not-run for this corpus; authorization withheld",
           "delivery": "in-progress; no release acceptance"
@@ -2801,7 +2815,8 @@
         "semanticReview": "evidence/sw/cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/sw/cycle-001/closure/manifest.json",
         "tablePack": "build/sw-full-text-draft-001",
-        "next": "All locale drafts complete; inspect full-corpus resource/packaging gaps. Finish Swahili independent review, full glyph/font/layout resources and native acceptance."
+        "next": "Repair the measured full-block overflow without omitting meaning, then refresh affected resources/closures and compose full native package.",
+        "originalFontLayout": "evidence/sw/full-text-original-font-layout-002.json"
       },
       "ru": {
         "processBinding": "processBinding",
@@ -2837,12 +2852,22 @@
       "unstarted": [],
       "method": "One locale at a time; complete target-bound special decisions before ordinary new UI or dialogue batches.",
       "nextLocale": null,
-      "nextAction": "Complete independent review when separate reviewers are authorized; retain original fonts where full-role cmap coverage permits, prepare exact missing glyph resources for the other locales, then validate all roles/layout and combined packages."
+      "nextAction": "Use fresh read-only Codex CLI sessions for independent review. Repair 3 known body overflows (2 Filipino, 1 Swahili) without losing meaning, then update affected artifacts/closures. Continue glyph extensions for the other 15 locales and combined packaging."
     },
     "independentReviewQueue": "evidence/independent-review-queue-2026-10-24-001.json",
     "closureRefreshReceipt": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
     "fontCoverageInventory": "evidence/full-text-font-coverage-2026-10-24-001.json",
-    "fontCoverageVerification": "evidence/full-text-font-coverage-check-2026-10-24-001.json"
+    "fontCoverageVerification": "evidence/full-text-font-coverage-check-2026-10-24-001.json",
+    "originalFontLayoutSummary": "evidence/full-text-original-font-layout-2026-10-24-001.json",
+    "independentReviewExecution": {
+      "method": "Fresh Codex CLI exec sessions, not collaboration subagents",
+      "authorization": "Owner explicitly selected CLI instead of agents on 2026-10-24; covers independent review of all 30 locales.",
+      "model": "configured gpt-6.1-sol",
+      "reasoning": "configured medium",
+      "serviceTier": "configured default",
+      "constraints": "Read-only source review; no inherited conversation, multi_agent disabled, no game/browser/production actions, findings returned to coordinator; only coordinator changes wording and commits.",
+      "status": "CLI installed and authenticated; preparing bounded assignments"
+    }
   },
   "validatorRepair": {
     "evidence": "evidence/zh/static-validation-001/report.json",

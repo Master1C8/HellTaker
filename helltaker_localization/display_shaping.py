@@ -11,7 +11,8 @@ from fontTools.unicodedata import script
 
 LOCALES = {'ar': ('rtl', 'Arab'), 'fa': ('rtl', 'Arab'),
            'he': ('rtl', 'Hebr'), 'hi': ('ltr', 'Deva'), 'th': ('ltr', 'Thai'),
-           'ru': ('ltr', 'Cyrl'), 'fr': ('ltr', 'Latn'), 'es': ('ltr', 'Latn'), 'es-419': ('ltr', 'Latn'), 'de': ('ltr', 'Latn'), 'it': ('ltr', 'Latn'), 'pt-BR': ('ltr', 'Latn'), 'nl': ('ltr', 'Latn'), 'pl': ('ltr', 'Latn'), 'cs': ('ltr', 'Latn'), 'ro': ('ltr', 'Latn'), 'hu': ('ltr', 'Latn'), 'tr': ('ltr', 'Latn')}
+           'ru': ('ltr', 'Cyrl'), 'fr': ('ltr', 'Latn'), 'es': ('ltr', 'Latn'), 'es-419': ('ltr', 'Latn'), 'de': ('ltr', 'Latn'), 'it': ('ltr', 'Latn'), 'pt-BR': ('ltr', 'Latn'), 'nl': ('ltr', 'Latn'), 'pl': ('ltr', 'Latn'), 'cs': ('ltr', 'Latn'), 'ro': ('ltr', 'Latn'), 'hu': ('ltr', 'Latn'), 'tr': ('ltr', 'Latn'),
+           'id': ('ltr', 'Latn'), 'fil': ('ltr', 'Latn'), 'sw': ('ltr', 'Latn')}
 
 PARAGRAPH_SEPARATORS = '\n\r\v\f\x85\u2028\u2029\x1c\x1d\x1e'
 
