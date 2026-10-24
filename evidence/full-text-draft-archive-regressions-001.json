@@ -1,0 +1,27 @@
+{
+  "status": "All 30 delivered locale archives and aggregate hashes verified; positive and four negative/failure controls passed",
+  "deliveryReceiptSha256": "bd7ce8f6a994639e92be9a4c178db9956f573dfda8cc2bd2767874a62a0081b0",
+  "aggregateSha256": "16f3a3a05719fcd7675b3b55a6af869cc4d1e6d895196323497ced0953ddfec7",
+  "controls": [
+    {
+      "case": "payload corruption with valid ZIP CRC",
+      "result": "rejected at member SHA boundary",
+      "member": "payload/local/1.json"
+    },
+    {
+      "case": "actual valid locale ZIP plus unsafe path",
+      "result": "rejected at member-path boundary"
+    },
+    {
+      "case": "existing archive destination",
+      "result": "rejected without changing original bytes"
+    },
+    {
+      "case": "failure after first archive member write",
+      "result": "no published ZIP; task-owned temporary removed; no whole-directory transaction claim"
+    }
+  ],
+  "boundary": "Actual archive content, CRC, member paths/hashes and exclusive publication; not game rendering or installation",
+  "gameLaunched": false,
+  "gameWrites": false
+}

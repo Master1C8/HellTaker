@@ -1,0 +1,317 @@
+{
+  "format": "helltaker-all-locales-static-draft-index-v1",
+  "steamBuildId": "6791993",
+  "sourceCodeCommit": "082d611df7a684b78791688309ae340915a7ceea",
+  "currentNativeState": "evidence/full-text-native-current-2026-10-24-001.json",
+  "currentNativeStateSha256": "0e6370b853243a5d9a477f6ee5166b626743537fd69889bc2e9ee3f878538355",
+  "locales": {
+    "es": {
+      "archive": "Helltaker-6791993-es-text-draft.zip",
+      "sha256": "369c0a8a1f16c668257de7c438b14a5eb28f3642a1eebe123c5f7e7bcd9de579",
+      "bytes": 1251775,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/es-full-text-native-003",
+      "nativeCandidateSha256": "00a63c40a7586843dd04d9d2aa4a1fc3c48998211b9adb0d41ebde86c38e7dd0",
+      "editorialReceiptSha256": "7747c5ccdff063f6160272d0324f87fb9a9d4d4d1cb6ba25ef53b4952ab79f4a"
+    },
+    "es-419": {
+      "archive": "Helltaker-6791993-es-419-text-draft.zip",
+      "sha256": "fe97f19c12642385126bccbde7f8be7fddeb4e2f3185520ad491fb2c0e1a7242",
+      "bytes": 1251987,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/es-419-full-text-native-003",
+      "nativeCandidateSha256": "6b69fff90084ce551c1dbf7e4fd99947246c1a3768a5e65d4ea1a17cebb89db4",
+      "editorialReceiptSha256": "5b1b2d1f069d8638c9eb2937081ead47c7c8807984e6257194a83133894647f6"
+    },
+    "pt-BR": {
+      "archive": "Helltaker-6791993-pt-BR-text-draft.zip",
+      "sha256": "dbce5fbc61eccc6a87e97553d6c26eec2ef299569ed8175c6b823ee27e804a1b",
+      "bytes": 1250743,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/pt-BR-full-text-native-003",
+      "nativeCandidateSha256": "e7a3bfeb2893d56784c0f7d0bc4aea886e6463783704a516760a40972c522bd7",
+      "editorialReceiptSha256": "15ff2f1bc88196a69d35dbc7bbfed6f7fbb11b301d9bea40ead5f6b4bc93bc4d"
+    },
+    "de": {
+      "archive": "Helltaker-6791993-de-text-draft.zip",
+      "sha256": "2a114ec165ba8b38ca40f7702dd478e330d011ca933a439eb6ec0e697749ec73",
+      "bytes": 1254349,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/de-full-text-native-003",
+      "nativeCandidateSha256": "e58526aa72e55bd92a8bc1de38904e2a5ecc0e40c3edc6fbe87a181db252cbf4",
+      "editorialReceiptSha256": "a73dde6b768f5281d3a6fd28c3d79e7eecdabccbf9e5968853c13af10fb422a2"
+    },
+    "fr": {
+      "archive": "Helltaker-6791993-fr-text-draft.zip",
+      "sha256": "394c5e51b5f87c4227ffbb15163b206de1e8325c63f97f32869fde1c2ad02bd4",
+      "bytes": 1256108,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/fr-full-text-native-003",
+      "nativeCandidateSha256": "7d3ced2cdf23fbfb99f9b9e9d07ac9c28af96ca7bccb38230c8094c7319206b6",
+      "editorialReceiptSha256": "f3bff1496d90579fb9d361af6dea5f62ea9d2892899f3e2f63b95e9437c051ef"
+    },
+    "tr": {
+      "archive": "Helltaker-6791993-tr-text-draft.zip",
+      "sha256": "eaf0288a10edddf9ce9f2d2da2397623233c419aaab7dfc89633de57809dde6e",
+      "bytes": 1253094,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/tr-full-text-native-003",
+      "nativeCandidateSha256": "537a82539cd03bf6edb58df6003ca159c64a5f568dd5edb984e22f792c26d4b7",
+      "editorialReceiptSha256": "13facca1a026684a76c94ea111bea6a642fc5dc09e537744176e2588d7967b18"
+    },
+    "pl": {
+      "archive": "Helltaker-6791993-pl-text-draft.zip",
+      "sha256": "e7400a5ecf827bb30295b3f9078d99622750e3ca049773aacabcd17adb1f93f3",
+      "bytes": 1255266,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/pl-full-text-native-003",
+      "nativeCandidateSha256": "5cf73bd2c325b2cd52aade0963f6c522a50983b829a93959b231bbf7188ed934",
+      "editorialReceiptSha256": "1f2be786ddc2e818c04cc537ec83bd2571baa1a3f425a63c8047f51806f256c3"
+    },
+    "it": {
+      "archive": "Helltaker-6791993-it-text-draft.zip",
+      "sha256": "c6c025f4c77b565a8799374427f230c864603ece81e8dea740c335f6b9754f6a",
+      "bytes": 1252286,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/it-full-text-native-003",
+      "nativeCandidateSha256": "57b78b282c79057eac0d28ae9add09432d4db7244ff9e80be06b7b0607fc9954",
+      "editorialReceiptSha256": "4c8231d88033763bf19d92cfb7a9cd0ac1c1e99e6c20e4a17b5c5aa87087d8d5"
+    },
+    "id": {
+      "archive": "Helltaker-6791993-id-text-draft.zip",
+      "sha256": "50aa08a7f8ad0649d9629d660e183fcf9eb861528a7ef0d8faa5bcd2804b41cf",
+      "bytes": 1248472,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/id-full-text-native-003",
+      "nativeCandidateSha256": "c62de1c802ae958702696257f08c91d1a615f8fc935ef34a530cd7e0a3076bfa",
+      "editorialReceiptSha256": "b38d9426f4755e8d33278758d346828f9230415e71299cffdd4c03b11b06f6ac"
+    },
+    "cs": {
+      "archive": "Helltaker-6791993-cs-text-draft.zip",
+      "sha256": "1bef5bdaae5ba59663bebdfe642aa064c6b643fca563fb2d2216c9b9d29f296a",
+      "bytes": 1254165,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/cs-full-text-native-003",
+      "nativeCandidateSha256": "b67677c5b7181dcfc04a30a950d65c67cbd520d20b23368f2e5d9c55ce097fd6",
+      "editorialReceiptSha256": "7741994b1a5bb77e867395e8908a09681e2cf4379b32d52ab9822d4023a3d091"
+    },
+    "hu": {
+      "archive": "Helltaker-6791993-hu-text-draft.zip",
+      "sha256": "e4d7f7937defd4bbd497eb19903f7ae151d65460d9c358aa9724ccb929abb02a",
+      "bytes": 1254652,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/hu-full-text-native-003",
+      "nativeCandidateSha256": "926e818894bc95abf6dc2a746a7f15e19c0d32ff6e08c5f94b7c5acfa16201ab",
+      "editorialReceiptSha256": "f46e45744f801eed2eed4d43d66ae9d50adc10ca60650e720f48f523c9dc9d16"
+    },
+    "nl": {
+      "archive": "Helltaker-6791993-nl-text-draft.zip",
+      "sha256": "4a05555ebb005e14b2301c5d183561ef7a6bc280801f914fb611d450d85ba219",
+      "bytes": 1251305,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/nl-full-text-native-003",
+      "nativeCandidateSha256": "7544311a915f87fbd9b302a7021794fb27ccc5513df506b621b4816baa977f82",
+      "editorialReceiptSha256": "da2ddbd02dbb48e015b3df9a81b75efa28447383ff1902ca5d2e31aae91e70aa"
+    },
+    "ro": {
+      "archive": "Helltaker-6791993-ro-text-draft.zip",
+      "sha256": "bd38e20e336e07b14053caaf8e72eead6b756e764114ac4548819d225376bbe5",
+      "bytes": 1253086,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/ro-full-text-native-003",
+      "nativeCandidateSha256": "6b55d459e6e4403d93a642bd90eb4e9bd7f0c3330e0fab62921b90ab9865f1ce",
+      "editorialReceiptSha256": "107dc4f38d2a208f3d548ee3e87f8eea06389d30b330509ee7d42dc8dbe569c4"
+    },
+    "fil": {
+      "archive": "Helltaker-6791993-fil-text-draft.zip",
+      "sha256": "8b986987cffccdd85fe314667ed7f4d242f4f801a5b208a69715503a00566743",
+      "bytes": 1251967,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/fil-full-text-native-004",
+      "nativeCandidateSha256": "adab5844809738db4ec813ecfb1ea2c5df8d26a46d6130c2f7a3af1cbbe67b55",
+      "editorialReceiptSha256": "8e976eff921a3a3192ade9aa594a49b8b1ed676f165c5e622b21b25aa16d2f36"
+    },
+    "sw": {
+      "archive": "Helltaker-6791993-sw-text-draft.zip",
+      "sha256": "b16f39e33d3b67186b870f9c20afdd9d611bde53e263ee31f393de008de760e0",
+      "bytes": 1248882,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/sw-full-text-native-004",
+      "nativeCandidateSha256": "6502833f172f083a48f10a38bd0403ca5a38eadf7a40e955705c8fd007b56779",
+      "editorialReceiptSha256": "4c3656a6c051674dbb5194dd6558cd011aef604d846603cce057d8ebb2bf8831"
+    },
+    "ru": {
+      "archive": "Helltaker-6791993-ru-text-draft.zip",
+      "sha256": "c4fc450cab94996e5e6442a190705d532595919f996af3b8e97e3250ffc635ab",
+      "bytes": 1272062,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/ru-full-text-native-001",
+      "nativeCandidateSha256": "390c5fc49291165469705fb5951d544e238ab5c37e171a429bd0c93c11b237f2",
+      "editorialReceiptSha256": "9cd443aedd94265c929c7b1bad6ad8ed7aabb32baa873385981fcbc66d00c7bd"
+    },
+    "uk": {
+      "archive": "Helltaker-6791993-uk-text-draft.zip",
+      "sha256": "df0ba119b83165d9c80e228bf401a6ceafe9094bbf513070694a5dfeea4a81d3",
+      "bytes": 1271628,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/uk-full-text-native-001",
+      "nativeCandidateSha256": "90875fba438921aa29e4bb335b6356bcdb3245c8e3a55284f29c97fbb867bea7",
+      "editorialReceiptSha256": "9c81b4708dba2aaae3cabb417307bf9429c3dfe420fd3d2cdff0c0f55d55e904"
+    },
+    "bg": {
+      "archive": "Helltaker-6791993-bg-text-draft.zip",
+      "sha256": "15eb97aa77e5775d816151fca4c0161ec7d451479a529ab04fdf660cbe21de7c",
+      "bytes": 1271472,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/bg-full-text-native-001",
+      "nativeCandidateSha256": "c569215ea8568ff4150b0326623581657585a82f3d5e89b323716206271a24a4",
+      "editorialReceiptSha256": "281985244826e0e595578c39499ece4f041d059cb10d61c6ec68248d719f790e"
+    },
+    "sr": {
+      "archive": "Helltaker-6791993-sr-text-draft.zip",
+      "sha256": "45886314c19cd9f13be169f01fcae93b023cf0b21fa6d2cd49c748b9bd6512ed",
+      "bytes": 1268812,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/sr-full-text-native-001",
+      "nativeCandidateSha256": "dba05495ed1a4a8c3454d3c8243dd6039e39ac3621ee19c66ee9b35ffb6b7083",
+      "editorialReceiptSha256": "773860809e376a6e0e2effbd851c3cb494e7c8ce6336f50dcac8f3de512642ec"
+    },
+    "el": {
+      "archive": "Helltaker-6791993-el-text-draft.zip",
+      "sha256": "bb1d1b16c1c01ce47343d09d6bf9681c6c3e4a9931d9d162fee0133c7ba90776",
+      "bytes": 1278150,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/el-full-text-native-002",
+      "nativeCandidateSha256": "d45e9e98fa5ae571d07067714aad48f553a618e5f9e936766d4b7f1e06bcafa9",
+      "editorialReceiptSha256": "244be1a131e61ebabe384bc7a44be0b76b0b003026dbc2e60a3b7c8aacbfa047"
+    },
+    "vi": {
+      "archive": "Helltaker-6791993-vi-text-draft.zip",
+      "sha256": "db87acee11b3915358e373ebe89ed2355f4951ec8a289587f9d4aaee37d6f113",
+      "bytes": 1262334,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/vi-full-text-native-002",
+      "nativeCandidateSha256": "00b689f4df981007c3549f9799ca9c3b1930cad20ee7c2c5b5c87fcf46127b1e",
+      "editorialReceiptSha256": "8ea6fe5e4b20963503b1d1ad0de9fca15cc60a2491573f943c6c73f91bd7df43"
+    },
+    "zh": {
+      "archive": "Helltaker-6791993-zh-text-draft.zip",
+      "sha256": "2fab70a37dc7763004cb82f2e6e112c1dd5fe70ce3a4fdcc369eb5fdad295f36",
+      "bytes": 1432458,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/zh-full-text-native-001",
+      "nativeCandidateSha256": "84713a26adc8f378242582ee4f51fd744d31eb6093952a2693003ff18d8a4c6e",
+      "editorialReceiptSha256": "eff036500f9e12830f2b9d997db6d571a8b30a3a718fa27ebfc32d6e3f347bf1"
+    },
+    "zh-TW": {
+      "archive": "Helltaker-6791993-zh-TW-text-draft.zip",
+      "sha256": "e9622b2566b3ebef4dfc50a17d94fc933b3dec81545253c2dd2ceeada39354a6",
+      "bytes": 1451503,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/zh-TW-full-text-native-001",
+      "nativeCandidateSha256": "6c2d19a72e9bc1f999b1f77322daf0c43f2ec98d23995a1fb4265050b1af8e59",
+      "editorialReceiptSha256": "62ba2ae12e51bf2731001ff626bf266011a858a8d4a38be4cb9ba9ceb813ce60"
+    },
+    "ja": {
+      "archive": "Helltaker-6791993-ja-text-draft.zip",
+      "sha256": "fdd290edb9c4bb170c0cbd787d660c67d21d58347d5e3ec167d472acecdf6dcd",
+      "bytes": 1391429,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/ja-full-text-native-001",
+      "nativeCandidateSha256": "467041f2c4330f5664eecdaff8e857f7d5faae95380e3e17694db81e123a6191",
+      "editorialReceiptSha256": "95c35b9c7a78d4ca78545889f3663f3122e7de0dadc240070ad640f52d5f56a9"
+    },
+    "ko": {
+      "archive": "Helltaker-6791993-ko-text-draft.zip",
+      "sha256": "7f3c458094aee2b208e1362cdc2e2a1630bac16b0ec581c785110b55b9a5fb2e",
+      "bytes": 1312326,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/ko-full-text-native-001",
+      "nativeCandidateSha256": "e23c62277df7c952034e9f41a6a392a522943c158002cfe706ffd2cc3d1f2153",
+      "editorialReceiptSha256": "7ac011c67a14ac71c304431a25e3c67f1e9fd1543c316f2a43ab85dc38f904a3"
+    },
+    "fa": {
+      "archive": "Helltaker-6791993-fa-text-draft.zip",
+      "sha256": "40047f8d06ef472437ff949a06bcf0ffe8b629d42697f445349bb012fe5c8275",
+      "bytes": 1489081,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/fa-full-text-native-001",
+      "nativeCandidateSha256": "f02d45dfd7b2e0bd54549fa4ea869ae4a6d61e599b177edb5a47c5265ecc7651",
+      "editorialReceiptSha256": "2dd852be7a693ec45e28062096fbe0c935c5bfff5260783e80843a82ca06ecb1"
+    },
+    "ar": {
+      "archive": "Helltaker-6791993-ar-text-draft.zip",
+      "sha256": "ecae1312655f3e3fe51ea99b9e09884a533f8f8b4109096f38de0f7c5784c5f0",
+      "bytes": 1432973,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/ar-full-text-native-002",
+      "nativeCandidateSha256": "8bfe29c22692770fde4abd529274786a18607ccf9c1a505992436a7677d5696a",
+      "editorialReceiptSha256": "870f16e68b1487da28879010b817817784f4a45f4cf8443918b88157834d8a6a"
+    },
+    "he": {
+      "archive": "Helltaker-6791993-he-text-draft.zip",
+      "sha256": "8966c1e06df15624b964a0aaf7e9d2431235f79dc2b206a2c4579bc62ab2f0f5",
+      "bytes": 1354306,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/he-full-text-native-001",
+      "nativeCandidateSha256": "c233a977e05088297fb6709d491051ddf4346105da2a9c57fa8c958df995778d",
+      "editorialReceiptSha256": "f094635bcd6635b252a5ebdbcb25b38fcba4abaaf0eb0e87f5dbb313a713143f"
+    },
+    "hi": {
+      "archive": "Helltaker-6791993-hi-text-draft.zip",
+      "sha256": "cd64ef6f2588346f2af918671f5cce244f7915b7d3dfaa8412e0457d2617fba3",
+      "bytes": 1546039,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/hi-full-text-native-001",
+      "nativeCandidateSha256": "6e8c7a0b64eeb092e586e167a788393c2a5c91f5712c09c9ff5fb6141d85c5fb",
+      "editorialReceiptSha256": "15ef4987ab1f6d887f7133f06dea0de96f52e4ccda4beaca9a9d31910b43fecd"
+    },
+    "th": {
+      "archive": "Helltaker-6791993-th-text-draft.zip",
+      "sha256": "4ce2b543ac12d0bfd513cf82ca290234372664d28af5d99cbe575c0054803047",
+      "bytes": 1465224,
+      "payloadFiles": 79,
+      "authoredVisibleFields": 969,
+      "candidate": "build/th-full-text-native-001",
+      "nativeCandidateSha256": "05e3da1fba696c6b08966d00ede162599a39e4d75103e1eb9245c3ed4f5a0aca",
+      "editorialReceiptSha256": "1d573adb8d7453c21593ac8bd481a92661d6978c1aa953d1b89bffb9912b6b0b"
+    }
+  },
+  "counts": {
+    "locales": 30,
+    "authoredVisibleFields": 29070,
+    "completeBodyBlocks": 12060
+  },
+  "status": "All 30 static draft archives verified; final in-game acceptance deferred",
+  "releaseReady": false,
+  "texturesChanged": false
+}

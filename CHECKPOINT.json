@@ -179,7 +179,7 @@
       "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
     }
   },
-  "activeWork": "All 29070 visible text fields authored; all 30 independent editorial gates clean after 39 fresh CLI sessions. All 30 combined static native candidates and full-role resources verified. Package static drafts; final native/UI/platform acceptance deferred. Original textures unchanged; no game launch.",
+  "activeWork": "All 30 locales and 29070 authored text fields complete; 39 independent CLI sessions reconciled clean; full-role resources and all 30 combined static native drafts verified, packaged and delivered. Final native/UI/platform acceptance explicitly deferred by owner. Original textures unchanged; no final payload installed or launched.",
   "glossaryLocaleStatus": {
     "status": "passed",
     "source": "en",
@@ -2002,7 +2002,7 @@
     "locales": {
       "id": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "582f2a18d6f60377e52dcd3b51034cc35b2c571e28736f2881d2df18efdae0b7",
@@ -2014,9 +2014,9 @@
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/id/wording.json",
         "target": "translations/id/translation.json",
@@ -2025,7 +2025,7 @@
         "semanticReview": "evidence/id/cycle-002/semantic-review.json",
         "independentReviewClosure": "evidence/id/cycle-002/independent-delta-002/manifest.json",
         "tablePack": "build/id-full-text-draft-002",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "originalFontLayout": "evidence/id/full-text-original-font-layout-003.json",
         "independentEditorial": {
@@ -2039,11 +2039,13 @@
         "nativeCurrent": "build/id-full-text-native-003",
         "nativeCurrentEvidence": "evidence/id/full-text-native-original-font-003.json",
         "resourceMechanism": "original fonts, logical inline strings and appended complete body rows",
-        "currentLayout": "evidence/id/full-text-original-font-layout-005.json"
+        "currentLayout": "evidence/id/full-text-original-font-layout-005.json",
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-id-text-draft.zip",
+        "archiveSha256": "50aa08a7f8ad0649d9629d660e183fcf9eb861528a7ef0d8faa5bcd2804b41cf"
       },
       "zh": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "5b57da5c89d6d494d7c2e52c1f0228dfe9e4e04a61ad7756584b6cd91c4e952e",
@@ -2055,9 +2057,9 @@
           "translate-edit": "passed author draft for all 969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/zh/wording.json",
         "target": "translations/zh/translation.json",
@@ -2066,7 +2068,7 @@
         "semanticReview": "evidence/zh/cycle-002/semantic-review.json",
         "independentReviewClosure": "evidence/zh/cycle-002/independent-delta-002/manifest.json",
         "tablePack": "build/zh-full-text-draft-002",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "independentEditorial": {
           "status": "clean pinned current closure/delta; native acceptance deferred",
@@ -2077,11 +2079,13 @@
         "nativeCurrent": "build/zh-full-text-native-001",
         "nativeCurrentEvidence": "evidence/zh/full-text-native-extended-font-001.json",
         "resourceMechanism": "original glyphs retained with full-role missing-glyph extensions",
-        "currentLayout": "evidence/zh/full-text-extended-font-layout-001.json"
+        "currentLayout": "evidence/zh/full-text-extended-font-layout-001.json",
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-zh-text-draft.zip",
+        "archiveSha256": "2fab70a37dc7763004cb82f2e6e112c1dd5fe70ce3a4fdcc369eb5fdad295f36"
       },
       "es": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "1cbbc9fd0c7a68706979073cd289e66a4cc6ff4cab5081a92fd6971a00815ccf",
@@ -2093,9 +2097,9 @@
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/es/wording.json",
         "target": "translations/es/translation.json",
@@ -2104,7 +2108,7 @@
         "semanticReview": "evidence/es/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/es/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/es-full-text-draft-001",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "originalFontLayout": "evidence/es/full-text-original-font-layout-002.json",
         "independentEditorial": {
@@ -2118,11 +2122,13 @@
         "nativeCurrent": "build/es-full-text-native-003",
         "nativeCurrentEvidence": "evidence/es/full-text-native-original-font-003.json",
         "resourceMechanism": "original fonts, logical inline strings and appended complete body rows",
-        "currentLayout": "evidence/es/full-text-original-font-layout-005.json"
+        "currentLayout": "evidence/es/full-text-original-font-layout-005.json",
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-es-text-draft.zip",
+        "archiveSha256": "369c0a8a1f16c668257de7c438b14a5eb28f3642a1eebe123c5f7e7bcd9de579"
       },
       "es-419": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "6d2031041fc0e9fa0703cfafdf2465017c8a56310f364b8fc8e7430870f9c6ce",
@@ -2134,9 +2140,9 @@
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/es-419/wording.json",
         "target": "translations/es-419/translation.json",
@@ -2145,7 +2151,7 @@
         "semanticReview": "evidence/es-419/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/es-419/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/es-419-full-text-draft-001",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "originalFontLayout": "evidence/es-419/full-text-original-font-layout-002.json",
         "independentEditorial": {
@@ -2159,11 +2165,13 @@
         "nativeCurrent": "build/es-419-full-text-native-003",
         "nativeCurrentEvidence": "evidence/es-419/full-text-native-original-font-003.json",
         "resourceMechanism": "original fonts, logical inline strings and appended complete body rows",
-        "currentLayout": "evidence/es-419/full-text-original-font-layout-005.json"
+        "currentLayout": "evidence/es-419/full-text-original-font-layout-005.json",
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-es-419-text-draft.zip",
+        "archiveSha256": "fe97f19c12642385126bccbde7f8be7fddeb4e2f3185520ad491fb2c0e1a7242"
       },
       "pt-BR": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "57da7be8a1baf90ae1b5ee0bafce11cefca2b6ba58476338c44887847f46217b",
@@ -2175,9 +2183,9 @@
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/pt-BR/wording.json",
         "target": "translations/pt-BR/translation.json",
@@ -2186,7 +2194,7 @@
         "semanticReview": "evidence/pt-BR/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/pt-BR/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/pt-BR-full-text-draft-001",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "originalFontLayout": "evidence/pt-BR/full-text-original-font-layout-002.json",
         "independentEditorial": {
@@ -2200,11 +2208,13 @@
         "nativeCurrent": "build/pt-BR-full-text-native-003",
         "nativeCurrentEvidence": "evidence/pt-BR/full-text-native-original-font-003.json",
         "resourceMechanism": "original fonts, logical inline strings and appended complete body rows",
-        "currentLayout": "evidence/pt-BR/full-text-original-font-layout-005.json"
+        "currentLayout": "evidence/pt-BR/full-text-original-font-layout-005.json",
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-pt-BR-text-draft.zip",
+        "archiveSha256": "dbce5fbc61eccc6a87e97553d6c26eec2ef299569ed8175c6b823ee27e804a1b"
       },
       "it": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "7dfe89447887789cda1d56f6a471237c77586a40adfb94526be3d2a010ffac8d",
@@ -2216,9 +2226,9 @@
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/it/wording.json",
         "target": "translations/it/translation.json",
@@ -2227,7 +2237,7 @@
         "semanticReview": "evidence/it/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/it/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/it-full-text-draft-001",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "originalFontLayout": "evidence/it/full-text-original-font-layout-002.json",
         "nativeCandidate": "build/it-full-text-native-001",
@@ -2241,11 +2251,13 @@
           "status": "clean pinned current closure/delta; native acceptance deferred",
           "report": "evidence/cli-editorial-review-001/it/report.json",
           "validation": "evidence/cli-editorial-review-001/it/coordinator-validation.json"
-        }
+        },
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-it-text-draft.zip",
+        "archiveSha256": "c6c025f4c77b565a8799374427f230c864603ece81e8dea740c335f6b9754f6a"
       },
       "nl": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "c63c4281ee886ad8ff599a0ebe4fdf1640ddda5122829729e4b38dd92be5ef5a",
@@ -2257,9 +2269,9 @@
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/nl/wording.json",
         "target": "translations/nl/translation.json",
@@ -2268,7 +2280,7 @@
         "semanticReview": "evidence/nl/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/nl/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/nl-full-text-draft-001",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "originalFontLayout": "evidence/nl/full-text-original-font-layout-002.json",
         "nativeCandidate": "build/nl-full-text-native-001",
@@ -2282,11 +2294,13 @@
           "status": "clean pinned current closure/delta; native acceptance deferred",
           "report": "evidence/cli-editorial-review-001/nl/report.json",
           "validation": "evidence/cli-editorial-review-001/nl/coordinator-validation.json"
-        }
+        },
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-nl-text-draft.zip",
+        "archiveSha256": "4a05555ebb005e14b2301c5d183561ef7a6bc280801f914fb611d450d85ba219"
       },
       "pl": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "26ce6a693af7db212e4bd5a8b2fc3a40300819518165cd845af4783cbbdfc003",
@@ -2298,9 +2312,9 @@
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/pl/wording.json",
         "target": "translations/pl/translation.json",
@@ -2309,7 +2323,7 @@
         "semanticReview": "evidence/pl/full-text-cycle-002/semantic-review.json",
         "independentReviewClosure": "evidence/pl/full-text-cycle-002/independent-delta/manifest.json",
         "tablePack": "build/pl-full-text-draft-002",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "originalFontLayout": "evidence/pl/full-text-original-font-layout-002.json",
         "independentEditorial": {
@@ -2323,11 +2337,13 @@
         "nativeCurrent": "build/pl-full-text-native-003",
         "nativeCurrentEvidence": "evidence/pl/full-text-native-original-font-003.json",
         "resourceMechanism": "original fonts, logical inline strings and appended complete body rows",
-        "currentLayout": "evidence/pl/full-text-original-font-layout-005.json"
+        "currentLayout": "evidence/pl/full-text-original-font-layout-005.json",
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-pl-text-draft.zip",
+        "archiveSha256": "e7400a5ecf827bb30295b3f9078d99622750e3ca049773aacabcd17adb1f93f3"
       },
       "cs": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "b962b86734cec3c8bb0ca2ad0ee8c75ee720bdd5c078d4975b118cb64c75002a",
@@ -2339,9 +2355,9 @@
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/cs/wording.json",
         "target": "translations/cs/translation.json",
@@ -2350,7 +2366,7 @@
         "semanticReview": "evidence/cs/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/cs/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/cs-full-text-draft-001",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "originalFontLayout": "evidence/cs/full-text-original-font-layout-002.json",
         "nativeCandidate": "build/cs-full-text-native-001",
@@ -2364,11 +2380,13 @@
           "status": "clean pinned current closure/delta; native acceptance deferred",
           "report": "evidence/cli-editorial-review-001/cs/report.json",
           "validation": "evidence/cli-editorial-review-001/cs/coordinator-validation.json"
-        }
+        },
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-cs-text-draft.zip",
+        "archiveSha256": "1bef5bdaae5ba59663bebdfe642aa064c6b643fca563fb2d2216c9b9d29f296a"
       },
       "ro": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "c58cfdee6a73998961b5ca7cc22ba62ff28c3a2d7b300616d7b7752592bb3809",
@@ -2380,9 +2398,9 @@
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/ro/wording.json",
         "target": "translations/ro/translation.json",
@@ -2391,7 +2409,7 @@
         "semanticReview": "evidence/ro/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/ro/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/ro-full-text-draft-001",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "originalFontLayout": "evidence/ro/full-text-original-font-layout-002.json",
         "nativeCandidate": "build/ro-full-text-native-001",
@@ -2405,11 +2423,13 @@
           "status": "clean pinned current closure/delta; native acceptance deferred",
           "report": "evidence/cli-editorial-review-001/ro/report.json",
           "validation": "evidence/cli-editorial-review-001/ro/coordinator-validation.json"
-        }
+        },
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-ro-text-draft.zip",
+        "archiveSha256": "bd38e20e336e07b14053caaf8e72eead6b756e764114ac4548819d225376bbe5"
       },
       "hu": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "bcca83abe588f2a09220a53a6ae2edb5779b1dc794b781fe19200e88e556e7fa",
@@ -2421,9 +2441,9 @@
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/hu/wording.json",
         "target": "translations/hu/translation.json",
@@ -2432,7 +2452,7 @@
         "semanticReview": "evidence/hu/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/hu/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/hu-full-text-draft-001",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "originalFontLayout": "evidence/hu/full-text-original-font-layout-002.json",
         "nativeCandidate": "build/hu-full-text-native-001",
@@ -2446,11 +2466,13 @@
           "status": "clean pinned current closure/delta; native acceptance deferred",
           "report": "evidence/cli-editorial-review-001/hu/report.json",
           "validation": "evidence/cli-editorial-review-001/hu/coordinator-validation.json"
-        }
+        },
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-hu-text-draft.zip",
+        "archiveSha256": "e4d7f7937defd4bbd497eb19903f7ae151d65460d9c358aa9724ccb929abb02a"
       },
       "tr": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "58137658d8448ac00e71d087bb65c24228ac4d047c55779ed46d10434673f82b",
@@ -2462,9 +2484,9 @@
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/tr/wording.json",
         "target": "translations/tr/translation.json",
@@ -2473,7 +2495,7 @@
         "semanticReview": "evidence/tr/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/tr/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/tr-full-text-draft-001",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "originalFontLayout": "evidence/tr/full-text-original-font-layout-002.json",
         "independentEditorial": {
@@ -2487,11 +2509,13 @@
         "nativeCurrent": "build/tr-full-text-native-003",
         "nativeCurrentEvidence": "evidence/tr/full-text-native-original-font-003.json",
         "resourceMechanism": "original fonts, logical inline strings and appended complete body rows",
-        "currentLayout": "evidence/tr/full-text-original-font-layout-005.json"
+        "currentLayout": "evidence/tr/full-text-original-font-layout-005.json",
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-tr-text-draft.zip",
+        "archiveSha256": "eaf0288a10edddf9ce9f2d2da2397623233c419aaab7dfc89633de57809dde6e"
       },
       "he": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "ebf8059a49599bacdf6e1600ad8b3e0ff60af48e534d9cb5458bfb1f496182ca",
@@ -2503,9 +2527,9 @@
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/he/wording.json",
         "target": "translations/he/translation.json",
@@ -2514,7 +2538,7 @@
         "semanticReview": "evidence/he/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/he/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/he-full-text-draft-001",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "editorialFinal": "evidence/he/editorial-final-001.json",
         "nativeCurrent": "build/he-full-text-native-001",
@@ -2525,11 +2549,13 @@
           "status": "clean pinned current closure/delta; native acceptance deferred",
           "report": "evidence/cli-editorial-review-001/he/report.json",
           "validation": "evidence/cli-editorial-review-001/he/coordinator-validation.json"
-        }
+        },
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-he-text-draft.zip",
+        "archiveSha256": "8966c1e06df15624b964a0aaf7e9d2431235f79dc2b206a2c4579bc62ab2f0f5"
       },
       "fr": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "152f0df28dcfbd561de486894e4ff1ed1c39f5371f27b6fb88000d21682b5813",
@@ -2541,9 +2567,9 @@
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/fr/wording.json",
         "target": "translations/fr/translation.json",
@@ -2552,7 +2578,7 @@
         "semanticReview": "evidence/fr/full-text-cycle-002/semantic-review.json",
         "independentReviewClosure": "evidence/fr/full-text-cycle-002/independent-delta/manifest.json",
         "tablePack": "build/fr-full-text-draft-002",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "originalFontLayout": "evidence/fr/full-text-original-font-layout-002.json",
         "independentEditorial": {
@@ -2566,11 +2592,13 @@
         "nativeCurrent": "build/fr-full-text-native-003",
         "nativeCurrentEvidence": "evidence/fr/full-text-native-original-font-003.json",
         "resourceMechanism": "original fonts, logical inline strings and appended complete body rows",
-        "currentLayout": "evidence/fr/full-text-original-font-layout-005.json"
+        "currentLayout": "evidence/fr/full-text-original-font-layout-005.json",
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-fr-text-draft.zip",
+        "archiveSha256": "394c5e51b5f87c4227ffbb15163b206de1e8325c63f97f32869fde1c2ad02bd4"
       },
       "de": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "0b9ed052842cc2f059c593fabd61569cc3803cfd0cc898edc90cb286ba77415a",
@@ -2582,9 +2610,9 @@
           "translate-edit": "passed author draft for 969/969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/de/wording.json",
         "target": "translations/de/translation.json",
@@ -2593,7 +2621,7 @@
         "semanticReview": "evidence/de/full-text-cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/de/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/de-full-text-draft-001",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "originalFontLayout": "evidence/de/full-text-original-font-layout-002.json",
         "independentEditorial": {
@@ -2607,11 +2635,13 @@
         "nativeCurrent": "build/de-full-text-native-003",
         "nativeCurrentEvidence": "evidence/de/full-text-native-original-font-003.json",
         "resourceMechanism": "original fonts, logical inline strings and appended complete body rows",
-        "currentLayout": "evidence/de/full-text-original-font-layout-005.json"
+        "currentLayout": "evidence/de/full-text-original-font-layout-005.json",
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-de-text-draft.zip",
+        "archiveSha256": "2a114ec165ba8b38ca40f7702dd478e330d011ca933a439eb6ec0e697749ec73"
       },
       "ja": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "365dbcdd35283a26137cac56fd14cb725ace77782605ddc647ea0355a8903e64",
@@ -2623,9 +2653,9 @@
           "translate-edit": "passed author draft for all 969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/ja/wording.json",
         "target": "translations/ja/translation.json",
@@ -2634,7 +2664,7 @@
         "semanticReview": "evidence/ja/cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/ja/cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/ja-full-text-draft-001",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "independentEditorial": {
           "status": "clean pinned current closure/delta; native acceptance deferred",
@@ -2645,11 +2675,13 @@
         "nativeCurrent": "build/ja-full-text-native-001",
         "nativeCurrentEvidence": "evidence/ja/full-text-native-extended-font-001.json",
         "resourceMechanism": "original glyphs retained with full-role missing-glyph extensions",
-        "currentLayout": "evidence/ja/full-text-extended-font-layout-001.json"
+        "currentLayout": "evidence/ja/full-text-extended-font-layout-001.json",
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-ja-text-draft.zip",
+        "archiveSha256": "fdd290edb9c4bb170c0cbd787d660c67d21d58347d5e3ec167d472acecdf6dcd"
       },
       "ko": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "329995d7a4f8149a4e63ea57e9ea6aa7a0ccd0c952c4421205dd0edcc6d462e4",
@@ -2661,9 +2693,9 @@
           "translate-edit": "passed author draft for all 969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/ko/wording.json",
         "target": "translations/ko/translation.json",
@@ -2672,7 +2704,7 @@
         "semanticReview": "evidence/ko/cycle-002/semantic-review.json",
         "independentReviewClosure": "evidence/ko/cycle-002/independent-delta/manifest.json",
         "tablePack": "build/ko-full-text-draft-002",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "independentEditorial": {
           "status": "clean pinned current closure/delta; native acceptance deferred",
@@ -2683,11 +2715,13 @@
         "nativeCurrent": "build/ko-full-text-native-001",
         "nativeCurrentEvidence": "evidence/ko/full-text-native-extended-font-001.json",
         "resourceMechanism": "original glyphs retained with full-role missing-glyph extensions",
-        "currentLayout": "evidence/ko/full-text-extended-font-layout-001.json"
+        "currentLayout": "evidence/ko/full-text-extended-font-layout-001.json",
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-ko-text-draft.zip",
+        "archiveSha256": "7f3c458094aee2b208e1362cdc2e2a1630bac16b0ec581c785110b55b9a5fb2e"
       },
       "zh-TW": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "84135f91288c1c354f1831c91530248e681a1f68a513f6188732cf78b262bad3",
@@ -2699,9 +2733,9 @@
           "translate-edit": "passed author draft for all 969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/zh-TW/wording.json",
         "target": "translations/zh-TW/translation.json",
@@ -2710,7 +2744,7 @@
         "semanticReview": "evidence/zh-TW/cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/zh-TW/cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/zh-TW-full-text-draft-001",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "editorialFinal": "evidence/zh-TW/editorial-final-001.json",
         "nativeCurrent": "build/zh-TW-full-text-native-001",
@@ -2721,11 +2755,13 @@
           "status": "clean pinned current closure/delta; native acceptance deferred",
           "report": "evidence/cli-editorial-review-001/zh-TW/report.json",
           "validation": "evidence/cli-editorial-review-001/zh-TW/coordinator-validation.json"
-        }
+        },
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-zh-TW-text-draft.zip",
+        "archiveSha256": "e9622b2566b3ebef4dfc50a17d94fc933b3dec81545253c2dd2ceeada39354a6"
       },
       "th": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "354c19aa4053fbccb2a2ab80422b48041ab1e07bb2034306e63467e7c7cb3741",
@@ -2737,9 +2773,9 @@
           "translate-edit": "passed author draft for all 969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/th/wording.json",
         "target": "translations/th/translation.json",
@@ -2748,7 +2784,7 @@
         "semanticReview": "evidence/th/cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/th/cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/th-full-text-draft-001",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "editorialFinal": "evidence/th/editorial-final-001.json",
         "nativeCurrent": "build/th-full-text-native-001",
@@ -2759,11 +2795,13 @@
           "status": "clean pinned current closure/delta; native acceptance deferred",
           "report": "evidence/cli-editorial-review-001/th/report.json",
           "validation": "evidence/cli-editorial-review-001/th/coordinator-validation.json"
-        }
+        },
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-th-text-draft.zip",
+        "archiveSha256": "4ce2b543ac12d0bfd513cf82ca290234372664d28af5d99cbe575c0054803047"
       },
       "vi": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "c58fd967df782a4d6a6407dc7b974f25d2240500b57d3188b389e31a29c5e31e",
@@ -2775,9 +2813,9 @@
           "translate-edit": "passed author draft for all 969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/vi/wording.json",
         "target": "translations/vi/translation.json",
@@ -2786,7 +2824,7 @@
         "semanticReview": "evidence/vi/cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/vi/cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/vi-full-text-draft-001",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
         "editorialFinal": "evidence/vi/editorial-final-001.json",
         "nativeCurrent": "build/vi-full-text-native-002",
@@ -2797,11 +2835,13 @@
           "status": "clean pinned current closure/delta; native acceptance deferred",
           "report": "evidence/cli-editorial-review-001/vi/report.json",
           "validation": "evidence/cli-editorial-review-001/vi/coordinator-validation.json"
-        }
+        },
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-vi-text-draft.zip",
+        "archiveSha256": "db87acee11b3915358e373ebe89ed2355f4951ec8a289587f9d4aaee37d6f113"
       },
       "uk": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "95f11826c1d9caa68e6ea5fbfaf81dfd00bdf7d2d79dbe66589b01207a166394",
@@ -2813,9 +2853,9 @@
           "translate-edit": "passed author draft for all 969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/uk/wording.json",
         "target": "translations/uk/translation.json",
@@ -2824,7 +2864,7 @@
         "semanticReview": "evidence/uk/cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/uk/cycle-001/closure/manifest.json",
         "tablePack": "build/uk-full-text-draft-001",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "editorialFinal": "evidence/uk/editorial-final-001.json",
         "nativeCurrent": "build/uk-full-text-native-001",
         "nativeCurrentEvidence": "evidence/uk/full-text-native-extended-font-001.json",
@@ -2834,11 +2874,13 @@
           "status": "clean pinned current closure/delta; native acceptance deferred",
           "report": "evidence/cli-editorial-review-001/uk/report.json",
           "validation": "evidence/cli-editorial-review-001/uk/coordinator-validation.json"
-        }
+        },
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-uk-text-draft.zip",
+        "archiveSha256": "df0ba119b83165d9c80e228bf401a6ceafe9094bbf513070694a5dfeea4a81d3"
       },
       "ar": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "32729d0c5f82c4281b3f4a557f4927ba06e411aeafe8e0ad9b8d124d7e2ec176",
@@ -2850,9 +2892,9 @@
           "translate-edit": "passed author draft for all 969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/ar/wording.json",
         "target": "translations/ar/translation.json",
@@ -2861,7 +2903,7 @@
         "semanticReview": "evidence/ar/cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/ar/cycle-001/closure/manifest.json",
         "tablePack": "build/ar-full-text-draft-001",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "editorialFinal": "evidence/ar/editorial-final-001.json",
         "nativeCurrent": "build/ar-full-text-native-002",
         "nativeCurrentEvidence": "evidence/ar/full-text-native-complex-001.json",
@@ -2871,11 +2913,13 @@
           "status": "clean pinned current closure/delta; native acceptance deferred",
           "report": "evidence/cli-editorial-review-001/ar/report.json",
           "validation": "evidence/cli-editorial-review-001/ar/coordinator-validation.json"
-        }
+        },
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-ar-text-draft.zip",
+        "archiveSha256": "ecae1312655f3e3fe51ea99b9e09884a533f8f8b4109096f38de0f7c5784c5f0"
       },
       "fa": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "2e37fe360265024f87217e67cc51a07ec2680e0e740fd55e35547cc157de6d40",
@@ -2887,9 +2931,9 @@
           "translate-edit": "passed author draft for all 969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/fa/wording.json",
         "target": "translations/fa/translation.json",
@@ -2898,7 +2942,7 @@
         "semanticReview": "evidence/fa/cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/fa/cycle-001/closure/manifest.json",
         "tablePack": "build/fa-full-text-draft-001",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "editorialFinal": "evidence/fa/editorial-final-001.json",
         "nativeCurrent": "build/fa-full-text-native-001",
         "nativeCurrentEvidence": "evidence/fa/full-text-native-complex-001.json",
@@ -2908,11 +2952,13 @@
           "status": "clean pinned current closure/delta; native acceptance deferred",
           "report": "evidence/cli-editorial-review-001/fa/report.json",
           "validation": "evidence/cli-editorial-review-001/fa/coordinator-validation.json"
-        }
+        },
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-fa-text-draft.zip",
+        "archiveSha256": "40047f8d06ef472437ff949a06bcf0ffe8b629d42697f445349bb012fe5c8275"
       },
       "hi": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "58b900fcb2591abc7ae7526806ab872382d1ee1a689a287cab93f2e50dce9bf0",
@@ -2924,9 +2970,9 @@
           "translate-edit": "passed author draft for all 969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/hi/wording.json",
         "target": "translations/hi/translation.json",
@@ -2935,7 +2981,7 @@
         "semanticReview": "evidence/hi/cycle-002/semantic-review.json",
         "independentReviewClosure": "evidence/hi/cycle-002/independent-delta/manifest.json",
         "tablePack": "build/hi-full-text-draft-002",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "editorialFinal": "evidence/hi/editorial-final-001.json",
         "nativeCurrent": "build/hi-full-text-native-001",
         "nativeCurrentEvidence": "evidence/hi/full-text-native-complex-001.json",
@@ -2945,11 +2991,13 @@
           "status": "clean pinned current closure/delta; native acceptance deferred",
           "report": "evidence/cli-editorial-review-002/hi/report.json",
           "validation": "evidence/cli-editorial-review-002/hi/coordinator-validation.json"
-        }
+        },
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-hi-text-draft.zip",
+        "archiveSha256": "cd64ef6f2588346f2af918671f5cce244f7915b7d3dfaa8412e0457d2617fba3"
       },
       "fil": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "24247744bc86654e06cfb725adffc071af078aa51aca35a374ac512e4f6316f0",
@@ -2961,9 +3009,9 @@
           "translate-edit": "passed author draft for all 969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/fil/wording.json",
         "target": "translations/fil/translation.json",
@@ -2972,7 +3020,7 @@
         "semanticReview": "evidence/fil/cycle-003/semantic-review.json",
         "independentReviewClosure": "evidence/fil/cycle-003/independent-delta/manifest.json",
         "tablePack": "build/fil-full-text-draft-003",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "originalFontLayout": "evidence/fil/full-text-original-font-layout-003.json",
         "nativeCandidate": "build/fil-full-text-native-001",
         "nativeCandidateEvidence": "evidence/fil/full-text-native-original-font-001.json",
@@ -2985,11 +3033,13 @@
           "status": "clean pinned current closure/delta; native acceptance deferred",
           "report": "evidence/cli-editorial-review-002/fil/report.json",
           "validation": "evidence/cli-editorial-review-002/fil/coordinator-validation.json"
-        }
+        },
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-fil-text-draft.zip",
+        "archiveSha256": "8b986987cffccdd85fe314667ed7f4d242f4f801a5b208a69715503a00566743"
       },
       "el": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "2be333afe9123d3cd1a0712775a88489553c223aac127c31454cc9c1ea00c69c",
@@ -3001,9 +3051,9 @@
           "translate-edit": "passed author draft for all 969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/el/wording.json",
         "target": "translations/el/translation.json",
@@ -3012,7 +3062,7 @@
         "semanticReview": "evidence/el/cycle-002/semantic-review.json",
         "independentReviewClosure": "evidence/el/cycle-002/independent-delta/manifest.json",
         "tablePack": "build/el-full-text-draft-002",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "editorialFinal": "evidence/el/editorial-final-001.json",
         "nativeCurrent": "build/el-full-text-native-002",
         "nativeCurrentEvidence": "evidence/el/full-text-native-extended-font-002.json",
@@ -3022,11 +3072,13 @@
           "status": "clean pinned current closure/delta; native acceptance deferred",
           "report": "evidence/cli-editorial-review-002/el/report.json",
           "validation": "evidence/cli-editorial-review-002/el/coordinator-validation.json"
-        }
+        },
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-el-text-draft.zip",
+        "archiveSha256": "bb1d1b16c1c01ce47343d09d6bf9681c6c3e4a9931d9d162fee0133c7ba90776"
       },
       "bg": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "2bf34c205cdcf159d65bd346909c13d51d52555508c21b7595ed7e94958f6f19",
@@ -3038,9 +3090,9 @@
           "translate-edit": "passed author draft for all 969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/bg/wording.json",
         "target": "translations/bg/translation.json",
@@ -3049,7 +3101,7 @@
         "semanticReview": "evidence/bg/cycle-002/semantic-review.json",
         "independentReviewClosure": "evidence/bg/cycle-002/closure/manifest.json",
         "tablePack": "build/bg-full-text-draft-002",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "editorialFinal": "evidence/bg/editorial-final-001.json",
         "nativeCurrent": "build/bg-full-text-native-001",
         "nativeCurrentEvidence": "evidence/bg/full-text-native-extended-font-001.json",
@@ -3059,11 +3111,13 @@
           "status": "clean pinned current closure/delta; native acceptance deferred",
           "report": "evidence/cli-editorial-review-001/bg/report.json",
           "validation": "evidence/cli-editorial-review-001/bg/coordinator-validation.json"
-        }
+        },
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-bg-text-draft.zip",
+        "archiveSha256": "15eb97aa77e5775d816151fca4c0161ec7d451479a529ab04fdf660cbe21de7c"
       },
       "sr": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "afb46e88bb3738ff0f9cd530111707e80bab7ea1b4db7d96d1059e8574aa5de9",
@@ -3075,9 +3129,9 @@
           "translate-edit": "passed author draft for all 969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/sr/wording.json",
         "target": "translations/sr/translation.json",
@@ -3086,7 +3140,7 @@
         "semanticReview": "evidence/sr/cycle-001/semantic-review.json",
         "independentReviewClosure": "evidence/sr/cycle-001/closure/manifest.json",
         "tablePack": "build/sr-full-text-draft-001",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "editorialFinal": "evidence/sr/editorial-final-001.json",
         "nativeCurrent": "build/sr-full-text-native-001",
         "nativeCurrentEvidence": "evidence/sr/full-text-native-extended-font-001.json",
@@ -3096,11 +3150,13 @@
           "status": "clean pinned current closure/delta; native acceptance deferred",
           "report": "evidence/cli-editorial-review-001/sr/report.json",
           "validation": "evidence/cli-editorial-review-001/sr/coordinator-validation.json"
-        }
+        },
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-sr-text-draft.zip",
+        "archiveSha256": "45886314c19cd9f13be169f01fcae93b023cf0b21fa6d2cd49c748b9bd6512ed"
       },
       "sw": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "74f4b64e14ac0bc225f92c9d7408d8414937039bba1f1c1c03401820d5f784c9",
@@ -3112,9 +3168,9 @@
           "translate-edit": "passed author draft for all 969 visible text occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/sw/wording.json",
         "target": "translations/sw/translation.json",
@@ -3123,7 +3179,7 @@
         "semanticReview": "evidence/sw/cycle-003/semantic-review.json",
         "independentReviewClosure": "evidence/sw/cycle-003/independent-delta/manifest.json",
         "tablePack": "build/sw-full-text-draft-003",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "originalFontLayout": "evidence/sw/full-text-original-font-layout-003.json",
         "nativeCandidate": "build/sw-full-text-native-001",
         "nativeCandidateEvidence": "evidence/sw/full-text-native-original-font-001.json",
@@ -3136,11 +3192,13 @@
           "status": "clean pinned current closure/delta; native acceptance deferred",
           "report": "evidence/cli-editorial-review-002/sw/report.json",
           "validation": "evidence/cli-editorial-review-002/sw/coordinator-validation.json"
-        }
+        },
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-sw-text-draft.zip",
+        "archiveSha256": "b16f39e33d3b67186b870f9c20afdd9d611bde53e263ee31f393de008de760e0"
       },
       "ru": {
         "processBinding": "processBinding",
-        "stage": "author and independent editorial complete; combined static native candidate verified; archive pending; runtime deferred",
+        "stage": "Author and independent editorial complete; combined static native draft packaged and verified; final native acceptance deferred",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "771b5746765482d51d266ad1f3625539e636a000259d123b5f3641c444f50aed",
@@ -3152,16 +3210,16 @@
           "translate-edit": "complete author drafts: 565 external and 404 initial native occurrences",
           "editorial": "Complete retained 969-field author coverage and clean pinned independent closure/delta evidence",
           "resources": "Full-role font/layout resources and combined macOS original-file static candidate verified; no final runtime acceptance",
-          "package": "Combined static native candidate ready for archival",
+          "package": "Verified locale ZIP and aggregate ZIP; all 79 game-relative payload files, Unicode texts, glossary, font licenses and evidence included",
           "runtime": "Final complete payload not launched; deferred by owner",
-          "delivery": "Static draft ready for archival; release acceptance pending"
+          "delivery": "Static draft delivered; final native/UI/platform acceptance deferred; releaseReady false"
         },
         "wording": "translations/ru/wording.json",
         "target": "translations/ru/translation.json",
         "initial": "translations/ru/initial-translation.json",
         "semanticReview": "evidence/ru/full-text-cycle-001/semantic-review.json",
         "tablePack": "build/ru-draft-current-01",
-        "next": "Archive verified current draft; retain explicit deferred native/UI/platform acceptance.",
+        "next": "No further authorized static work pending. Await separately authorized native/UI/platform acceptance; no game launch or foreground automation.",
         "independentReviewClosure": "evidence/ru/full-text-cycle-001/closure/manifest.json",
         "specialDecisions": "translations/ru/full-text-decisions.json",
         "independentEditorial": {
@@ -3173,7 +3231,9 @@
         "nativeCurrent": "build/ru-full-text-native-001",
         "nativeCurrentEvidence": "evidence/ru/full-text-native-extended-font-001.json",
         "resourceMechanism": "original glyphs retained with full-role missing-glyph extensions",
-        "currentLayout": "evidence/ru/full-text-extended-font-layout-001.json"
+        "currentLayout": "evidence/ru/full-text-extended-font-layout-001.json",
+        "archive": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-ru-text-draft.zip",
+        "archiveSha256": "c4fc450cab94996e5e6442a190705d532595919f996af3b8e97e3250ffc635ab"
       }
     },
     "legacyDialogueEvidence": "dialogueLocalization retains earlier subset-specific evidence; it does not establish menu/settings or full-text release acceptance.",
@@ -3182,7 +3242,7 @@
       "unstarted": [],
       "method": "One locale at a time; complete target-bound special decisions before ordinary new UI or dialogue batches.",
       "nextLocale": null,
-      "nextAction": "Package all 30 verified full-text static drafts; final native and platform acceptance explicitly deferred by owner."
+      "nextAction": "Authorized authoring, independent editorial, full-role resource composition and static archive delivery complete. Final native rendering, non-body UI budgets, synthetic bold, readability and platform acceptance deferred; no permission to launch or take focus."
     },
     "independentReviewQueue": "evidence/independent-review-queue-2026-10-24-004.json",
     "closureRefreshReceipt": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
@@ -3204,7 +3264,18 @@
     "draftBuildVerification": "evidence/all-locales-draft-build-verification-2026-10-24-004.json",
     "nativeOriginalFontCandidates": "evidence/full-text-native-original-font-candidates-2026-10-24-002.json",
     "editorialFinal": "evidence/all-locales-editorial-final-2026-10-24-001.json",
-    "nativeCurrentState": "evidence/full-text-native-current-2026-10-24-001.json"
+    "nativeCurrentState": "evidence/full-text-native-current-2026-10-24-001.json",
+    "delivery": {
+      "status": "All 30 static draft archives verified; final native/UI/platform acceptance deferred by owner",
+      "index": "evidence/full-text-draft-delivery-index-2026-10-24-001.json",
+      "receipt": "evidence/full-text-draft-delivery-2026-10-24-001.json",
+      "aggregate": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-all-30-text-drafts.zip",
+      "aggregateSha256": "16f3a3a05719fcd7675b3b55a6af869cc4d1e6d895196323497ced0953ddfec7",
+      "archiveDirectory": "dist/helltaker-6791993-text-drafts-001",
+      "sourceCodeCommit": "082d611df7a684b78791688309ae340915a7ceea",
+      "archiveRegressions": "evidence/full-text-draft-archive-regressions-001.json",
+      "releaseReady": false
+    }
   },
   "validatorRepair": {
     "evidence": "evidence/zh/static-validation-001/report.json",

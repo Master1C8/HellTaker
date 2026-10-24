@@ -13,6 +13,15 @@ independent editorial closure/delta evidence. The independent readers ran throug
 deltas); no collaboration agents were used. The coordinator adjudicated corrections
 against complete scenes and approved glossaries, then rebuilt affected resources.
 
+Delivered static drafts: `dist/helltaker-6791993-text-drafts-001/` contains 30
+locale ZIPs and `Helltaker-6791993-all-30-text-drafts.zip`. The committed index
+`evidence/full-text-draft-delivery-index-2026-10-24-001.json` records every archive
+hash and the committed source version. The delivery receipt is
+`evidence/full-text-draft-delivery-2026-10-24-001.json`; actual ZIP corruption,
+unsafe-path, exclusive destination and partial-write controls are recorded in
+`evidence/full-text-draft-archive-regressions-001.json`. No release acceptance is
+implied. No additional authorized static work remains.
+
 Current evidence:
 
 - `evidence/all-locales-editorial-final-2026-10-24-001.json`: all 30 editorial gates.

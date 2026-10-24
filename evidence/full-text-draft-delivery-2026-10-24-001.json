@@ -1,0 +1,15 @@
+{
+  "status": "All 30 locale archives and aggregate verified against delivered bytes",
+  "index": "dist/helltaker-6791993-text-drafts-001/index.json",
+  "indexSha256": "427a18d3e16dd0a5592ef9f34b81a770d8bad40f7fcd7148127b3f11d99be43a",
+  "aggregate": "dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-all-30-text-drafts.zip",
+  "aggregateSha256": "16f3a3a05719fcd7675b3b55a6af869cc4d1e6d895196323497ced0953ddfec7",
+  "aggregateBytes": 39297494,
+  "sourceCodeCommit": "082d611df7a684b78791688309ae340915a7ceea",
+  "sourceStateSha256": "0e6370b853243a5d9a477f6ee5166b626743537fd69889bc2e9ee3f878538355",
+  "localeCount": 30,
+  "gameWrites": false,
+  "gameLaunched": false,
+  "texturesChanged": false,
+  "releaseReady": false
+}
