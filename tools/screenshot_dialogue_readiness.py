@@ -23,6 +23,22 @@ class ReadinessLatch:
         return now - self.since >= .35
 
 
+def identity_crops(crops):
+    """The animated prompt's phase is not a persistent scene-identity marker."""
+    result = [c for c in crops if not (c[0] >= 615 and c[1] >= 670 and
+              c[0]+c[2] <= 665 and c[1]+c[3] <= 696)]
+    if not result:
+        raise ValueError('A non-prompt scene identity crop is required')
+    return result
+
+
+def advance_ready(score, identity_score, readiness, latch, now):
+    if readiness is None:
+        return score < 14
+    stable = latch.observe(identity_score < 14 and readiness['ready'], now)
+    return score < 14 and stable
+
+
 def dialogue_readiness(image):
     if image.size != (1280, 776):
         raise ValueError('Dialogue readiness requires the native 1280x776 viewport')

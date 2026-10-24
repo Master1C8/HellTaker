@@ -2,7 +2,9 @@ from pathlib import Path
 import unittest
 from PIL import Image
 
-from tools.screenshot_dialogue_readiness import ReadinessLatch, dialogue_readiness
+from tools.screenshot_dialogue_readiness import (
+    ReadinessLatch, advance_ready, dialogue_readiness, identity_crops,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 RUN = ROOT / 'evidence/screenshot-cli-2026-10-25-001'
@@ -38,3 +40,20 @@ class ScreenshotDialogueReadinessTests(unittest.TestCase):
         self.assertFalse(latch.observe(False, 10.3))
         self.assertFalse(latch.observe(True, 10.4))
         self.assertTrue(latch.observe(True, 10.8))
+
+    def test_animated_prompt_phase_does_not_reset_continuous_scene_readiness(self):
+        latch = ReadinessLatch()
+        cue = {'ready': True}
+        self.assertFalse(advance_ready(30, 0, cue, latch, 10))
+        self.assertFalse(advance_ready(25, 0, cue, latch, 10.2))
+        self.assertTrue(advance_ready(9, 0, cue, latch, 10.4))
+        self.assertEqual(identity_crops([[200,200,600,250],[625,674,30,18]]), [[200,200,600,250]])
+
+    def test_wrong_scene_resets_readiness_even_with_visible_prompt(self):
+        latch = ReadinessLatch()
+        cue = {'ready': True}
+        self.assertFalse(advance_ready(9, 0, cue, latch, 10))
+        self.assertFalse(advance_ready(30, 30, cue, latch, 10.3))
+        self.assertFalse(advance_ready(9, 0, cue, latch, 10.4))
+        with self.assertRaisesRegex(ValueError,'non-prompt scene identity'):
+            identity_crops([[625,674,30,18]])

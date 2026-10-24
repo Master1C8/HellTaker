@@ -33,6 +33,9 @@ input. Require fresh visible body text and the native continuation prompt throug
 scene guards. Keep menu/choice/puzzle checks separate. Regression: the saved
 German opening with artwork but no text rejects; its later complete opening
 passes. This saved-frame check does not establish a successful live transition.
+Measure the continuous-ready interval against stable scene art and cue presence;
+the cue's animated template phase is matched on the fresh action frame. A blinking
+cue must not continuously reset readiness while its scene and text remain ready.
 
 When rebuilding plain dialogue carriers, bind the CanvasScaler and raster scale
 as well as local rectangle size. `tools.plan_native_body_fit` handles normal
@@ -40,3 +43,11 @@ legacy UI.Text without changing authored wording or font bytes. Regression: the
 Japanese Justice question fits the 960-unit outline model, but its integer glyph
 advances occupy 646 pixels in a 640-pixel native box at scale 2/3. Reflow the
 complete logical text; keep closing punctuation attached and verify native output.
+
+A live Unity PID can precede registration of its native window. An empty initial
+inventory must still enter the existing registered-app launcher guard: it activates
+only the verified PID and requires an observed Play control before clicking.
+Use `tools.screenshot_startup` for bounded native-window observations before
+capture. Regression: empty inventories followed by the owned window become
+actionable; an identical title from another PID and an ambiguous configuration/game
+pair never permit input.
