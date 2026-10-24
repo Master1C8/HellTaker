@@ -1,0 +1,153 @@
+{
+  "type": "object",
+  "properties": {
+    "locale": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "clean",
+        "findings",
+        "partial",
+        "needs-context"
+      ]
+    },
+    "source_fingerprint": {
+      "type": "string"
+    },
+    "closure_manifest_sha256": {
+      "type": "string"
+    },
+    "review_rows_sha256": {
+      "type": "string"
+    },
+    "glossary_sha256": {
+      "type": "string"
+    },
+    "reviewed_count": {
+      "type": "integer"
+    },
+    "reviewed_ranges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "start_index": {
+            "type": "integer"
+          },
+          "end_index": {
+            "type": "integer"
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "start_index",
+          "end_index",
+          "notes"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "extra_reviewed_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "unread_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "before": {
+            "type": "string"
+          },
+          "proposed": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reason": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "context_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "before",
+          "proposed",
+          "reason",
+          "category",
+          "context_ids"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "needs_context": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "question": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "question"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "glossary_notes": {
+      "type": "string"
+    },
+    "regression_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "locale",
+    "status",
+    "source_fingerprint",
+    "closure_manifest_sha256",
+    "review_rows_sha256",
+    "glossary_sha256",
+    "reviewed_count",
+    "reviewed_ranges",
+    "extra_reviewed_ids",
+    "unread_ids",
+    "findings",
+    "needs_context",
+    "glossary_notes",
+    "regression_notes"
+  ],
+  "additionalProperties": false
+}

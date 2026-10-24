@@ -1,0 +1,63 @@
+{
+  "locale": "fil",
+  "status": "author delta checked in complete affected scenes; independent review pending",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "glossarySha256": "24247744bc86654e06cfb725adffc071af078aa51aca35a374ac512e4f6316f0",
+  "changedIds": [
+    "local/4.json:L0002",
+    "local/6.json:L0005"
+  ],
+  "reviewedIds": [
+    "local/4.json:L0001",
+    "local/4.json:L0002",
+    "local/4.json:L0003",
+    "local/4.json:L0004",
+    "local/4.json:L0005",
+    "local/4.json:L0006",
+    "local/4.json:L0007",
+    "local/4.json:L0008",
+    "local/6.json:L0001",
+    "local/6.json:L0002",
+    "local/6.json:L0003",
+    "local/6.json:L0004",
+    "local/6.json:L0005",
+    "local/6.json:L0006",
+    "local/6.json:L0007",
+    "local/6.json:L0008",
+    "local/6.json:L0009"
+  ],
+  "reviewedCount": 17,
+  "priorReview": {
+    "semanticReview": "evidence/fil/cycle-001/semantic-review.json",
+    "semanticReviewSha256": "8ab0218ab53ef848df72bd1fa5d185b4f016133bee4b3dc8e6c47c784d7a805a",
+    "closureManifest": "evidence/fil/cycle-001/closure/manifest.json",
+    "closureManifestSha256": "9c0a040cbf105fd705916365a5b5032b8ffdff02f55c84896125c69803dba7c5",
+    "priorWordings": "evidence/fil/cycle-002/prior-wording.json",
+    "priorWordingSha256": "3fcad761d7f1a15c68bd141e0e5adc82188028a854a1a097685df2fc825da157",
+    "priorTarget": "evidence/fil/cycle-002/prior-target.json",
+    "priorTargetSha256": "4249eaa436e5786bffc929c4751b460b1be34be4b3c9c0865247a7b04f6e85e9",
+    "priorPendingIds": 945,
+    "note": "Prior current author targets/wording archived before local corrections; unchanged full semantic coverage retained. All prior pending independent IDs carried forward."
+  },
+  "preflight": "evidence/layout-wording-preflight-2026-10-24-001.json",
+  "preflightSha256": "1863a1967740152d3a464e3d28bfe71cba38d56b4c746ad4347aab59302fefe6",
+  "findings": [
+    {
+      "id": "local/4.json:L0002",
+      "after": "Ayos, mga tangang walang-utak uli... Bago sa 'kin ang pangit mong mukha.",
+      "reason": "The complete Malina block overflows at every existing size. Retain more/repeated brainless idiots, sarcastic greeting, ugly face and first encounter with a shorter native construction; following play-question and response branches stay unchanged.",
+      "source": "Great, more braindead idiots... Never seen your ugly face before.",
+      "before": "Ayos, dagdag na namang mga idiotang walang utak... Ngayon ko lang nakita ang pangit mong mukha."
+    },
+    {
+      "id": "local/6.json:L0005",
+      "after": "Di marami ang makikita rito. Suwerte ka, may alam akong mas mainam na lugar.",
+      "reason": "The complete Azazel invitation block overflows at every existing size. Retain negative quantity, finding here, luck for the hero and the speaker's knowledge of a better place; use Di contraction and mainam without shortening the hand-holding line.",
+      "source": "You won't find many here. Lucky for you, I know a better place.",
+      "before": "Hindi marami ang makikita rito. Suwerte ka, may alam akong mas magandang lugar."
+    }
+  ],
+  "writeBoundary": "Two per-file atomic replacements with rollback on caught errors. Real temporary-copy failure between writes restored both originals; matching positive control compiled exactly. Hard process termination is not a cross-file transaction: archived before images remain for reconciliation; no acceptance until both files recompile identically.",
+  "gameWrites": false,
+  "texturesChanged": false
+}

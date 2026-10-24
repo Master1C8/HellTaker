@@ -1,0 +1,14 @@
+{
+  "boundary": "CLI reviewer preparation/dispatch group; no inherited parent counters included in reviewer totals.",
+  "goalCounterAtPreassignment": 588965,
+  "parentTelemetrySnapshot": {
+    "timestamp": "2026-10-24T05:00:24.865Z",
+    "input_tokens": 180967558,
+    "cached_input_tokens": 177015424,
+    "output_tokens": 736309,
+    "reasoning_output_tokens": 257989,
+    "total_tokens": 181703867
+  },
+  "coordinatorAttribution": "Snapshot is cumulative and predates the read cutoff. Parent layout work and early CLI discovery cannot be separated exactly: report mixed/unknown attribution, not fabricated zero or per-reviewer overhead.",
+  "reportingTail": "Future completion/reporting and platform overhead not measured by this baseline."
+}

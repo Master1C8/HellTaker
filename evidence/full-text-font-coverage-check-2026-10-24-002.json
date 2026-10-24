@@ -1,0 +1,40 @@
+{
+  "status": "passed actual-data preflight checks; not visual or shaping acceptance",
+  "inventory": "evidence/full-text-font-coverage-2026-10-24-002.json",
+  "inventorySha256": "fef84785b6de7401959f64c84b848c181fc4bf3a080d26f4d145ea63cfd3cb8a",
+  "checks": {
+    "allInputHashes": "current",
+    "localeCount": 30,
+    "uiRenderers": 728,
+    "textMeshRenderers": 7,
+    "allNativeInitialOccurrencesPerLocale": 735,
+    "consumerOccurrencesPerLocale": 2063,
+    "positiveSpaceAdvance": "all 3 original fonts",
+    "unboundExternalPerLocale": "3 exact source IDs retained with review references",
+    "originalCmapCompleteLocales": [
+      "es",
+      "es-419",
+      "pt-BR",
+      "de",
+      "fr",
+      "tr",
+      "pl",
+      "it",
+      "id",
+      "cs",
+      "hu",
+      "nl",
+      "ro",
+      "fil",
+      "sw"
+    ],
+    "positiveControl": "Spanish current corpus has no missing original cmap codepoint in any bound role.",
+    "negativeControl": "Russian current body corpus has 64 missing original cmap codepoints.",
+    "crossRoleRegression": "Vietnamese body font is complete while display font lacks U+1EA5/U+1EAF/U+1EBF/U+1EEB; body-only coverage must not certify all text roles.",
+    "textMeshRegression": "All seven TextMesh profiles retain actual size 80/style 0/characterSize 0.2; never read them as UI fontData or guess UI geometry."
+  },
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false,
+  "deltaRegression": "Three wording edits rechecked. All original fonts and renderer contracts unchanged; Filipino adds only covered U+0027 to body requirements. All 29 other locale coverage records unchanged."
+}

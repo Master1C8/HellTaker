@@ -179,7 +179,7 @@
       "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
     }
   },
-  "activeWork": "All 30 author drafts and independent closures ready. Fifteen original-font plans completed: 13 with zero modeled body overflow, Filipino 2 and Swahili 1. Owner authorized independent review via CLI, not agents. Next launch fresh read-only CLI reviews, repair the three blocks, prepare missing glyphs and compose packages. No native launch or texture changes.",
+  "activeWork": "All 30 author drafts cover 29070 visible text fields. Six independent CLI reports completed; four clean and four total findings across id/zh awaiting author adjudication. All 6030 body blocks for 15 original-font locales fit static budgets. Continue CLI reviews, font-role extensions and full packaging. No native launch or texture changes.",
   "glossaryLocaleStatus": {
     "status": "passed",
     "source": "en",
@@ -1992,7 +1992,7 @@
       "initial": 404,
       "total": 969
     },
-    "currentCoverageReceipt": "evidence/all-locales-static-inventory-2026-10-24-022.json",
+    "currentCoverageReceipt": "evidence/all-locales-static-inventory-2026-10-24-023.json",
     "coverage": {
       "externalAuthored": 16950,
       "externalRequired": 16950,
@@ -2084,7 +2084,12 @@
         "tablePack": "build/es-full-text-draft-001",
         "next": "Compose original-font resources from the verified full-text body plan; finish other UI budgets/native bold and independent/native acceptance.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
-        "originalFontLayout": "evidence/es/full-text-original-font-layout-002.json"
+        "originalFontLayout": "evidence/es/full-text-original-font-layout-002.json",
+        "independentEditorial": {
+          "status": "passed pinned closure; not runtime/release acceptance",
+          "report": "evidence/cli-editorial-review-001/es/report.json",
+          "validation": "evidence/cli-editorial-review-001/es/coordinator-validation.json"
+        }
       },
       "es-419": {
         "processBinding": "processBinding",
@@ -2431,7 +2436,12 @@
         "tablePack": "build/de-full-text-draft-001",
         "next": "Compose original-font resources from the verified full-text body plan; finish other UI budgets/native bold and independent/native acceptance.",
         "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
-        "originalFontLayout": "evidence/de/full-text-original-font-layout-002.json"
+        "originalFontLayout": "evidence/de/full-text-original-font-layout-002.json",
+        "independentEditorial": {
+          "status": "passed pinned closure; not runtime/release acceptance",
+          "report": "evidence/cli-editorial-review-001/de/report.json",
+          "validation": "evidence/cli-editorial-review-001/de/coordinator-validation.json"
+        }
       },
       "ja": {
         "processBinding": "processBinding",
@@ -2459,7 +2469,12 @@
         "independentReviewClosure": "evidence/ja/cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/ja-full-text-draft-001",
         "next": "Continue remaining 13 locales, beginning with ko; finish Japanese independent review, full CJK resources and native acceptance.",
-        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
+        "independentEditorial": {
+          "status": "passed pinned closure; not runtime/release acceptance",
+          "report": "evidence/cli-editorial-review-001/ja/report.json",
+          "validation": "evidence/cli-editorial-review-001/ja/coordinator-validation.json"
+        }
       },
       "ko": {
         "processBinding": "processBinding",
@@ -2693,8 +2708,8 @@
           "source": "reuse unchanged shared 969-text-occurrence inventory; original textures preserved",
           "glossary": "passed author review on matching 72-entry Filipino snapshot",
           "translate-edit": "passed author draft for all 969 visible text occurrences",
-          "editorial": "969-row author semantic coverage; 25 corrections applied; 945-row independent closure pending",
-          "resources": "Full-text original-font cmap coverage verified; 400/402 body blocks fit the static model, 2 unresolved overflow; all other font consumers measured only. Native bold/UI budgets/readability, composition and final acceptance pending.",
+          "editorial": "Prior 969 author-reviewed unique values retained with bounded complete-scene wording delta; all prior pending independent IDs retained.",
+          "resources": "All 402 complete dialogue bodies fit original-font static budgets. All 1634 other consumers measured; native bold, UI budgets, readability, composition and final acceptance pending.",
           "package": "separate draft components; final package not ready",
           "runtime": "not-run for this corpus; authorization withheld",
           "delivery": "in-progress; no release acceptance"
@@ -2702,12 +2717,12 @@
         "wording": "translations/fil/wording.json",
         "target": "translations/fil/translation.json",
         "initial": "translations/fil/initial-translation.json",
-        "specialDecisions": "translations/fil/full-text-decisions.json",
-        "semanticReview": "evidence/fil/cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/fil/cycle-001/closure/manifest.json",
-        "tablePack": "build/fil-full-text-draft-001",
-        "next": "Repair the measured full-block overflow without omitting meaning, then refresh affected resources/closures and compose full native package.",
-        "originalFontLayout": "evidence/fil/full-text-original-font-layout-002.json"
+        "specialDecisions": "translations/fil/full-text-decisions-cycle-002.json",
+        "semanticReview": "evidence/fil/cycle-002/semantic-review.json",
+        "independentReviewClosure": "evidence/fil/cycle-002/closure/manifest.json",
+        "tablePack": "build/fil-full-text-draft-002",
+        "next": "Independent CLI review, full native composition and remaining UI budgets; no body overflow in static model.",
+        "originalFontLayout": "evidence/fil/full-text-original-font-layout-003.json"
       },
       "el": {
         "processBinding": "processBinding",
@@ -2802,8 +2817,8 @@
           "source": "reuse unchanged shared 969-text-occurrence inventory; original textures preserved",
           "glossary": "passed author review on matching 72-entry Swahili snapshot",
           "translate-edit": "passed author draft for all 969 visible text occurrences",
-          "editorial": "969-row author semantic coverage; 24 corrections applied; 966-row independent closure pending",
-          "resources": "Full-text original-font cmap coverage verified; 401/402 body blocks fit the static model, 1 unresolved overflow; all other font consumers measured only. Native bold/UI budgets/readability, composition and final acceptance pending.",
+          "editorial": "Prior 969 author-reviewed unique values retained with bounded complete-scene wording delta; all prior pending independent IDs retained.",
+          "resources": "All 402 complete dialogue bodies fit original-font static budgets. All 1634 other consumers measured; native bold, UI budgets, readability, composition and final acceptance pending.",
           "package": "separate draft components; final package not ready",
           "runtime": "not-run for this corpus; authorization withheld",
           "delivery": "in-progress; no release acceptance"
@@ -2811,12 +2826,12 @@
         "wording": "translations/sw/wording.json",
         "target": "translations/sw/translation.json",
         "initial": "translations/sw/initial-translation.json",
-        "specialDecisions": "translations/sw/full-text-decisions.json",
-        "semanticReview": "evidence/sw/cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/sw/cycle-001/closure/manifest.json",
-        "tablePack": "build/sw-full-text-draft-001",
-        "next": "Repair the measured full-block overflow without omitting meaning, then refresh affected resources/closures and compose full native package.",
-        "originalFontLayout": "evidence/sw/full-text-original-font-layout-002.json"
+        "specialDecisions": "translations/sw/full-text-decisions-cycle-002.json",
+        "semanticReview": "evidence/sw/cycle-002/semantic-review.json",
+        "independentReviewClosure": "evidence/sw/cycle-002/closure/manifest.json",
+        "tablePack": "build/sw-full-text-draft-002",
+        "next": "Independent CLI review, full native composition and remaining UI budgets; no body overflow in static model.",
+        "originalFontLayout": "evidence/sw/full-text-original-font-layout-003.json"
       },
       "ru": {
         "processBinding": "processBinding",
@@ -2843,7 +2858,12 @@
         "tablePack": "build/ru-draft-current-01",
         "next": "Complete independent 757-ID full-scope review and full font/layout/composition/native acceptance.",
         "independentReviewClosure": "evidence/ru/full-text-cycle-001/closure/manifest.json",
-        "specialDecisions": "translations/ru/full-text-decisions.json"
+        "specialDecisions": "translations/ru/full-text-decisions.json",
+        "independentEditorial": {
+          "status": "passed pinned closure; not runtime/release acceptance",
+          "report": "evidence/cli-editorial-review-001/ru/report.json",
+          "validation": "evidence/cli-editorial-review-001/ru/coordinator-validation.json"
+        }
       }
     },
     "legacyDialogueEvidence": "dialogueLocalization retains earlier subset-specific evidence; it does not establish menu/settings or full-text release acceptance.",
@@ -2852,13 +2872,13 @@
       "unstarted": [],
       "method": "One locale at a time; complete target-bound special decisions before ordinary new UI or dialogue batches.",
       "nextLocale": null,
-      "nextAction": "Use fresh read-only Codex CLI sessions for independent review. Repair 3 known body overflows (2 Filipino, 1 Swahili) without losing meaning, then update affected artifacts/closures. Continue glyph extensions for the other 15 locales and combined packaging."
+      "nextAction": "Continue independent CLI review and adjudicate findings. All 6030 body blocks across 15 original-font locales fit the static model after three bounded wording corrections. Prepare missing font roles and combined packaging; native acceptance pending."
     },
-    "independentReviewQueue": "evidence/independent-review-queue-2026-10-24-001.json",
+    "independentReviewQueue": "evidence/independent-review-queue-2026-10-24-002.json",
     "closureRefreshReceipt": "evidence/all-locales-review-closure-refresh-2026-10-24.json",
-    "fontCoverageInventory": "evidence/full-text-font-coverage-2026-10-24-001.json",
-    "fontCoverageVerification": "evidence/full-text-font-coverage-check-2026-10-24-001.json",
-    "originalFontLayoutSummary": "evidence/full-text-original-font-layout-2026-10-24-001.json",
+    "fontCoverageInventory": "evidence/full-text-font-coverage-2026-10-24-002.json",
+    "fontCoverageVerification": "evidence/full-text-font-coverage-check-2026-10-24-002.json",
+    "originalFontLayoutSummary": "evidence/full-text-original-font-layout-2026-10-24-002.json",
     "independentReviewExecution": {
       "method": "Fresh Codex CLI exec sessions, not collaboration subagents",
       "authorization": "Owner explicitly selected CLI instead of agents on 2026-10-24; covers independent review of all 30 locales.",
@@ -2866,8 +2886,10 @@
       "reasoning": "configured medium",
       "serviceTier": "configured default",
       "constraints": "Read-only source review; no inherited conversation, multi_agent disabled, no game/browser/production actions, findings returned to coordinator; only coordinator changes wording and commits.",
-      "status": "CLI installed and authenticated; preparing bounded assignments"
-    }
+      "status": "Six CLI reports completed: ru/es/de/ja clean, id/zh each have two findings awaiting adjudication; es-419/pt-BR/ko running.",
+      "evidence": "evidence/cli-editorial-review-001"
+    },
+    "draftBuildVerification": "evidence/all-locales-draft-build-verification-2026-10-24-002.json"
   },
   "validatorRepair": {
     "evidence": "evidence/zh/static-validation-001/report.json",

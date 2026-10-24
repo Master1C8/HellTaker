@@ -1,0 +1,12 @@
+{
+  "semanticReview": "evidence/fil/cycle-001/semantic-review.json",
+  "semanticReviewSha256": "8ab0218ab53ef848df72bd1fa5d185b4f016133bee4b3dc8e6c47c784d7a805a",
+  "closureManifest": "evidence/fil/cycle-001/closure/manifest.json",
+  "closureManifestSha256": "9c0a040cbf105fd705916365a5b5032b8ffdff02f55c84896125c69803dba7c5",
+  "priorWordings": "evidence/fil/cycle-002/prior-wording.json",
+  "priorWordingSha256": "3fcad761d7f1a15c68bd141e0e5adc82188028a854a1a097685df2fc825da157",
+  "priorTarget": "evidence/fil/cycle-002/prior-target.json",
+  "priorTargetSha256": "4249eaa436e5786bffc929c4751b460b1be34be4b3c9c0865247a7b04f6e85e9",
+  "priorPendingIds": 945,
+  "note": "Prior current author targets/wording archived before local corrections; unchanged full semantic coverage retained. All prior pending independent IDs carried forward."
+}

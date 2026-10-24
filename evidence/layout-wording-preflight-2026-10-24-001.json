@@ -1,0 +1,72 @@
+{
+  "sw": {
+    "changes": [
+      {
+        "id": "local/4.json:L0002",
+        "after": "Vizuri, wapumbavu mazuzu wengine... Sijawahi kuona uso wako mbaya.",
+        "reason": "The measured complete two-record Malina block overflows at every existing planning size. Retain sarcastic great, more brainless fools and never-before-seen ugly face while replacing the verbose wasio na akili construction and redundant kabla.",
+        "source": "Great, more braindead idiots... Never seen your ugly face before.",
+        "before": "Vizuri, wapumbavu wengine wasio na akili... Sijawahi kuuona uso wako mbaya kabla."
+      }
+    ],
+    "completeBlockFits": {
+      "level4:691:dialogueArray[0]": {
+        "fontSize": 32,
+        "lines": [
+          "Vizuri, wapumbavu mazuzu wengine... Sijawahi kuona uso wako mbaya.",
+          "Unacheza mchezo gani?"
+        ],
+        "sourceIds": [
+          "local/4.json:L0002",
+          "local/4.json:L0003"
+        ]
+      }
+    },
+    "glossarySha256": "74f4b64e14ac0bc225f92c9d7408d8414937039bba1f1c1c03401820d5f784c9",
+    "status": "preflight passed; not yet applied or independently accepted"
+  },
+  "fil": {
+    "changes": [
+      {
+        "id": "local/4.json:L0002",
+        "after": "Ayos, mga tangang walang-utak uli... Bago sa 'kin ang pangit mong mukha.",
+        "reason": "The complete Malina block overflows at every existing size. Retain more/repeated brainless idiots, sarcastic greeting, ugly face and first encounter with a shorter native construction; following play-question and response branches stay unchanged.",
+        "source": "Great, more braindead idiots... Never seen your ugly face before.",
+        "before": "Ayos, dagdag na namang mga idiotang walang utak... Ngayon ko lang nakita ang pangit mong mukha."
+      },
+      {
+        "id": "local/6.json:L0005",
+        "after": "Di marami ang makikita rito. Suwerte ka, may alam akong mas mainam na lugar.",
+        "reason": "The complete Azazel invitation block overflows at every existing size. Retain negative quantity, finding here, luck for the hero and the speaker's knowledge of a better place; use Di contraction and mainam without shortening the hand-holding line.",
+        "source": "You won't find many here. Lucky for you, I know a better place.",
+        "before": "Hindi marami ang makikita rito. Suwerte ka, may alam akong mas magandang lugar."
+      }
+    ],
+    "completeBlockFits": {
+      "level4:691:dialogueArray[0]": {
+        "fontSize": 30,
+        "lines": [
+          "Ayos, mga tangang walang-utak uli... Bago sa 'kin ang pangit mong mukha.",
+          "Anong laro mo?"
+        ],
+        "sourceIds": [
+          "local/4.json:L0002",
+          "local/4.json:L0003"
+        ]
+      },
+      "level6:810:dialogueArray[2]": {
+        "fontSize": 28,
+        "lines": [
+          "Di marami ang makikita rito. Suwerte ka, may alam akong mas mainam na lugar.",
+          "Pakiusap, hawakan mo ang kamay ko."
+        ],
+        "sourceIds": [
+          "local/6.json:L0005",
+          "local/6.json:L0006"
+        ]
+      }
+    },
+    "glossarySha256": "24247744bc86654e06cfb725adffc071af078aa51aca35a374ac512e4f6316f0",
+    "status": "preflight passed; not yet applied or independently accepted"
+  }
+}

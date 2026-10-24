@@ -1,0 +1,46 @@
+{
+  "locale": "sw",
+  "status": "author delta checked in complete affected scenes; independent review pending",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "glossarySha256": "74f4b64e14ac0bc225f92c9d7408d8414937039bba1f1c1c03401820d5f784c9",
+  "changedIds": [
+    "local/4.json:L0002"
+  ],
+  "reviewedIds": [
+    "local/4.json:L0001",
+    "local/4.json:L0002",
+    "local/4.json:L0003",
+    "local/4.json:L0004",
+    "local/4.json:L0005",
+    "local/4.json:L0006",
+    "local/4.json:L0007",
+    "local/4.json:L0008"
+  ],
+  "reviewedCount": 8,
+  "priorReview": {
+    "semanticReview": "evidence/sw/cycle-001/semantic-review.json",
+    "semanticReviewSha256": "06d7201f09d578b6506fba206bbf8600dc6c2b276de9c1baa8e13e9def91d918",
+    "closureManifest": "evidence/sw/cycle-001/closure/manifest.json",
+    "closureManifestSha256": "8bbfdd7eb8e84455abc8896c60504441019a24af3c9df1e5261d51d2b7270821",
+    "priorWordings": "evidence/sw/cycle-002/prior-wording.json",
+    "priorWordingSha256": "1f2807886887f3c6a2382753358c2a562959de78a916e653e44f45efce90fa0f",
+    "priorTarget": "evidence/sw/cycle-002/prior-target.json",
+    "priorTargetSha256": "b512defb3c11ab55c91a7451122cc2f65f230bdcabf3643059d7c3ff482a1e96",
+    "priorPendingIds": 966,
+    "note": "Prior current author targets/wording archived before local corrections; unchanged full semantic coverage retained. All prior pending independent IDs carried forward."
+  },
+  "preflight": "evidence/layout-wording-preflight-2026-10-24-001.json",
+  "preflightSha256": "1863a1967740152d3a464e3d28bfe71cba38d56b4c746ad4347aab59302fefe6",
+  "findings": [
+    {
+      "id": "local/4.json:L0002",
+      "after": "Vizuri, wapumbavu mazuzu wengine... Sijawahi kuona uso wako mbaya.",
+      "reason": "The measured complete two-record Malina block overflows at every existing planning size. Retain sarcastic great, more brainless fools and never-before-seen ugly face while replacing the verbose wasio na akili construction and redundant kabla.",
+      "source": "Great, more braindead idiots... Never seen your ugly face before.",
+      "before": "Vizuri, wapumbavu wengine wasio na akili... Sijawahi kuuona uso wako mbaya kabla."
+    }
+  ],
+  "writeBoundary": "Two per-file atomic replacements with rollback on caught errors. Real temporary-copy failure between writes restored both originals; matching positive control compiled exactly. Hard process termination is not a cross-file transaction: archived before images remain for reconciliation; no acceptance until both files recompile identically.",
+  "gameWrites": false,
+  "texturesChanged": false
+}

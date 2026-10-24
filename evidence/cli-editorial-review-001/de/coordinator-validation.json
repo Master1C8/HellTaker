@@ -1,0 +1,20 @@
+{
+  "locale": "de",
+  "sessionId": "01a16c60-c26e-7020-a772-85748168f740",
+  "status": "pinned inputs, report ranges and actual complete-string reading outputs corroborated",
+  "reportSha256": "a88a70d59c9ed5d80894db7e889feb72bec496651b53a2d38e5d188277088712",
+  "assignedRows": 856,
+  "commandCount": 35,
+  "findings": 0,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "usage": {
+    "input_tokens": 3752222,
+    "cached_input_tokens": 3590272,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 10482,
+    "reasoning_output_tokens": 1143,
+    "total_tokens": 3762704
+  },
+  "limits": "Corroborates the independent CLI report; not a second semantic pass. Findings require author adjudication. No resource, runtime or release acceptance."
+}

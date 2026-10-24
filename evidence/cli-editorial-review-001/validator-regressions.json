@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "negativeControls": [
+    {
+      "case": "missing-assigned-range",
+      "rejectedAt": "Full ordered report coverage differs"
+    },
+    {
+      "case": "changed-current-input-binding",
+      "rejectedAt": "Current input differs: externalTarget"
+    }
+  ],
+  "positiveControl": "Unmodified completed Russian report validates all 757 assigned rows.",
+  "boundary": "Actual local report parser, current input hashes and range coverage; no semantic, model or runtime acceptance inferred."
+}
