@@ -5,6 +5,7 @@ the resulting candidate still requires native screenshot acceptance.
 """
 import argparse
 import copy
+import ctypes as C
 from io import BytesIO
 import math
 from pathlib import Path
@@ -14,7 +15,36 @@ import UnityPy
 from fontTools.ttLib import TTFont
 from helltaker_localization import core
 from helltaker_localization.display_layout import line_breaks, measure
-from helltaker_localization.display_shaping import shape_runs
+from helltaker_localization.display_shaping import IcuBidi, shape_runs
+
+
+def sentence_breaks(text, locale):
+    """Prefer locale-aware complete sentences when two physical lines are needed."""
+    icu = IcuBidi()
+    lib = icu.lib
+    lib.ubrk_open.argtypes = [C.c_int32,C.c_char_p,C.POINTER(C.c_uint16),C.c_int32,C.POINTER(C.c_int32)]
+    lib.ubrk_open.restype = C.c_void_p
+    for name in ('ubrk_first','ubrk_next'):
+        getattr(lib,name).argtypes = [C.c_void_p]
+        getattr(lib,name).restype = C.c_int32
+    lib.ubrk_close.argtypes,lib.ubrk_close.restype = [C.c_void_p],None
+    raw = text.encode('utf-16-le')
+    units = (C.c_uint16*(len(raw)//2)).from_buffer_copy(raw)
+    error = C.c_int32()
+    handle = lib.ubrk_open(3,locale.encode('ascii'),units,len(units),C.byref(error))
+    try:
+        icu.check(error)
+        if not handle:
+            raise MemoryError('Cannot allocate sentence iterator')
+        result = set()
+        offset = lib.ubrk_first(handle)
+        while offset != -1:
+            result.add(offset)
+            offset = lib.ubrk_next(handle)
+        return result
+    finally:
+        if handle:
+            lib.ubrk_close(handle)
 
 
 class RasterAdvances:
@@ -95,18 +125,20 @@ def reflow(records, font, locale, model, scale):
             if single is not None:
                 return [single], size
             candidates = []
+            preferred = sentence_breaks(record['text'],locale)
             for split in line_breaks(record['text'], locale):
                 if not 0 < split < end:
                     continue
                 first, second = line(record, 0, split, size), line(record, split, end, size)
                 if first is not None and second is not None:
                     widths = [first['nativeRasterWidthPx'], second['nativeRasterWidthPx']]
-                    candidates.append((max(widths), abs(widths[0]-widths[1]), -split, [first, second]))
+                    candidates.append((0 if split in preferred else 1, max(widths),
+                                       abs(widths[0]-widths[1]), -split, [first, second]))
             if candidates:
                 # Enumerate every ICU-legal two-line split at this size. Keep
-                # minimal line count, then balanced widths; never split a final
+                # minimal line count, complete sentences, then balanced widths; never split a final
                 # closing punctuation mark away from its legal preceding span.
-                return min(candidates, key=lambda x: x[:3])[3], size
+                return min(candidates, key=lambda x: x[:4])[4], size
     raise ValueError('No permitted plain-text carrier fits the native raster model')
 
 
@@ -144,7 +176,7 @@ def plan(layout_path, font_path, data_root, viewport):
         block['usedHeightPx'] = len(lines)*60
         block['fitting'] = {'method': 'Native raster advances plus outline/ink bound; all legal one/two-line paths',
                             'allowedSizes': [36,34,32,30,28], 'maxLines': 2,
-                            'scope': 'Largest supplied size; minimal lines then balanced widths at that size. Native acceptance pending.'}
+                            'scope': 'Largest supplied size; minimal lines, complete-sentence boundaries then balanced widths. Native acceptance pending.'}
     result['inputs'].update({str(p.relative_to(core.PROJECT)): core.sha(p.read_bytes()) for p in
                              [layout_path, font_path, Path(__file__).resolve()]})
     result['nativeRasterCorrection'] = {'baseLayout': str(layout_path.relative_to(core.PROJECT)),

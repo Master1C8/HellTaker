@@ -28,6 +28,8 @@ class NativeBodyFitTests(unittest.TestCase):
         self.assertEqual(''.join(x['logical'] for x in lines), TEXT)
         self.assertTrue(all(x['nativeRasterWidthPx'] <= 640 for x in lines))
         self.assertTrue(all(not x['logical'].startswith(('？', '?', '。', '！', '!', '、')) for x in lines))
+        self.assertTrue(lines[0]['logical'].endswith('。'))
+        self.assertEqual(lines[1]['logical'],'どうして？')
         self.assertEqual(hashlib.sha256(self.font).hexdigest(), before)
 
     def test_short_positive_and_unbreakable_negative_keep_same_model(self):
