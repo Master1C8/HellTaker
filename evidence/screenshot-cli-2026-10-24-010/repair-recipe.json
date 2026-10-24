@@ -1,0 +1,37 @@
+{
+  "supersedes": "evidence/screenshot-cli-2026-10-24-009/repair-recipe.json",
+  "priorActiveReview": "evidence/screenshot-cli-2026-10-24-009/pt-BR/review-model6sol-job.json",
+  "status": "blocked-console-locked; no retry scheduled",
+  "changedInputs": [
+    "Explicit owner-approved gpt-6-sol/high for every fresh remaining language CLI",
+    "All twelve PNGs opened as separate original-resolution images in one tool call to reduce repeated context requests",
+    "Native capture-method metadata names actual native backend",
+    "Native live guard observes this run STOP before every capture/input",
+    "Representative visual acceptance required before batch manager",
+    "Review prompts explicitly carry source-protected bracket controls so declared exact-preserve strings are not misclassified as untranslated prose",
+    "Canonical capture and immutable runner preflight actual macOS console lock before run directory, payload swap, audio defaults or game launch"
+  ],
+  "regressions": [
+    {
+      "case": "Representative capture is complete but visual review is pending",
+      "expected": "Manager refuses native batch before pilot-acceptance receipt"
+    },
+    {
+      "case": "Another language reports visual failure during native capture",
+      "expected": "Next live guard raises and owner wrapper restores exact preview; no new language dispatch"
+    },
+    {
+      "case": "Model review disconnects",
+      "expected": "Native session has already stopped/restored; preserve twelve PNGs and reconcile reviewer session rather than recapture"
+    },
+    {
+      "case": "Protected [L or LB] remains visible in otherwise localized UI",
+      "expected": "Accept as documented source contract; reject mutation to localized bracket text; still inspect surrounding prose and rendering"
+    },
+    {
+      "case": "Mac screen locked while valid capture archive and foreground authorization exist",
+      "expected": "Reject with lock-specific reason before preview mutation or launch; unlocked fixture passes same console guard. Live unlocked capture remains unrun."
+    }
+  ],
+  "tokenAccountingRecipe": "Use unique token_usage_record payload.usage values keyed by response_id inside each assignment startedAt/endedAt interval. Exclude inherited pre-assignment records. Resumed CLI turn.completed may contain cumulative thread usage; retain it only as a diagnostic and never add it to request totals. Failed-request tails without telemetry remain unknown."
+}

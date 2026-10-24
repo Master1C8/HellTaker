@@ -1,0 +1,14 @@
+{
+  "managerRejectsPendingPilot": 1,
+  "nativeRejectsMissingForegroundPermission": 1,
+  "noQueueReceiptCreated": true,
+  "noNativeDirectoryCreated": true,
+  "pilotAutomatedChecks": {
+    "states": 85,
+    "guardedKeys": 84,
+    "pngs": 12,
+    "restorationFiles": 79
+  },
+  "actualVisualPilot": "pass; all12 exact PNGs individually reviewed by coordinator",
+  "realManagerSelectsFirstRemainingLanguage": "pass; fake launch verified exact worker zh with durable queue receipt"
+}

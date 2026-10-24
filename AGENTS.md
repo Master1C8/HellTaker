@@ -16,3 +16,13 @@ Regression: while the owner works in another application, an ordinary renderer
 probe command must reject before creating its output directory, modifying preview
 files, launching Unity, or activating any window. Static builds and tests continue.
 No background native-input path is currently verified.
+
+Before any authorized native capture changes preview files or launches Unity,
+check the active macOS console with `tools.native_capture_preflight`. A locked
+or unknown console must reject before mutation; do not retry activation while
+the screen remains locked. Resume only after the console is unlocked.
+
+Regression: with valid foreground authorization and an otherwise valid locale
+archive, a locked console rejects for that reason, creates no capture directory,
+does not launch Unity, and leaves all 79 preview files unchanged. An unlocked
+fixture tests the guard's positive path, not actual native runtime acceptance.
