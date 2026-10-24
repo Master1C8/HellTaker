@@ -179,7 +179,7 @@
       "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
     }
   },
-  "activeWork": "17 locales have complete 969-occurrence author drafts and verified static table/initial-UI components, including Japanese. Continue 13 unstarted locales, beginning with ko. Independent review, full font/layout composition, combined packaging and native acceptance remain pending. No textures or native launches.",
+  "activeWork": "18 locales have complete 969-occurrence author drafts and verified static table/initial-UI components, including Korean. Continue 12 unstarted locales, beginning with zh-TW. Independent review, full font/layout composition, combined packaging and native acceptance remain pending. No textures or native launches.",
   "glossaryLocaleStatus": {
     "status": "passed",
     "source": "en",
@@ -1805,6 +1805,17 @@
         "editorial": "complete author semantic coverage; independent review pending",
         "runtime": "not-run",
         "release": "not-ready; final CJK font/layout composition pending"
+      },
+      "ko": {
+        "authored": 404,
+        "required": 404,
+        "wording": "translations/ko/initial-wording.json",
+        "target": "translations/ko/initial-translation.json",
+        "staticBuild": "build/ko-initial-ui-draft-001",
+        "evidence": "evidence/ko/initial-ui-draft-001.json",
+        "editorial": "complete author semantic coverage; independent review pending",
+        "runtime": "not-run",
+        "release": "not-ready; final CJK font/layout composition pending"
       }
     }
   },
@@ -1847,11 +1858,11 @@
       "initial": 404,
       "total": 969
     },
-    "currentCoverageReceipt": "evidence/all-locales-static-inventory-2026-10-24-009.json",
+    "currentCoverageReceipt": "evidence/all-locales-static-inventory-2026-10-24-010.json",
     "coverage": {
-      "externalAuthored": 9605,
+      "externalAuthored": 10170,
       "externalRequired": 16950,
-      "initialAuthored": 6868,
+      "initialAuthored": 7272,
       "initialRequired": 12120
     },
     "locales": {
@@ -2286,13 +2297,39 @@
         "independentReviewClosure": "evidence/ja/cycle-001/closure/manifest.json",
         "tablePack": "build/ja-full-text-draft-001",
         "next": "Continue remaining 13 locales, beginning with ko; finish Japanese independent review, full CJK resources and native acceptance."
+      },
+      "ko": {
+        "processBinding": "processBinding",
+        "stage": "editorial/resources; author draft complete, independent and full CJK resource acceptance pending",
+        "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+        "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
+        "glossarySha256": "329995d7a4f8149a4e63ea57e9ea6aa7a0ccd0c952c4421205dd0edcc6d462e4",
+        "stages": {
+          "scope": "passed",
+          "probe": "Owner authorized static drafts; limited patched regional-Korean header/body sample passed, full-corpus CJK native feasibility/acceptance pending",
+          "source": "reuse unchanged shared 969-text-occurrence inventory; original textures preserved",
+          "glossary": "passed author review on matching 72-entry Korean snapshot",
+          "translate-edit": "passed author draft for all 969 visible text occurrences",
+          "editorial": "969-row author semantic coverage; three corrections applied; 752-row independent closure pending",
+          "resources": "47-table draft and 30-file initial UI draft verified; final full-corpus CJK fonts/layout/composition pending",
+          "package": "separate draft components; final package not ready",
+          "runtime": "not-run for this corpus; authorization withheld",
+          "delivery": "in-progress; no release acceptance"
+        },
+        "wording": "translations/ko/wording.json",
+        "target": "translations/ko/translation.json",
+        "initial": "translations/ko/initial-translation.json",
+        "specialDecisions": "translations/ko/full-text-decisions.json",
+        "semanticReview": "evidence/ko/cycle-001/semantic-review.json",
+        "independentReviewClosure": "evidence/ko/cycle-001/closure/manifest.json",
+        "tablePack": "build/ko-full-text-draft-001",
+        "next": "Continue remaining 12 locales, beginning with zh-TW; finish Korean independent review, full CJK resources and native acceptance."
       }
     },
     "legacyDialogueEvidence": "dialogueLocalization retains earlier subset-specific evidence; it does not establish menu/settings or full-text release acceptance.",
     "authoringQueue": {
       "existingDialogueNeedingFullScope": [],
       "unstarted": [
-        "ko",
         "zh-TW",
         "th",
         "vi",
@@ -2307,7 +2344,7 @@
         "sw"
       ],
       "method": "One locale at a time; complete target-bound special decisions before ordinary new UI or dialogue batches.",
-      "nextLocale": "ko"
+      "nextLocale": "zh-TW"
     }
   },
   "validatorRepair": {

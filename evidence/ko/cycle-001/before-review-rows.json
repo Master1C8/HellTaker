@@ -1,0 +1,4847 @@
+[
+  {
+    "id": "local/1.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  판데모니카, 피곤한 악마  •"
+  },
+  {
+    "id": "local/1.json:L0002",
+    "source": "Name's Pandemonica, Hell's Customer Service.",
+    "target": "지옥 고객센터의 판데모니카입니다."
+  },
+  {
+    "id": "local/1.json:L0003",
+    "source": "How may I serve you?",
+    "target": "무엇을 도와드릴까요?"
+  },
+  {
+    "id": "local/1.json:L0004",
+    "source": "We can figure something out at my place.",
+    "target": "우리 집에서 뭔가 방법을 찾아보지."
+  },
+  {
+    "id": "local/1.json:L0005",
+    "source": "Maybe I can serve YOU instead?",
+    "target": "내가 당신을 모셔 드리는 건 어때?"
+  },
+  {
+    "id": "local/1.json:L0006",
+    "source": "You thought you're leaving hell alive? How delusional.",
+    "target": "지옥에서 살아 나갈 줄 알았나요? 망상도 심하시네요."
+  },
+  {
+    "id": "local/1.json:L0007",
+    "source": "She took your face in her hands and snapped your neck with professional gentleness.",
+    "target": "그녀는 두 손으로 당신의 얼굴을 감싸더니, 직업적인 부드러움으로 목을 꺾었어요."
+  },
+  {
+    "id": "local/1.json:L0008",
+    "source": "Sweet of you to offer. I could really use some coffee.",
+    "target": "제안은 고맙네요. 마침 커피가 절실했거든요."
+  },
+  {
+    "id": "local/1.json:L0009",
+    "source": "I'm not myself without it.",
+    "target": "커피 없이는 제가 제가 아니에요."
+  },
+  {
+    "id": "local/10.json:L0001",
+    "source": "Thus, your journey has come to an end.",
+    "target": "그렇게 당신의 여정은 끝났어요."
+  },
+  {
+    "id": "local/10.json:L0002",
+    "source": "You have successfully took girls from hell.",
+    "target": "당신은 소녀들을 지옥에서 데리고 나오는 데 성공했고,"
+  },
+  {
+    "id": "local/10.json:L0003",
+    "source": "And was henceforth known as the Helltaker.",
+    "target": "그때부터 헬테이커로 알려졌죠."
+  },
+  {
+    "id": "local/10.json:L0004",
+    "source": "It was, however, not an easy life to live.",
+    "target": "하지만 결코 쉬운 삶은 아니었어요."
+  },
+  {
+    "id": "local/10.json:L0005",
+    "source": "It was sure to be short and full of suffering.",
+    "target": "분명 짧고 고통으로 가득한 삶이겠죠."
+  },
+  {
+    "id": "local/10.json:L0006",
+    "source": "But life is full of suffering no matter how you live it.",
+    "target": "하지만 어떻게 살든 삶은 고통으로 가득해요."
+  },
+  {
+    "id": "local/10.json:L0007",
+    "source": "So you might as well have some fun when you're at it.",
+    "target": "그러니 사는 동안 좀 즐겨도 좋잖아요."
+  },
+  {
+    "id": "local/10_az.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  아자젤, 호기심 많은 천사  •"
+  },
+  {
+    "id": "local/10_az.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/10_az.json:L0003",
+    "source": "Pancakes.",
+    "target": "팬케이크."
+  },
+  {
+    "id": "local/10_az.json:L0004",
+    "source": "How long have I been here?",
+    "target": "제가 여기 온 지 얼마나 됐죠?"
+  },
+  {
+    "id": "local/10_az.json:L0005",
+    "source": "A few weeks.",
+    "target": "몇 주."
+  },
+  {
+    "id": "local/10_az.json:L0006",
+    "source": "It feels like forever.",
+    "target": "영원히 있었던 것 같아요."
+  },
+  {
+    "id": "local/10_az.json:L0007",
+    "source": "The things I've seen...",
+    "target": "제가 본 것들..."
+  },
+  {
+    "id": "local/10_az.json:L0008",
+    "source": "The things I've done...",
+    "target": "제가 한 일들..."
+  },
+  {
+    "id": "local/10_az.json:L0009",
+    "source": "I could write a spectacular paper on this, but nobody would believe me. It's just too surreal.",
+    "target": "굉장한 논문을 쓸 수 있겠지만, 아무도 믿지 않을 거예요. 너무 비현실적이니까요."
+  },
+  {
+    "id": "local/10_az.json:L0010",
+    "source": "Oh...",
+    "target": "아..."
+  },
+  {
+    "id": "local/10_az.json:L0011",
+    "source": "And my research has barely scratched the surface. Want to join me in my studies today?",
+    "target": "그런데도 연구는 겨우 겉만 핥은 수준이에요. 오늘 제 연구에 함께하실래요?"
+  },
+  {
+    "id": "local/10_az.json:L0012",
+    "source": "You study too much. Eat your pancakes.",
+    "target": "연구를 너무 많이 해. 팬케이크나 먹어."
+  },
+  {
+    "id": "local/10_ce.json:L0001",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  케르베로스, 삼위일체의 악마  •"
+  },
+  {
+    "id": "local/10_ce.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/10_ce.json:L0003",
+    "source": "Pancakes.",
+    "target": "팬케이크."
+  },
+  {
+    "id": "local/10_ce.json:L0004",
+    "source": "We messed up.",
+    "target": "우리 사고 쳤어."
+  },
+  {
+    "id": "local/10_ce.json:L0005",
+    "source": "Harrasing neighbors again? What did you do? ",
+    "target": "또 이웃들 괴롭혔어? 뭘 했길래?"
+  },
+  {
+    "id": "local/10_ce.json:L0006",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/10_ce.json:L0007",
+    "source": "Why is there police at the door?",
+    "target": "왜 문 앞에 경찰이 있지?"
+  },
+  {
+    "id": "local/10_ed.json:L0001",
+    "source": "•  Police  •",
+    "target": "•  경찰  •"
+  },
+  {
+    "id": "local/10_ed.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/10_ed.json:L0003",
+    "source": "Police! Open the door.",
+    "target": "경찰입니다! 문 여세요."
+  },
+  {
+    "id": "local/10_ed.json:L0004",
+    "source": "Open. (end of the game)",
+    "target": "연다. (게임 종료)"
+  },
+  {
+    "id": "local/10_ed.json:L0005",
+    "source": "Don't open.",
+    "target": "열지 않는다."
+  },
+  {
+    "id": "local/10_ed.json:L0006",
+    "source": "We know you're in there! Open the door NOW!",
+    "target": "안에 있는 거 다 알아요! 당장 문 여세요!"
+  },
+  {
+    "id": "local/10_ed.json:L0007",
+    "source": "Pancakes?",
+    "target": "팬케이크 드실래요?"
+  },
+  {
+    "id": "local/10_ed.json:L0008",
+    "source": "Oh, thanks. We still have questions though.",
+    "target": "아, 고맙습니다. 그래도 물어볼 건 있어요."
+  },
+  {
+    "id": "local/10_ed.json:L0009",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/10_ed.json:L0010",
+    "source": "And that was the story of the Helltaker.",
+    "target": "이것이 헬테이커의 이야기였어요."
+  },
+  {
+    "id": "local/10_ed.json:L0011",
+    "source": "Narrated for you by good old Beelzebub.",
+    "target": "여러분의 오랜 벗, 벨제붑이 들려드렸죠."
+  },
+  {
+    "id": "local/10_ed.json:L0012",
+    "source": "Quite a silly tale, I know.",
+    "target": "참 우스운 이야기인 건 알아요."
+  },
+  {
+    "id": "local/10_ed.json:L0013",
+    "source": "To be honest... downright abhorrent, actually.",
+    "target": "솔직히 말하면... 사실 몹시 혐오스럽죠."
+  },
+  {
+    "id": "local/10_ed.json:L0014",
+    "source": "Horrible story about horrible people.",
+    "target": "끔찍한 사람들에 관한 끔찍한 이야기."
+  },
+  {
+    "id": "local/10_ed.json:L0015",
+    "source": "But perhaps... you found some joy in it.",
+    "target": "하지만 어쩌면... 조금은 즐거우셨을지도 모르죠."
+  },
+  {
+    "id": "local/10_ed.json:L0016",
+    "source": "Maybe a laugh or two?",
+    "target": "한두 번 웃으셨을 수도 있고요?"
+  },
+  {
+    "id": "local/10_ed.json:L0017",
+    "source": "Still... thank you for keeping this old fly some company.",
+    "target": "어쨌든... 이 늙은 파리의 말동무가 되어 주셔서 고마워요."
+  },
+  {
+    "id": "local/10_ed.json:L0018",
+    "source": "Until next.",
+    "target": "다음에 또 만나요."
+  },
+  {
+    "id": "local/10_ed.json:L0019",
+    "source": "THE END",
+    "target": "끝"
+  },
+  {
+    "id": "local/10_ju.json:L0001",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  저스티스, 멋진 악마  •"
+  },
+  {
+    "id": "local/10_ju.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/10_ju.json:L0003",
+    "source": "Pancakes.",
+    "target": "팬케이크."
+  },
+  {
+    "id": "local/10_ju.json:L0004",
+    "source": "Awesome. I have a question though.",
+    "target": "끝내주네. 그런데 하나 물어볼 게 있어."
+  },
+  {
+    "id": "local/10_ju.json:L0005",
+    "source": "Shoot.",
+    "target": "물어봐."
+  },
+  {
+    "id": "local/10_ju.json:L0006",
+    "source": "The girls say you never take off your shades. Why is that?",
+    "target": "여자애들 말로는 선글라스를 절대 안 벗는다며. 왜 그래?"
+  },
+  {
+    "id": "local/10_ju.json:L0007",
+    "source": "I could ask you the same.",
+    "target": "나도 똑같이 묻고 싶은데."
+  },
+  {
+    "id": "local/10_ju.json:L0008",
+    "source": "Oh, me? It's 'cause I'm blind.",
+    "target": "아, 나? 난 눈이 안 보이거든."
+  },
+  {
+    "id": "local/10_ju.json:L0009",
+    "source": "That's my story. Care to share yours?",
+    "target": "내 사연은 이래. 네 사연도 들려줄래?"
+  },
+  {
+    "id": "local/10_ju.json:L0010",
+    "source": "Maybe one day...",
+    "target": "언젠가는..."
+  },
+  {
+    "id": "local/10_ju.json:L0011",
+    "source": "Oh, come on. The girls are already taking bets.",
+    "target": "에이, 왜 그래. 애들은 벌써 내기 중이라고."
+  },
+  {
+    "id": "local/10_ju.json:L0012",
+    "source": "I'm losing 10 bucks if you don't have laser vision.",
+    "target": "네 눈에서 레이저가 안 나오면 나 10달러 잃어."
+  },
+  {
+    "id": "local/10_lu.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  루시퍼, 지옥의 CEO  •"
+  },
+  {
+    "id": "local/10_lu.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/10_lu.json:L0003",
+    "source": "Another batch of pancakes done, I see.",
+    "target": "팬케이크를 또 다 구웠군."
+  },
+  {
+    "id": "local/10_lu.json:L0004",
+    "source": "And it's soooooo good...",
+    "target": "정마아아알 맛있어..."
+  },
+  {
+    "id": "local/10_lu.json:L0005",
+    "source": "Thanks for the help.",
+    "target": "도와줘서 고마워."
+  },
+  {
+    "id": "local/10_lu.json:L0006",
+    "source": "Don't mention it. It's the least I can do.",
+    "target": "별말을. 이 정도는 해야지."
+  },
+  {
+    "id": "local/10_lu.json:L0007",
+    "source": "Though I have to say, I still can't figure out how you get them perfectly thin every time.",
+    "target": "다만 매번 어떻게 그렇게 완벽하게 얇게 굽는지는 아직도 모르겠군."
+  },
+  {
+    "id": "local/10_lu.json:L0008",
+    "source": "And the way you spin them in the air. There must be some sorcery involved.",
+    "target": "공중에서 빙글 돌리는 것도 그렇고. 분명 마법이 있겠지."
+  },
+  {
+    "id": "local/10_lu.json:L0009",
+    "source": "Experience.",
+    "target": "경험이지."
+  },
+  {
+    "id": "local/10_lu.json:L0010",
+    "source": "Yeah sure. Better go give everyone their pancakes.",
+    "target": "그래, 그러시겠지. 가서 모두에게 팬케이크를 나눠 줘."
+  },
+  {
+    "id": "local/10_ma.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  말리나, 까칠한 악마  •"
+  },
+  {
+    "id": "local/10_ma.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/10_ma.json:L0003",
+    "source": "Pancakes.",
+    "target": "팬케이크."
+  },
+  {
+    "id": "local/10_ma.json:L0004",
+    "source": "Do you know how hard it is to find new turn based strategies we could play?",
+    "target": "우리가 같이 할 새 턴제 전략 게임 찾기가 얼마나 힘든지 알아?"
+  },
+  {
+    "id": "local/10_ma.json:L0005",
+    "source": "Almost everything mankind produced is either a half-assed sequel or a shitty ripoff.",
+    "target": "인류가 만든 건 거의 다 대충 만든 후속작 아니면 좆같은 짝퉁이야."
+  },
+  {
+    "id": "local/10_ma.json:L0006",
+    "source": "I would like to play them anyway.",
+    "target": "그래도 난 하고 싶은데."
+  },
+  {
+    "id": "local/10_ma.json:L0007",
+    "source": "Same here, unfortunately.",
+    "target": "안타깝게도 나도 그래."
+  },
+  {
+    "id": "local/10_ma.json:L0008",
+    "source": "We will need a lot of alcohol.",
+    "target": "술이 많이 필요하겠네."
+  },
+  {
+    "id": "local/10_mo.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  모데우스, 색욕의 악마  •"
+  },
+  {
+    "id": "local/10_mo.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/10_mo.json:L0003",
+    "source": "Pancakes.",
+    "target": "팬케이크."
+  },
+  {
+    "id": "local/10_mo.json:L0004",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/10_mo.json:L0005",
+    "source": "You're reading... romantic comedy?",
+    "target": "읽는 게... 로맨틱 코미디야?"
+  },
+  {
+    "id": "local/10_mo.json:L0006",
+    "source": "Never heard of this \"romance\" stuff before. It's the kinkiest thing I've ever seen.",
+    "target": "\"로맨스\"란 건 들어 본 적도 없어. 이렇게 변태적인 건 처음 봐."
+  },
+  {
+    "id": "local/10_mo.json:L0007",
+    "source": "Maybe I've been doing things wrong all this time?",
+    "target": "지금까지 내가 잘못하고 있었던 걸까?"
+  },
+  {
+    "id": "local/10_mo.json:L0008",
+    "source": "What, wanna go on a date?",
+    "target": "왜, 데이트라도 할래?"
+  },
+  {
+    "id": "local/10_mo.json:L0009",
+    "source": "I've always known you were a perverted degenerate.",
+    "target": "네가 타락한 변태라는 건 진작 알았어."
+  },
+  {
+    "id": "local/10_pm.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  판데모니카, 피곤한 악마  •"
+  },
+  {
+    "id": "local/10_pm.json:L0002",
+    "source": "•  Pandemonica, the Sadistic Demon  •",
+    "target": "•  판데모니카, 가학적인 악마  •"
+  },
+  {
+    "id": "local/10_pm.json:L0003",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/10_pm.json:L0004",
+    "source": "Pancakes and coffee.",
+    "target": "팬케이크랑 커피."
+  },
+  {
+    "id": "local/10_pm.json:L0005",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/10_pm.json:L0006",
+    "source": "Ah! The \"Tired Demon\" no longer.",
+    "target": "아! 이젠 \"피곤한 악마\"가 아니군요."
+  },
+  {
+    "id": "local/10_pm.json:L0007",
+    "source": "Is it over-extracted again?",
+    "target": "또 과하게 추출됐어?"
+  },
+  {
+    "id": "local/10_pm.json:L0008",
+    "source": "Oh no... It's quite alright actually. You even filtered it properely this time.",
+    "target": "아뇨... 사실 꽤 괜찮아요. 이번에는 필터도 제대로 썼네요."
+  },
+  {
+    "id": "local/10_pm.json:L0009",
+    "source": "Keep it up and you might still survive the day with no fingers broken.",
+    "target": "계속 이렇게 하면 오늘은 손가락 하나 안 부러지고 살아남을지도 모르겠어요."
+  },
+  {
+    "id": "local/10_pm.json:L0010",
+    "source": "Yeah...",
+    "target": "그래..."
+  },
+  {
+    "id": "local/10_pm.json:L0011",
+    "source": "But do feel free to mess it up. The local hospital proved quite competent so far.",
+    "target": "하지만 얼마든지 실수하셔도 돼요. 지금까지 보니 이 동네 병원은 꽤 유능하더군요."
+  },
+  {
+    "id": "local/10_pm.json:L0012",
+    "source": "Next one at 5:15pm, double espresso, yes?",
+    "target": "다음은 5:15pm, 더블 에스프레소 맞지?"
+  },
+  {
+    "id": "local/10_pm.json:L0013",
+    "source": "It's your job to remember. Not mine.",
+    "target": "기억하는 건 당신 일이지, 제 일이 아니에요."
+  },
+  {
+    "id": "local/10_xx.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  저지먼트, 최고 검사  •"
+  },
+  {
+    "id": "local/10_xx.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/10_xx.json:L0003",
+    "source": "Pancakes.",
+    "target": "팬케이크."
+  },
+  {
+    "id": "local/10_xx.json:L0004",
+    "source": "TRESPASSERS SEEK TO INVADE OUR DOMAIN! SHOULD I DISPOSE OF THEM?",
+    "target": "침입자들이 우리 영역을 침범하려 한다! 처리할까?"
+  },
+  {
+    "id": "local/10_xx.json:L0005",
+    "source": "No need. I'll take care of this.",
+    "target": "괜찮아. 내가 해결할게."
+  },
+  {
+    "id": "local/10_xx.json:L0006",
+    "source": "Sure, have fun.",
+    "target": "그래, 잘해 봐."
+  },
+  {
+    "id": "local/10_zd.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  즈드라다, 썅년 악마  •"
+  },
+  {
+    "id": "local/10_zd.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/10_zd.json:L0003",
+    "source": "Pancakes.",
+    "target": "팬케이크."
+  },
+  {
+    "id": "local/10_zd.json:L0004",
+    "source": "Sure. But I could use some fire.",
+    "target": "좋지. 그런데 불 좀 빌려줘."
+  },
+  {
+    "id": "local/10_zd.json:L0005",
+    "source": "No smoking in the house.",
+    "target": "집 안은 금연이야."
+  },
+  {
+    "id": "local/10_zd.json:L0006",
+    "source": "Or what? You'll punish me? Go ahead, I've been a very bad girl.",
+    "target": "안 그러면? 벌이라도 주게? 해 봐. 나 아주 나쁜 여자였거든."
+  },
+  {
+    "id": "local/10_zd.json:L0007",
+    "source": "You'd enjoy that, wouldn't you?",
+    "target": "그걸 즐길 거잖아?"
+  },
+  {
+    "id": "local/10_zd.json:L0008",
+    "source": "Go screw yourself.",
+    "target": "좆까."
+  },
+  {
+    "id": "local/11.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  루시퍼, 지옥의 CEO  •"
+  },
+  {
+    "id": "local/11.json:L0002",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  저스티스, 멋진 악마  •"
+  },
+  {
+    "id": "local/11.json:L0003",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "target": "•  벨제붑, 위대한 파리  •"
+  },
+  {
+    "id": "local/11.json:L0004",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/11.json:L0005",
+    "source": "What is this? Did someone opened a portal at last?",
+    "target": "이게 뭐지? 드디어 누가 차원문을 열었나?"
+  },
+  {
+    "id": "local/11.json:L0006",
+    "source": "Greetings little one. I am Beelzebub.",
+    "target": "안녕, 작은 이여. 나는 벨제붑이에요."
+  },
+  {
+    "id": "local/11.json:L0007",
+    "source": "And you must be the chosen one. The King of Hell.",
+    "target": "당신이 바로 선택받은 자군요. 지옥의 왕."
+  },
+  {
+    "id": "local/11.json:L0008",
+    "source": "That means... I am nothing, but your humble servant.",
+    "target": "그렇다면... 전 그저 당신의 미천한 종일 뿐이에요."
+  },
+  {
+    "id": "local/11.json:L0009",
+    "source": "Enter this gateway and take your rightful throne.",
+    "target": "이 문으로 들어와 마땅히 당신 것인 왕좌를 차지하세요."
+  },
+  {
+    "id": "local/11.json:L0010",
+    "source": "Hey. Is this a one-way banishment portal?",
+    "target": "잠깐. 이거 일방통행 추방 차원문 아니야?"
+  },
+  {
+    "id": "local/11.json:L0011",
+    "source": "Fuck.",
+    "target": "씨발."
+  },
+  {
+    "id": "local/11.json:L0012",
+    "source": "Beel! And here I hoped I'd never see your face again.",
+    "target": "벨! 다시는 그 얼굴을 안 봤으면 했는데."
+  },
+  {
+    "id": "local/11.json:L0013",
+    "source": "Feeling's mutual, my dear Lucy.",
+    "target": "저도 같은 마음이에요, 사랑스러운 루시."
+  },
+  {
+    "id": "local/11.json:L0014",
+    "source": "Old friend of yours?",
+    "target": "오랜 친구야?"
+  },
+  {
+    "id": "local/11.json:L0015",
+    "source": "Don't believe a single word from Beelzebub The Exiled.",
+    "target": "추방자 벨제붑의 말은 단 한마디도 믿지 마."
+  },
+  {
+    "id": "local/11.json:L0016",
+    "source": "Most dangerous kind of demon. Forever sealed inside the Abyss.",
+    "target": "가장 위험한 부류의 악마다. 심연 안에 영원히 봉인됐지."
+  },
+  {
+    "id": "local/11.json:L0017",
+    "source": "Ask Justice. She was the High Prosecutor back then.",
+    "target": "저스티스에게 물어봐. 그때는 저스티스가 최고 검사였으니."
+  },
+  {
+    "id": "local/11.json:L0018",
+    "source": "It was awesome. Wish you've seen that epic battle.",
+    "target": "끝내줬지. 그 엄청난 싸움을 너도 봤어야 했는데."
+  },
+  {
+    "id": "local/11.json:L0019",
+    "source": "If you step through the portal, your soul will get imprisoned too. Only madness waits for you there.",
+    "target": "차원문에 발을 들이면 네 영혼도 갇힐 거야. 거기서는 광기만이 널 기다리지."
+  },
+  {
+    "id": "local/11.json:L0020",
+    "source": "I've been here for quite some time and found no madness yet. Quite disappointing really.",
+    "target": "여기 꽤 오래 있었지만 아직 광기는 못 찾았어요. 참 실망스럽네요."
+  },
+  {
+    "id": "local/11.json:L0021",
+    "source": "A bit of mad would be refreshing. All you can find here is darkness and loneliness.",
+    "target": "조금이라도 미칠 수 있다면 신선하겠죠. 여기 있는 건 어둠과 외로움뿐이니까요."
+  },
+  {
+    "id": "local/11.json:L0022",
+    "source": "Just ignore this pest. I'll close the portal after dinner.",
+    "target": "저 해충은 무시해. 저녁 먹고 차원문을 닫을 테니."
+  },
+  {
+    "id": "local/11.json:L0023",
+    "source": "I'll get out one day.",
+    "target": "언젠가 나갈 거예요."
+  },
+  {
+    "id": "local/11.json:L0024",
+    "source": "We'll be ready.",
+    "target": "우린 준비하고 있겠어."
+  },
+  {
+    "id": "local/11_1.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "target": "•  벨제붑, 위대한 파리  •"
+  },
+  {
+    "id": "local/11_1.json:L0002",
+    "source": "You find yourself surrounded by the void.",
+    "target": "당신은 어느새 공허에 둘러싸여 있어요."
+  },
+  {
+    "id": "local/11_1.json:L0003",
+    "source": "Shades of darkness you never knew existed.",
+    "target": "존재하는 줄도 몰랐던 어둠의 빛깔들."
+  },
+  {
+    "id": "local/11_1.json:L0004",
+    "source": "You feel them rather than see them. Sight is no longer a concept.",
+    "target": "보인다기보다는 느껴져요. 시각이라는 개념은 더는 없죠."
+  },
+  {
+    "id": "local/11_1.json:L0005",
+    "source": "Then, you are suddenly sick. With every illness known to man.",
+    "target": "그러다 갑자기 병이 들어요. 인류가 아는 모든 질병에."
+  },
+  {
+    "id": "local/11_1.json:L0006",
+    "source": "But you are not dying. Death is no longer a concept either.",
+    "target": "하지만 죽지는 않아요. 죽음이라는 개념도 더는 없으니까요."
+  },
+  {
+    "id": "local/11_1.json:L0007",
+    "source": "You hear the buzzing. Thousands of flies swarm around you.",
+    "target": "윙윙거리는 소리가 들려요. 수천 마리의 파리가 주위에 들끓죠."
+  },
+  {
+    "id": "local/11_1.json:L0008",
+    "source": "Then, a cloying wave hits you. The sweet smell is overwhelming. Unbearable...",
+    "target": "그러고는 역겨울 만큼 달콤한 기운이 밀려와요. 달콤한 냄새가 압도해요. 견딜 수 없이..."
+  },
+  {
+    "id": "local/11_1.json:L0009",
+    "source": "Yet over the years to come, you'll learn to love it.",
+    "target": "하지만 앞으로 수년이 지나면, 그 냄새를 사랑하게 될 거예요."
+  },
+  {
+    "id": "local/11_1.json:L0010",
+    "source": "What is it now...",
+    "target": "이번엔 또 뭐죠..."
+  },
+  {
+    "id": "local/11_1.json:L0011",
+    "source": "Wait, what...?",
+    "target": "잠깐, 뭐...?"
+  },
+  {
+    "id": "local/11_1.json:L0012",
+    "source": "You? How did you...",
+    "target": "당신? 어떻게..."
+  },
+  {
+    "id": "local/11_1.json:L0013",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/11_1.json:L0014",
+    "source": "I simply can't believe you just did that.",
+    "target": "정말 그런 짓을 했다니 믿을 수가 없어요."
+  },
+  {
+    "id": "local/11_1.json:L0015",
+    "source": "Have you really bought that King of Hell crap? No, that simply can't be it. So why...",
+    "target": "정말 그 지옥의 왕이라는 헛소리를 믿었나요? 아니, 그럴 리 없어요. 그럼 왜..."
+  },
+  {
+    "id": "local/11_1.json:L0016",
+    "source": "Wait. I don't think I really want to know.",
+    "target": "잠깐. 역시 알고 싶지 않은 것 같아요."
+  },
+  {
+    "id": "local/11_1.json:L0017",
+    "source": "Since we find ourselves stuck here for the foreseeable future...",
+    "target": "당분간은 여기 함께 갇혀 지내게 됐으니..."
+  },
+  {
+    "id": "local/11_1.json:L0018",
+    "source": "I think a proper introduction should be made?",
+    "target": "제대로 소개해야겠죠?"
+  },
+  {
+    "id": "local/11_1.json:L0019",
+    "source": "I have many names. The Sovereign of Pestilence, The Warden of Decay, The Mistress of the Flies, The...",
+    "target": "제게는 이름이 많아요. 역병의 군주, 부패의 수호자, 파리들의 여주인, 또..."
+  },
+  {
+    "id": "local/11_1.json:L0020",
+    "source": "Wait, where are my manners? I have a guest. I should make myself more presentable.",
+    "target": "잠깐, 제 예의가 다 어디 갔죠? 손님이 왔잖아요. 좀 더 보기 좋은 모습이 되어야겠네요."
+  },
+  {
+    "id": "local/11_1.json:L0021",
+    "source": "Here. I think you will find this form a little more comfortable to converse with.",
+    "target": "자. 이 모습이 대화하기에 조금 더 편할 거예요."
+  },
+  {
+    "id": "local/11_1.json:L0022",
+    "source": "Where was I? Ah yes...",
+    "target": "어디까지 했죠? 아, 그래요..."
+  },
+  {
+    "id": "local/11_1.json:L0023",
+    "source": "...also known as The Mistress of the Flies and The Queen Crimson. Pleased to meet your acquaintance.",
+    "target": "...파리들의 여주인, 여왕 크림슨이라고도 하죠. 만나서 반가워요."
+  },
+  {
+    "id": "local/11_1.json:L0024",
+    "source": "Welcome to the Abyss. Make yourself at home.",
+    "target": "심연에 오신 걸 환영해요. 편히 계세요."
+  },
+  {
+    "id": "local/11_1.json:L0025",
+    "source": "Here's an idea! I'll show you around my castle. I think you'll love what I did with the place.",
+    "target": "좋은 생각이 났어요! 제 성을 구경시켜 드릴게요. 제가 어떻게 꾸몄는지 보시면 분명 마음에 드실 거예요."
+  },
+  {
+    "id": "local/11_1.json:L0026",
+    "source": "Why yes, I've built it myself. You'd be surprised what kind of stuff can be made from the very fabric of darkness.",
+    "target": "네, 맞아요. 제가 직접 지었어요. 어둠 그 자체를 재료로 얼마나 다양한 걸 만들 수 있는지 알면 놀라실걸요."
+  },
+  {
+    "id": "local/11_1.json:L0027",
+    "source": "Abyssal exile makes you seek the weirdest hobbies.",
+    "target": "심연에 추방되면 별의별 취미를 다 찾게 돼요."
+  },
+  {
+    "id": "local/11_1.json:L0028",
+    "source": "Hey, I just noticed.",
+    "target": "어머, 이제 보니."
+  },
+  {
+    "id": "local/11_1.json:L0029",
+    "source": "You brought something with you. If I knew you could do that, I'd ask for some sweets. Demons love sugar.",
+    "target": "뭔가 가져오셨네요. 그럴 수 있는 줄 알았다면 단 걸 부탁했을 텐데. 악마는 설탕을 좋아하거든요."
+  },
+  {
+    "id": "local/11_1.json:L0030",
+    "source": "Chocolate pancakes.",
+    "target": "초콜릿 팬케이크."
+  },
+  {
+    "id": "local/11_1.json:L0031",
+    "source": "Chocolate pancakes.",
+    "target": "초콜릿 팬케이크."
+  },
+  {
+    "id": "local/11_1.json:L0032",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/11_1.json:L0033",
+    "source": "This is the best day of my life.",
+    "target": "내 인생 최고의 날이에요."
+  },
+  {
+    "id": "local/11_1.json:L0034",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/11_1.json:L0035",
+    "source": "And that was the story of the Helltaker.",
+    "target": "이것이 헬테이커의 이야기였어요."
+  },
+  {
+    "id": "local/11_1.json:L0036",
+    "source": "Narrated for you by good old Beelzebub.",
+    "target": "여러분의 오랜 벗, 벨제붑이 들려드렸죠."
+  },
+  {
+    "id": "local/11_1.json:L0037",
+    "source": "Please, forgive this little... self-insert at the end.",
+    "target": "마지막에 살짝... 저 자신을 끼워 넣은 건 용서해 주세요."
+  },
+  {
+    "id": "local/11_1.json:L0038",
+    "source": "I know, I know... It was not supposed to be a story about me. But I just couldn't help myself.",
+    "target": "알아요, 알아... 제 이야기가 되면 안 됐죠. 하지만 참을 수가 없었어요."
+  },
+  {
+    "id": "local/11_1.json:L0039",
+    "source": "You may have questions, I assume. Had this really happened? Where is the Helltaker now?",
+    "target": "궁금한 게 있으시겠죠. 정말 있었던 일일까? 헬테이커는 지금 어디 있을까?"
+  },
+  {
+    "id": "local/11_1.json:L0040",
+    "source": "Maybe YOU are the Helltaker?",
+    "target": "어쩌면 당신이 헬테이커일까요?"
+  },
+  {
+    "id": "local/11_1.json:L0041",
+    "source": "You just forgot after all those years in the Abyss.",
+    "target": "심연에서 오랜 세월을 보내다 잊어버린 거죠."
+  },
+  {
+    "id": "local/11_1.json:L0042",
+    "source": "Or maybe YOU don't even exist?",
+    "target": "아니면 당신은 존재하지도 않을까요?"
+  },
+  {
+    "id": "local/11_1.json:L0043",
+    "source": "And I'm just a poor old fly talking to herself.",
+    "target": "전 그저 혼잣말하는 가엾은 늙은 파리일 뿐이고요."
+  },
+  {
+    "id": "local/11_1.json:L0044",
+    "source": "Hoho. For the sake of the story, some questions are better left unanswered.",
+    "target": "호호. 이야기를 위해서는 답하지 않는 편이 나은 질문도 있답니다."
+  },
+  {
+    "id": "local/11_1.json:L0045",
+    "source": "Until next.",
+    "target": "다음에 또 만나요."
+  },
+  {
+    "id": "local/11_1.json:L0046",
+    "source": "THE END",
+    "target": "끝"
+  },
+  {
+    "id": "local/1h.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "target": "•  벨제붑, 위대한 파리  •"
+  },
+  {
+    "id": "local/1h.json:L0002",
+    "source": "You want advice, but you have nobody to ask.",
+    "target": "조언이 필요하지만 물어볼 사람이 없군요."
+  },
+  {
+    "id": "local/1h.json:L0003",
+    "source": "You haven't found any cute demons yet.",
+    "target": "아직 귀여운 악마를 찾지 못했으니까요."
+  },
+  {
+    "id": "local/1h.json:L0004",
+    "source": "And no matter how cute I might be, I'm but a narrator.",
+    "target": "제가 아무리 귀여워도, 전 그저 이야기꾼일 뿐이에요."
+  },
+  {
+    "id": "local/1h.json:L0005",
+    "source": "Go find some harem worthy maidens so you can pester them for advice to your heart's content.",
+    "target": "하렘에 들일 만한 아가씨들을 찾아보세요. 그러면 마음껏 귀찮게 굴며 조언을 구할 수 있겠죠."
+  },
+  {
+    "id": "local/2.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  모데우스, 색욕의 악마  •"
+  },
+  {
+    "id": "local/2.json:L0002",
+    "source": "You and me. Now.",
+    "target": "너랑 나. 지금 당장."
+  },
+  {
+    "id": "local/2.json:L0003",
+    "source": "Deal. No questions asked.",
+    "target": "좋아. 묻지도 따지지도 않지."
+  },
+  {
+    "id": "local/2.json:L0004",
+    "source": "No time. Busy gathering girls.",
+    "target": "시간 없어. 여자들 모으느라 바빠."
+  },
+  {
+    "id": "local/2.json:L0005",
+    "source": "They always say that... and they always try to run away.",
+    "target": "다들 그렇게 말해... 그러고는 도망치려 들지."
+  },
+  {
+    "id": "local/2.json:L0006",
+    "source": "I'll have to break your knees, just in case.",
+    "target": "만약을 위해 무릎을 부러뜨려 놔야겠어."
+  },
+  {
+    "id": "local/2.json:L0007",
+    "source": "She pulled out a sledgehammer. It was not going to be pretty.",
+    "target": "그녀가 대형 망치를 꺼냈어요. 곱게 끝날 일은 아니었죠."
+  },
+  {
+    "id": "local/2.json:L0008",
+    "source": "Demon harem? You poor fool... They will rip you to shreds, and I HAVE to see this.",
+    "target": "악마 하렘? 가여운 바보 같으니... 갈기갈기 찢길 텐데. 그건 꼭 봐야겠어."
+  },
+  {
+    "id": "local/2h.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  판데모니카, 피곤한 악마  •"
+  },
+  {
+    "id": "local/2h.json:L0002",
+    "source": "Since we travel together, I might as well do my job.",
+    "target": "함께 다니게 됐으니 제 일도 해야겠네요."
+  },
+  {
+    "id": "local/2h.json:L0003",
+    "source": "You've noticed how exploring hell takes a lot of will? In hell, if you run out on will - you die.",
+    "target": "지옥을 탐색하면 의지력이 많이 소모된다는 걸 느끼셨나요? 지옥에서는 의지력이 바닥나면 죽어요."
+  },
+  {
+    "id": "local/2h.json:L0004",
+    "source": "Walking trough spikes takes twice the will.",
+    "target": "가시 위를 걸으면 의지력이 두 배로 들어요."
+  },
+  {
+    "id": "local/2h.json:L0005",
+    "source": "The trick is to spend as little time on spikes as possible.",
+    "target": "가시 위에서 보내는 시간을 최대한 줄이는 게 요령이죠."
+  },
+  {
+    "id": "local/2h.json:L0006",
+    "source": "Thank you for relying on Hell's Customer Service.",
+    "target": "지옥 고객센터를 이용해 주셔서 감사합니다."
+  },
+  {
+    "id": "local/2h.json:L0007",
+    "source": "How would you rate your overall satisfaction with provided help, on a scale from 1 to 10?",
+    "target": "제공된 도움에 대한 전반적인 만족도를 1점에서 10점 사이로 평가해 주시겠어요?"
+  },
+  {
+    "id": "local/2h.json:L0008",
+    "source": "Thank you for your feedback. We are here to serve.",
+    "target": "의견 감사합니다. 저희는 고객님을 위해 봉사합니다."
+  },
+  {
+    "id": "local/2h.json:L0009",
+    "source": "Whoa... Never got a ten before...",
+    "target": "와... 만점은 처음 받아 봐요..."
+  },
+  {
+    "id": "local/3.json:L0001",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  케르베로스, 삼위일체의 악마  •"
+  },
+  {
+    "id": "local/3.json:L0002",
+    "source": "Are you a human? A real human? Please, take us with you.",
+    "target": "인간이야? 진짜 인간? 제발 우리도 데려가 줘."
+  },
+  {
+    "id": "local/3.json:L0003",
+    "source": "Deal. No questions asked.",
+    "target": "좋아. 묻지도 따지지도 않지."
+  },
+  {
+    "id": "local/3.json:L0004",
+    "source": "This is getting too easy. I have questions.",
+    "target": "이건 너무 쉬운데. 물어볼 게 있어."
+  },
+  {
+    "id": "local/3.json:L0005",
+    "source": "Yes! At last! It's time to corrupt the mortal realm!",
+    "target": "좋았어! 드디어! 인간계를 타락시킬 때가 왔어!"
+  },
+  {
+    "id": "local/3.json:L0006",
+    "source": "We need a human to cross the hell's gate. You don't have to be in one piece, though.",
+    "target": "지옥문을 통과하려면 인간이 필요해. 꼭 멀쩡한 상태일 필요는 없지만."
+  },
+  {
+    "id": "local/3.json:L0007",
+    "source": "They jumped you like rabid dogs. Canine sounds included. The cuteness of it all gave you a heart attack.",
+    "target": "그녀들이 광견처럼 당신에게 달려들었어요. 개 짖는 소리까지 냈죠. 너무나 귀여운 나머지 당신은 심장마비를 일으켰어요."
+  },
+  {
+    "id": "local/3h.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  모데우스, 색욕의 악마  •"
+  },
+  {
+    "id": "local/3h.json:L0002",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  판데모니카, 피곤한 악마  •"
+  },
+  {
+    "id": "local/3h.json:L0003",
+    "source": "Advice? Easy. Skip all the puzzles, gather all the bitches and let's engage in proper harem activities.",
+    "target": "조언? 쉽지. 퍼즐은 다 건너뛰고, 계집들은 다 모아서, 제대로 하렘 활동을 하는 거야."
+  },
+  {
+    "id": "local/3h.json:L0004",
+    "source": "Please, forgive Modeus. Most demons are like her. Lust for sin is in our blood, hard to keep it in check.",
+    "target": "모데우스를 용서해 주세요. 악마는 대부분 저래요. 죄를 향한 욕망이 피에 흐르니 억누르기 어렵죠."
+  },
+  {
+    "id": "local/3h.json:L0005",
+    "source": "As for the puzzle... Try to not spend too much time kicking around those undead slaves and you should be fine.",
+    "target": "퍼즐이라면... 저 언데드 노예들을 발로 차는 데 너무 오래 쓰지만 않으면 괜찮을 거예요."
+  },
+  {
+    "id": "local/4.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  말리나, 까칠한 악마  •"
+  },
+  {
+    "id": "local/4.json:L0002",
+    "source": "Great, more braindead idiots... Never seen your ugly face before.",
+    "target": "좋아, 뇌 없는 등신이 또 왔네... 그 못생긴 얼굴은 처음 보는데."
+  },
+  {
+    "id": "local/4.json:L0003",
+    "source": "What are you playing at?",
+    "target": "뭘 하고 노는 거지?"
+  },
+  {
+    "id": "local/4.json:L0004",
+    "source": "I'd sure love to play with you.",
+    "target": "당신이랑 꼭 같이 놀고 싶은데."
+  },
+  {
+    "id": "local/4.json:L0005",
+    "source": "This is delicious. Please, insult me more.",
+    "target": "이거 짜릿한데. 제발 더 욕해 줘."
+  },
+  {
+    "id": "local/4.json:L0006",
+    "source": "Like what... video games? Sure, why not. As long as you're okay with turn based strategies.",
+    "target": "뭐... 비디오게임? 그래, 안 될 거 없지. 턴제 전략 게임도 괜찮다면."
+  },
+  {
+    "id": "local/4.json:L0007",
+    "source": "Fantastic. Just my luck to find another masochist creep.",
+    "target": "환상적이네. 또 마조 변태를 만나다니, 운 한번 더럽게 좋아."
+  },
+  {
+    "id": "local/4.json:L0008",
+    "source": "She made a swiping motion and a fountain of blood exploded from your devastated throat.",
+    "target": "그녀가 손을 휘두르자, 찢어진 당신의 목에서 피가 분수처럼 솟구쳤어요."
+  },
+  {
+    "id": "local/4h.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  판데모니카, 피곤한 악마  •"
+  },
+  {
+    "id": "local/4h.json:L0002",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  케르베로스, 삼위일체의 악마  •"
+  },
+  {
+    "id": "local/4h.json:L0003",
+    "source": "You don't look like you need help with this one.",
+    "target": "이건 딱히 도움이 필요해 보이지 않네요."
+  },
+  {
+    "id": "local/4h.json:L0004",
+    "source": "Or you just wanted to talk?",
+    "target": "아니면 그냥 이야기하고 싶으셨어요?"
+  },
+  {
+    "id": "local/4h.json:L0005",
+    "source": "Hey, do you smell that? Orange, berries and... vodka?",
+    "target": "저기, 이 냄새 맡았어? 오렌지에, 베리류에... 보드카?"
+  },
+  {
+    "id": "local/4h.json:L0006",
+    "source": "There's no doubt. That's got to be Malina.",
+    "target": "틀림없어. 분명 말리나야."
+  },
+  {
+    "id": "local/4h.json:L0007",
+    "source": "She acts hard to get, but maybe you'll figure her out.",
+    "target": "쉽게 곁을 안 주지만, 네가 마음을 열게 할지도 모르지."
+  },
+  {
+    "id": "local/4h.json:L0008",
+    "source": "Then we will all hang out and it's gonna be FUN!",
+    "target": "그러면 우리 다 같이 놀 거야. 정말 재미있겠다!"
+  },
+  {
+    "id": "local/5.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  즈드라다, 썅년 악마  •"
+  },
+  {
+    "id": "local/5.json:L0002",
+    "source": "Yo. I've heard about your harem. I'm in.",
+    "target": "어이. 네 하렘 얘기 들었어. 나도 낄게."
+  },
+  {
+    "id": "local/5.json:L0003",
+    "source": "Wait. I have a feeling I'll regret it.",
+    "target": "잠깐. 후회할 것 같은 예감이 드는데."
+  },
+  {
+    "id": "local/5.json:L0004",
+    "source": "It's not really a harem anymore. We just play turn based strategies.",
+    "target": "이젠 하렘도 아니야. 그냥 턴제 전략 게임만 하지."
+  },
+  {
+    "id": "local/5.json:L0005",
+    "source": "Holy shit. Let me put you out of your misery.",
+    "target": "씨발, 진짜. 내가 고통을 끝내 줄게."
+  },
+  {
+    "id": "local/5.json:L0006",
+    "source": "Your vision swam. The last thing you noticed was a knife buried hilt deep between your ribs.",
+    "target": "눈앞이 아찔해졌어요. 마지막으로 보인 건 갈비뼈 사이에 손잡이까지 깊이 박힌 칼이었죠."
+  },
+  {
+    "id": "local/5.json:L0007",
+    "source": "Too bad, I'm coming anyway. Go ahead, try to stop me.",
+    "target": "어쩌냐, 그래도 갈 건데. 어디 막아 봐."
+  },
+  {
+    "id": "local/5h.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  말리나, 까칠한 악마  •"
+  },
+  {
+    "id": "local/5h.json:L0002",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  케르베로스, 삼위일체의 악마  •"
+  },
+  {
+    "id": "local/5h.json:L0003",
+    "source": "What? Never played rhythm based dungeon crawlers, have you?",
+    "target": "뭐야? 리듬 타는 던전 탐험 게임은 해 본 적 없어?"
+  },
+  {
+    "id": "local/5h.json:L0004",
+    "source": "If the rhythm of the spikes is not to your liking, just kick some rocks around until it does.",
+    "target": "가시의 박자가 마음에 안 들면, 맞을 때까지 바위나 좀 걷어차."
+  },
+  {
+    "id": "local/5h.json:L0005",
+    "source": "This place stinks of smoke. Zdrada must be close by.",
+    "target": "여기 담배 냄새가 진동하네. 즈드라다가 근처에 있나 봐."
+  },
+  {
+    "id": "local/5h.json:L0006",
+    "source": "Oh no... Please no...",
+    "target": "안 돼... 제발 아니길..."
+  },
+  {
+    "id": "local/6.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  아자젤, 호기심 많은 천사  •"
+  },
+  {
+    "id": "local/6.json:L0002",
+    "source": "Oh my heavens! What would a living human be doing in hell? Most unusual.",
+    "target": "어머나, 세상에! 살아 있는 인간이 지옥에는 무슨 일인가요? 정말 특이하네요."
+  },
+  {
+    "id": "local/6.json:L0003",
+    "source": "Looking for demons.",
+    "target": "악마를 찾고 있어."
+  },
+  {
+    "id": "local/6.json:L0004",
+    "source": "Looking for angels.",
+    "target": "천사를 찾고 있어."
+  },
+  {
+    "id": "local/6.json:L0005",
+    "source": "You won't find many here. Lucky for you, I know a better place.",
+    "target": "여기에는 별로 없어요. 운이 좋으시네요. 제가 더 좋은 곳을 알거든요."
+  },
+  {
+    "id": "local/6.json:L0006",
+    "source": "Please, hold my hand.",
+    "target": "제 손을 잡으세요."
+  },
+  {
+    "id": "local/6.json:L0007",
+    "source": "Who would've guessed that lying will get you into heaven.",
+    "target": "거짓말로 천국에 갈 수 있을 줄 누가 알았겠어요."
+  },
+  {
+    "id": "local/6.json:L0008",
+    "source": "Say goodbye to your demon harem, though.",
+    "target": "하지만 악마 하렘과는 작별해야겠네요."
+  },
+  {
+    "id": "local/6.json:L0009",
+    "source": "Oh, you too? Let me guess, thesis on Modern Sin? Or is it Demonology? We should join forces.",
+    "target": "어머, 당신도요? 맞혀 볼게요. 현대의 죄에 관한 논문? 아니면 악마학? 우리 힘을 합쳐요."
+  },
+  {
+    "id": "local/6h.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  즈드라다, 썅년 악마  •"
+  },
+  {
+    "id": "local/6h.json:L0002",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  말리나, 까칠한 악마  •"
+  },
+  {
+    "id": "local/6h.json:L0003",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  판데모니카, 피곤한 악마  •"
+  },
+  {
+    "id": "local/6h.json:L0004",
+    "source": "Don't look at me for puzzle hints. I'm not a nerd.",
+    "target": "퍼즐 힌트는 나한테 묻지 마. 난 범생이가 아니야."
+  },
+  {
+    "id": "local/6h.json:L0005",
+    "source": "Maybe go kill yourself on some spikes. It'll be amusing.",
+    "target": "가시 위에서 죽어 보든가. 볼만하겠네."
+  },
+  {
+    "id": "local/6h.json:L0006",
+    "source": "My sister's always like that. I can't believe you invited her...",
+    "target": "쟤는 내 자매인데 늘 저래. 저걸 데려오다니 믿기지가 않네..."
+  },
+  {
+    "id": "local/6h.json:L0007",
+    "source": "Yeah. What were you thinking, man?",
+    "target": "그러게. 대체 무슨 생각이었냐?"
+  },
+  {
+    "id": "local/6h.json:L0008",
+    "source": "Glad you invited Malinka, though.",
+    "target": "그래도 말린카를 데려온 건 잘했어."
+  },
+  {
+    "id": "local/6h.json:L0009",
+    "source": "She spends too much time, all alone, playing the most nerdy video games I've ever seen.",
+    "target": "내가 본 것 중 제일 덕후 같은 비디오게임만 하면서, 혼자 너무 많은 시간을 보내거든."
+  },
+  {
+    "id": "local/6h.json:L0010",
+    "source": "Can you please shut up?",
+    "target": "제발 닥쳐 줄래?"
+  },
+  {
+    "id": "local/6h.json:L0011",
+    "source": "Do you know how turned on she gets while playing them?",
+    "target": "쟤가 그거 하면서 얼마나 흥분하는지 알아?"
+  },
+  {
+    "id": "local/6h.json:L0012",
+    "source": "That one time when she...",
+    "target": "한번은 쟤가..."
+  },
+  {
+    "id": "local/6h.json:L0013",
+    "source": "Kill one of us. Me or her. Please. Fast.",
+    "target": "우리 중 하나를 죽여. 나든 쟤든. 제발. 빨리."
+  },
+  {
+    "id": "local/6h.json:L0014",
+    "source": "*KILL THEM BOTH*",
+    "target": "*둘 다 죽인다*"
+  },
+  {
+    "id": "local/6h.json:L0015",
+    "source": "*KILL YOURSELF*",
+    "target": "*자살한다*"
+  },
+  {
+    "id": "local/6h.json:L0016",
+    "source": "Just leave them be. You get used to it, eventually.",
+    "target": "그냥 내버려 두세요. 언젠가는 익숙해질 거예요."
+  },
+  {
+    "id": "local/6h.json:L0017",
+    "source": "What do you think you're doing? Hey! W-",
+    "target": "뭐 하는 거야? 야! 자-"
+  },
+  {
+    "id": "local/6h.json:L0018",
+    "source": "You had enough. You decided to follow Zdrada's advice and killed yourself on the spikes.",
+    "target": "당신은 참을 만큼 참았어요. 즈드라다의 조언에 따라 가시 위에서 목숨을 끊기로 했죠."
+  },
+  {
+    "id": "local/7.json:L0001",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  저스티스, 멋진 악마  •"
+  },
+  {
+    "id": "local/7.json:L0002",
+    "source": "Yo, did you just solve that puzzle? That's awesome!",
+    "target": "어이, 방금 그 퍼즐 푼 거야? 끝내주는데!"
+  },
+  {
+    "id": "local/7.json:L0003",
+    "source": "It took some work. Wanna join my harem?",
+    "target": "좀 애썼지. 내 하렘에 들어올래?"
+  },
+  {
+    "id": "local/7.json:L0004",
+    "source": "I just skipped it in the menu. Wanna join my harem?",
+    "target": "메뉴에서 건너뛰었을 뿐이야. 내 하렘에 들어올래?"
+  },
+  {
+    "id": "local/7.json:L0005",
+    "source": "You don't have to ask me. I'd never miss a party.",
+    "target": "물어볼 것도 없지. 내가 파티를 놓칠 리가 있나."
+  },
+  {
+    "id": "local/7.json:L0006",
+    "source": "That totally sounds like something I would've done.",
+    "target": "딱 나라도 그랬을 것 같은데."
+  },
+  {
+    "id": "local/7.json:L0007",
+    "source": "Sure, let's go. The more the merrier, right?",
+    "target": "좋아, 가자. 많을수록 즐겁잖아?"
+  },
+  {
+    "id": "local/7h.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  아자젤, 호기심 많은 천사  •"
+  },
+  {
+    "id": "local/7h.json:L0002",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  모데우스, 색욕의 악마  •"
+  },
+  {
+    "id": "local/7h.json:L0003",
+    "source": "This one looks tricky. Might require some testing to find the perfect order of moves.",
+    "target": "이번 건 까다로워 보이네요. 최적의 이동 순서를 찾으려면 좀 시험해 봐야겠어요."
+  },
+  {
+    "id": "local/7h.json:L0004",
+    "source": "Please, take your time. Miss Modeus here is sharing with me her considerably warped view on love.",
+    "target": "천천히 하세요. 여기 모데우스 씨가 상당히 뒤틀린 연애관을 들려주는 중이거든요."
+  },
+  {
+    "id": "local/7h.json:L0005",
+    "source": "...things can get violent, so moderation is important. People die if you love them too much.",
+    "target": "...폭력적으로 변할 수도 있으니까, 절제가 중요해. 너무 사랑하면 사람이 죽거든."
+  },
+  {
+    "id": "local/7h.json:L0006",
+    "source": "How fascinating. Please expand on that. I want to know all the details.",
+    "target": "정말 흥미롭네요. 더 말씀해 주세요. 하나도 빠짐없이 알고 싶어요."
+  },
+  {
+    "id": "local/8.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  루시퍼, 지옥의 CEO  •"
+  },
+  {
+    "id": "local/8.json:L0002",
+    "source": "We meet at last. You've proved yourself worthy by passing all my trials.",
+    "target": "드디어 만났구나. 내 모든 시험을 통과해 자격을 증명했군."
+  },
+  {
+    "id": "local/8.json:L0003",
+    "source": "Pledge your soul to me and I'll make you my most treasured slave.",
+    "target": "내게 영혼을 바치면 가장 아끼는 노예로 삼아 주마."
+  },
+  {
+    "id": "local/8.json:L0004",
+    "source": "Yes my queen!",
+    "target": "예, 여왕님!"
+  },
+  {
+    "id": "local/8.json:L0005",
+    "source": "No, thanks. But you can join my harem.",
+    "target": "아니, 괜찮아. 대신 내 하렘에 들어와."
+  },
+  {
+    "id": "local/8.json:L0006",
+    "source": "Eager little soul...",
+    "target": "열성적인 영혼이로구나..."
+  },
+  {
+    "id": "local/8.json:L0007",
+    "source": "As you knelt, she planted a kiss of your forehead, and your life melted away.",
+    "target": "당신이 무릎을 꿇자, 그녀는 이마에 입을 맞췄어요. 당신의 목숨은 녹아 사라졌죠."
+  },
+  {
+    "id": "local/8.json:L0008",
+    "source": "What are you trying to accomplish? You think you can enslave demons to your will?",
+    "target": "대체 뭘 하려는 거지? 악마를 네 뜻대로 부릴 수 있다고 생각하느냐?"
+  },
+  {
+    "id": "local/8.json:L0009",
+    "source": "Call me master. And ask for permission before you speak.",
+    "target": "주인님이라고 불러. 말하기 전에는 허락부터 받고."
+  },
+  {
+    "id": "local/8.json:L0010",
+    "source": "I can offer coffee, turn based strategies and chocolate pancakes.",
+    "target": "커피랑 턴제 전략 게임, 초콜릿 팬케이크를 제공할 수 있지."
+  },
+  {
+    "id": "local/8.json:L0011",
+    "source": "I see I have to teach you your place.",
+    "target": "네 분수를 가르쳐 줘야겠군."
+  },
+  {
+    "id": "local/8.json:L0012",
+    "source": "She made a hand gesture, and all your blood turned into vinegar. It's hard to explain the feel.",
+    "target": "그녀가 손짓하자 당신의 피가 전부 식초로 변했어요. 그 느낌은 설명하기 어렵네요."
+  },
+  {
+    "id": "local/8.json:L0013",
+    "source": "Really? Is that it? You come here, and try to buy me over with pancakes?",
+    "target": "진심이냐? 그게 다야? 여기까지 와서는 팬케이크로 날 매수하려고?"
+  },
+  {
+    "id": "local/8.json:L0014",
+    "source": "You're lucky I have a thing for pancakes.",
+    "target": "내가 팬케이크에 약해서 다행인 줄 알아라."
+  },
+  {
+    "id": "local/8.json:L0015",
+    "source": "I think you've convinced me. That harem of yours may prove to be entertaining after all.",
+    "target": "설득당한 것 같군. 네 하렘도 제법 재미있을지 모르겠어."
+  },
+  {
+    "id": "local/9.json:L0001",
+    "source": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "local/9.json:L0002",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  저지먼트, 최고 검사  •"
+  },
+  {
+    "id": "local/9.json:L0003",
+    "source": "YOU TRULY THOUGHT YOU COULD JUST WALK AWAY?",
+    "target": "정말 그냥 걸어 나갈 수 있다고 생각했느냐?"
+  },
+  {
+    "id": "local/9.json:L0004",
+    "source": "AFTER ALL YOU HAVE DONE?",
+    "target": "그 모든 짓을 저질러 놓고?"
+  },
+  {
+    "id": "local/9.json:L0005",
+    "source": "You felt the biting cold of chains on your skin. Followed by fire, burning the flesh from your bones.",
+    "target": "사슬의 살을 에는 냉기가 피부에 닿았어요. 뒤이어 불길이 뼈에서 살을 태워 벗겨 냈죠."
+  },
+  {
+    "id": "local/9.json:L0006",
+    "source": "It felt as if you've died a thousand deaths. Yet as the flames subsided... Somehow, you were still alive.",
+    "target": "천 번은 죽은 듯했어요. 하지만 불길이 잦아들자... 어찌 된 일인지 당신은 여전히 살아 있었죠."
+  },
+  {
+    "id": "local/9.json:L0007",
+    "source": "I ONLY JUST FOUND YOU, TRESPASSER!",
+    "target": "이제 막 널 찾아냈다, 침입자여!"
+  },
+  {
+    "id": "local/9.json:L0008",
+    "source": "SO DON'T DIE ON ME YET.",
+    "target": "그러니 벌써 죽어 버리지 마라."
+  },
+  {
+    "id": "local/9.json:L0009",
+    "source": "WE WILL SPEND A LOT OF TIME TOGETHER, YOU AND I.",
+    "target": "너와 나는 아주 오랜 시간을 함께 보내게 될 테니."
+  },
+  {
+    "id": "local/9.json:L0010",
+    "source": "IGNITE THE SIN MACHINE! SUFFERING MUST BE MADE!",
+    "target": "죄악 기계에 불을 붙여라! 고통을 만들어 내야 한다!"
+  },
+  {
+    "id": "local/9_1.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  저지먼트, 최고 검사  •"
+  },
+  {
+    "id": "local/9_1.json:L0002",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  판데모니카, 피곤한 악마  •"
+  },
+  {
+    "id": "local/9_1.json:L0003",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  케르베로스, 삼위일체의 악마  •"
+  },
+  {
+    "id": "local/9_1.json:L0004",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  루시퍼, 지옥의 CEO  •"
+  },
+  {
+    "id": "local/9_1.json:L0005",
+    "source": "HOW DO YOU LIKE THE SIN MACHINE, TRESPASSER?",
+    "target": "죄악 기계는 마음에 드느냐, 침입자여?"
+  },
+  {
+    "id": "local/9_1.json:L0006",
+    "source": "SURRENDER AND LET IT CONSUME YOU!",
+    "target": "굴복하고 기계에 먹혀라!"
+  },
+  {
+    "id": "local/9_1.json:L0007",
+    "source": "No, wait! Don't give up! You need to get us out of here!",
+    "target": "안 돼, 잠깐! 포기하지 마! 우리를 여기서 데리고 나가 줘야지!"
+  },
+  {
+    "id": "local/9_1.json:L0008",
+    "source": "And I'm still looking forward to my coffee.",
+    "target": "저도 아직 커피를 기다리고 있어요."
+  },
+  {
+    "id": "local/9_1.json:L0009",
+    "source": "LEAVE HOPE! HIS FATE IS SEALED!",
+    "target": "희망을 버려라! 이자의 운명은 정해졌다!"
+  },
+  {
+    "id": "local/9_1.json:L0010",
+    "source": "Judgement, dear. This man may not know it, but he belongs to me. Could you please not damage him?",
+    "target": "저지먼트, 얘야. 이 남자는 모르겠지만 내 소유란다. 망가뜨리지 말아 주겠니?"
+  },
+  {
+    "id": "local/9_1.json:L0011",
+    "source": "BE SILENT! REAL WORK IS ABOUT TO BEGIN!",
+    "target": "조용히 해라! 이제 진짜 일이 시작된다!"
+  },
+  {
+    "id": "local/9_2.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  저지먼트, 최고 검사  •"
+  },
+  {
+    "id": "local/9_2.json:L0002",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  루시퍼, 지옥의 CEO  •"
+  },
+  {
+    "id": "local/9_2.json:L0003",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  저스티스, 멋진 악마  •"
+  },
+  {
+    "id": "local/9_2.json:L0004",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  아자젤, 호기심 많은 천사  •"
+  },
+  {
+    "id": "local/9_2.json:L0005",
+    "source": "THOSE CHAINS THAT BIND YOU ARE MADE OF THINGS THAT BROUGHT YOU HERE.",
+    "target": "너를 묶는 사슬은 네가 이곳에 오게 된 이유들로 만들어졌다."
+  },
+  {
+    "id": "local/9_2.json:L0006",
+    "source": "YOUR EGO. YOUR GREED. YOUR LUST. YOU ARE YOUR OWN TORTURER.",
+    "target": "너의 자아. 너의 탐욕. 너의 색욕. 너를 고문하는 자는 너 자신이다."
+  },
+  {
+    "id": "local/9_2.json:L0007",
+    "source": "Enough! High Prosecutor, I order you to stand down at once!",
+    "target": "그만! 최고 검사, 당장 물러날 것을 명령한다!"
+  },
+  {
+    "id": "local/9_2.json:L0008",
+    "source": "NO AUTHORITY STANDS ABOVE PUNISHMENT!",
+    "target": "그 어떤 권위도 형벌 위에 설 수 없다!"
+  },
+  {
+    "id": "local/9_2.json:L0009",
+    "source": "Keep going, Judgement! You are on the roll!",
+    "target": "계속해, 저지먼트! 아주 잘하고 있어!"
+  },
+  {
+    "id": "local/9_2.json:L0010",
+    "source": "Yes, please continue. This is A+ material so far.",
+    "target": "네, 계속해 주세요. 지금까지는 A+감이에요."
+  },
+  {
+    "id": "local/9_2.json:L0011",
+    "source": "I'm supposed to be the goddamn Queen of Hell! Why is nobody ever listening to me?",
+    "target": "씨발, 내가 지옥의 여왕 아니었어? 왜 아무도 내 말을 안 듣는 거야?"
+  },
+  {
+    "id": "local/9_3.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  저지먼트, 최고 검사  •"
+  },
+  {
+    "id": "local/9_3.json:L0002",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  모데우스, 색욕의 악마  •"
+  },
+  {
+    "id": "local/9_3.json:L0003",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  말리나, 까칠한 악마  •"
+  },
+  {
+    "id": "local/9_3.json:L0004",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  즈드라다, 썅년 악마  •"
+  },
+  {
+    "id": "local/9_3.json:L0005",
+    "source": "YOU TRULY THINK YOU CAN BREAK FREE OF THOSE SHACKLES?",
+    "target": "정말 그 족쇄에서 벗어날 수 있다고 생각하느냐?"
+  },
+  {
+    "id": "local/9_3.json:L0006",
+    "source": "YOU SHOULD KNOW... HOPE LEADS TO DISAPPOINTMENT, AND DISAPPOINTMENT TO DESPAIR.",
+    "target": "알아 둬라... 희망은 실망을, 실망은 절망을 부른다."
+  },
+  {
+    "id": "local/9_3.json:L0007",
+    "source": "CHAINS OF DESPAIR ARE THE MOST DELIGHTFUL.",
+    "target": "절망의 사슬이야말로 가장 감미롭지."
+  },
+  {
+    "id": "local/9_3.json:L0008",
+    "source": "You must be cursed Malinka. You just found a fellow nerd and he's already done for.",
+    "target": "말린카, 넌 저주라도 받았나 봐. 덕후 동지를 찾자마자 저렇게 끝장나다니."
+  },
+  {
+    "id": "local/9_3.json:L0009",
+    "source": "Knowing my luck, he played Necropolis anyway.",
+    "target": "내 운이 그렇지 뭐. 어차피 네크로폴리스나 했겠지."
+  },
+  {
+    "id": "local/9_3.json:L0010",
+    "source": "I should've kept him for myself after all...",
+    "target": "역시 나 혼자 차지할걸..."
+  },
+  {
+    "id": "local/9_3.json:L0011",
+    "source": "YES! REGRET EVERYTHING YOU'VE EVER DONE!",
+    "target": "그래! 네가 저지른 모든 일을 후회해라!"
+  },
+  {
+    "id": "local/9_3.json:L0012",
+    "source": "I love how you did your hair.",
+    "target": "머리 모양이 정말 마음에 드는데."
+  },
+  {
+    "id": "local/9_3.json:L0013",
+    "source": "That outfit kills! Ten out of ten!",
+    "target": "옷도 끝내주네! 열 점 만점에 열 점!"
+  },
+  {
+    "id": "local/9_3.json:L0014",
+    "source": "LIEEEEEEEES! THEY WON'T SAVE YOU FROM YOUR FATE!",
+    "target": "거지이이이잇말! 그런 말로 운명을 피할 순 없다!"
+  },
+  {
+    "id": "local/9_3.json:L0015",
+    "source": "I know. That's why I can be honest.",
+    "target": "알아. 그러니까 솔직해질 수 있지."
+  },
+  {
+    "id": "local/9_3.json:L0016",
+    "source": "I also really like the claws!",
+    "target": "발톱도 정말 마음에 들어!"
+  },
+  {
+    "id": "local/9_3.json:L0017",
+    "source": "IS THAT SO? IN THAT CASE, THANK YOU! I GUESS?",
+    "target": "그래? 그렇다면 고맙다! 아마도?"
+  },
+  {
+    "id": "local/9_3.json:L0018",
+    "source": "NOW LET'S GET BACK TO SUFFERING!",
+    "target": "이제 다시 고통으로 돌아가자!"
+  },
+  {
+    "id": "local/9_4.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  저지먼트, 최고 검사  •"
+  },
+  {
+    "id": "local/9_4.json:L0002",
+    "source": "ANY LAST WORDS BEFORE THE REAL PAIN BEGINS?",
+    "target": "진짜 고통이 시작되기 전에 유언은 있느냐?"
+  },
+  {
+    "id": "local/9_4.json:L0003",
+    "source": "Only thing I regret is not seeking you sooner.",
+    "target": "후회하는 건 널 더 일찍 찾아오지 않은 것뿐이야."
+  },
+  {
+    "id": "local/9_4.json:L0004",
+    "source": "Being punished by you makes all sins worth it.",
+    "target": "네게 벌을 받을 수 있다면 어떤 죄든 지을 가치가 있지."
+  },
+  {
+    "id": "local/9_4.json:L0005",
+    "source": "QUIT YOUR CHEAP FLATTERIES! YOU MAKE MY JOB DIFFICULT!",
+    "target": "싸구려 아첨은 그만둬라! 일하기 어렵게 만드는구나!"
+  },
+  {
+    "id": "local/9_4.json:L0006",
+    "source": "But damn, you have amazing eyes.",
+    "target": "그런데 젠장, 눈이 정말 멋진데."
+  },
+  {
+    "id": "local/9_4.json:L0007",
+    "source": "Did I mention how much I love your hair?",
+    "target": "네 머리가 얼마나 마음에 드는지 말했던가?"
+  },
+  {
+    "id": "local/9_4.json:L0008",
+    "source": "Look. I don't really want to do this. But the pacts been sealed. Nothing will prevent your damnation.",
+    "target": "있잖아. 나도 이러고 싶진 않아. 하지만 계약은 이미 맺어졌어. 네 파멸은 막을 수 없어."
+  },
+  {
+    "id": "local/9_4.json:L0009",
+    "source": "However... I could postpone your torment a few years, if you leave and never disturb hell again.",
+    "target": "다만... 떠나서 다시는 지옥을 어지럽히지 않으면, 고문을 몇 년 미뤄 줄 수는 있지."
+  },
+  {
+    "id": "local/9_4.json:L0010",
+    "source": "Our fates are one. I will kill you and you'll suffer. But it does not have to be today...",
+    "target": "우리 운명은 하나야. 난 널 죽일 거고, 넌 고통받을 거야. 하지만 그게 오늘일 필요는 없잖아..."
+  },
+  {
+    "id": "local/9_4.json:L0011",
+    "source": "SO CONSIDER YOURSELF LUCKY AND GET OUT OF MY SIGHT!",
+    "target": "그러니 운 좋은 줄 알고 내 눈앞에서 사라져라!"
+  },
+  {
+    "id": "local/9_4.json:L0012",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/9_4.json:L0013",
+    "source": "... ...",
+    "target": "... ..."
+  },
+  {
+    "id": "local/9_4.json:L0014",
+    "source": "... ... ...",
+    "target": "... ... ..."
+  },
+  {
+    "id": "local/9_4.json:L0015",
+    "source": "I SAID YOU ARE FREE TO GO! BEGONE!",
+    "target": "가도 좋다고 했다! 사라져라!"
+  },
+  {
+    "id": "local/9_4.json:L0016",
+    "source": "WHAT? YOU WANT TO INVITE ME TO YOUR HAREM? DON'T BE RIDICULOUS!",
+    "target": "뭐라고? 날 네 하렘에 초대하겠다고? 웃기는 소리 마라!"
+  },
+  {
+    "id": "local/9_4.json:L0017",
+    "source": "You'd share roof with an immortal avatar of pain, blood-sworn to murder you through torture?",
+    "target": "널 고문해 죽이겠다고 피로 맹세한 불멸의 고통의 화신과 한집에 살겠다고?"
+  },
+  {
+    "id": "local/9_4.json:L0018",
+    "source": "Wouldn't want it any other way.",
+    "target": "바라던 바야."
+  },
+  {
+    "id": "local/9_4.json:L0019",
+    "source": "Believe me, I have worse in my harem already.",
+    "target": "믿어 줘. 내 하렘에는 이미 더한 애들도 있어."
+  },
+  {
+    "id": "local/9_4.json:L0020",
+    "source": "Wait. You are serious?",
+    "target": "잠깐. 진심이야?"
+  },
+  {
+    "id": "local/9_4.json:L0021",
+    "source": "Seeing how far off proper ritual we are already, I might as well give it a shot.",
+    "target": "이미 정식 의식에서 한참 벗어났으니, 한번 해 봐도 되겠지."
+  },
+  {
+    "id": "local/9h.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  루시퍼, 지옥의 CEO  •"
+  },
+  {
+    "id": "local/9h.json:L0002",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  저스티스, 멋진 악마  •"
+  },
+  {
+    "id": "local/9h.json:L0003",
+    "source": "If you can't do it, just skip it in the pause menu. I don't want to be sitting here all day.",
+    "target": "못 풀겠으면 일시정지 메뉴에서 건너뛰어. 여기서 하루 종일 앉아 있고 싶진 않으니."
+  },
+  {
+    "id": "local/9h.json:L0004",
+    "source": "Just look at all this mess. It seems nobody used the hell's gate in quite some time...",
+    "target": "이 엉망인 꼴 좀 봐. 지옥문을 한동안 아무도 안 쓴 모양이군..."
+  },
+  {
+    "id": "local/9h.json:L0005",
+    "source": "Makes me wonder how you got here in the first place.",
+    "target": "애초에 넌 어떻게 들어왔는지 궁금해지는군."
+  },
+  {
+    "id": "local/9h.json:L0006",
+    "source": "It looks like he can do miracles. He somehow got you out of your office after all.",
+    "target": "기적을 행할 줄 아나 봐. 널 사무실 밖으로 끌어냈잖아."
+  },
+  {
+    "id": "local/9h.json:L0007",
+    "source": "True. He's the first one to not take the slave offer.",
+    "target": "맞아. 노예 제안을 거절한 건 이 남자가 처음이지."
+  },
+  {
+    "id": "local/9h.json:L0008",
+    "source": "For a second there, I hoped he would give YOU a slave offer.",
+    "target": "잠깐은 너한테 노예가 되라고 제안해 주길 바랐는데."
+  },
+  {
+    "id": "local/9h.json:L0009",
+    "source": "Justice... Don't give people ideas that will get them murdered.",
+    "target": "저스티스... 사람들이 살해당할 만한 생각은 심어 주지 마."
+  },
+  {
+    "id": "local/9h.json:L0010",
+    "source": "Oh, come on. I'm sure you'd enjoy some maid roleplay.",
+    "target": "에이, 왜 그래. 메이드 역할극을 즐길 게 분명한데."
+  },
+  {
+    "id": "local/m.json:L0001",
+    "source": "English version of Helltaker",
+    "target": "Helltaker 한국어판"
+  },
+  {
+    "id": "local/m.json:L0003",
+    "source": "•  RESTART [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "local/m.json:L0004",
+    "source": "•  LIFE ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "local/m.json:L0005",
+    "source": "•  PAUSE MENU  •",
+    "target": "•  일시정지 메뉴  •"
+  },
+  {
+    "id": "local/m.json:L0006",
+    "source": "MUSIC",
+    "target": "음악"
+  },
+  {
+    "id": "local/m.json:L0007",
+    "source": "SOUND",
+    "target": "효과음"
+  },
+  {
+    "id": "local/m.json:L0008",
+    "source": "MAIN MENU",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "local/m.json:L0009",
+    "source": "RESUME",
+    "target": "계속하기"
+  },
+  {
+    "id": "local/m.json:L0010",
+    "source": "SKIP PUZZLE",
+    "target": "퍼즐 건너뛰기"
+  },
+  {
+    "id": "local/m.json:L0014",
+    "source": "THERE IS NO ESCAPE!",
+    "target": "탈출구는 없다!"
+  },
+  {
+    "id": "local/m.json:L0015",
+    "source": "Mute",
+    "target": "음소거"
+  },
+  {
+    "id": "local/m.json:L0016",
+    "source": "Low",
+    "target": "낮음"
+  },
+  {
+    "id": "local/m.json:L0017",
+    "source": "Medium",
+    "target": "중간"
+  },
+  {
+    "id": "local/m.json:L0018",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "local/m.json:L0019",
+    "source": "I. Chains of Superbia",
+    "target": "I. Superbia의 사슬"
+  },
+  {
+    "id": "local/m.json:L0020",
+    "source": "II. Chains of Avaritia",
+    "target": "II. Avaritia의 사슬"
+  },
+  {
+    "id": "local/m.json:L0021",
+    "source": "III. Chains of Luxuria",
+    "target": "III. Luxuria의 사슬"
+  },
+  {
+    "id": "local/m.json:L0022",
+    "source": "IV. Chains of Despair",
+    "target": "IV. 절망의 사슬"
+  },
+  {
+    "id": "local/m.json:L0024",
+    "source": "Game by",
+    "target": "게임 제작"
+  },
+  {
+    "id": "local/m.json:L0025",
+    "source": "Łukasz Piskorz (twitter.com/vanripperart)",
+    "target": "Łukasz Piskorz (twitter.com/vanripperart)"
+  },
+  {
+    "id": "local/m.json:L0026",
+    "source": "Sound Design by",
+    "target": "사운드 디자인"
+  },
+  {
+    "id": "local/m.json:L0027",
+    "source": "Patryk Karwat (pkaudio.info)",
+    "target": "Patryk Karwat (pkaudio.info)"
+  },
+  {
+    "id": "local/m.json:L0028",
+    "source": "Music Tracks",
+    "target": "음악"
+  },
+  {
+    "id": "local/m.json:L0029",
+    "source": "Apropos, Vitality, Epitomize and Luminescent",
+    "target": "Apropos, Vitality, Epitomize 및 Luminescent"
+  },
+  {
+    "id": "local/m.json:L0030",
+    "source": "from Mittsies (youtube.com/mittsies)",
+    "target": "Mittsies 제공 (youtube.com/mittsies)"
+  },
+  {
+    "id": "local/m.json:L0031",
+    "source": "Thanks for playing!",
+    "target": "플레이해 주셔서 감사합니다!"
+  },
+  {
+    "id": "local/m.json:L0033",
+    "source": "•  Ancient Inscription  •",
+    "target": "•  고대의 비문  •"
+  },
+  {
+    "id": "local/m.json:L0034",
+    "source": "Piece of a ritual. Forbidden lore, undoubtedly.",
+    "target": "의식의 일부군요. 틀림없이 금지된 지식이에요."
+  },
+  {
+    "id": "local/m1.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "target": "•  벨제붑, 위대한 파리  •"
+  },
+  {
+    "id": "local/m1.json:L0002",
+    "source": "Greetings little one. Please don't mind me.",
+    "target": "안녕, 작은 이여. 전 신경 쓰지 마세요."
+  },
+  {
+    "id": "local/m1.json:L0003",
+    "source": "It is just I, good old Beelzebub.",
+    "target": "저예요, 여러분의 오랜 벗 벨제붑."
+  },
+  {
+    "id": "local/m1.json:L0005",
+    "source": "NEW GAME",
+    "target": "새 게임"
+  },
+  {
+    "id": "local/m1.json:L0006",
+    "source": "CHAPTER SELECT",
+    "target": "챕터 선택"
+  },
+  {
+    "id": "local/m1.json:L0007",
+    "source": "EXIT",
+    "target": "종료"
+  },
+  {
+    "id": "local/m1.json:L0009",
+    "source": "Story of the Helltaker again? Interesting...",
+    "target": "또 헬테이커의 이야기인가요? 흥미롭네요..."
+  },
+  {
+    "id": "local/m1.json:L0010",
+    "source": "Do you, by any chance, need a narrator?",
+    "target": "혹시 이야기꾼이 필요하신가요?"
+  },
+  {
+    "id": "local/m1.json:L0011",
+    "source": "Why please, allow me. It will be a pleasure.",
+    "target": "그럼 제게 맡겨 주세요. 기꺼이 들려드리죠."
+  },
+  {
+    "id": "local/m1.json:L0012",
+    "source": "You woke up one day with a dream.",
+    "target": "어느 날, 당신은 꿈을 안고 눈을 떴어요."
+  },
+  {
+    "id": "local/m1.json:L0013",
+    "source": "Harem full of demon girls.",
+    "target": "악마 소녀들로 가득한 하렘."
+  },
+  {
+    "id": "local/m1.json:L0014",
+    "source": "It was, however, not an easy dream to achieve.",
+    "target": "하지만 이루기 쉬운 꿈은 아니었죠."
+  },
+  {
+    "id": "local/m1.json:L0015",
+    "source": "It could cost you your life.",
+    "target": "목숨을 잃을 수도 있었어요."
+  },
+  {
+    "id": "local/m1.json:L0016",
+    "source": "\"When demon girls are involved, no price is high enough.\"",
+    "target": "\"악마 소녀들이 걸린 일이라면 어떤 대가도 아깝지 않아.\""
+  },
+  {
+    "id": "local/m1.json:L0017",
+    "source": "You said, as you ventured down to hell.",
+    "target": "그렇게 말하며 당신은 지옥으로 내려갔어요."
+  },
+  {
+    "id": "local/m1.json:L0019",
+    "source": "I've tried many times. Haven't found much success so far.",
+    "target": "여러 번 해 봤지만, 아직은 별 성과가 없네요."
+  },
+  {
+    "id": "local/m1.json:L0020",
+    "source": "You find yourself surrounded by the void.",
+    "target": "당신은 어느새 공허에 둘러싸여 있어요."
+  },
+  {
+    "id": "local/m1.json:L0021",
+    "source": "Press [ENTER or A] to continue.",
+    "target": "계속하려면 [ENTER or A]를 누르세요."
+  },
+  {
+    "id": "local/m1.json:L0023",
+    "source": "Is there anything else you desire?",
+    "target": "다른 바람이 있으신가요?"
+  },
+  {
+    "id": "local/m2.json:L0001",
+    "source": "Chapter I - The Tired Demon",
+    "target": "제I장 - 피곤한 악마"
+  },
+  {
+    "id": "local/m2.json:L0002",
+    "source": "Chapter II - The Lustful Demon",
+    "target": "제II장 - 색욕의 악마"
+  },
+  {
+    "id": "local/m2.json:L0003",
+    "source": "Chapter III - The Triple Demon",
+    "target": "제III장 - 삼위일체의 악마"
+  },
+  {
+    "id": "local/m2.json:L0004",
+    "source": "Chapter IV - The Sour Demon",
+    "target": "제IV장 - 까칠한 악마"
+  },
+  {
+    "id": "local/m2.json:L0005",
+    "source": "Chapter V - The Bitch Demon",
+    "target": "제V장 - 썅년 악마"
+  },
+  {
+    "id": "local/m2.json:L0006",
+    "source": "Chapter VI - The Curious Angel",
+    "target": "제VI장 - 호기심 많은 천사"
+  },
+  {
+    "id": "local/m2.json:L0007",
+    "source": "Chapter VII - The Awesome Demon",
+    "target": "제VII장 - 멋진 악마"
+  },
+  {
+    "id": "local/m2.json:L0008",
+    "source": "Chapter VIII - The CEO of Hell",
+    "target": "제VIII장 - 지옥의 CEO"
+  },
+  {
+    "id": "local/m2.json:L0009",
+    "source": "Chapter IX - Judgement",
+    "target": "제IX장 - 저지먼트"
+  },
+  {
+    "id": "local/m2.json:L0010",
+    "source": "Chapter X - Epilogue",
+    "target": "제X장 - 에필로그"
+  },
+  {
+    "id": "localHM/hm_0.json:L0001",
+    "source": "Would you prefer to start from the beginning?",
+    "target": "처음부터 시작하시겠어요?"
+  },
+  {
+    "id": "localHM/hm_0.json:L0002",
+    "source": "Or shall I proceed to the later stages of the story?",
+    "target": "아니면 이야기의 뒷부분으로 넘어갈까요?"
+  },
+  {
+    "id": "localHM/hm_0.json:L0003",
+    "source": "It starts like most tales do.",
+    "target": "시작은 여느 이야기와 다르지 않아요."
+  },
+  {
+    "id": "localHM/hm_0.json:L0004",
+    "source": "The protagonist wakes up one day with a dream.",
+    "target": "어느 날, 주인공은 꿈을 안고 눈을 뜨죠."
+  },
+  {
+    "id": "localHM/hm_0.json:L0005",
+    "source": "But it is a feverish nightmare.",
+    "target": "하지만 그건 열병 같은 악몽이에요."
+  },
+  {
+    "id": "localHM/hm_0.json:L0006",
+    "source": "His body and mind are no longer his own.",
+    "target": "그의 몸도 정신도 더는 그의 것이 아니었어요."
+  },
+  {
+    "id": "localHM/hm_1.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  로어마스터, 과학의 악마  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  루시퍼, 메이드 악마  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0003",
+    "source": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0004",
+    "source": "Another one's awake! And such a handsome specimen at that.",
+    "target": "또 하나 깨어났네! 게다가 아주 잘생긴 표본이잖아."
+  },
+  {
+    "id": "localHM/hm_1.json:L0005",
+    "source": "Are you the one who did this to me? Explain yourself at once!",
+    "target": "나를 이렇게 만든 게 네놈이냐? 당장 설명해라!"
+  },
+  {
+    "id": "localHM/hm_1.json:L0006",
+    "source": "I'm trying to create a perfect fusion between human and demon.",
+    "target": "인간과 악마를 완벽하게 융합해 보려는 중이야."
+  },
+  {
+    "id": "localHM/hm_1.json:L0007",
+    "source": "Let's put that delicious body through the next trial, shall we?",
+    "target": "그 먹음직스러운 몸으로 다음 시험을 치러 볼까?"
+  },
+  {
+    "id": "localHM/hm_1.json:L0008",
+    "source": "Begin phase 2, Lucy.",
+    "target": "2단계 시작해, 루시."
+  },
+  {
+    "id": "localHM/hm_1.json:L0009",
+    "source": "As you wish, Loremaster.",
+    "target": "분부대로 하겠습니다, 로어마스터 님."
+  },
+  {
+    "id": "localHM/hm_2.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  로어마스터, 과학의 악마  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  루시퍼, 메이드 악마  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0003",
+    "source": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0004",
+    "source": "Mortality rate of the next trial is quite brutal. But don't worry, I have high hopes for you.",
+    "target": "다음 시험은 사망률이 꽤 살벌해. 그래도 걱정 마. 자네에게 거는 기대가 크거든."
+  },
+  {
+    "id": "localHM/hm_2.json:L0005",
+    "source": "Enough of this! Release me or I'll show you how REAL suffering looks like!",
+    "target": "이제 그만해라! 날 풀어 줘. 안 그러면 진짜 고통이 뭔지 보여 주겠다!"
+  },
+  {
+    "id": "localHM/hm_2.json:L0006",
+    "source": "According to data, you are Subject 66 of the 6th experimental batch. That's very promising.",
+    "target": "자료에 따르면 자네는 실험체 66이고, 제6차 실험군 소속이야. 아주 기대되는걸."
+  },
+  {
+    "id": "localHM/hm_2.json:L0007",
+    "source": "Triple six. Yes. There is power in such numbers. If anyone can pass my examination, it's you.",
+    "target": "육이 세 개. 그래. 이런 숫자에는 힘이 있지. 내 시험에 합격할 수 있는 자가 있다면 바로 자네야."
+  },
+  {
+    "id": "localHM/hm_2.json:L0008",
+    "source": "Permission to speak, Loremaster?",
+    "target": "발언해도 되겠습니까, 로어마스터 님?"
+  },
+  {
+    "id": "localHM/hm_2.json:L0009",
+    "source": "Yes, Lucy? What is it?",
+    "target": "응, 루시? 무슨 일이야?"
+  },
+  {
+    "id": "localHM/hm_2.json:L0010",
+    "source": "Subject 66 died yesterday. This is Subject 67.",
+    "target": "실험체 66은 어제 죽었습니다. 이쪽은 실험체 67입니다."
+  },
+  {
+    "id": "localHM/hm_2.json:L0011",
+    "source": "Why, thank you for ruining my hopes.",
+    "target": "참, 내 기대를 산산조각 내 줘서 고맙네."
+  },
+  {
+    "id": "localHM/hm_3.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  로어마스터, 과학의 악마  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  루시퍼, 메이드 악마  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0003",
+    "source": "•  Subject 67  •",
+    "target": "•  실험체 67  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0004",
+    "source": "Still alive, Subject not-66?",
+    "target": "아직 살아 있나, 실험체 비-66?"
+  },
+  {
+    "id": "localHM/hm_3.json:L0005",
+    "source": "I'm coming for you, and if you think your toys will stop me, you're severely mistaken!",
+    "target": "네놈을 잡으러 가고 있다. 그 장난감들이 날 막을 거라 생각한다면 단단히 착각한 거다!"
+  },
+  {
+    "id": "localHM/hm_3.json:L0006",
+    "source": "Sure, whatever. Since your chances of survival are astronomically low, I might as well share with you a secret...",
+    "target": "그래, 그러시겠지. 자네 생존 확률은 천문학적으로 낮으니까, 비밀 하나쯤 알려 줘도 되겠네..."
+  },
+  {
+    "id": "localHM/hm_3.json:L0007",
+    "source": "You see, I'm not a real demon. I'm actually an angel.",
+    "target": "사실 난 진짜 악마가 아니야. 실은 천사지."
+  },
+  {
+    "id": "localHM/hm_3.json:L0008",
+    "source": "My research project required me to disguise as a demon and climb to the top of hell's hierarchy.",
+    "target": "연구 과제를 수행하려면 악마로 위장해서 지옥의 서열 맨 위까지 올라가야 했거든."
+  },
+  {
+    "id": "localHM/hm_3.json:L0009",
+    "source": "You'd be surprised how easy taking hell over turned out to be.",
+    "target": "지옥을 장악하는 게 얼마나 쉬웠는지 알면 놀랄걸."
+  },
+  {
+    "id": "localHM/hm_3.json:L0010",
+    "source": "They've underestimated my curiosity. Isn't that right, Lucy?",
+    "target": "다들 내 호기심을 얕봤지. 안 그래, 루시?"
+  },
+  {
+    "id": "localHM/hm_3.json:L0011",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "localHM/hm_4.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  로어마스터, 과학의 악마  •"
+  },
+  {
+    "id": "localHM/hm_4.json:L0002",
+    "source": "•  Subject 67  •",
+    "target": "•  실험체 67  •"
+  },
+  {
+    "id": "localHM/hm_4.json:L0003",
+    "source": "I've committed countless atrocities, true. But it was all in the name of science.",
+    "target": "맞아, 난 셀 수 없이 많은 만행을 저질렀어. 하지만 전부 과학을 위해서였지."
+  },
+  {
+    "id": "localHM/hm_4.json:L0004",
+    "source": "So that all sin can be analysed, documented and archived... Maybe even cured one day...",
+    "target": "모든 죄를 분석하고, 기록하고, 보관할 수 있도록... 언젠가는 치료할 수 있을지도 모르잖아..."
+  },
+  {
+    "id": "localHM/hm_4.json:L0005",
+    "source": "That's what makes angels different from demons. Motivation behind actions.",
+    "target": "그게 천사와 악마의 차이야. 행동의 동기 말이지."
+  },
+  {
+    "id": "localHM/hm_4.json:L0006",
+    "source": "Keep talking to yourself, fiend. I'll have my hands around your neck soon enough.",
+    "target": "계속 혼자 지껄여라, 악귀야. 곧 내 손으로 네 목을 움켜쥐어 주마."
+  },
+  {
+    "id": "localHM/hm_4.json:L0007",
+    "source": "You don't believe I'm an angel, do you?",
+    "target": "내가 천사라는 걸 안 믿는구나?"
+  },
+  {
+    "id": "localHM/hm_4.json:L0008",
+    "source": "I'd show you my halo... If only I knew where have I put it.",
+    "target": "내 후광을 보여 주고 싶지만... 어디 뒀는지 알아야 말이지."
+  },
+  {
+    "id": "localHM/hm_4.json:L0009",
+    "source": "Wait a moment... Didn't I-",
+    "target": "잠깐... 내가 그걸-"
+  },
+  {
+    "id": "localHM/hm_4.json:L0010",
+    "source": "No, no, no! That's impossible. I must have left it in my other coat.",
+    "target": "아니, 아니, 아니야! 그럴 리 없어. 다른 외투에 두고 왔겠지."
+  },
+  {
+    "id": "localHM/hm_4.json:L0011",
+    "source": "The next test is particularly sadistic. Have fun.",
+    "target": "다음 시험은 특히 가학적이야. 즐겨 봐."
+  },
+  {
+    "id": "localHM/hm_5.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  로어마스터, 과학의 악마  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  루시퍼, 메이드 악마  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0003",
+    "source": "•  Subject 67  •",
+    "target": "•  실험체 67  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0004",
+    "source": "Well, I'll be damned! You are pretty good for a non-66 number. This is A+ material so far.",
+    "target": "이런, 맙소사! 66도 아닌데 제법 잘하는걸. 지금까지는 A+감이야."
+  },
+  {
+    "id": "localHM/hm_5.json:L0005",
+    "source": "You do realise I can always skip puzzles from the menu, right?",
+    "target": "메뉴에서 언제든 퍼즐을 건너뛸 수 있다는 건 알고 있겠지?"
+  },
+  {
+    "id": "localHM/hm_5.json:L0006",
+    "source": "It almost feels like I'm young again. Naive angel student writing a thesis on modern sin.",
+    "target": "다시 젊어진 기분이야. 현대의 죄에 관한 논문을 쓰던 순진한 천사 학생 시절로 돌아간 것 같네."
+  },
+  {
+    "id": "localHM/hm_5.json:L0007",
+    "source": "Of course, by now, I have completed exhaustive research on all the sins in recorded history. Ten times over.",
+    "target": "물론 이제는 기록된 역사의 모든 죄를 철저히 연구했지. 열 번도 넘게."
+  },
+  {
+    "id": "localHM/hm_5.json:L0008",
+    "source": "Yet, at the sight of anything mildly suggestive, she's still sweating like a thirsty adolescent.",
+    "target": "그런데도 조금만 야한 걸 보면 발정 난 사춘기 애처럼 땀을 뻘뻘 흘리시죠."
+  },
+  {
+    "id": "localHM/hm_5.json:L0009",
+    "source": "Lucy, please. I told you to ask for permission before you mock me.",
+    "target": "루시, 제발. 날 조롱하기 전에는 허락부터 받으라고 했잖아."
+  },
+  {
+    "id": "localHM/hm_6.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  로어마스터, 과학의 악마  •"
+  },
+  {
+    "id": "localHM/hm_6.json:L0002",
+    "source": "•  Subject 67  •",
+    "target": "•  실험체 67  •"
+  },
+  {
+    "id": "localHM/hm_6.json:L0003",
+    "source": "My heavens, I can't believe this. You've actually reached the final phase. No other subject got this far.",
+    "target": "세상에, 믿을 수가 없네. 정말 마지막 단계까지 왔잖아. 여기까지 온 실험체는 없었어."
+  },
+  {
+    "id": "localHM/hm_6.json:L0004",
+    "source": "We have apple pies. Do you like apple pies? Pass this last trial and you can have all the apple pies!",
+    "target": "우리한텐 애플파이가 있어. 애플파이 좋아해? 이 마지막 시험에 합격하면 애플파이를 전부 줄게!"
+  },
+  {
+    "id": "localHM/hm_6.json:L0005",
+    "source": "Is there any other reward you'd like? Just name it and it's yours!",
+    "target": "다른 보상도 원해? 말만 해. 뭐든 주지!"
+  },
+  {
+    "id": "localHM/hm_6.json:L0006",
+    "source": "I'll take from you everything you hold dear. I think I'll start with your smug little demon maid.",
+    "target": "네가 소중히 여기는 건 모조리 빼앗겠다. 우선 네 건방진 악마 메이드부터 시작하지."
+  },
+  {
+    "id": "localHM/hm_6.json:L0007",
+    "source": "Oh! I can see you know what's good in life!",
+    "target": "오! 인생의 즐거움을 아는구나!"
+  },
+  {
+    "id": "localHM/hm_6.json:L0008",
+    "source": "I can confirm that Lucy is the absolute best there is.",
+    "target": "루시가 최고라는 건 내가 보증하지."
+  },
+  {
+    "id": "localHM/hm_6.json:L0009",
+    "source": "She's smart, diligent and tries to assassinate me only twice a week.",
+    "target": "똑똑하고 성실하고, 날 암살하려 드는 것도 일주일에 고작 두 번뿐이야."
+  },
+  {
+    "id": "localHM/hm_6.json:L0010",
+    "source": "And don't even get me started on the quality of her pancakes.",
+    "target": "팬케이크 솜씨는 또 어떻고. 말도 마."
+  },
+  {
+    "id": "localHM/hm_6.json:L0011",
+    "source": "But I'm afraid you can't have her. I'd never give away my best girl.",
+    "target": "하지만 루시는 못 줘. 내 최고의 여자를 넘겨줄 순 없거든."
+  },
+  {
+    "id": "localHM/hm_7.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  로어마스터, 과학의 악마  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  루시퍼, 메이드 악마  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0003",
+    "source": "•  Justice, the Apple Pie Demon  •",
+    "target": "•  저스티스, 애플파이 악마  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0004",
+    "source": "•  Subject 67  •",
+    "target": "•  실험체 67  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0005",
+    "source": "You passed.",
+    "target": "합격이야."
+  },
+  {
+    "id": "localHM/hm_7.json:L0006",
+    "source": "We've finally done it.",
+    "target": "드디어 해냈어."
+  },
+  {
+    "id": "localHM/hm_7.json:L0007",
+    "source": "We've successfully committed sin against creation itself.",
+    "target": "창조 그 자체를 거스르는 죄를 짓는 데 성공했어."
+  },
+  {
+    "id": "localHM/hm_7.json:L0008",
+    "source": "Fantastic. Now move to the part where you surrender the apple pies, will you?",
+    "target": "훌륭하군. 이제 애플파이를 내놓는 부분으로 넘어가지 그래?"
+  },
+  {
+    "id": "localHM/hm_7.json:L0009",
+    "source": "Those apple pies I promised you? We got a bit too excited and already ate them.",
+    "target": "약속했던 애플파이? 우리가 너무 신난 나머지 벌써 먹어 버렸어."
+  },
+  {
+    "id": "localHM/hm_7.json:L0010",
+    "source": "And when I say \"we\", I mean Lucy.",
+    "target": "여기서 \"우리\"란 루시를 말하는 거야."
+  },
+  {
+    "id": "localHM/hm_7.json:L0011",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "localHM/hm_7.json:L0012",
+    "source": "You'll have to wait until our chief apple pie scientist makes more.",
+    "target": "우리 수석 애플파이 과학자가 더 만들 때까지 기다려야겠네."
+  },
+  {
+    "id": "localHM/hm_7.json:L0013",
+    "source": "Apple pie's ready!",
+    "target": "애플파이 다 됐어!"
+  },
+  {
+    "id": "localHM/hm_7.json:L0014",
+    "source": "Speak of the devil. Justice is a blessing that keeps on giving.",
+    "target": "악마도 제 말 하면 온다더니. 저스티스는 끊임없이 복을 가져다준다니까."
+  },
+  {
+    "id": "localHM/hm_7.json:L0015",
+    "source": "I couldn't say it better.",
+    "target": "더없이 적절한 표현이네요."
+  },
+  {
+    "id": "localHM/hm_7.json:L0016",
+    "source": "Oh shucks, you guys.",
+    "target": "아이 참, 다들 왜 그래."
+  },
+  {
+    "id": "localHM/hm_7.json:L0017",
+    "source": "I hope you choke on them, you crazy witches!",
+    "target": "그거 먹다 목에 걸려 뒈져라, 미친 마녀들아!"
+  },
+  {
+    "id": "localHM/hm_7.json:L0018",
+    "source": "Here's your apple pie. You deserved it.",
+    "target": "여기 네 애플파이야. 받을 자격 있어."
+  },
+  {
+    "id": "localHM/hm_7.json:L0019",
+    "source": "Lucy, be a dear and fetch us some coffee too.",
+    "target": "루시, 착하지? 커피도 좀 가져다줘."
+  },
+  {
+    "id": "localHM/hm_7.json:L0020",
+    "source": "Subject 67, you are the first healthy and stable example of a new species of demon.",
+    "target": "실험체 67, 자네는 새로운 악마 종의 첫 건강하고 안정적인 개체야."
+  },
+  {
+    "id": "localHM/hm_7.json:L0021",
+    "source": "You have no idea how much we can learn from you.",
+    "target": "우리가 자네에게서 얼마나 많은 걸 배울 수 있는지 모를 거야."
+  },
+  {
+    "id": "localHM/hm_7.json:L0022",
+    "source": "And I want to learn EVERYTHING.",
+    "target": "난 전부 다 알고 싶어."
+  },
+  {
+    "id": "localHM/hm_8.json:L0001",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  루시퍼, 메이드 악마  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0002",
+    "source": "•  Subject 67  •",
+    "target": "•  실험체 67  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0003",
+    "source": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0004",
+    "source": "There you go.",
+    "target": "자, 됐어."
+  },
+  {
+    "id": "localHM/hm_8.json:L0005",
+    "source": "Now you look like a proper handsome demon.",
+    "target": "이제 제대로 잘생긴 악마 같군."
+  },
+  {
+    "id": "localHM/hm_8.json:L0006",
+    "source": "Do you find my humiliation amusing, wretched imp?",
+    "target": "내 굴욕이 재미있느냐, 가증스러운 잡귀야?"
+  },
+  {
+    "id": "localHM/hm_8.json:L0007",
+    "source": "Oh, come now. It looks good on you. Honest.",
+    "target": "에이, 왜 그래. 잘 어울린다고. 진심이야."
+  },
+  {
+    "id": "localHM/hm_8.json:L0008",
+    "source": "Not like you have much choice in how to dress. You're property of our little \"angel\" now.",
+    "target": "뭘 입을지 고를 처지도 아니지만. 이제 넌 우리 귀여운 \"천사님\"의 소유물이니까."
+  },
+  {
+    "id": "localHM/hm_8.json:L0009",
+    "source": "Just like all of hell, actually. It's a bloody disgrace.",
+    "target": "사실 지옥 전체가 그렇지. 빌어먹을 치욕이야."
+  },
+  {
+    "id": "localHM/hm_8.json:L0010",
+    "source": "One day I'll have my crown back. Mark my words.",
+    "target": "언젠가 내 왕관을 되찾고 말 거야. 똑똑히 기억해 둬."
+  },
+  {
+    "id": "localHM/hm_8.json:L0011",
+    "source": "I wonder, though. When the time comes... Will you side with me, or will you side with her?",
+    "target": "그런데 궁금하군. 그때가 오면... 넌 내 편에 설까, 저 아이의 편에 설까?"
+  },
+  {
+    "id": "localHM/hm_8.json:L0012",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "localHM/hm_8.json:L0013",
+    "source": "She knows me well. But she does not know you.",
+    "target": "저 아이는 나를 잘 알아. 하지만 너는 모르지."
+  },
+  {
+    "id": "localHM/hm_8.json:L0014",
+    "source": "You can be unpredictable, and therefore, useful.",
+    "target": "넌 예측할 수 없어. 그러니 쓸모가 있겠지."
+  },
+  {
+    "id": "localHM/hm_8.json:L0015",
+    "source": "Think about what I said, okay?",
+    "target": "내 말을 잘 생각해 봐. 알겠지?"
+  },
+  {
+    "id": "localHM/hm_8.json:L0016",
+    "source": "You remind me of a man I once knew.",
+    "target": "넌 내가 알던 한 남자를 떠올리게 하는군."
+  },
+  {
+    "id": "localHM/hm_8.json:L0017",
+    "source": "I wonder how he's doing these days.",
+    "target": "요즘 어떻게 지내는지 궁금하네."
+  },
+  {
+    "id": "localHM/hm_8.json:L0018",
+    "source": "THE END",
+    "target": "끝"
+  },
+  {
+    "id": "localHM/hm_m.json:L0001",
+    "source": "Bonus Chapter - Examtaker",
+    "target": "보너스 챕터 - Examtaker"
+  },
+  {
+    "id": "localHM/hm_m.json:L0002",
+    "source": "GOD MODE",
+    "target": "갓 모드"
+  },
+  {
+    "id": "localHM/hm_m.json:L0003",
+    "source": "SKIP SUFFERING",
+    "target": "고통 건너뛰기"
+  },
+  {
+    "id": "localHM/hm_m.json:L0004",
+    "source": "Game by",
+    "target": "게임 제작"
+  },
+  {
+    "id": "localHM/hm_m.json:L0005",
+    "source": "Łukasz Piskorz (twitter.com/vanripperart)",
+    "target": "Łukasz Piskorz (twitter.com/vanripperart)"
+  },
+  {
+    "id": "localHM/hm_m.json:L0006",
+    "source": "Sound Design by",
+    "target": "사운드 디자인"
+  },
+  {
+    "id": "localHM/hm_m.json:L0007",
+    "source": "Patryk Karwat (pkaudio.info)",
+    "target": "Patryk Karwat (pkaudio.info)"
+  },
+  {
+    "id": "localHM/hm_m.json:L0008",
+    "source": "Music Tracks",
+    "target": "음악"
+  },
+  {
+    "id": "localHM/hm_m.json:L0009",
+    "source": "Alchemy, Titanium and Luminescent",
+    "target": "Alchemy, Titanium 및 Luminescent"
+  },
+  {
+    "id": "localHM/hm_m.json:L0010",
+    "source": "from Mittsies (youtube.com/mittsies)",
+    "target": "Mittsies 제공 (youtube.com/mittsies)"
+  },
+  {
+    "id": "localHM/hm_m.json:L0013",
+    "source": "Thanks for playing!",
+    "target": "플레이해 주셔서 감사합니다!"
+  },
+  {
+    "id": "level0:392:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "제II장 - 사랑에 굶주린 악마"
+  },
+  {
+    "id": "level0:402:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level0:415:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level0:430:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level0:446:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level0:459:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level0:474:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level0:475:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level0:476:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level0:477:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level0:481:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level0:482:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level0:483:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level0:484:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level1:638:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level1:685:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level1:689:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level1:695:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level1:698:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level1:708:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level1:709:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level1:710:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level1:711:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level1:715:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level1:716:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level1:717:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level1:718:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level10:362:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "제II장 - 사랑에 굶주린 악마"
+  },
+  {
+    "id": "level10:372:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level10:384:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level10:397:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level10:412:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level10:424:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level10:439:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level10:440:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level10:441:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level10:442:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level10:446:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level10:447:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level10:448:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level10:449:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level11:4101:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level11:4104:m_Text",
+    "source": "XX. Chains of X",
+    "target": "XX. X의 사슬"
+  },
+  {
+    "id": "level11:4146:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level11:4155:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level11:4184:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level11:4267:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level11:4401:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level11:4402:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level11:4403:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level11:4404:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level11:4425:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level11:4426:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level11:4427:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level11:4428:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level12:4099:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level12:4141:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level12:4151:m_Text",
+    "source": "XX. Chains of X",
+    "target": "XX. X의 사슬"
+  },
+  {
+    "id": "level12:4155:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level12:4184:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level12:4267:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level12:4401:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level12:4402:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level12:4403:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level12:4404:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level12:4425:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level12:4426:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level12:4427:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level12:4428:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level13:4099:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level13:4141:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level13:4150:m_Text",
+    "source": "XX. Chains of X",
+    "target": "XX. X의 사슬"
+  },
+  {
+    "id": "level13:4155:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level13:4184:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level13:4267:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level13:4401:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level13:4402:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level13:4403:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level13:4404:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level13:4425:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level13:4426:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level13:4427:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level13:4428:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level14:4121:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level14:4163:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level14:4176:m_Text",
+    "source": "XX. Chains of X",
+    "target": "XX. X의 사슬"
+  },
+  {
+    "id": "level14:4180:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level14:4209:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level14:4293:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level14:4429:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level14:4430:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level14:4431:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level14:4432:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level14:4454:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level14:4455:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level14:4456:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level14:4457:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level15:362:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "제II장 - 사랑에 굶주린 악마"
+  },
+  {
+    "id": "level15:372:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level15:384:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level15:397:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level15:412:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level15:424:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level15:439:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level15:440:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level15:441:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level15:442:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level15:446:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level15:447:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level15:448:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level15:449:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level16:1605:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level16:1695:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level16:1721:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level16:1739:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level16:1754:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level16:1778:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level16:1779:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level16:1780:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level16:1781:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level16:1785:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level16:1786:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level16:1787:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level16:1788:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level17:390:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "제II장 - 사랑에 굶주린 악마"
+  },
+  {
+    "id": "level17:402:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level17:414:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level17:427:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level17:442:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level17:456:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level17:471:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level17:472:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level17:473:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level17:474:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level17:478:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level17:479:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level17:480:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level17:481:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level18:419:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "제II장 - 사랑에 굶주린 악마"
+  },
+  {
+    "id": "level18:434:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level18:450:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level18:467:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level18:482:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level18:498:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level18:519:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level18:520:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level18:521:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level18:522:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level18:526:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level18:527:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level18:528:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level18:529:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level19:389:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "제II장 - 사랑에 굶주린 악마"
+  },
+  {
+    "id": "level19:399:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level19:411:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level19:428:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level19:443:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level19:459:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level19:480:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level19:481:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level19:482:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level19:483:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level19:487:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level19:488:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level19:489:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level19:490:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level2:661:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level2:707:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level2:711:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level2:717:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level2:720:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level2:736:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level2:737:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level2:738:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level2:739:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level2:743:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level2:744:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level2:745:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level2:746:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level20:375:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "제II장 - 사랑에 굶주린 악마"
+  },
+  {
+    "id": "level20:385:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level20:397:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level20:410:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level20:429:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level20:441:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level20:456:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level20:457:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level20:458:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level20:459:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level20:463:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level20:464:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level20:465:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level20:466:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level21:876:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level21:911:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level21:915:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level21:924:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level21:927:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level21:942:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level21:943:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level21:944:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level21:945:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level21:949:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level21:950:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level21:951:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level21:952:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level22:1125:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level22:1166:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level22:1170:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level22:1182:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level22:1186:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level22:1203:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level22:1204:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level22:1205:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level22:1206:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level22:1210:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level22:1211:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level22:1212:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level22:1213:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level23:1027:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level23:1064:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level23:1068:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level23:1078:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level23:1082:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level23:1103:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level23:1104:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level23:1105:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level23:1106:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level23:1110:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level23:1111:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level23:1112:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level23:1113:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level24:1236:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level24:1276:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level24:1280:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level24:1295:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level24:1300:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level24:1326:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level24:1327:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level24:1328:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level24:1329:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level24:1333:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level24:1334:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level24:1335:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level24:1336:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level25:1045:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level25:1081:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level25:1085:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level25:1095:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level25:1099:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level25:1121:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level25:1122:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level25:1123:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level25:1124:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level25:1128:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level25:1129:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level25:1130:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level25:1131:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level26:1646:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level26:1700:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level26:1704:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level26:1720:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level26:1725:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level26:1754:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level26:1755:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level26:1756:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level26:1757:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level26:1761:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level26:1762:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level26:1763:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level26:1764:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level27:2819:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level27:2889:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level27:2895:m_Text",
+    "source": "XX. Chains of X",
+    "target": "XX. X의 사슬"
+  },
+  {
+    "id": "level27:2899:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level27:3029:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level27:3034:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level27:3055:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level27:3056:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level27:3057:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level27:3058:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level27:3097:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level27:3098:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level27:3099:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level27:3100:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level28:375:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "제II장 - 사랑에 굶주린 악마"
+  },
+  {
+    "id": "level28:385:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level28:397:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level28:410:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level28:429:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level28:441:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level28:456:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level28:457:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level28:458:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level28:459:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level28:463:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level28:464:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level28:465:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level28:466:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level29:419:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "target": "제II장 - 사랑에 굶주린 악마"
+  },
+  {
+    "id": "level29:429:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level29:441:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level29:467:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level29:482:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level29:498:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level29:519:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level29:520:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level29:521:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level29:522:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level29:526:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level29:527:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level29:528:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level29:529:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level3:790:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level3:841:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level3:847:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level3:855:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level3:859:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level3:877:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level3:878:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level3:879:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level3:880:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level3:884:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level3:885:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level3:886:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level3:887:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level4:644:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level4:693:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level4:697:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level4:703:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level4:707:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level4:719:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level4:720:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level4:721:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level4:722:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level4:727:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level4:728:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level4:729:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level4:730:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level5:669:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level5:716:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level5:720:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level5:726:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level5:736:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level5:746:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level5:747:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level5:748:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level5:749:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level5:753:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level5:754:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level5:755:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level5:756:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level6:753:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level6:811:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level6:815:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level6:821:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level6:827:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level6:837:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level6:838:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level6:839:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level6:840:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level6:844:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level6:845:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level6:846:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level6:847:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level7:701:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level7:751:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level7:755:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level7:761:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level7:768:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level7:778:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level7:779:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level7:780:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level7:781:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level7:785:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level7:786:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level7:787:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level7:788:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level8:950:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level8:1022:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level8:1026:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level8:1032:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level8:1039:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level8:1049:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level8:1050:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level8:1051:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level8:1052:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level8:1056:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level8:1057:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level8:1058:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level8:1059:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level9:762:m_Text",
+    "source": "•  paus  •",
+    "target": "•  일시정지  •"
+  },
+  {
+    "id": "level9:823:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level9:827:m_Text",
+    "source": "res",
+    "target": "계속하기"
+  },
+  {
+    "id": "level9:833:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "level9:837:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "level9:847:m_Text",
+    "source": "rest",
+    "target": "건너뛰기"
+  },
+  {
+    "id": "level9:848:m_Text",
+    "source": "ext",
+    "target": "메인 메뉴"
+  },
+  {
+    "id": "level9:849:m_Text",
+    "source": "mus",
+    "target": "음악"
+  },
+  {
+    "id": "level9:850:m_Text",
+    "source": "snd",
+    "target": "효과음"
+  },
+  {
+    "id": "level9:855:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level9:856:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level9:857:m_Text",
+    "source": "High",
+    "target": "높음"
+  },
+  {
+    "id": "level9:858:m_Text",
+    "source": "High",
+    "target": "높음"
+  }
+]

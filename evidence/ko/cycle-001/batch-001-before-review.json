@@ -1,0 +1,887 @@
+[
+  {
+    "id": "local/1.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  판데모니카, 피곤한 악마  •"
+  },
+  {
+    "id": "local/10_az.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  아자젤, 호기심 많은 천사  •"
+  },
+  {
+    "id": "local/10_az.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/10_ce.json:L0001",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  케르베로스, 삼위일체의 악마  •"
+  },
+  {
+    "id": "local/10_ce.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/10_ed.json:L0001",
+    "source": "•  Police  •",
+    "target": "•  경찰  •"
+  },
+  {
+    "id": "local/10_ed.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/10_ju.json:L0001",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  저스티스, 멋진 악마  •"
+  },
+  {
+    "id": "local/10_ju.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/10_lu.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  루시퍼, 지옥의 CEO  •"
+  },
+  {
+    "id": "local/10_lu.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/10_ma.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  말리나, 까칠한 악마  •"
+  },
+  {
+    "id": "local/10_ma.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/10_mo.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  모데우스, 색욕의 악마  •"
+  },
+  {
+    "id": "local/10_mo.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/10_pm.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  판데모니카, 피곤한 악마  •"
+  },
+  {
+    "id": "local/10_pm.json:L0002",
+    "source": "•  Pandemonica, the Sadistic Demon  •",
+    "target": "•  판데모니카, 가학적인 악마  •"
+  },
+  {
+    "id": "local/10_pm.json:L0003",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/10_xx.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  저지먼트, 최고 검사  •"
+  },
+  {
+    "id": "local/10_xx.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/10_zd.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  즈드라다, 썅년 악마  •"
+  },
+  {
+    "id": "local/10_zd.json:L0002",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/11.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  루시퍼, 지옥의 CEO  •"
+  },
+  {
+    "id": "local/11.json:L0002",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  저스티스, 멋진 악마  •"
+  },
+  {
+    "id": "local/11.json:L0003",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "target": "•  벨제붑, 위대한 파리  •"
+  },
+  {
+    "id": "local/11.json:L0004",
+    "source": "•  Helltaker  •",
+    "target": "•  헬테이커  •"
+  },
+  {
+    "id": "local/11_1.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "target": "•  벨제붑, 위대한 파리  •"
+  },
+  {
+    "id": "local/1h.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "target": "•  벨제붑, 위대한 파리  •"
+  },
+  {
+    "id": "local/2.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  모데우스, 색욕의 악마  •"
+  },
+  {
+    "id": "local/2h.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  판데모니카, 피곤한 악마  •"
+  },
+  {
+    "id": "local/3.json:L0001",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  케르베로스, 삼위일체의 악마  •"
+  },
+  {
+    "id": "local/3h.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  모데우스, 색욕의 악마  •"
+  },
+  {
+    "id": "local/3h.json:L0002",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  판데모니카, 피곤한 악마  •"
+  },
+  {
+    "id": "local/4.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  말리나, 까칠한 악마  •"
+  },
+  {
+    "id": "local/4h.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  판데모니카, 피곤한 악마  •"
+  },
+  {
+    "id": "local/4h.json:L0002",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  케르베로스, 삼위일체의 악마  •"
+  },
+  {
+    "id": "local/5.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  즈드라다, 썅년 악마  •"
+  },
+  {
+    "id": "local/5h.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  말리나, 까칠한 악마  •"
+  },
+  {
+    "id": "local/5h.json:L0002",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  케르베로스, 삼위일체의 악마  •"
+  },
+  {
+    "id": "local/6.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  아자젤, 호기심 많은 천사  •"
+  },
+  {
+    "id": "local/6h.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  즈드라다, 썅년 악마  •"
+  },
+  {
+    "id": "local/6h.json:L0002",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  말리나, 까칠한 악마  •"
+  },
+  {
+    "id": "local/6h.json:L0003",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  판데모니카, 피곤한 악마  •"
+  },
+  {
+    "id": "local/7.json:L0001",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  저스티스, 멋진 악마  •"
+  },
+  {
+    "id": "local/7h.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  아자젤, 호기심 많은 천사  •"
+  },
+  {
+    "id": "local/7h.json:L0002",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  모데우스, 색욕의 악마  •"
+  },
+  {
+    "id": "local/8.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  루시퍼, 지옥의 CEO  •"
+  },
+  {
+    "id": "local/9.json:L0001",
+    "source": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "local/9.json:L0002",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  저지먼트, 최고 검사  •"
+  },
+  {
+    "id": "local/9_1.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  저지먼트, 최고 검사  •"
+  },
+  {
+    "id": "local/9_1.json:L0002",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  판데모니카, 피곤한 악마  •"
+  },
+  {
+    "id": "local/9_1.json:L0003",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  케르베로스, 삼위일체의 악마  •"
+  },
+  {
+    "id": "local/9_1.json:L0004",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  루시퍼, 지옥의 CEO  •"
+  },
+  {
+    "id": "local/9_2.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  저지먼트, 최고 검사  •"
+  },
+  {
+    "id": "local/9_2.json:L0002",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  루시퍼, 지옥의 CEO  •"
+  },
+  {
+    "id": "local/9_2.json:L0003",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  저스티스, 멋진 악마  •"
+  },
+  {
+    "id": "local/9_2.json:L0004",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  아자젤, 호기심 많은 천사  •"
+  },
+  {
+    "id": "local/9_3.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  저지먼트, 최고 검사  •"
+  },
+  {
+    "id": "local/9_3.json:L0002",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  모데우스, 색욕의 악마  •"
+  },
+  {
+    "id": "local/9_3.json:L0003",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  말리나, 까칠한 악마  •"
+  },
+  {
+    "id": "local/9_3.json:L0004",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  즈드라다, 썅년 악마  •"
+  },
+  {
+    "id": "local/9_4.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  저지먼트, 최고 검사  •"
+  },
+  {
+    "id": "local/9h.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  루시퍼, 지옥의 CEO  •"
+  },
+  {
+    "id": "local/9h.json:L0002",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  저스티스, 멋진 악마  •"
+  },
+  {
+    "id": "local/m.json:L0003",
+    "source": "•  RESTART [R or RB]  •",
+    "target": "•  다시 시작 [R or RB]  •"
+  },
+  {
+    "id": "local/m.json:L0004",
+    "source": "•  LIFE ADVICE [L or LB]  •",
+    "target": "•  인생 조언 [L or LB]  •"
+  },
+  {
+    "id": "local/m.json:L0005",
+    "source": "•  PAUSE MENU  •",
+    "target": "•  일시정지 메뉴  •"
+  },
+  {
+    "id": "local/m.json:L0033",
+    "source": "•  Ancient Inscription  •",
+    "target": "•  고대의 비문  •"
+  },
+  {
+    "id": "local/m1.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "target": "•  벨제붑, 위대한 파리  •"
+  },
+  {
+    "id": "localHM/hm_0.json:L0001",
+    "source": "Would you prefer to start from the beginning?",
+    "target": "처음부터 시작하시겠어요?"
+  },
+  {
+    "id": "localHM/hm_0.json:L0002",
+    "source": "Or shall I proceed to the later stages of the story?",
+    "target": "아니면 이야기의 뒷부분으로 넘어갈까요?"
+  },
+  {
+    "id": "localHM/hm_0.json:L0003",
+    "source": "It starts like most tales do.",
+    "target": "시작은 여느 이야기와 다르지 않아요."
+  },
+  {
+    "id": "localHM/hm_0.json:L0004",
+    "source": "The protagonist wakes up one day with a dream.",
+    "target": "어느 날, 주인공은 꿈을 안고 눈을 뜨죠."
+  },
+  {
+    "id": "localHM/hm_0.json:L0005",
+    "source": "But it is a feverish nightmare.",
+    "target": "하지만 그건 열병 같은 악몽이에요."
+  },
+  {
+    "id": "localHM/hm_0.json:L0006",
+    "source": "His body and mind are no longer his own.",
+    "target": "그의 몸도 정신도 더는 그의 것이 아니었어요."
+  },
+  {
+    "id": "localHM/hm_1.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  로어마스터, 과학의 악마  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  루시퍼, 메이드 악마  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0003",
+    "source": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0004",
+    "source": "Another one's awake! And such a handsome specimen at that.",
+    "target": "또 하나 깨어났네! 게다가 아주 잘생긴 표본이잖아."
+  },
+  {
+    "id": "localHM/hm_1.json:L0005",
+    "source": "Are you the one who did this to me? Explain yourself at once!",
+    "target": "나를 이렇게 만든 게 네놈이냐? 당장 설명해라!"
+  },
+  {
+    "id": "localHM/hm_1.json:L0006",
+    "source": "I'm trying to create a perfect fusion between human and demon.",
+    "target": "인간과 악마를 완벽하게 융합해 보려는 중이야."
+  },
+  {
+    "id": "localHM/hm_1.json:L0007",
+    "source": "Let's put that delicious body through the next trial, shall we?",
+    "target": "그 먹음직스러운 몸으로 다음 시험을 치러 볼까?"
+  },
+  {
+    "id": "localHM/hm_1.json:L0008",
+    "source": "Begin phase 2, Lucy.",
+    "target": "2단계 시작해, 루시."
+  },
+  {
+    "id": "localHM/hm_1.json:L0009",
+    "source": "As you wish, Loremaster.",
+    "target": "분부대로 하겠습니다, 로어마스터 님."
+  },
+  {
+    "id": "localHM/hm_2.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  로어마스터, 과학의 악마  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  루시퍼, 메이드 악마  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0003",
+    "source": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0004",
+    "source": "Mortality rate of the next trial is quite brutal. But don't worry, I have high hopes for you.",
+    "target": "다음 시험은 사망률이 꽤 살벌해. 그래도 걱정 마. 자네에게 거는 기대가 크거든."
+  },
+  {
+    "id": "localHM/hm_2.json:L0005",
+    "source": "Enough of this! Release me or I'll show you how REAL suffering looks like!",
+    "target": "이제 그만해라! 날 풀어 줘. 안 그러면 진짜 고통이 뭔지 보여 주겠다!"
+  },
+  {
+    "id": "localHM/hm_2.json:L0006",
+    "source": "According to data, you are Subject 66 of the 6th experimental batch. That's very promising.",
+    "target": "자료에 따르면 자네는 실험체 66이고, 제6차 실험군 소속이야. 아주 기대되는걸."
+  },
+  {
+    "id": "localHM/hm_2.json:L0007",
+    "source": "Triple six. Yes. There is power in such numbers. If anyone can pass my examination, it's you.",
+    "target": "육이 세 개. 그래. 이런 숫자에는 힘이 있지. 내 시험에 합격할 수 있는 자가 있다면 바로 자네야."
+  },
+  {
+    "id": "localHM/hm_2.json:L0008",
+    "source": "Permission to speak, Loremaster?",
+    "target": "발언해도 되겠습니까, 로어마스터 님?"
+  },
+  {
+    "id": "localHM/hm_2.json:L0009",
+    "source": "Yes, Lucy? What is it?",
+    "target": "응, 루시? 무슨 일이야?"
+  },
+  {
+    "id": "localHM/hm_2.json:L0010",
+    "source": "Subject 66 died yesterday. This is Subject 67.",
+    "target": "실험체 66은 어제 죽었습니다. 이쪽은 실험체 67입니다."
+  },
+  {
+    "id": "localHM/hm_2.json:L0011",
+    "source": "Why, thank you for ruining my hopes.",
+    "target": "참, 내 기대를 산산조각 내 줘서 고맙네."
+  },
+  {
+    "id": "localHM/hm_3.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  로어마스터, 과학의 악마  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  루시퍼, 메이드 악마  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0003",
+    "source": "•  Subject 67  •",
+    "target": "•  실험체 67  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0004",
+    "source": "Still alive, Subject not-66?",
+    "target": "아직 살아 있나, 실험체 비-66?"
+  },
+  {
+    "id": "localHM/hm_3.json:L0005",
+    "source": "I'm coming for you, and if you think your toys will stop me, you're severely mistaken!",
+    "target": "네놈을 잡으러 가고 있다. 그 장난감들이 날 막을 거라 생각한다면 단단히 착각한 거다!"
+  },
+  {
+    "id": "localHM/hm_3.json:L0006",
+    "source": "Sure, whatever. Since your chances of survival are astronomically low, I might as well share with you a secret...",
+    "target": "그래, 그러시겠지. 자네 생존 확률은 천문학적으로 낮으니까, 비밀 하나쯤 알려 줘도 되겠네..."
+  },
+  {
+    "id": "localHM/hm_3.json:L0007",
+    "source": "You see, I'm not a real demon. I'm actually an angel.",
+    "target": "사실 난 진짜 악마가 아니야. 실은 천사지."
+  },
+  {
+    "id": "localHM/hm_3.json:L0008",
+    "source": "My research project required me to disguise as a demon and climb to the top of hell's hierarchy.",
+    "target": "연구 과제를 수행하려면 악마로 위장해서 지옥의 서열 맨 위까지 올라가야 했거든."
+  },
+  {
+    "id": "localHM/hm_3.json:L0009",
+    "source": "You'd be surprised how easy taking hell over turned out to be.",
+    "target": "지옥을 장악하는 게 얼마나 쉬웠는지 알면 놀랄걸."
+  },
+  {
+    "id": "localHM/hm_3.json:L0010",
+    "source": "They've underestimated my curiosity. Isn't that right, Lucy?",
+    "target": "다들 내 호기심을 얕봤지. 안 그래, 루시?"
+  },
+  {
+    "id": "localHM/hm_3.json:L0011",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "localHM/hm_4.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  로어마스터, 과학의 악마  •"
+  },
+  {
+    "id": "localHM/hm_4.json:L0002",
+    "source": "•  Subject 67  •",
+    "target": "•  실험체 67  •"
+  },
+  {
+    "id": "localHM/hm_4.json:L0003",
+    "source": "I've committed countless atrocities, true. But it was all in the name of science.",
+    "target": "맞아, 난 셀 수 없이 많은 만행을 저질렀어. 하지만 전부 과학을 위해서였지."
+  },
+  {
+    "id": "localHM/hm_4.json:L0004",
+    "source": "So that all sin can be analysed, documented and archived... Maybe even cured one day...",
+    "target": "모든 죄를 분석하고, 기록하고, 보관할 수 있도록... 언젠가는 치료할 수 있을지도 모르잖아..."
+  },
+  {
+    "id": "localHM/hm_4.json:L0005",
+    "source": "That's what makes angels different from demons. Motivation behind actions.",
+    "target": "그게 천사와 악마의 차이야. 행동의 동기 말이지."
+  },
+  {
+    "id": "localHM/hm_4.json:L0006",
+    "source": "Keep talking to yourself, fiend. I'll have my hands around your neck soon enough.",
+    "target": "계속 혼자 지껄여라, 악귀야. 곧 내 손으로 네 목을 움켜쥐어 주마."
+  },
+  {
+    "id": "localHM/hm_4.json:L0007",
+    "source": "You don't believe I'm an angel, do you?",
+    "target": "내가 천사라는 걸 안 믿는구나?"
+  },
+  {
+    "id": "localHM/hm_4.json:L0008",
+    "source": "I'd show you my halo... If only I knew where have I put it.",
+    "target": "내 후광을 보여 주고 싶지만... 어디 뒀는지 알아야 말이지."
+  },
+  {
+    "id": "localHM/hm_4.json:L0009",
+    "source": "Wait a moment... Didn't I-",
+    "target": "잠깐... 내가 그걸-"
+  },
+  {
+    "id": "localHM/hm_4.json:L0010",
+    "source": "No, no, no! That's impossible. I must have left it in my other coat.",
+    "target": "아니, 아니, 아니야! 그럴 리 없어. 다른 외투에 두고 왔겠지."
+  },
+  {
+    "id": "localHM/hm_4.json:L0011",
+    "source": "The next test is particularly sadistic. Have fun.",
+    "target": "다음 시험은 특히 가학적이야. 즐겨 봐."
+  },
+  {
+    "id": "localHM/hm_5.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  로어마스터, 과학의 악마  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  루시퍼, 메이드 악마  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0003",
+    "source": "•  Subject 67  •",
+    "target": "•  실험체 67  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0004",
+    "source": "Well, I'll be damned! You are pretty good for a non-66 number. This is A+ material so far.",
+    "target": "이런, 맙소사! 66도 아닌데 제법 잘하는걸. 지금까지는 A+감이야."
+  },
+  {
+    "id": "localHM/hm_5.json:L0005",
+    "source": "You do realise I can always skip puzzles from the menu, right?",
+    "target": "메뉴에서 언제든 퍼즐을 건너뛸 수 있다는 건 알고 있겠지?"
+  },
+  {
+    "id": "localHM/hm_5.json:L0006",
+    "source": "It almost feels like I'm young again. Naive angel student writing a thesis on modern sin.",
+    "target": "다시 젊어진 기분이야. 현대의 죄에 관한 논문을 쓰던 순진한 천사 학생 시절로 돌아간 것 같네."
+  },
+  {
+    "id": "localHM/hm_5.json:L0007",
+    "source": "Of course, by now, I have completed exhaustive research on all the sins in recorded history. Ten times over.",
+    "target": "물론 이제는 기록된 역사의 모든 죄를 철저히 연구했지. 열 번도 넘게."
+  },
+  {
+    "id": "localHM/hm_5.json:L0008",
+    "source": "Yet, at the sight of anything mildly suggestive, she's still sweating like a thirsty adolescent.",
+    "target": "그런데도 조금만 야한 걸 보면 발정 난 사춘기 애처럼 땀을 뻘뻘 흘리시죠."
+  },
+  {
+    "id": "localHM/hm_5.json:L0009",
+    "source": "Lucy, please. I told you to ask for permission before you mock me.",
+    "target": "루시, 제발. 날 조롱하기 전에는 허락부터 받으라고 했잖아."
+  },
+  {
+    "id": "localHM/hm_6.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  로어마스터, 과학의 악마  •"
+  },
+  {
+    "id": "localHM/hm_6.json:L0002",
+    "source": "•  Subject 67  •",
+    "target": "•  실험체 67  •"
+  },
+  {
+    "id": "localHM/hm_6.json:L0003",
+    "source": "My heavens, I can't believe this. You've actually reached the final phase. No other subject got this far.",
+    "target": "세상에, 믿을 수가 없네. 정말 마지막 단계까지 왔잖아. 여기까지 온 실험체는 없었어."
+  },
+  {
+    "id": "localHM/hm_6.json:L0004",
+    "source": "We have apple pies. Do you like apple pies? Pass this last trial and you can have all the apple pies!",
+    "target": "우리한텐 애플파이가 있어. 애플파이 좋아해? 이 마지막 시험에 합격하면 애플파이를 전부 줄게!"
+  },
+  {
+    "id": "localHM/hm_6.json:L0005",
+    "source": "Is there any other reward you'd like? Just name it and it's yours!",
+    "target": "다른 보상도 원해? 말만 해. 뭐든 주지!"
+  },
+  {
+    "id": "localHM/hm_6.json:L0006",
+    "source": "I'll take from you everything you hold dear. I think I'll start with your smug little demon maid.",
+    "target": "네가 소중히 여기는 건 모조리 빼앗겠다. 우선 네 건방진 악마 메이드부터 시작하지."
+  },
+  {
+    "id": "localHM/hm_6.json:L0007",
+    "source": "Oh! I can see you know what's good in life!",
+    "target": "오! 인생의 즐거움을 아는구나!"
+  },
+  {
+    "id": "localHM/hm_6.json:L0008",
+    "source": "I can confirm that Lucy is the absolute best there is.",
+    "target": "루시가 최고라는 건 내가 보증하지."
+  },
+  {
+    "id": "localHM/hm_6.json:L0009",
+    "source": "She's smart, diligent and tries to assassinate me only twice a week.",
+    "target": "똑똑하고 성실하고, 날 암살하려 드는 것도 일주일에 고작 두 번뿐이야."
+  },
+  {
+    "id": "localHM/hm_6.json:L0010",
+    "source": "And don't even get me started on the quality of her pancakes.",
+    "target": "팬케이크 솜씨는 또 어떻고. 말도 마."
+  },
+  {
+    "id": "localHM/hm_6.json:L0011",
+    "source": "But I'm afraid you can't have her. I'd never give away my best girl.",
+    "target": "하지만 루시는 못 줘. 내 최고의 여자를 넘겨줄 순 없거든."
+  },
+  {
+    "id": "localHM/hm_7.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  로어마스터, 과학의 악마  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  루시퍼, 메이드 악마  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0003",
+    "source": "•  Justice, the Apple Pie Demon  •",
+    "target": "•  저스티스, 애플파이 악마  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0004",
+    "source": "•  Subject 67  •",
+    "target": "•  실험체 67  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0005",
+    "source": "You passed.",
+    "target": "합격이야."
+  },
+  {
+    "id": "localHM/hm_7.json:L0006",
+    "source": "We've finally done it.",
+    "target": "드디어 해냈어."
+  },
+  {
+    "id": "localHM/hm_7.json:L0007",
+    "source": "We've successfully committed sin against creation itself.",
+    "target": "창조 그 자체를 거스르는 죄를 짓는 데 성공했어."
+  },
+  {
+    "id": "localHM/hm_7.json:L0008",
+    "source": "Fantastic. Now move to the part where you surrender the apple pies, will you?",
+    "target": "훌륭하군. 이제 애플파이를 내놓는 부분으로 넘어가지 그래?"
+  },
+  {
+    "id": "localHM/hm_7.json:L0009",
+    "source": "Those apple pies I promised you? We got a bit too excited and already ate them.",
+    "target": "약속했던 애플파이? 우리가 너무 신난 나머지 벌써 먹어 버렸어."
+  },
+  {
+    "id": "localHM/hm_7.json:L0010",
+    "source": "And when I say \"we\", I mean Lucy.",
+    "target": "여기서 \"우리\"란 루시를 말하는 거야."
+  },
+  {
+    "id": "localHM/hm_7.json:L0011",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "localHM/hm_7.json:L0012",
+    "source": "You'll have to wait until our chief apple pie scientist makes more.",
+    "target": "우리 수석 애플파이 과학자가 더 만들 때까지 기다려야겠네."
+  },
+  {
+    "id": "localHM/hm_7.json:L0013",
+    "source": "Apple pie's ready!",
+    "target": "애플파이 다 됐어!"
+  },
+  {
+    "id": "localHM/hm_7.json:L0014",
+    "source": "Speak of the devil. Justice is a blessing that keeps on giving.",
+    "target": "악마도 제 말 하면 온다더니. 저스티스는 끊임없이 복을 가져다준다니까."
+  },
+  {
+    "id": "localHM/hm_7.json:L0015",
+    "source": "I couldn't say it better.",
+    "target": "더없이 적절한 표현이네요."
+  },
+  {
+    "id": "localHM/hm_7.json:L0016",
+    "source": "Oh shucks, you guys.",
+    "target": "아이 참, 다들 왜 그래."
+  },
+  {
+    "id": "localHM/hm_7.json:L0017",
+    "source": "I hope you choke on them, you crazy witches!",
+    "target": "그거 먹다 목에 걸려 뒈져라, 미친 마녀들아!"
+  },
+  {
+    "id": "localHM/hm_7.json:L0018",
+    "source": "Here's your apple pie. You deserved it.",
+    "target": "여기 네 애플파이야. 받을 자격 있어."
+  },
+  {
+    "id": "localHM/hm_7.json:L0019",
+    "source": "Lucy, be a dear and fetch us some coffee too.",
+    "target": "루시, 착하지? 커피도 좀 가져다줘."
+  },
+  {
+    "id": "localHM/hm_7.json:L0020",
+    "source": "Subject 67, you are the first healthy and stable example of a new species of demon.",
+    "target": "실험체 67, 자네는 새로운 악마 종의 첫 건강하고 안정적인 개체야."
+  },
+  {
+    "id": "localHM/hm_7.json:L0021",
+    "source": "You have no idea how much we can learn from you.",
+    "target": "우리가 자네에게서 얼마나 많은 걸 배울 수 있는지 모를 거야."
+  },
+  {
+    "id": "localHM/hm_7.json:L0022",
+    "source": "And I want to learn EVERYTHING.",
+    "target": "난 전부 다 알고 싶어."
+  },
+  {
+    "id": "localHM/hm_8.json:L0001",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  루시퍼, 메이드 악마  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0002",
+    "source": "•  Subject 67  •",
+    "target": "•  실험체 67  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0003",
+    "source": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0004",
+    "source": "There you go.",
+    "target": "자, 됐어."
+  },
+  {
+    "id": "localHM/hm_8.json:L0005",
+    "source": "Now you look like a proper handsome demon.",
+    "target": "이제 제대로 잘생긴 악마 같군."
+  },
+  {
+    "id": "localHM/hm_8.json:L0006",
+    "source": "Do you find my humiliation amusing, wretched imp?",
+    "target": "내 굴욕이 재미있느냐, 가증스러운 잡귀야?"
+  },
+  {
+    "id": "localHM/hm_8.json:L0007",
+    "source": "Oh, come now. It looks good on you. Honest.",
+    "target": "에이, 왜 그래. 잘 어울린다고. 진심이야."
+  },
+  {
+    "id": "localHM/hm_8.json:L0008",
+    "source": "Not like you have much choice in how to dress. You're property of our little \"angel\" now.",
+    "target": "뭘 입을지 고를 처지도 아니지만. 이제 넌 우리 귀여운 \"천사님\"의 소유물이니까."
+  },
+  {
+    "id": "localHM/hm_8.json:L0009",
+    "source": "Just like all of hell, actually. It's a bloody disgrace.",
+    "target": "사실 지옥 전체가 그렇지. 빌어먹을 치욕이야."
+  },
+  {
+    "id": "localHM/hm_8.json:L0010",
+    "source": "One day I'll have my crown back. Mark my words.",
+    "target": "언젠가 내 왕관을 되찾고 말 거야. 똑똑히 기억해 둬."
+  },
+  {
+    "id": "localHM/hm_8.json:L0011",
+    "source": "I wonder, though. When the time comes... Will you side with me, or will you side with her?",
+    "target": "그런데 궁금하군. 그때가 오면... 넌 내 편에 설까, 저 아이의 편에 설까?"
+  },
+  {
+    "id": "localHM/hm_8.json:L0012",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "localHM/hm_8.json:L0013",
+    "source": "She knows me well. But she does not know you.",
+    "target": "저 아이는 나를 잘 알아. 하지만 너는 모르지."
+  },
+  {
+    "id": "localHM/hm_8.json:L0014",
+    "source": "You can be unpredictable, and therefore, useful.",
+    "target": "넌 예측할 수 없어. 그러니 쓸모가 있겠지."
+  },
+  {
+    "id": "localHM/hm_8.json:L0015",
+    "source": "Think about what I said, okay?",
+    "target": "내 말을 잘 생각해 봐. 알겠지?"
+  },
+  {
+    "id": "localHM/hm_8.json:L0016",
+    "source": "You remind me of a man I once knew.",
+    "target": "넌 내가 알던 한 남자를 떠올리게 하는군."
+  },
+  {
+    "id": "localHM/hm_8.json:L0017",
+    "source": "I wonder how he's doing these days.",
+    "target": "요즘 어떻게 지내는지 궁금하네."
+  },
+  {
+    "id": "localHM/hm_8.json:L0018",
+    "source": "THE END",
+    "target": "끝"
+  }
+]

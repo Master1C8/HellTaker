@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "tablePack": {
+    "path": "build/ko-full-text-draft-001",
+    "verification": "python3 -m helltaker_localization verify build/ko-full-text-draft-001",
+    "files": 47,
+    "status": "passed",
+    "manifestPath": "build/ko-full-text-draft-001/pack.json",
+    "manifestSha256": "eaccc92a31b040aeb48fe133a5689cfafb2746a6fb730db87c9497ab7b589b27"
+  },
+  "nativeReceipt": "evidence/ko/initial-ui-draft-001.json",
+  "nativeReceiptSha256": "924b1e6ea6129cc32f783479ba3df2f4c7c9c2f9d6be49097ff54880ec66a655",
+  "closure": {
+    "coverage": 969,
+    "changed": 3,
+    "pending": 752,
+    "manifestSha256": "a0506ddfc12c25e5484bc19e5146414ccfca08b095b8cc296fbc1feb3e0dac26"
+  },
+  "boundaries": [
+    "Recompile all 565 external and 735 native fields against source and approved glossary",
+    "Build and verify 47 UTF-16 tables with exact protected rows",
+    "Roundtrip 404 native display changes and 331 protected values; every unselected object byte-exact",
+    "Reconcile seven author semantic groups to 969 unique reviewed rows and three exact corrections"
+  ],
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false
+}

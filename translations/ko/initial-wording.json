@@ -1,0 +1,37 @@
+{
+  "locale": "ko",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "329995d7a4f8149a4e63ea57e9ea6aa7a0ccd0c952c4421205dd0edcc6d462e4",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "제II장 - 사랑에 굶주린 악마",
+    "•  paus  •": "•  일시정지  •",
+    "High": "높음",
+    "res": "계속하기",
+    "•  REST4RT [R or RB]  •": "•  다시 시작 [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  인생 조언 [L or LB]  •",
+    "rest": "건너뛰기",
+    "ext": "메인 메뉴",
+    "mus": "음악",
+    "snd": "효과음",
+    "XX. Chains of X": "XX. X의 사슬"
+  },
+  "decisions": {
+    "initialTitle": "Love-starved explicitly lacks affection, distinct from approved lustful epithet.",
+    "placeholders": "Consumer res=resume, rest=skip, ext=main menu; High applies to all 150 native volume placeholders.",
+    "leet": "Natural Hangul labels replace Latin-only letter/digit substitutions through exact target-bound adaptations; retain controls.",
+    "protected": "All 331 protected fields and Roman II/XX/X remain exact; no full CJK rendering claim."
+  },
+  "leetAdaptations": {
+    "•  REST4RT [R or RB]  •": {
+      "status": "author-reviewed",
+      "target": "•  다시 시작 [R or RB]  •",
+      "reason": "The classified Latin letter/digit joke has no natural equivalent in Hangul; preserve reviewed Korean meaning and exact controls. This placeholder is not a quantity or puzzle code."
+    },
+    "•  LIF3 ADVICE [L or LB]  •": {
+      "status": "author-reviewed",
+      "target": "•  인생 조언 [L or LB]  •",
+      "reason": "The classified Latin letter/digit joke has no natural equivalent in Hangul; preserve reviewed Korean meaning and exact controls. This placeholder is not a quantity or puzzle code."
+    }
+  },
+  "editorial": "Author-reviewed wording; independent and native acceptance pending."
+}

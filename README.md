@@ -6,17 +6,22 @@ Draft translation and static builds are authorized with native acceptance pendin
 do not launch or activate the game. Earlier dialogue-only evidence below applies
 only to its pinned subset, not to the newly included interface surfaces.
 
-Current authoring coverage is 16,473 of 29,070 required text occurrences,
-bound in `evidence/all-locales-static-inventory-2026-10-24-009.json`.
+Current authoring coverage is 17,442 of 29,070 required text occurrences,
+bound in `evidence/all-locales-static-inventory-2026-10-24-010.json`.
 Complete 969-occurrence author drafts exist for `ru`, `id`, `zh`, `es`,
-`es-419`, `pt-BR`, `it`, `nl`, `pl`, `cs`, `ro`, `hu`, `tr`, `he`, `fr`, `de` and `ja`.
+`es-419`, `pt-BR`, `it`, `nl`, `pl`, `cs`, `ro`, `hu`, `tr`, `he`, `fr`, `de`, `ja` and `ko`.
 Independent review, full resource
 composition and native acceptance remain separate pending gates.
 
 Japanese now has complete 969-occurrence author coverage and verified static
 table/native-UI builds. Seven bounded semantic groups produced eight corrections;
 the 927-row independent closure remains pending, as do full CJK fonts/layout
-and native acceptance. The remaining 13 locales begin with Korean.
+and native acceptance. The remaining 12 locales begin with Traditional Chinese.
+
+Korean has complete 969-occurrence author coverage and verified static table and
+native-UI drafts. Three semantic corrections preserve exact tenfold repetition,
+gamer/geek meaning and hand-claw reference. The 752-row independent closure and
+full Korean CJK fonts/layout/native acceptance remain pending.
 
 The Russian initial-UI draft covers all 404 display occurrences and preserves all
 331 protected fields. Compile it with `python3 tools/compile_initial_wording.py

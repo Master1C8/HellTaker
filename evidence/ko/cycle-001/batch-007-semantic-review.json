@@ -1,0 +1,34 @@
+{
+  "locale": "ko",
+  "status": "complete author semantic review for bounded special-preparation group; not independent acceptance",
+  "reviewedCount": 17,
+  "reviewedIds": [
+    "local/m.json:L0001",
+    "local/m.json:L0024",
+    "local/m.json:L0025",
+    "local/m.json:L0026",
+    "local/m.json:L0027",
+    "local/m.json:L0028",
+    "local/m.json:L0029",
+    "local/m.json:L0030",
+    "local/m.json:L0031",
+    "localHM/hm_m.json:L0004",
+    "localHM/hm_m.json:L0005",
+    "localHM/hm_m.json:L0006",
+    "localHM/hm_m.json:L0007",
+    "localHM/hm_m.json:L0008",
+    "localHM/hm_m.json:L0009",
+    "localHM/hm_m.json:L0010",
+    "localHM/hm_m.json:L0013"
+  ],
+  "reviewedRowsSha256": "e97d4446b1dbed1a73451b3ffc441c7433188d7a442ddc3f2709c68d84005185",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "glossarySha256": "329995d7a4f8149a4e63ea57e9ea6aa7a0ccd0c952c4421205dd0edcc6d462e4",
+  "findings": [],
+  "notes": [
+    "Read all 17 ordinary version/credit/thanks rows against source after the 15-case gate.",
+    "Korean version label identifies the translated pack while retaining Helltaker title; contributor names, exact URLs and all individual track titles are retained. Only connective and credit labels are localized.",
+    "No objective correction found; complete author semantic coverage is not independent review or release acceptance."
+  ],
+  "finalTargetSha256": "5fb1c131f559d857f8707547877c32afc2605a1250a90261e1550cf481353d95"
+}
