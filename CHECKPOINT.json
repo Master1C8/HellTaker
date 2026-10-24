@@ -179,7 +179,7 @@
       "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
     }
   },
-  "activeWork": "All 30 locales have complete 969-occurrence author drafts and verified static table/initial-UI components, including Swahili. Translation draft coverage is 29,070/29,070, not release acceptance. Next reconcile Russian expanded-scope editorial evidence and inspect full-corpus font/layout and packaging gaps. Independent review, full resource composition, combined packaging and native acceptance remain pending. No textures or native launches.",
+  "activeWork": "All 30 locales have complete 969-occurrence author drafts and current verified independent-review closures. Russian full-scope author evidence reconciled; 20 older closures refreshed with identical pending IDs. Independent review, full font/layout/resources, combined packaging and native acceptance remain pending. Original textures preserved; no native launches.",
   "glossaryLocaleStatus": {
     "status": "passed",
     "source": "en",
@@ -225,7 +225,9 @@
       "root": "build/ru-runtime",
       "evidence": "evidence/ru/launch-fixed.json",
       "installedTables": "47 original hashes unchanged"
-    }
+    },
+    "supersededBy": "textLocalization.locales.ru",
+    "historicalRecord": true
   },
   "goal": {
     "id": "helltaker-all-site-locales",
@@ -1626,7 +1628,7 @@
         "target": "translations/ru/initial-translation.json",
         "staticBuild": "build/ru-initial-ui-draft-001",
         "evidence": "evidence/ru/initial-ui-draft-001.json",
-        "editorial": "author draft; independent review pending",
+        "editorial": "complete author semantic coverage within reconciled full-scope protocol; independent review pending",
         "runtime": "not-run",
         "release": "not-ready; font/native dialogue composition pending"
       },
@@ -2021,9 +2023,10 @@
         "initial": "translations/id/initial-translation.json",
         "specialDecisions": "translations/id/dialogue-decisions.json",
         "semanticReview": "evidence/id/cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/id/cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/id/cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/id-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission."
+        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "zh": {
         "processBinding": "processBinding",
@@ -2048,9 +2051,10 @@
         "initial": "translations/zh/initial-translation.json",
         "specialDecisions": "translations/zh/dialogue-decisions.json",
         "semanticReview": "evidence/zh/cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/zh/cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/zh/cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/zh-full-text-draft-001",
-        "next": "Finish CJK full-scope resources and required acceptance; continue existing locale UI expansions under static-only authorization."
+        "next": "Finish CJK full-scope resources and required acceptance; continue existing locale UI expansions under static-only authorization.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "es": {
         "processBinding": "processBinding",
@@ -2075,9 +2079,10 @@
         "initial": "translations/es/initial-translation.json",
         "specialDecisions": "translations/es/full-text-decisions.json",
         "semanticReview": "evidence/es/full-text-cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/es/full-text-cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/es/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/es-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission."
+        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "es-419": {
         "processBinding": "processBinding",
@@ -2102,9 +2107,10 @@
         "initial": "translations/es-419/initial-translation.json",
         "specialDecisions": "translations/es-419/full-text-decisions.json",
         "semanticReview": "evidence/es-419/full-text-cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/es-419/full-text-cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/es-419/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/es-419-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission."
+        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "pt-BR": {
         "processBinding": "processBinding",
@@ -2129,9 +2135,10 @@
         "initial": "translations/pt-BR/initial-translation.json",
         "specialDecisions": "translations/pt-BR/full-text-decisions.json",
         "semanticReview": "evidence/pt-BR/full-text-cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/pt-BR/full-text-cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/pt-BR/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/pt-BR-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission."
+        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "it": {
         "processBinding": "processBinding",
@@ -2156,9 +2163,10 @@
         "initial": "translations/it/initial-translation.json",
         "specialDecisions": "translations/it/full-text-decisions.json",
         "semanticReview": "evidence/it/full-text-cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/it/full-text-cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/it/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/it-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission."
+        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "nl": {
         "processBinding": "processBinding",
@@ -2183,9 +2191,10 @@
         "initial": "translations/nl/initial-translation.json",
         "specialDecisions": "translations/nl/full-text-decisions.json",
         "semanticReview": "evidence/nl/full-text-cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/nl/full-text-cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/nl/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/nl-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission."
+        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "pl": {
         "processBinding": "processBinding",
@@ -2210,9 +2219,10 @@
         "initial": "translations/pl/initial-translation.json",
         "specialDecisions": "translations/pl/full-text-decisions.json",
         "semanticReview": "evidence/pl/full-text-cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/pl/full-text-cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/pl/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/pl-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission."
+        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "cs": {
         "processBinding": "processBinding",
@@ -2237,9 +2247,10 @@
         "initial": "translations/cs/initial-translation.json",
         "specialDecisions": "translations/cs/full-text-decisions.json",
         "semanticReview": "evidence/cs/full-text-cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/cs/full-text-cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/cs/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/cs-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission."
+        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "ro": {
         "processBinding": "processBinding",
@@ -2264,9 +2275,10 @@
         "initial": "translations/ro/initial-translation.json",
         "specialDecisions": "translations/ro/full-text-decisions.json",
         "semanticReview": "evidence/ro/full-text-cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/ro/full-text-cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/ro/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/ro-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission."
+        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "hu": {
         "processBinding": "processBinding",
@@ -2291,9 +2303,10 @@
         "initial": "translations/hu/initial-translation.json",
         "specialDecisions": "translations/hu/full-text-decisions.json",
         "semanticReview": "evidence/hu/full-text-cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/hu/full-text-cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/hu/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/hu-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission."
+        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "tr": {
         "processBinding": "processBinding",
@@ -2318,9 +2331,10 @@
         "initial": "translations/tr/initial-translation.json",
         "specialDecisions": "translations/tr/full-text-decisions.json",
         "semanticReview": "evidence/tr/full-text-cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/tr/full-text-cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/tr/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/tr-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission."
+        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "he": {
         "processBinding": "processBinding",
@@ -2345,9 +2359,10 @@
         "initial": "translations/he/initial-translation.json",
         "specialDecisions": "translations/he/full-text-decisions.json",
         "semanticReview": "evidence/he/full-text-cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/he/full-text-cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/he/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/he-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission."
+        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "fr": {
         "processBinding": "processBinding",
@@ -2372,9 +2387,10 @@
         "initial": "translations/fr/initial-translation.json",
         "specialDecisions": "translations/fr/full-text-decisions.json",
         "semanticReview": "evidence/fr/full-text-cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/fr/full-text-cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/fr/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/fr-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission."
+        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "de": {
         "processBinding": "processBinding",
@@ -2399,9 +2415,10 @@
         "initial": "translations/de/initial-translation.json",
         "specialDecisions": "translations/de/full-text-decisions.json",
         "semanticReview": "evidence/de/full-text-cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/de/full-text-cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/de/full-text-cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/de-full-text-draft-001",
-        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission."
+        "next": "Compose full-scope font/layout resources and finish independent/native acceptance; continue remaining locales under static-only permission.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "ja": {
         "processBinding": "processBinding",
@@ -2426,9 +2443,10 @@
         "initial": "translations/ja/initial-translation.json",
         "specialDecisions": "translations/ja/full-text-decisions.json",
         "semanticReview": "evidence/ja/cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/ja/cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/ja/cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/ja-full-text-draft-001",
-        "next": "Continue remaining 13 locales, beginning with ko; finish Japanese independent review, full CJK resources and native acceptance."
+        "next": "Continue remaining 13 locales, beginning with ko; finish Japanese independent review, full CJK resources and native acceptance.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "ko": {
         "processBinding": "processBinding",
@@ -2453,9 +2471,10 @@
         "initial": "translations/ko/initial-translation.json",
         "specialDecisions": "translations/ko/full-text-decisions.json",
         "semanticReview": "evidence/ko/cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/ko/cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/ko/cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/ko-full-text-draft-001",
-        "next": "Continue remaining 12 locales, beginning with zh-TW; finish Korean independent review, full CJK resources and native acceptance."
+        "next": "Continue remaining 12 locales, beginning with zh-TW; finish Korean independent review, full CJK resources and native acceptance.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "zh-TW": {
         "processBinding": "processBinding",
@@ -2480,9 +2499,10 @@
         "initial": "translations/zh-TW/initial-translation.json",
         "specialDecisions": "translations/zh-TW/full-text-decisions.json",
         "semanticReview": "evidence/zh-TW/cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/zh-TW/cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/zh-TW/cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/zh-TW-full-text-draft-001",
-        "next": "Continue remaining 11 locales, beginning with th; finish Traditional Chinese independent review, full CJK resources and native acceptance."
+        "next": "Continue remaining 11 locales, beginning with th; finish Traditional Chinese independent review, full CJK resources and native acceptance.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "th": {
         "processBinding": "processBinding",
@@ -2507,9 +2527,10 @@
         "initial": "translations/th/initial-translation.json",
         "specialDecisions": "translations/th/full-text-decisions.json",
         "semanticReview": "evidence/th/cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/th/cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/th/cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/th-full-text-draft-001",
-        "next": "Continue remaining 10 locales, beginning with vi; finish Thai independent review, full font/shaping/word-break resources and native acceptance."
+        "next": "Continue remaining 10 locales, beginning with vi; finish Thai independent review, full font/shaping/word-break resources and native acceptance.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "vi": {
         "processBinding": "processBinding",
@@ -2534,9 +2555,10 @@
         "initial": "translations/vi/initial-translation.json",
         "specialDecisions": "translations/vi/full-text-decisions.json",
         "semanticReview": "evidence/vi/cycle-001/semantic-review.json",
-        "independentReviewClosure": "evidence/vi/cycle-001/closure/manifest.json",
+        "independentReviewClosure": "evidence/vi/cycle-001/closure-refresh-001/manifest.json",
         "tablePack": "build/vi-full-text-draft-001",
-        "next": "Continue remaining 9 locales, beginning with uk; finish Vietnamese independent review, full font/diacritic/layout resources and native acceptance."
+        "next": "Continue remaining 9 locales, beginning with uk; finish Vietnamese independent review, full font/diacritic/layout resources and native acceptance.",
+        "closureRefresh": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
       },
       "uk": {
         "processBinding": "processBinding",
@@ -2783,7 +2805,7 @@
       },
       "ru": {
         "processBinding": "processBinding",
-        "stage": "editorial/resources; expanded-scope review reconciliation pending",
+        "stage": "editorial/resources; full-scope author evidence reconciled, independent and full resource acceptance pending",
         "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
         "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
         "glossarySha256": "771b5746765482d51d266ad1f3625539e636a000259d123b5f3641c444f50aed",
@@ -2793,8 +2815,8 @@
           "source": "shared 969-occurrence source inventory",
           "glossary": "reviewed retained Russian snapshot; independent glossary status separate",
           "translate-edit": "complete author drafts: 565 external and 404 initial native occurrences",
-          "editorial": "Historical 565-row author table review plus separate initial wording review; reconcile full-scope special decisions, protected context and immutable independent closure before acceptance",
-          "resources": "47-table current draft verified; initial UI serialization receipt bound to current target; full corpus font/layout composition pending",
+          "editorial": "969-row current author coverage reconciled: 516 verified inherited dialogue +453 source-to-target UI reads; 2 historical corrections retained; 757-row independent closure pending",
+          "resources": "Unchanged current 47-table draft verified; native 30-file receipt reused on exact source/target hashes; full font/layout/composition pending",
           "package": "separate draft components; final package not ready",
           "runtime": "historical subset evidence only; full scope not-run",
           "delivery": "in-progress; no release acceptance"
@@ -2802,9 +2824,11 @@
         "wording": "translations/ru/wording.json",
         "target": "translations/ru/translation.json",
         "initial": "translations/ru/initial-translation.json",
-        "semanticReview": "evidence/ru/cycle-001/semantic-review.json",
+        "semanticReview": "evidence/ru/full-text-cycle-001/semantic-review.json",
         "tablePack": "build/ru-draft-current-01",
-        "next": "Reconcile expanded Russian editorial evidence and special-scene gate before full-scope acceptance."
+        "next": "Complete independent 757-ID full-scope review and full font/layout/composition/native acceptance.",
+        "independentReviewClosure": "evidence/ru/full-text-cycle-001/closure/manifest.json",
+        "specialDecisions": "translations/ru/full-text-decisions.json"
       }
     },
     "legacyDialogueEvidence": "dialogueLocalization retains earlier subset-specific evidence; it does not establish menu/settings or full-text release acceptance.",
@@ -2813,8 +2837,10 @@
       "unstarted": [],
       "method": "One locale at a time; complete target-bound special decisions before ordinary new UI or dialogue batches.",
       "nextLocale": null,
-      "nextAction": "All drafts complete; reconcile Russian expanded-scope editorial evidence, then inspect full-corpus font/layout and packaging gaps. Independent review and native acceptance remain pending."
-    }
+      "nextAction": "All 30 author drafts and current independent-review closures ready; complete required independent reading, full font/layout/resources, combined packaging and native acceptance."
+    },
+    "independentReviewQueue": "evidence/independent-review-queue-2026-10-24-001.json",
+    "closureRefreshReceipt": "evidence/all-locales-review-closure-refresh-2026-10-24.json"
   },
   "validatorRepair": {
     "evidence": "evidence/zh/static-validation-001/report.json",

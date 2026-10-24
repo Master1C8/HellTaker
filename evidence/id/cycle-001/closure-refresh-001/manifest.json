@@ -1,0 +1,31 @@
+{
+  "locale": "id",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "semanticCoverage": 969,
+  "changedCount": 4,
+  "closureCount": 669,
+  "inputs": {
+    "resources/source.json": "65b406d8f8c63a95f5068a8d58c83981ac7c54e9329d832b12b6c6eede16dd9c",
+    "resources/initial-text-classification.json": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+    "translations/id/translation.json": "a88b3a52d2e4e432e27d1120d0c0e46a989098354d4fc1e1cff755fc362ec5fe",
+    "translations/id/initial-translation.json": "b55ba433337c730ee4210e6231ac9ff8169006ac03fb909a4040d6be743e747d",
+    "data/games/helltaker/locales/id.json": "582f2a18d6f60377e52dcd3b51034cc35b2c571e28736f2881d2df18efdae0b7",
+    "evidence/id/cycle-001/before-review-rows.json": "34ca202da9f4304dce1d2d4f312068192b64e13b6ba7043c3208b12fdee86d88",
+    "evidence/id/cycle-001/findings.json": "140123d98bd2603e00cd124e61fe9b52ca9c06d21022fee14ee54094565d5383",
+    "evidence/display-consumer-bindings-04.json": "3d9b1dc125fbf66c642d2b9eebd5c39d2d94ebfbf6d2c9402093b3275ab35ba6",
+    "evidence/scene-fields-v2/objects.json": "820dde366944785b34a7ba5eaca0349e882afa40c33a3b883e08106224380f9c",
+    "resources/dialogue-editorial-regressions.json": "50127287b354110bda1a7396b805f776fa69be4fa3a7e74d7a452e2f9b7d81e3",
+    "resources/dialogue-scope.json": "dc6a109e74929b7cad94ff7a111ecfe617177249275278828adf370268ada1d0",
+    "tools/build_full_text_audit_closure.py": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894"
+  },
+  "files": {
+    "changed-ids.json": "0da1d6aae9f4a874bd89d29189ff2bd7447e25c3844df5ef6cc29a13532c5251",
+    "closure-ids.json": "166cc28b777c6a29e159cbfd31ccdd082fe96214b8eadcf8046d08e594a9cfee",
+    "components.json": "e0c56e77bada88c7410f52b07dc2242a81d938bfab077bcdf8c631737566856c",
+    "review-rows.json": "d18b4f0905c9d37dd3033aeae3fc23c20f6bd08ba6f1543859158a2338a6b6a3",
+    "runtime-context.json": "3edf9cdb8070dc60eaaab1b4bfba84486379c4d8109b036e054e3b99b15252ee"
+  },
+  "status": "ready for independent full-text diff review; no independent acceptance",
+  "selector": "Changed rows, declared concept dependencies, repetitions, native predecessor/successor context, shared renderers and mandatory regressions. Newly included menus/settings and all initial fields are mandatory first full-scope review surfaces. Any inherited pending dialogue closure requires an unchanged, hash-bound complete semantic review and an archived target snapshot matching the baseline.",
+  "serialization": "UTF-8 JSON, LF, final newline"
+}

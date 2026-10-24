@@ -1,0 +1,127 @@
+{
+  "nodes": {
+    "level17:413:dialogueArray[16]": {
+      "talkText": [
+        17
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        17
+      ]
+    },
+    "level17:413:dialogueArray[17]": {
+      "talkText": [
+        18
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        18
+      ]
+    },
+    "level17:413:dialogueArray[18]": {
+      "talkText": [
+        19
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        19
+      ]
+    },
+    "level17:413:dialogueArray[19]": {
+      "talkText": [
+        20
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 0,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 5,
+        "pathId": 21
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        20
+      ]
+    },
+    "level17:413:dialogueArray[20]": {
+      "talkText": [
+        21
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        21
+      ]
+    }
+  },
+  "fields": {},
+  "credits": {},
+  "note": "Protected original routing/component fields and initial text context; not translated coverage."
+}

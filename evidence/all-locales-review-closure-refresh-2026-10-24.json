@@ -1,0 +1,389 @@
+{
+  "status": "All 20 stale generator bindings refreshed without changing any pending review ID; prior immutable evidence retained.",
+  "generator": "tools/build_full_text_audit_closure.py",
+  "generatorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+  "reason": "Generator subsequently gained verified legacy review-chain and non-dialogue UI/Credits context support. Regeneration confirms those branches do not alter these 20 existing review sets.",
+  "locales": {
+    "id": {
+      "priorManifest": "evidence/id/cycle-001/closure/manifest.json",
+      "priorManifestSha256": "9ecfffa5a83ef4cfb642909483c6f3a4e2c045d6a2cf6cfbc44fc50d1cc216f7",
+      "currentManifest": "evidence/id/cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "ca70357481f2ed529b6438e1fd86e6631d31b6983bb500b0d516959ccdebc455",
+      "priorGeneratorSha256": "39cbf350fab0857846190eea4948b02bdcd041b76dbbc86080ad86acee84c7ff",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 669,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale id --cycle evidence/id/cycle-001 --output evidence/id/cycle-001/closure-refresh-001"
+    },
+    "zh": {
+      "priorManifest": "evidence/zh/cycle-001/closure/manifest.json",
+      "priorManifestSha256": "bb91967ce6c052e6c0fe0470cadce83f6986461bd30a0ab464d8e4af6bd0fe6a",
+      "currentManifest": "evidence/zh/cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "ac4c832fb138c08f27713c5ce95de3262109321d3ac88d9d0dd9dc20d7358791",
+      "priorGeneratorSha256": "39cbf350fab0857846190eea4948b02bdcd041b76dbbc86080ad86acee84c7ff",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 793,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale zh --cycle evidence/zh/cycle-001 --output evidence/zh/cycle-001/closure-refresh-001"
+    },
+    "es": {
+      "priorManifest": "evidence/es/full-text-cycle-001/closure/manifest.json",
+      "priorManifestSha256": "3a03e4bc6021001b13fd118b6a52a7c5d090c158c892ed1bcdbfbb4d934e28c5",
+      "currentManifest": "evidence/es/full-text-cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "2a551bd41868048199aca4d566476607d8e2af1407760b80dc1ae0c4f9dc8742",
+      "priorGeneratorSha256": "d62fc9b23bc56e44d5af72d3b2b3f9e18f92b5a3307822323e8fa4e036622e3d",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 823,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale es --cycle evidence/es/full-text-cycle-001 --output evidence/es/full-text-cycle-001/closure-refresh-001"
+    },
+    "es-419": {
+      "priorManifest": "evidence/es-419/full-text-cycle-001/closure/manifest.json",
+      "priorManifestSha256": "f74e8066385fb5fcab49f7c8d9d14e79479d116a789b976dd39acd218c990757",
+      "currentManifest": "evidence/es-419/full-text-cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "e8133b9c22b18cc817c834193d6203c4e8441e15b156c4d6ed511a030ba53e0f",
+      "priorGeneratorSha256": "d62fc9b23bc56e44d5af72d3b2b3f9e18f92b5a3307822323e8fa4e036622e3d",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 658,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale es-419 --cycle evidence/es-419/full-text-cycle-001 --output evidence/es-419/full-text-cycle-001/closure-refresh-001"
+    },
+    "pt-BR": {
+      "priorManifest": "evidence/pt-BR/full-text-cycle-001/closure/manifest.json",
+      "priorManifestSha256": "caab97232154fc76e8e70ba4a4d63441b24c99a07842204d2077bcb5db8aca2f",
+      "currentManifest": "evidence/pt-BR/full-text-cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "5b9612c16a58873659415d8fb561b57587d002753a36ec6325c519921af4836e",
+      "priorGeneratorSha256": "d62fc9b23bc56e44d5af72d3b2b3f9e18f92b5a3307822323e8fa4e036622e3d",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 757,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale pt-BR --cycle evidence/pt-BR/full-text-cycle-001 --output evidence/pt-BR/full-text-cycle-001/closure-refresh-001"
+    },
+    "it": {
+      "priorManifest": "evidence/it/full-text-cycle-001/closure/manifest.json",
+      "priorManifestSha256": "beb8f57e3f00cbe88f059e611984e7b4f879b8733f98c163cbcff1936160ac99",
+      "currentManifest": "evidence/it/full-text-cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "e46452c8c2afa4b91e1a87edb7a2b22cb37510d9ef4cb24dbc09b597a5f3ba2d",
+      "priorGeneratorSha256": "d62fc9b23bc56e44d5af72d3b2b3f9e18f92b5a3307822323e8fa4e036622e3d",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 643,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale it --cycle evidence/it/full-text-cycle-001 --output evidence/it/full-text-cycle-001/closure-refresh-001"
+    },
+    "nl": {
+      "priorManifest": "evidence/nl/full-text-cycle-001/closure/manifest.json",
+      "priorManifestSha256": "33fec949dd20cf38910adafd06da246ec181e0a30693bad0cd92002b53e45f2e",
+      "currentManifest": "evidence/nl/full-text-cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "75f0e9558846ad83ef97c86b43b4c40c2609311b536b6bed5c0cce34407a750c",
+      "priorGeneratorSha256": "d62fc9b23bc56e44d5af72d3b2b3f9e18f92b5a3307822323e8fa4e036622e3d",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 781,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale nl --cycle evidence/nl/full-text-cycle-001 --output evidence/nl/full-text-cycle-001/closure-refresh-001"
+    },
+    "pl": {
+      "priorManifest": "evidence/pl/full-text-cycle-001/closure/manifest.json",
+      "priorManifestSha256": "7ef7979d34f2efe5c71d588f36d4f3a5af04ded2c11815df305cdeaeeb6b61be",
+      "currentManifest": "evidence/pl/full-text-cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "9acabca61a4d506132b0c9dd19f3476d89f56b2a4d2d756146d8f034a62fe345",
+      "priorGeneratorSha256": "d62fc9b23bc56e44d5af72d3b2b3f9e18f92b5a3307822323e8fa4e036622e3d",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 787,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale pl --cycle evidence/pl/full-text-cycle-001 --output evidence/pl/full-text-cycle-001/closure-refresh-001"
+    },
+    "cs": {
+      "priorManifest": "evidence/cs/full-text-cycle-001/closure/manifest.json",
+      "priorManifestSha256": "222a9825514b9062c08c80fd85563318ccd5a6065fb9a3e4a7682544a6e56d98",
+      "currentManifest": "evidence/cs/full-text-cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "3cfc7f80f056d2887b25b32be9910acaec688808b72e2e4b003ce44c755eb164",
+      "priorGeneratorSha256": "d62fc9b23bc56e44d5af72d3b2b3f9e18f92b5a3307822323e8fa4e036622e3d",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 719,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale cs --cycle evidence/cs/full-text-cycle-001 --output evidence/cs/full-text-cycle-001/closure-refresh-001"
+    },
+    "ro": {
+      "priorManifest": "evidence/ro/full-text-cycle-001/closure/manifest.json",
+      "priorManifestSha256": "76b9ba31cd4c01d765c1288f2d423cd83196b4a9de16ac7d9c6f19dd436bf40b",
+      "currentManifest": "evidence/ro/full-text-cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "db4979bc21246d9fa5d1a664e53db7facccab9d5096f61c7ebc0d7205fb3a687",
+      "priorGeneratorSha256": "d62fc9b23bc56e44d5af72d3b2b3f9e18f92b5a3307822323e8fa4e036622e3d",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 692,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale ro --cycle evidence/ro/full-text-cycle-001 --output evidence/ro/full-text-cycle-001/closure-refresh-001"
+    },
+    "hu": {
+      "priorManifest": "evidence/hu/full-text-cycle-001/closure/manifest.json",
+      "priorManifestSha256": "c4fcc918a328e806805a3cd9428bffe612b2fbf4cb6ade2bf1c279f136412e50",
+      "currentManifest": "evidence/hu/full-text-cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "24af650186c61e83c7fb1d32c9d1cb84025f307ca8a3c59e368baf133ab1fa02",
+      "priorGeneratorSha256": "d62fc9b23bc56e44d5af72d3b2b3f9e18f92b5a3307822323e8fa4e036622e3d",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 782,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale hu --cycle evidence/hu/full-text-cycle-001 --output evidence/hu/full-text-cycle-001/closure-refresh-001"
+    },
+    "tr": {
+      "priorManifest": "evidence/tr/full-text-cycle-001/closure/manifest.json",
+      "priorManifestSha256": "c1f8570b09f0e274bb8db9db30f326d03c527b05b6710286b7fbbcfdeb2427ff",
+      "currentManifest": "evidence/tr/full-text-cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "8512d56a6909661567080c00050cc6aa611c573d8cdd2b5507f63845a9c53cdc",
+      "priorGeneratorSha256": "d62fc9b23bc56e44d5af72d3b2b3f9e18f92b5a3307822323e8fa4e036622e3d",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 819,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale tr --cycle evidence/tr/full-text-cycle-001 --output evidence/tr/full-text-cycle-001/closure-refresh-001"
+    },
+    "he": {
+      "priorManifest": "evidence/he/full-text-cycle-001/closure/manifest.json",
+      "priorManifestSha256": "a7918fd4dda03daf0a814328bfa33efd30f3c3e5e89cb79905645d7dd32a62da",
+      "currentManifest": "evidence/he/full-text-cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "f570c13ed33e1eeeb28566b74df062b2510a9d8b813993db9d783788e6388d35",
+      "priorGeneratorSha256": "cf8d726987396b5cbad71b9c30e6bfe22738fd7e893127205fe4c389f6ffebb1",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 809,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale he --cycle evidence/he/full-text-cycle-001 --output evidence/he/full-text-cycle-001/closure-refresh-001"
+    },
+    "fr": {
+      "priorManifest": "evidence/fr/full-text-cycle-001/closure/manifest.json",
+      "priorManifestSha256": "1a253ad7781073aeb1ba3601012974751939a1f6fb7d2e6c33ee4761ac29d57f",
+      "currentManifest": "evidence/fr/full-text-cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "7cb83712a0e4b9ef307b8b892426a01f681170415767ad95e31950b942a8f3c1",
+      "priorGeneratorSha256": "1bd039c597c588644bf055b4c9214bf6be1b0aa6d52954dc8ad7592f42c079d9",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 728,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale fr --cycle evidence/fr/full-text-cycle-001 --output evidence/fr/full-text-cycle-001/closure-refresh-001"
+    },
+    "de": {
+      "priorManifest": "evidence/de/full-text-cycle-001/closure/manifest.json",
+      "priorManifestSha256": "441b4a4af6723b754051e930f6a21f0b4402b53a93ebcc01f04448032fcb1948",
+      "currentManifest": "evidence/de/full-text-cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "638cfd5b32176b273596dced1fb5044bf1cae5f795ccfe0b0dedf85a4244d768",
+      "priorGeneratorSha256": "1bd039c597c588644bf055b4c9214bf6be1b0aa6d52954dc8ad7592f42c079d9",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 856,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale de --cycle evidence/de/full-text-cycle-001 --output evidence/de/full-text-cycle-001/closure-refresh-001"
+    },
+    "ja": {
+      "priorManifest": "evidence/ja/cycle-001/closure/manifest.json",
+      "priorManifestSha256": "d720ed188b724920da327f0f3e723157cdf41ea03e1e580ca7610fece9dae3aa",
+      "currentManifest": "evidence/ja/cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "993045e4130dafcb890119fea273841c7f77bdc0f84416f1c8e8b665d50d7ce2",
+      "priorGeneratorSha256": "1bd039c597c588644bf055b4c9214bf6be1b0aa6d52954dc8ad7592f42c079d9",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 927,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale ja --cycle evidence/ja/cycle-001 --output evidence/ja/cycle-001/closure-refresh-001"
+    },
+    "ko": {
+      "priorManifest": "evidence/ko/cycle-001/closure/manifest.json",
+      "priorManifestSha256": "a0506ddfc12c25e5484bc19e5146414ccfca08b095b8cc296fbc1feb3e0dac26",
+      "currentManifest": "evidence/ko/cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "3df5f3c6e3ca199826a2ea62f978e02eb914ec946bd8a09660b9871b1e9427fc",
+      "priorGeneratorSha256": "1bd039c597c588644bf055b4c9214bf6be1b0aa6d52954dc8ad7592f42c079d9",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 752,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale ko --cycle evidence/ko/cycle-001 --output evidence/ko/cycle-001/closure-refresh-001"
+    },
+    "zh-TW": {
+      "priorManifest": "evidence/zh-TW/cycle-001/closure/manifest.json",
+      "priorManifestSha256": "1c73b77fbddf04f8ecb225888635cf523d1db53e9d0ed0fdab95f3121cde7794",
+      "currentManifest": "evidence/zh-TW/cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "ce237398cf01c3bf09a746fa4da235f599b043ce1c9888f75310ae5d4f2b9b10",
+      "priorGeneratorSha256": "1bd039c597c588644bf055b4c9214bf6be1b0aa6d52954dc8ad7592f42c079d9",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 809,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale zh-TW --cycle evidence/zh-TW/cycle-001 --output evidence/zh-TW/cycle-001/closure-refresh-001"
+    },
+    "th": {
+      "priorManifest": "evidence/th/cycle-001/closure/manifest.json",
+      "priorManifestSha256": "3a05f4b361719e5403297a6ba0da367cdfce14331ada880e14cbc7bc8ffb5a7a",
+      "currentManifest": "evidence/th/cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "c712534f48207c389d1207b488896859fe70c53e150e06ec4143cc0b858af61e",
+      "priorGeneratorSha256": "1bd039c597c588644bf055b4c9214bf6be1b0aa6d52954dc8ad7592f42c079d9",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 883,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale th --cycle evidence/th/cycle-001 --output evidence/th/cycle-001/closure-refresh-001"
+    },
+    "vi": {
+      "priorManifest": "evidence/vi/cycle-001/closure/manifest.json",
+      "priorManifestSha256": "2a4f3f3149cc48539e2c85eb3da76c0611311f4b5f30c3c429de48c12d0940cb",
+      "currentManifest": "evidence/vi/cycle-001/closure-refresh-001/manifest.json",
+      "currentManifestSha256": "45df9be9e2677c0ef11536b2812f4c30362364d275215712c70cc632990a2142",
+      "priorGeneratorSha256": "1bd039c597c588644bf055b4c9214bf6be1b0aa6d52954dc8ad7592f42c079d9",
+      "currentGeneratorSha256": "7192e4911eca77fdd4d4f4986c3e47d36cca812f8d977adfb4e9413f07fd1894",
+      "pendingIds": 877,
+      "addedIds": [],
+      "removedIds": [],
+      "unchangedPayloads": [
+        "changed-ids.json",
+        "closure-ids.json",
+        "components.json",
+        "review-rows.json"
+      ],
+      "runtimeContextDelta": "Same nodes; added empty fields/credits dictionaries and clarified context note. No source, target, glossary or runtime binding change.",
+      "command": "python3 -m tools.build_full_text_audit_closure --locale vi --cycle evidence/vi/cycle-001 --output evidence/vi/cycle-001/closure-refresh-001"
+    }
+  },
+  "acceptance": "No semantic or independent acceptance added; each full closure still requires independent reading."
+}

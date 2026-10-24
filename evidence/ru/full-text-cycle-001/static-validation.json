@@ -1,0 +1,31 @@
+{
+  "locale": "ru",
+  "status": "unchanged draft artifacts verified; independent, full font/layout/composition and runtime acceptance pending",
+  "tablePack": {
+    "path": "build/ru-draft-current-01",
+    "manifestSha256": "9eb9eb22fa0ea0c7d07877ab474b4a1b71dd4a1565bb90d82aa44dd9101a4966",
+    "files": 47,
+    "verification": "core.verify_pack on current payload passed; all-locale artifact receipt already compared every payload row to these unchanged authored targets."
+  },
+  "artifactComparisonReceipt": "evidence/all-locales-draft-build-verification-2026-10-24.json",
+  "artifactComparisonReceiptSha256": "ae011166e685b3eedf9d50d4a672e6e1f0cfe0d70f2313fe661eec8085b5c162",
+  "nativeReceipt": "evidence/ru/initial-ui-draft-001.json",
+  "nativeReceiptSha256": "6c56a3ce9dd1bfe593aa9193b34e8249f1cd3d6a6bde1b16fce7d92d7d51e548",
+  "nativeBoundary": "Prior 30-file Unity serialization receipt reused on exact source/target hashes: 404 changed display fields, 735 verified, 331 exact protected values, all unselected objects byte exact. Native output not rebuilt or reread now.",
+  "closure": {
+    "path": "evidence/ru/full-text-cycle-001/closure/manifest.json",
+    "sha256": "200d5ec4e5bdb44a86ec3deb2a940cd26a602c6d83e847e53d8850dc7c25ec23",
+    "pending": 757
+  },
+  "boundaries": [
+    "External table structural check reads current 47 payloads, validating 565 visible and 21 protected records.",
+    "Current initial authoring compilation reproduces every value and checks all protected fields exactly; serialization reuse does not prove font/layout or runtime.",
+    "Historical 238-ID independent backlog is completely retained inside the new 757-ID closure.",
+    "Full-scope special decisions reconciled after the existing draft; no retroactive pretranslation approval."
+  ],
+  "wordingChanged": false,
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false,
+  "limits": "Static draft components only; not a final accepted combined package."
+}

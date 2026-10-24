@@ -1,0 +1,4544 @@
+[
+  {
+    "id": "local/1.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "before": "•  Пандемоника, усталая демонесса  •",
+    "target": "•  Пандемоника, усталая демонесса  •"
+  },
+  {
+    "id": "local/1.json:L0004",
+    "source": "We can figure something out at my place.",
+    "before": "У меня дома что-нибудь придумаем.",
+    "target": "У меня дома что-нибудь придумаем."
+  },
+  {
+    "id": "local/1.json:L0005",
+    "source": "Maybe I can serve YOU instead?",
+    "before": "Может, лучше я ТЕБЕ услужу?",
+    "target": "Может, лучше я ТЕБЕ услужу?"
+  },
+  {
+    "id": "local/1.json:L0007",
+    "source": "She took your face in her hands and snapped your neck with professional gentleness.",
+    "before": "Она взяла твоё лицо в ладони и с профессиональной нежностью свернула тебе шею.",
+    "target": "Она взяла твоё лицо в ладони и с профессиональной нежностью свернула тебе шею."
+  },
+  {
+    "id": "local/10_az.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "before": "•  Азазель, любознательный ангел  •",
+    "target": "•  Азазель, любознательный ангел  •"
+  },
+  {
+    "id": "local/10_az.json:L0002",
+    "source": "•  Helltaker  •",
+    "before": "•  Хеллтейкер  •",
+    "target": "•  Хеллтейкер  •"
+  },
+  {
+    "id": "local/10_ce.json:L0001",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "before": "•  Цербер, тройная демонесса  •",
+    "target": "•  Цербер, тройная демонесса  •"
+  },
+  {
+    "id": "local/10_ce.json:L0002",
+    "source": "•  Helltaker  •",
+    "before": "•  Хеллтейкер  •",
+    "target": "•  Хеллтейкер  •"
+  },
+  {
+    "id": "local/10_ce.json:L0005",
+    "source": "Harrasing neighbors again? What did you do? ",
+    "before": "Опять достаёте соседей? Что вы сделали?",
+    "target": "Опять достаёте соседей? Что вы сделали?"
+  },
+  {
+    "id": "local/10_ed.json:L0001",
+    "source": "•  Police  •",
+    "before": "•  Полиция  •",
+    "target": "•  Полиция  •"
+  },
+  {
+    "id": "local/10_ed.json:L0002",
+    "source": "•  Helltaker  •",
+    "before": "•  Хеллтейкер  •",
+    "target": "•  Хеллтейкер  •"
+  },
+  {
+    "id": "local/10_ed.json:L0004",
+    "source": "Open. (end of the game)",
+    "before": "Открыть. (конец игры)",
+    "target": "Открыть. (конец игры)"
+  },
+  {
+    "id": "local/10_ed.json:L0005",
+    "source": "Don't open.",
+    "before": "Не открывать.",
+    "target": "Не открывать."
+  },
+  {
+    "id": "local/10_ed.json:L0006",
+    "source": "We know you're in there! Open the door NOW!",
+    "before": "Мы знаем, что вы там! НЕМЕДЛЕННО откройте дверь!",
+    "target": "Мы знаем, что вы там! НЕМЕДЛЕННО откройте дверь!"
+  },
+  {
+    "id": "local/10_ju.json:L0001",
+    "source": "•  Justice, the Awesome Demon  •",
+    "before": "•  Джастис, крутая демонесса  •",
+    "target": "•  Джастис, крутая демонесса  •"
+  },
+  {
+    "id": "local/10_ju.json:L0002",
+    "source": "•  Helltaker  •",
+    "before": "•  Хеллтейкер  •",
+    "target": "•  Хеллтейкер  •"
+  },
+  {
+    "id": "local/10_ju.json:L0008",
+    "source": "Oh, me? It's 'cause I'm blind.",
+    "before": "А, я? Так я же слепая.",
+    "target": "А, я? Так я же слепая."
+  },
+  {
+    "id": "local/10_ju.json:L0012",
+    "source": "I'm losing 10 bucks if you don't have laser vision.",
+    "before": "Я потеряю 10 баксов, если у тебя из глаз не бьют лазеры.",
+    "target": "Я потеряю 10 баксов, если у тебя из глаз не бьют лазеры."
+  },
+  {
+    "id": "local/10_lu.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "before": "•  Люцифер, гендиректор Ада  •",
+    "target": "•  Люцифер, гендиректор Ада  •"
+  },
+  {
+    "id": "local/10_lu.json:L0002",
+    "source": "•  Helltaker  •",
+    "before": "•  Хеллтейкер  •",
+    "target": "•  Хеллтейкер  •"
+  },
+  {
+    "id": "local/10_ma.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "before": "•  Малина, угрюмая демонесса  •",
+    "target": "•  Малина, угрюмая демонесса  •"
+  },
+  {
+    "id": "local/10_ma.json:L0002",
+    "source": "•  Helltaker  •",
+    "before": "•  Хеллтейкер  •",
+    "target": "•  Хеллтейкер  •"
+  },
+  {
+    "id": "local/10_mo.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "before": "•  Модеус, похотливая демонесса  •",
+    "target": "•  Модеус, похотливая демонесса  •"
+  },
+  {
+    "id": "local/10_mo.json:L0002",
+    "source": "•  Helltaker  •",
+    "before": "•  Хеллтейкер  •",
+    "target": "•  Хеллтейкер  •"
+  },
+  {
+    "id": "local/10_mo.json:L0006",
+    "source": "Never heard of this \"romance\" stuff before. It's the kinkiest thing I've ever seen.",
+    "before": "Раньше я об этой «романтике» не слышала. Такого извращения я ещё не видела.",
+    "target": "Раньше я об этой «романтике» не слышала. Такого извращения я ещё не видела."
+  },
+  {
+    "id": "local/10_mo.json:L0009",
+    "source": "I've always known you were a perverted degenerate.",
+    "before": "Всегда знала, что ты конченый извращенец.",
+    "target": "Всегда знала, что ты конченый извращенец."
+  },
+  {
+    "id": "local/10_pm.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "before": "•  Пандемоника, усталая демонесса  •",
+    "target": "•  Пандемоника, усталая демонесса  •"
+  },
+  {
+    "id": "local/10_pm.json:L0002",
+    "source": "•  Pandemonica, the Sadistic Demon  •",
+    "before": "•  Пандемоника, демонесса-садистка  •",
+    "target": "•  Пандемоника, демонесса-садистка  •"
+  },
+  {
+    "id": "local/10_pm.json:L0003",
+    "source": "•  Helltaker  •",
+    "before": "•  Хеллтейкер  •",
+    "target": "•  Хеллтейкер  •"
+  },
+  {
+    "id": "local/10_pm.json:L0009",
+    "source": "Keep it up and you might still survive the day with no fingers broken.",
+    "before": "Продолжай в том же духе — и, может, до конца дня все твои пальцы останутся целы.",
+    "target": "Продолжай в том же духе — и, может, до конца дня все твои пальцы останутся целы."
+  },
+  {
+    "id": "local/10_pm.json:L0012",
+    "source": "Next one at 5:15pm, double espresso, yes?",
+    "before": "Следующий в 5:15pm, двойной эспрессо, да?",
+    "target": "Следующий в 5:15pm, двойной эспрессо, да?"
+  },
+  {
+    "id": "local/10_xx.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "before": "•  Джаджмент, верховная обвинительница  •",
+    "target": "•  Джаджмент, верховная обвинительница  •"
+  },
+  {
+    "id": "local/10_xx.json:L0002",
+    "source": "•  Helltaker  •",
+    "before": "•  Хеллтейкер  •",
+    "target": "•  Хеллтейкер  •"
+  },
+  {
+    "id": "local/10_zd.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "before": "•  Здрада, демонесса-сука  •",
+    "target": "•  Здрада, демонесса-сука  •"
+  },
+  {
+    "id": "local/10_zd.json:L0002",
+    "source": "•  Helltaker  •",
+    "before": "•  Хеллтейкер  •",
+    "target": "•  Хеллтейкер  •"
+  },
+  {
+    "id": "local/10_zd.json:L0007",
+    "source": "You'd enjoy that, wouldn't you?",
+    "before": "Тебе же это понравится, да?",
+    "target": "Тебе же это понравится, да?"
+  },
+  {
+    "id": "local/11.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "before": "•  Люцифер, гендиректор Ада  •",
+    "target": "•  Люцифер, гендиректор Ада  •"
+  },
+  {
+    "id": "local/11.json:L0002",
+    "source": "•  Justice, the Awesome Demon  •",
+    "before": "•  Джастис, крутая демонесса  •",
+    "target": "•  Джастис, крутая демонесса  •"
+  },
+  {
+    "id": "local/11.json:L0003",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "before": "•  Вельзевул, Великая Муха  •",
+    "target": "•  Вельзевул, Великая Муха  •"
+  },
+  {
+    "id": "local/11.json:L0004",
+    "source": "•  Helltaker  •",
+    "before": "•  Хеллтейкер  •",
+    "target": "•  Хеллтейкер  •"
+  },
+  {
+    "id": "local/11.json:L0005",
+    "source": "What is this? Did someone opened a portal at last?",
+    "before": "Что это? Неужели кто-то наконец открыл портал?",
+    "target": "Что это? Неужели кто-то наконец открыл портал?"
+  },
+  {
+    "id": "local/11.json:L0006",
+    "source": "Greetings little one. I am Beelzebub.",
+    "before": "Приветствую, малыш. Я Вельзевул.",
+    "target": "Приветствую, малыш. Я Вельзевул."
+  },
+  {
+    "id": "local/11.json:L0007",
+    "source": "And you must be the chosen one. The King of Hell.",
+    "before": "А ты, должно быть, избранный. Король Ада.",
+    "target": "А ты, должно быть, избранный. Король Ада."
+  },
+  {
+    "id": "local/11.json:L0008",
+    "source": "That means... I am nothing, but your humble servant.",
+    "before": "А значит... я всего лишь твоя покорная слуга.",
+    "target": "А значит... я всего лишь твоя покорная слуга."
+  },
+  {
+    "id": "local/11.json:L0009",
+    "source": "Enter this gateway and take your rightful throne.",
+    "before": "Войди в эти врата и займи престол, принадлежащий тебе по праву.",
+    "target": "Войди в эти врата и займи престол, принадлежащий тебе по праву."
+  },
+  {
+    "id": "local/11.json:L0010",
+    "source": "Hey. Is this a one-way banishment portal?",
+    "before": "Эй. Это что, односторонний портал изгнания?",
+    "target": "Эй. Это что, односторонний портал изгнания?"
+  },
+  {
+    "id": "local/11.json:L0011",
+    "source": "Fuck.",
+    "before": "Блядь.",
+    "target": "Блядь."
+  },
+  {
+    "id": "local/11.json:L0012",
+    "source": "Beel! And here I hoped I'd never see your face again.",
+    "before": "Бил! А я-то надеялась больше никогда не видеть твою рожу.",
+    "target": "Бил! А я-то надеялась больше никогда не видеть твою рожу."
+  },
+  {
+    "id": "local/11.json:L0013",
+    "source": "Feeling's mutual, my dear Lucy.",
+    "before": "Это взаимно, дорогая Люси.",
+    "target": "Это взаимно, дорогая Люси."
+  },
+  {
+    "id": "local/11.json:L0014",
+    "source": "Old friend of yours?",
+    "before": "Твоя старая подруга?",
+    "target": "Твоя старая подруга?"
+  },
+  {
+    "id": "local/11.json:L0015",
+    "source": "Don't believe a single word from Beelzebub The Exiled.",
+    "before": "Не верь ни единому слову Вельзевул Изгнанной.",
+    "target": "Не верь ни единому слову Вельзевул Изгнанной."
+  },
+  {
+    "id": "local/11.json:L0016",
+    "source": "Most dangerous kind of demon. Forever sealed inside the Abyss.",
+    "before": "Опаснейшая из демонесс. Навеки заточена в Бездне.",
+    "target": "Опаснейшая из демонесс. Навеки заточена в Бездне."
+  },
+  {
+    "id": "local/11.json:L0017",
+    "source": "Ask Justice. She was the High Prosecutor back then.",
+    "before": "Спроси Джастис. Тогда верховной обвинительницей была она.",
+    "target": "Спроси Джастис. Тогда верховной обвинительницей была она."
+  },
+  {
+    "id": "local/11.json:L0018",
+    "source": "It was awesome. Wish you've seen that epic battle.",
+    "before": "Было круто. Жаль, ты не видел ту эпичную битву.",
+    "target": "Было круто. Жаль, ты не видел ту эпичную битву."
+  },
+  {
+    "id": "local/11.json:L0019",
+    "source": "If you step through the portal, your soul will get imprisoned too. Only madness waits for you there.",
+    "before": "Шагнёшь в портал — и твоя душа тоже окажется в заточении. Там тебя ждёт лишь безумие.",
+    "target": "Шагнёшь в портал — и твоя душа тоже окажется в заточении. Там тебя ждёт лишь безумие."
+  },
+  {
+    "id": "local/11.json:L0020",
+    "source": "I've been here for quite some time and found no madness yet. Quite disappointing really.",
+    "before": "Я здесь уже довольно давно, но безумия пока не нашла. Прямо-таки разочарование.",
+    "target": "Я здесь уже довольно давно, но безумия пока не нашла. Прямо-таки разочарование."
+  },
+  {
+    "id": "local/11.json:L0021",
+    "source": "A bit of mad would be refreshing. All you can find here is darkness and loneliness.",
+    "before": "Капля безумия внесла бы разнообразие. Здесь нет ничего, кроме тьмы и одиночества.",
+    "target": "Капля безумия внесла бы разнообразие. Здесь нет ничего, кроме тьмы и одиночества."
+  },
+  {
+    "id": "local/11.json:L0022",
+    "source": "Just ignore this pest. I'll close the portal after dinner.",
+    "before": "Просто не обращай внимания на эту муху. После ужина я закрою портал.",
+    "target": "Просто не обращай внимания на эту муху. После ужина я закрою портал."
+  },
+  {
+    "id": "local/11.json:L0023",
+    "source": "I'll get out one day.",
+    "before": "Однажды я выберусь.",
+    "target": "Однажды я выберусь."
+  },
+  {
+    "id": "local/11.json:L0024",
+    "source": "We'll be ready.",
+    "before": "Мы будем готовы.",
+    "target": "Мы будем готовы."
+  },
+  {
+    "id": "local/11_1.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "before": "•  Вельзевул, Великая Муха  •",
+    "target": "•  Вельзевул, Великая Муха  •"
+  },
+  {
+    "id": "local/11_1.json:L0002",
+    "source": "You find yourself surrounded by the void.",
+    "before": "Ты оказываешься посреди пустоты.",
+    "target": "Ты оказываешься посреди пустоты."
+  },
+  {
+    "id": "local/11_1.json:L0003",
+    "source": "Shades of darkness you never knew existed.",
+    "before": "Оттенки тьмы, о существовании которых ты и не подозревал.",
+    "target": "Оттенки тьмы, о существовании которых ты и не подозревал."
+  },
+  {
+    "id": "local/11_1.json:L0004",
+    "source": "You feel them rather than see them. Sight is no longer a concept.",
+    "before": "Ты скорее чувствуешь их, чем видишь. Само понятие зрения больше не существует.",
+    "target": "Ты скорее чувствуешь их, чем видишь. Само понятие зрения больше не существует."
+  },
+  {
+    "id": "local/11_1.json:L0005",
+    "source": "Then, you are suddenly sick. With every illness known to man.",
+    "before": "Вдруг тебя поражает болезнь. Все болезни, известные человечеству, разом.",
+    "target": "Вдруг тебя поражает болезнь. Все болезни, известные человечеству, разом."
+  },
+  {
+    "id": "local/11_1.json:L0006",
+    "source": "But you are not dying. Death is no longer a concept either.",
+    "before": "Но ты не умираешь. Понятия смерти здесь тоже больше нет.",
+    "target": "Но ты не умираешь. Понятия смерти здесь тоже больше нет."
+  },
+  {
+    "id": "local/11_1.json:L0007",
+    "source": "You hear the buzzing. Thousands of flies swarm around you.",
+    "before": "Ты слышишь жужжание. Вокруг тебя роятся тысячи мух.",
+    "target": "Ты слышишь жужжание. Вокруг тебя роятся тысячи мух."
+  },
+  {
+    "id": "local/11_1.json:L0008",
+    "source": "Then, a cloying wave hits you. The sweet smell is overwhelming. Unbearable...",
+    "before": "Затем тебя накрывает приторная волна. Сладкий запах оглушает. Он невыносим...",
+    "target": "Затем тебя накрывает приторная волна. Сладкий запах оглушает. Он невыносим..."
+  },
+  {
+    "id": "local/11_1.json:L0009",
+    "source": "Yet over the years to come, you'll learn to love it.",
+    "before": "И всё же за долгие годы ты научишься его любить.",
+    "target": "И всё же за долгие годы ты научишься его любить."
+  },
+  {
+    "id": "local/11_1.json:L0010",
+    "source": "What is it now...",
+    "before": "Ну что ещё...",
+    "target": "Ну что ещё..."
+  },
+  {
+    "id": "local/11_1.json:L0011",
+    "source": "Wait, what...?",
+    "before": "Постой, что?..",
+    "target": "Постой, что?.."
+  },
+  {
+    "id": "local/11_1.json:L0012",
+    "source": "You? How did you...",
+    "before": "Ты? Как ты...",
+    "target": "Ты? Как ты..."
+  },
+  {
+    "id": "local/11_1.json:L0013",
+    "source": "...",
+    "before": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/11_1.json:L0014",
+    "source": "I simply can't believe you just did that.",
+    "before": "Просто не могу поверить, что ты это сделал.",
+    "target": "Просто не могу поверить, что ты это сделал."
+  },
+  {
+    "id": "local/11_1.json:L0015",
+    "source": "Have you really bought that King of Hell crap? No, that simply can't be it. So why...",
+    "before": "Неужели ты купился на эту чушь про Короля Ада? Нет, быть такого не может. Но тогда зачем...",
+    "target": "Неужели ты купился на эту чушь про Короля Ада? Нет, быть такого не может. Но тогда зачем..."
+  },
+  {
+    "id": "local/11_1.json:L0016",
+    "source": "Wait. I don't think I really want to know.",
+    "before": "Погоди. Кажется, я не хочу знать.",
+    "target": "Погоди. Кажется, я не хочу знать."
+  },
+  {
+    "id": "local/11_1.json:L0017",
+    "source": "Since we find ourselves stuck here for the foreseeable future...",
+    "before": "Раз уж мы застряли здесь надолго...",
+    "target": "Раз уж мы застряли здесь надолго..."
+  },
+  {
+    "id": "local/11_1.json:L0018",
+    "source": "I think a proper introduction should be made?",
+    "before": "Думаю, стоит представиться как следует?",
+    "target": "Думаю, стоит представиться как следует?"
+  },
+  {
+    "id": "local/11_1.json:L0019",
+    "source": "I have many names. The Sovereign of Pestilence, The Warden of Decay, The Mistress of the Flies, The...",
+    "before": "У меня много имён. Владычица Мора, Хранительница Тлена, Повелительница Мух, Ко...",
+    "target": "У меня много имён. Владычица Мора, Хранительница Тлена, Повелительница Мух, и..."
+  },
+  {
+    "id": "local/11_1.json:L0020",
+    "source": "Wait, where are my manners? I have a guest. I should make myself more presentable.",
+    "before": "Но где мои манеры? У меня гость. Стоит привести себя в более приличный вид.",
+    "target": "Но где мои манеры? У меня гость. Стоит привести себя в более приличный вид."
+  },
+  {
+    "id": "local/11_1.json:L0021",
+    "source": "Here. I think you will find this form a little more comfortable to converse with.",
+    "before": "Вот. Думаю, с этим обликом тебе будет немного удобнее беседовать.",
+    "target": "Вот. Думаю, в таком облике со мной будет немного удобнее беседовать."
+  },
+  {
+    "id": "local/11_1.json:L0022",
+    "source": "Where was I? Ah yes...",
+    "before": "На чём я остановилась? Ах да...",
+    "target": "На чём я остановилась? Ах да..."
+  },
+  {
+    "id": "local/11_1.json:L0023",
+    "source": "...also known as The Mistress of the Flies and The Queen Crimson. Pleased to meet your acquaintance.",
+    "before": "...также известна как Повелительница Мух и Королева Багряная. Рада знакомству.",
+    "target": "...также известна как Повелительница Мух и Королева Багряная. Рада знакомству."
+  },
+  {
+    "id": "local/11_1.json:L0024",
+    "source": "Welcome to the Abyss. Make yourself at home.",
+    "before": "Добро пожаловать в Бездну. Чувствуй себя как дома.",
+    "target": "Добро пожаловать в Бездну. Чувствуй себя как дома."
+  },
+  {
+    "id": "local/11_1.json:L0025",
+    "source": "Here's an idea! I'll show you around my castle. I think you'll love what I did with the place.",
+    "before": "Есть идея! Покажу тебе свой замок. Думаю, тебе понравится, как я тут всё обустроила.",
+    "target": "Есть идея! Покажу тебе свой замок. Думаю, тебе понравится, как я тут всё обустроила."
+  },
+  {
+    "id": "local/11_1.json:L0026",
+    "source": "Why yes, I've built it myself. You'd be surprised what kind of stuff can be made from the very fabric of darkness.",
+    "before": "Да, я построила его сама. Ты удивишься, чего только не сделаешь из самой ткани тьмы.",
+    "target": "Да, я построила его сама. Ты удивишься, чего только не сделаешь из самой ткани тьмы."
+  },
+  {
+    "id": "local/11_1.json:L0027",
+    "source": "Abyssal exile makes you seek the weirdest hobbies.",
+    "before": "Изгнание в Бездну заставляет искать самые странные увлечения.",
+    "target": "Изгнание в Бездну заставляет искать самые странные увлечения."
+  },
+  {
+    "id": "local/11_1.json:L0028",
+    "source": "Hey, I just noticed.",
+    "before": "Ой, только сейчас заметила.",
+    "target": "Ой, только сейчас заметила."
+  },
+  {
+    "id": "local/11_1.json:L0029",
+    "source": "You brought something with you. If I knew you could do that, I'd ask for some sweets. Demons love sugar.",
+    "before": "Ты что-то принёс с собой. Знай я, что так можно, попросила бы сладостей. Демоны обожают сахар.",
+    "target": "Ты что-то принёс с собой. Знай я, что так можно, попросила бы сладостей. Демоны обожают сахар."
+  },
+  {
+    "id": "local/11_1.json:L0030",
+    "source": "Chocolate pancakes.",
+    "before": "Шоколадные блинчики.",
+    "target": "Шоколадные блинчики."
+  },
+  {
+    "id": "local/11_1.json:L0031",
+    "source": "Chocolate pancakes.",
+    "before": "Шоколадные блинчики.",
+    "target": "Шоколадные блинчики."
+  },
+  {
+    "id": "local/11_1.json:L0032",
+    "source": "...",
+    "before": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/11_1.json:L0033",
+    "source": "This is the best day of my life.",
+    "before": "Это лучший день в моей жизни.",
+    "target": "Это лучший день в моей жизни."
+  },
+  {
+    "id": "local/11_1.json:L0034",
+    "source": "...",
+    "before": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/11_1.json:L0035",
+    "source": "And that was the story of the Helltaker.",
+    "before": "Такова история Хеллтейкера.",
+    "target": "Такова история Хеллтейкера."
+  },
+  {
+    "id": "local/11_1.json:L0036",
+    "source": "Narrated for you by good old Beelzebub.",
+    "before": "Её рассказала вам старая добрая Вельзевул.",
+    "target": "Её рассказала вам старая добрая Вельзевул."
+  },
+  {
+    "id": "local/11_1.json:L0037",
+    "source": "Please, forgive this little... self-insert at the end.",
+    "before": "Прошу простить моё небольшое... появление в конце собственной истории.",
+    "target": "Прошу простить моё небольшое... появление в конце собственной истории."
+  },
+  {
+    "id": "local/11_1.json:L0038",
+    "source": "I know, I know... It was not supposed to be a story about me. But I just couldn't help myself.",
+    "before": "Знаю, знаю... Это должна была быть история не обо мне. Но я просто не удержалась.",
+    "target": "Знаю, знаю... Это должна была быть история не обо мне. Но я просто не удержалась."
+  },
+  {
+    "id": "local/11_1.json:L0039",
+    "source": "You may have questions, I assume. Had this really happened? Where is the Helltaker now?",
+    "before": "Полагаю, у тебя остались вопросы. Было ли всё это на самом деле? Где Хеллтейкер сейчас?",
+    "target": "Полагаю, у тебя остались вопросы. Было ли всё это на самом деле? Где Хеллтейкер сейчас?"
+  },
+  {
+    "id": "local/11_1.json:L0040",
+    "source": "Maybe YOU are the Helltaker?",
+    "before": "Может быть, ТЫ и есть Хеллтейкер?",
+    "target": "Может быть, ТЫ и есть Хеллтейкер?"
+  },
+  {
+    "id": "local/11_1.json:L0041",
+    "source": "You just forgot after all those years in the Abyss.",
+    "before": "Просто забыл об этом за долгие годы в Бездне.",
+    "target": "Просто забыл об этом за долгие годы в Бездне."
+  },
+  {
+    "id": "local/11_1.json:L0042",
+    "source": "Or maybe YOU don't even exist?",
+    "before": "А может, ТЕБЯ вообще не существует?",
+    "target": "А может, ТЕБЯ вообще не существует?"
+  },
+  {
+    "id": "local/11_1.json:L0043",
+    "source": "And I'm just a poor old fly talking to herself.",
+    "before": "И я всего лишь бедная старая муха, разговаривающая сама с собой.",
+    "target": "И я всего лишь бедная старая муха, разговаривающая сама с собой."
+  },
+  {
+    "id": "local/11_1.json:L0044",
+    "source": "Hoho. For the sake of the story, some questions are better left unanswered.",
+    "before": "Хо-хо. Ради хорошей истории некоторые вопросы лучше оставить без ответа.",
+    "target": "Хо-хо. Ради хорошей истории некоторые вопросы лучше оставить без ответа."
+  },
+  {
+    "id": "local/11_1.json:L0045",
+    "source": "Until next.",
+    "before": "До новых встреч.",
+    "target": "До новых встреч."
+  },
+  {
+    "id": "local/11_1.json:L0046",
+    "source": "THE END",
+    "before": "КОНЕЦ",
+    "target": "КОНЕЦ"
+  },
+  {
+    "id": "local/1h.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "before": "•  Вельзевул, Великая Муха  •",
+    "target": "•  Вельзевул, Великая Муха  •"
+  },
+  {
+    "id": "local/1h.json:L0002",
+    "source": "You want advice, but you have nobody to ask.",
+    "before": "Ты хочешь совета, но спросить некого.",
+    "target": "Ты хочешь совета, но спросить некого."
+  },
+  {
+    "id": "local/1h.json:L0003",
+    "source": "You haven't found any cute demons yet.",
+    "before": "Ты ещё не нашёл ни одной милой демонессы.",
+    "target": "Ты ещё не нашёл ни одной милой демонессы."
+  },
+  {
+    "id": "local/1h.json:L0004",
+    "source": "And no matter how cute I might be, I'm but a narrator.",
+    "before": "А как бы мила ни была я, я всего лишь рассказчица.",
+    "target": "А как бы мила ни была я, я всего лишь рассказчица."
+  },
+  {
+    "id": "local/1h.json:L0005",
+    "source": "Go find some harem worthy maidens so you can pester them for advice to your heart's content.",
+    "before": "Найди девушек, достойных твоего гарема, и приставай к ним за советами сколько душе угодно.",
+    "target": "Найди девушек, достойных твоего гарема, и приставай к ним за советами сколько душе угодно."
+  },
+  {
+    "id": "local/2.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "before": "•  Модеус, похотливая демонесса  •",
+    "target": "•  Модеус, похотливая демонесса  •"
+  },
+  {
+    "id": "local/2.json:L0003",
+    "source": "Deal. No questions asked.",
+    "before": "Договорились. Без лишних вопросов.",
+    "target": "Договорились. Без лишних вопросов."
+  },
+  {
+    "id": "local/2.json:L0004",
+    "source": "No time. Busy gathering girls.",
+    "before": "Некогда. Собираю девушек.",
+    "target": "Некогда. Собираю девушек."
+  },
+  {
+    "id": "local/2h.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "before": "•  Пандемоника, усталая демонесса  •",
+    "target": "•  Пандемоника, усталая демонесса  •"
+  },
+  {
+    "id": "local/2h.json:L0007",
+    "source": "How would you rate your overall satisfaction with provided help, on a scale from 1 to 10?",
+    "before": "Оцените, пожалуйста, вашу общую удовлетворённость оказанной помощью по шкале от 1 до 10.",
+    "target": "Оцените, пожалуйста, вашу общую удовлетворённость оказанной помощью по шкале от 1 до 10."
+  },
+  {
+    "id": "local/3.json:L0001",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "before": "•  Цербер, тройная демонесса  •",
+    "target": "•  Цербер, тройная демонесса  •"
+  },
+  {
+    "id": "local/3.json:L0003",
+    "source": "Deal. No questions asked.",
+    "before": "Договорились. Без лишних вопросов.",
+    "target": "Договорились. Без лишних вопросов."
+  },
+  {
+    "id": "local/3.json:L0004",
+    "source": "This is getting too easy. I have questions.",
+    "before": "Что-то слишком легко. У меня есть вопросы.",
+    "target": "Что-то слишком легко. У меня есть вопросы."
+  },
+  {
+    "id": "local/3.json:L0006",
+    "source": "We need a human to cross the hell's gate. You don't have to be in one piece, though.",
+    "before": "Чтобы пройти врата Ада, нам нужен человек. Впрочем, не обязательно целиком.",
+    "target": "Чтобы пройти врата Ада, нам нужен человек. Впрочем, не обязательно целиком."
+  },
+  {
+    "id": "local/3.json:L0007",
+    "source": "They jumped you like rabid dogs. Canine sounds included. The cuteness of it all gave you a heart attack.",
+    "before": "Они набросились на тебя, словно бешеные собаки. С соответствующими звуками. От такой милоты у тебя случился сердечный приступ.",
+    "target": "Они набросились на тебя, словно бешеные собаки. С соответствующими звуками. От такой милоты у тебя случился сердечный приступ."
+  },
+  {
+    "id": "local/3h.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "before": "•  Модеус, похотливая демонесса  •",
+    "target": "•  Модеус, похотливая демонесса  •"
+  },
+  {
+    "id": "local/3h.json:L0002",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "before": "•  Пандемоника, усталая демонесса  •",
+    "target": "•  Пандемоника, усталая демонесса  •"
+  },
+  {
+    "id": "local/4.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "before": "•  Малина, угрюмая демонесса  •",
+    "target": "•  Малина, угрюмая демонесса  •"
+  },
+  {
+    "id": "local/4.json:L0004",
+    "source": "I'd sure love to play with you.",
+    "before": "Я бы с удовольствием поиграл с тобой.",
+    "target": "Я бы с удовольствием поиграл с тобой."
+  },
+  {
+    "id": "local/4.json:L0005",
+    "source": "This is delicious. Please, insult me more.",
+    "before": "Как приятно. Пожалуйста, оскорбляй меня ещё.",
+    "target": "Как приятно. Пожалуйста, оскорбляй меня ещё."
+  },
+  {
+    "id": "local/4h.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "before": "•  Пандемоника, усталая демонесса  •",
+    "target": "•  Пандемоника, усталая демонесса  •"
+  },
+  {
+    "id": "local/4h.json:L0002",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "before": "•  Цербер, тройная демонесса  •",
+    "target": "•  Цербер, тройная демонесса  •"
+  },
+  {
+    "id": "local/5.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "before": "•  Здрада, демонесса-сука  •",
+    "target": "•  Здрада, демонесса-сука  •"
+  },
+  {
+    "id": "local/5.json:L0003",
+    "source": "Wait. I have a feeling I'll regret it.",
+    "before": "Погоди. Чую, я об этом пожалею.",
+    "target": "Погоди. Чую, я об этом пожалею."
+  },
+  {
+    "id": "local/5.json:L0004",
+    "source": "It's not really a harem anymore. We just play turn based strategies.",
+    "before": "Это уже не совсем гарем. Мы просто играем в пошаговые стратегии.",
+    "target": "Это уже не совсем гарем. Мы просто играем в пошаговые стратегии."
+  },
+  {
+    "id": "local/5h.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "before": "•  Малина, угрюмая демонесса  •",
+    "target": "•  Малина, угрюмая демонесса  •"
+  },
+  {
+    "id": "local/5h.json:L0002",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "before": "•  Цербер, тройная демонесса  •",
+    "target": "•  Цербер, тройная демонесса  •"
+  },
+  {
+    "id": "local/6.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "before": "•  Азазель, любознательный ангел  •",
+    "target": "•  Азазель, любознательный ангел  •"
+  },
+  {
+    "id": "local/6.json:L0003",
+    "source": "Looking for demons.",
+    "before": "Ищу демонесс.",
+    "target": "Ищу демонесс."
+  },
+  {
+    "id": "local/6.json:L0004",
+    "source": "Looking for angels.",
+    "before": "Ищу ангелов.",
+    "target": "Ищу ангелов."
+  },
+  {
+    "id": "local/6.json:L0006",
+    "source": "Please, hold my hand.",
+    "before": "Пожалуйста, возьми меня за руку.",
+    "target": "Пожалуйста, возьми меня за руку."
+  },
+  {
+    "id": "local/6.json:L0007",
+    "source": "Who would've guessed that lying will get you into heaven.",
+    "before": "Кто бы мог подумать, что ложь приведёт тебя в рай.",
+    "target": "Кто бы мог подумать, что ложь приведёт тебя в рай."
+  },
+  {
+    "id": "local/6h.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "before": "•  Здрада, демонесса-сука  •",
+    "target": "•  Здрада, демонесса-сука  •"
+  },
+  {
+    "id": "local/6h.json:L0002",
+    "source": "•  Malina, the Sour Demon  •",
+    "before": "•  Малина, угрюмая демонесса  •",
+    "target": "•  Малина, угрюмая демонесса  •"
+  },
+  {
+    "id": "local/6h.json:L0003",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "before": "•  Пандемоника, усталая демонесса  •",
+    "target": "•  Пандемоника, усталая демонесса  •"
+  },
+  {
+    "id": "local/6h.json:L0004",
+    "source": "Don't look at me for puzzle hints. I'm not a nerd.",
+    "before": "Не жди от меня подсказок к головоломкам. Я не задротка.",
+    "target": "Не жди от меня подсказок к головоломкам. Я не задротка."
+  },
+  {
+    "id": "local/6h.json:L0005",
+    "source": "Maybe go kill yourself on some spikes. It'll be amusing.",
+    "before": "Может, пойди убейся об шипы. Хоть посмеюсь.",
+    "target": "Может, пойди убейся об шипы. Хоть посмеюсь."
+  },
+  {
+    "id": "local/6h.json:L0006",
+    "source": "My sister's always like that. I can't believe you invited her...",
+    "before": "Моя сестра всегда такая. Не верится, что ты её пригласил...",
+    "target": "Моя сестра всегда такая. Не верится, что ты её пригласил..."
+  },
+  {
+    "id": "local/6h.json:L0007",
+    "source": "Yeah. What were you thinking, man?",
+    "before": "Ага. Чувак, ты вообще чем думал?",
+    "target": "Ага. Чувак, ты вообще чем думал?"
+  },
+  {
+    "id": "local/6h.json:L0008",
+    "source": "Glad you invited Malinka, though.",
+    "before": "А вот что Малинку позвал — это хорошо.",
+    "target": "А вот что Малинку позвал — это хорошо."
+  },
+  {
+    "id": "local/6h.json:L0009",
+    "source": "She spends too much time, all alone, playing the most nerdy video games I've ever seen.",
+    "before": "Слишком много времени она сидит одна за самыми задротскими играми, какие я только видела.",
+    "target": "Слишком много времени она сидит одна за самыми задротскими играми, какие я только видела."
+  },
+  {
+    "id": "local/6h.json:L0010",
+    "source": "Can you please shut up?",
+    "before": "Можешь, пожалуйста, заткнуться?",
+    "target": "Можешь, пожалуйста, заткнуться?"
+  },
+  {
+    "id": "local/6h.json:L0011",
+    "source": "Do you know how turned on she gets while playing them?",
+    "before": "Ты знаешь, как она от них возбуждается?",
+    "target": "Ты знаешь, как она от них возбуждается?"
+  },
+  {
+    "id": "local/6h.json:L0012",
+    "source": "That one time when she...",
+    "before": "Однажды она...",
+    "target": "Однажды она..."
+  },
+  {
+    "id": "local/6h.json:L0013",
+    "source": "Kill one of us. Me or her. Please. Fast.",
+    "before": "Убей одну из нас. Меня или её. Пожалуйста. Быстро.",
+    "target": "Убей одну из нас. Меня или её. Пожалуйста. Быстро."
+  },
+  {
+    "id": "local/6h.json:L0014",
+    "source": "*KILL THEM BOTH*",
+    "before": "*УБИТЬ ОБЕИХ*",
+    "target": "*УБИТЬ ОБЕИХ*"
+  },
+  {
+    "id": "local/6h.json:L0015",
+    "source": "*KILL YOURSELF*",
+    "before": "*УБИТЬ СЕБЯ*",
+    "target": "*УБИТЬ СЕБЯ*"
+  },
+  {
+    "id": "local/6h.json:L0016",
+    "source": "Just leave them be. You get used to it, eventually.",
+    "before": "Просто не обращай на них внимания. Со временем привыкнешь.",
+    "target": "Просто не обращай на них внимания. Со временем привыкнешь."
+  },
+  {
+    "id": "local/6h.json:L0017",
+    "source": "What do you think you're doing? Hey! W-",
+    "before": "Ты что творишь? Эй! Пог...",
+    "target": "Ты что творишь? Эй! Пог..."
+  },
+  {
+    "id": "local/6h.json:L0018",
+    "source": "You had enough. You decided to follow Zdrada's advice and killed yourself on the spikes.",
+    "before": "С тебя хватит. Ты решил последовать совету Здрады и убился об шипы.",
+    "target": "С тебя хватит. Ты решил последовать совету Здрады и убился об шипы."
+  },
+  {
+    "id": "local/7.json:L0001",
+    "source": "•  Justice, the Awesome Demon  •",
+    "before": "•  Джастис, крутая демонесса  •",
+    "target": "•  Джастис, крутая демонесса  •"
+  },
+  {
+    "id": "local/7.json:L0003",
+    "source": "It took some work. Wanna join my harem?",
+    "before": "Пришлось повозиться. Хочешь в мой гарем?",
+    "target": "Пришлось повозиться. Хочешь в мой гарем?"
+  },
+  {
+    "id": "local/7.json:L0004",
+    "source": "I just skipped it in the menu. Wanna join my harem?",
+    "before": "Я просто пропустил её через меню. Хочешь в мой гарем?",
+    "target": "Я просто пропустил её через меню. Хочешь в мой гарем?"
+  },
+  {
+    "id": "local/7h.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "before": "•  Азазель, любознательный ангел  •",
+    "target": "•  Азазель, любознательный ангел  •"
+  },
+  {
+    "id": "local/7h.json:L0002",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "before": "•  Модеус, похотливая демонесса  •",
+    "target": "•  Модеус, похотливая демонесса  •"
+  },
+  {
+    "id": "local/7h.json:L0004",
+    "source": "Please, take your time. Miss Modeus here is sharing with me her considerably warped view on love.",
+    "before": "Пожалуйста, не торопись. Мисс Модеус как раз делится со мной своими весьма своеобразными взглядами на любовь.",
+    "target": "Пожалуйста, не торопись. Мисс Модеус как раз делится со мной своими весьма своеобразными взглядами на любовь."
+  },
+  {
+    "id": "local/7h.json:L0005",
+    "source": "...things can get violent, so moderation is important. People die if you love them too much.",
+    "before": "...бывает всякое, вплоть до насилия, так что важно знать меру. Люди умирают, если любить их слишком сильно.",
+    "target": "...бывает всякое, вплоть до насилия, так что важно знать меру. Люди умирают, если любить их слишком сильно."
+  },
+  {
+    "id": "local/8.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "before": "•  Люцифер, гендиректор Ада  •",
+    "target": "•  Люцифер, гендиректор Ада  •"
+  },
+  {
+    "id": "local/8.json:L0004",
+    "source": "Yes my queen!",
+    "before": "Да, моя королева!",
+    "target": "Да, моя королева!"
+  },
+  {
+    "id": "local/8.json:L0005",
+    "source": "No, thanks. But you can join my harem.",
+    "before": "Нет, спасибо. Но можешь вступить в мой гарем.",
+    "target": "Нет, спасибо. Но можешь вступить в мой гарем."
+  },
+  {
+    "id": "local/8.json:L0009",
+    "source": "Call me master. And ask for permission before you speak.",
+    "before": "Зови меня господином. И спрашивай разрешения, прежде чем говорить.",
+    "target": "Зови меня господином. И спрашивай разрешения, прежде чем говорить."
+  },
+  {
+    "id": "local/8.json:L0010",
+    "source": "I can offer coffee, turn based strategies and chocolate pancakes.",
+    "before": "Могу предложить кофе, пошаговые стратегии и шоколадные блинчики.",
+    "target": "Могу предложить кофе, пошаговые стратегии и шоколадные блинчики."
+  },
+  {
+    "id": "local/9.json:L0001",
+    "source": "•  ???  •",
+    "before": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "local/9.json:L0002",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "before": "•  Джаджмент, верховная обвинительница  •",
+    "target": "•  Джаджмент, верховная обвинительница  •"
+  },
+  {
+    "id": "local/9_1.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "before": "•  Джаджмент, верховная обвинительница  •",
+    "target": "•  Джаджмент, верховная обвинительница  •"
+  },
+  {
+    "id": "local/9_1.json:L0002",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "before": "•  Пандемоника, усталая демонесса  •",
+    "target": "•  Пандемоника, усталая демонесса  •"
+  },
+  {
+    "id": "local/9_1.json:L0003",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "before": "•  Цербер, тройная демонесса  •",
+    "target": "•  Цербер, тройная демонесса  •"
+  },
+  {
+    "id": "local/9_1.json:L0004",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "before": "•  Люцифер, гендиректор Ада  •",
+    "target": "•  Люцифер, гендиректор Ада  •"
+  },
+  {
+    "id": "local/9_2.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "before": "•  Джаджмент, верховная обвинительница  •",
+    "target": "•  Джаджмент, верховная обвинительница  •"
+  },
+  {
+    "id": "local/9_2.json:L0002",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "before": "•  Люцифер, гендиректор Ада  •",
+    "target": "•  Люцифер, гендиректор Ада  •"
+  },
+  {
+    "id": "local/9_2.json:L0003",
+    "source": "•  Justice, the Awesome Demon  •",
+    "before": "•  Джастис, крутая демонесса  •",
+    "target": "•  Джастис, крутая демонесса  •"
+  },
+  {
+    "id": "local/9_2.json:L0004",
+    "source": "•  Azazel, the Curious Angel  •",
+    "before": "•  Азазель, любознательный ангел  •",
+    "target": "•  Азазель, любознательный ангел  •"
+  },
+  {
+    "id": "local/9_2.json:L0006",
+    "source": "YOUR EGO. YOUR GREED. YOUR LUST. YOU ARE YOUR OWN TORTURER.",
+    "before": "ТВОЁ ЭГО. ТВОЯ АЛЧНОСТЬ. ТВОЯ ПОХОТЬ. ТЫ САМ СЕБЕ ПАЛАЧ.",
+    "target": "ТВОЁ ЭГО. ТВОЯ АЛЧНОСТЬ. ТВОЯ ПОХОТЬ. ТЫ САМ СЕБЕ ПАЛАЧ."
+  },
+  {
+    "id": "local/9_3.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "before": "•  Джаджмент, верховная обвинительница  •",
+    "target": "•  Джаджмент, верховная обвинительница  •"
+  },
+  {
+    "id": "local/9_3.json:L0002",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "before": "•  Модеус, похотливая демонесса  •",
+    "target": "•  Модеус, похотливая демонесса  •"
+  },
+  {
+    "id": "local/9_3.json:L0003",
+    "source": "•  Malina, the Sour Demon  •",
+    "before": "•  Малина, угрюмая демонесса  •",
+    "target": "•  Малина, угрюмая демонесса  •"
+  },
+  {
+    "id": "local/9_3.json:L0004",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "before": "•  Здрада, демонесса-сука  •",
+    "target": "•  Здрада, демонесса-сука  •"
+  },
+  {
+    "id": "local/9_3.json:L0005",
+    "source": "YOU TRULY THINK YOU CAN BREAK FREE OF THOSE SHACKLES?",
+    "before": "ТЫ И ПРАВДА ДУМАЕШЬ ВЫРВАТЬСЯ ИЗ ЭТИХ ОКОВ?",
+    "target": "ТЫ И ПРАВДА ДУМАЕШЬ ВЫРВАТЬСЯ ИЗ ЭТИХ ОКОВ?"
+  },
+  {
+    "id": "local/9_3.json:L0006",
+    "source": "YOU SHOULD KNOW... HOPE LEADS TO DISAPPOINTMENT, AND DISAPPOINTMENT TO DESPAIR.",
+    "before": "ЗНАЙ... НАДЕЖДА ВЕДЁТ К РАЗОЧАРОВАНИЮ, А РАЗОЧАРОВАНИЕ — К ОТЧАЯНИЮ.",
+    "target": "ЗНАЙ... НАДЕЖДА ВЕДЁТ К РАЗОЧАРОВАНИЮ, А РАЗОЧАРОВАНИЕ — К ОТЧАЯНИЮ."
+  },
+  {
+    "id": "local/9_3.json:L0007",
+    "source": "CHAINS OF DESPAIR ARE THE MOST DELIGHTFUL.",
+    "before": "ЦЕПИ ОТЧАЯНИЯ СЛАЩЕ ВСЕХ.",
+    "target": "ЦЕПИ ОТЧАЯНИЯ СЛАЩЕ ВСЕХ."
+  },
+  {
+    "id": "local/9_3.json:L0008",
+    "source": "You must be cursed Malinka. You just found a fellow nerd and he's already done for.",
+    "before": "На тебе, видать, проклятие, Малинка. Только нашла такого же задрота, а ему уже конец.",
+    "target": "На тебе, видать, проклятие, Малинка. Только нашла такого же задрота, а ему уже конец."
+  },
+  {
+    "id": "local/9_3.json:L0009",
+    "source": "Knowing my luck, he played Necropolis anyway.",
+    "before": "С моим-то везением он всё равно играл за Некрополис.",
+    "target": "С моим-то везением он всё равно играл за Некрополис."
+  },
+  {
+    "id": "local/9_3.json:L0010",
+    "source": "I should've kept him for myself after all...",
+    "before": "Надо было всё-таки оставить его себе...",
+    "target": "Надо было всё-таки оставить его себе..."
+  },
+  {
+    "id": "local/9_3.json:L0011",
+    "source": "YES! REGRET EVERYTHING YOU'VE EVER DONE!",
+    "before": "ДА! ПОЖАЛЕЙ ОБО ВСЁМ, ЧТО ТЫ КОГДА-ЛИБО СДЕЛАЛ!",
+    "target": "ДА! ПОЖАЛЕЙ ОБО ВСЁМ, ЧТО ТЫ КОГДА-ЛИБО СДЕЛАЛ!"
+  },
+  {
+    "id": "local/9_3.json:L0012",
+    "source": "I love how you did your hair.",
+    "before": "Мне очень нравится твоя причёска.",
+    "target": "Мне очень нравится твоя причёска."
+  },
+  {
+    "id": "local/9_3.json:L0013",
+    "source": "That outfit kills! Ten out of ten!",
+    "before": "Убойный наряд! Десять из десяти!",
+    "target": "Убойный наряд! Десять из десяти!"
+  },
+  {
+    "id": "local/9_3.json:L0014",
+    "source": "LIEEEEEEEES! THEY WON'T SAVE YOU FROM YOUR FATE!",
+    "before": "ВРЁ-Ё-Ё-ЁШЬ! ЭТО НЕ СПАСЁТ ТЕБЯ ОТ ТВОЕЙ УЧАСТИ!",
+    "target": "ВРЁ-Ё-Ё-ЁШЬ! ЭТО НЕ СПАСЁТ ТЕБЯ ОТ ТВОЕЙ УЧАСТИ!"
+  },
+  {
+    "id": "local/9_3.json:L0015",
+    "source": "I know. That's why I can be honest.",
+    "before": "Знаю. Поэтому и могу быть честным.",
+    "target": "Знаю. Поэтому и могу быть честным."
+  },
+  {
+    "id": "local/9_3.json:L0016",
+    "source": "I also really like the claws!",
+    "before": "И когти мне тоже очень нравятся!",
+    "target": "И когти мне тоже очень нравятся!"
+  },
+  {
+    "id": "local/9_3.json:L0017",
+    "source": "IS THAT SO? IN THAT CASE, THANK YOU! I GUESS?",
+    "before": "ДА? НУ ТОГДА СПАСИБО! НАВЕРНОЕ?",
+    "target": "ДА? НУ ТОГДА СПАСИБО! НАВЕРНОЕ?"
+  },
+  {
+    "id": "local/9_3.json:L0018",
+    "source": "NOW LET'S GET BACK TO SUFFERING!",
+    "before": "А ТЕПЕРЬ ВЕРНЁМСЯ К СТРАДАНИЯМ!",
+    "target": "А ТЕПЕРЬ ВЕРНЁМСЯ К СТРАДАНИЯМ!"
+  },
+  {
+    "id": "local/9_4.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "before": "•  Джаджмент, верховная обвинительница  •",
+    "target": "•  Джаджмент, верховная обвинительница  •"
+  },
+  {
+    "id": "local/9_4.json:L0002",
+    "source": "ANY LAST WORDS BEFORE THE REAL PAIN BEGINS?",
+    "before": "ПОСЛЕДНИЕ СЛОВА ПЕРЕД НАЧАЛОМ НАСТОЯЩЕЙ БОЛИ?",
+    "target": "ПОСЛЕДНИЕ СЛОВА ПЕРЕД НАЧАЛОМ НАСТОЯЩЕЙ БОЛИ?"
+  },
+  {
+    "id": "local/9_4.json:L0003",
+    "source": "Only thing I regret is not seeking you sooner.",
+    "before": "Жалею лишь о том, что не нашёл тебя раньше.",
+    "target": "Жалею лишь о том, что не нашёл тебя раньше."
+  },
+  {
+    "id": "local/9_4.json:L0004",
+    "source": "Being punished by you makes all sins worth it.",
+    "before": "Ради твоего наказания стоило совершить все эти грехи.",
+    "target": "Ради твоего наказания стоило совершить все эти грехи."
+  },
+  {
+    "id": "local/9_4.json:L0005",
+    "source": "QUIT YOUR CHEAP FLATTERIES! YOU MAKE MY JOB DIFFICULT!",
+    "before": "ХВАТИТ ДЕШЁВОЙ ЛЕСТИ! ТЫ МЕШАЕШЬ МНЕ РАБОТАТЬ!",
+    "target": "ХВАТИТ ДЕШЁВОЙ ЛЕСТИ! ТЫ МЕШАЕШЬ МНЕ РАБОТАТЬ!"
+  },
+  {
+    "id": "local/9_4.json:L0006",
+    "source": "But damn, you have amazing eyes.",
+    "before": "Но чёрт, у тебя потрясающие глаза.",
+    "target": "Но чёрт, у тебя потрясающие глаза."
+  },
+  {
+    "id": "local/9_4.json:L0007",
+    "source": "Did I mention how much I love your hair?",
+    "before": "Я уже говорил, как мне нравится твоя причёска?",
+    "target": "Я уже говорил, как мне нравится твоя причёска?"
+  },
+  {
+    "id": "local/9_4.json:L0008",
+    "source": "Look. I don't really want to do this. But the pacts been sealed. Nothing will prevent your damnation.",
+    "before": "Послушай. Я не очень-то хочу это делать. Но договор уже скреплён. Твоё проклятие неизбежно.",
+    "target": "Послушай. Я не очень-то хочу это делать. Но договор уже скреплён. Твоё проклятие неизбежно."
+  },
+  {
+    "id": "local/9_4.json:L0009",
+    "source": "However... I could postpone your torment a few years, if you leave and never disturb hell again.",
+    "before": "Впрочем... я могу отложить твои мучения на несколько лет, если ты уйдёшь и больше никогда не потревожишь Ад.",
+    "target": "Впрочем... я могу отложить твои мучения на несколько лет, если ты уйдёшь и больше никогда не потревожишь Ад."
+  },
+  {
+    "id": "local/9_4.json:L0010",
+    "source": "Our fates are one. I will kill you and you'll suffer. But it does not have to be today...",
+    "before": "Наши судьбы связаны. Я убью тебя, и ты будешь страдать. Но это не обязательно должно случиться сегодня...",
+    "target": "Наши судьбы связаны. Я убью тебя, и ты будешь страдать. Но это не обязательно должно случиться сегодня..."
+  },
+  {
+    "id": "local/9_4.json:L0011",
+    "source": "SO CONSIDER YOURSELF LUCKY AND GET OUT OF MY SIGHT!",
+    "before": "ТАК ЧТО СЧИТАЙ, ЧТО ТЕБЕ ПОВЕЗЛО, И С ГЛАЗ МОИХ ДОЛОЙ!",
+    "target": "ТАК ЧТО СЧИТАЙ, ЧТО ТЕБЕ ПОВЕЗЛО, И С ГЛАЗ МОИХ ДОЛОЙ!"
+  },
+  {
+    "id": "local/9_4.json:L0012",
+    "source": "...",
+    "before": "...",
+    "target": "..."
+  },
+  {
+    "id": "local/9_4.json:L0013",
+    "source": "... ...",
+    "before": "... ...",
+    "target": "... ..."
+  },
+  {
+    "id": "local/9_4.json:L0014",
+    "source": "... ... ...",
+    "before": "... ... ...",
+    "target": "... ... ..."
+  },
+  {
+    "id": "local/9_4.json:L0015",
+    "source": "I SAID YOU ARE FREE TO GO! BEGONE!",
+    "before": "Я СКАЗАЛА, ТЫ МОЖЕШЬ ИДТИ! УБИРАЙСЯ!",
+    "target": "Я СКАЗАЛА, ТЫ МОЖЕШЬ ИДТИ! УБИРАЙСЯ!"
+  },
+  {
+    "id": "local/9_4.json:L0016",
+    "source": "WHAT? YOU WANT TO INVITE ME TO YOUR HAREM? DON'T BE RIDICULOUS!",
+    "before": "ЧТО? ТЫ ХОЧЕШЬ ПРИГЛАСИТЬ МЕНЯ В СВОЙ ГАРЕМ? НЕ СМЕШИ МЕНЯ!",
+    "target": "ЧТО? ТЫ ХОЧЕШЬ ПРИГЛАСИТЬ МЕНЯ В СВОЙ ГАРЕМ? НЕ СМЕШИ МЕНЯ!"
+  },
+  {
+    "id": "local/9_4.json:L0017",
+    "source": "You'd share roof with an immortal avatar of pain, blood-sworn to murder you through torture?",
+    "before": "Ты готов жить под одной крышей с бессмертным воплощением боли, поклявшимся на крови замучить тебя до смерти?",
+    "target": "Ты готов жить под одной крышей с бессмертным воплощением боли, поклявшимся на крови замучить тебя до смерти?"
+  },
+  {
+    "id": "local/9_4.json:L0018",
+    "source": "Wouldn't want it any other way.",
+    "before": "Иного мне и не надо.",
+    "target": "Иного мне и не надо."
+  },
+  {
+    "id": "local/9_4.json:L0019",
+    "source": "Believe me, I have worse in my harem already.",
+    "before": "Поверь, у меня в гареме есть и похуже.",
+    "target": "Поверь, у меня в гареме есть и похуже."
+  },
+  {
+    "id": "local/9_4.json:L0020",
+    "source": "Wait. You are serious?",
+    "before": "Постой. Ты серьёзно?",
+    "target": "Постой. Ты серьёзно?"
+  },
+  {
+    "id": "local/9_4.json:L0021",
+    "source": "Seeing how far off proper ritual we are already, I might as well give it a shot.",
+    "before": "Раз уж мы и так отступили от положенного ритуала, почему бы не попробовать.",
+    "target": "Раз уж мы и так отступили от положенного ритуала, почему бы не попробовать."
+  },
+  {
+    "id": "local/9h.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "before": "•  Люцифер, гендиректор Ада  •",
+    "target": "•  Люцифер, гендиректор Ада  •"
+  },
+  {
+    "id": "local/9h.json:L0002",
+    "source": "•  Justice, the Awesome Demon  •",
+    "before": "•  Джастис, крутая демонесса  •",
+    "target": "•  Джастис, крутая демонесса  •"
+  },
+  {
+    "id": "local/9h.json:L0007",
+    "source": "True. He's the first one to not take the slave offer.",
+    "before": "Верно. Он первый, кто отказался стать моим рабом.",
+    "target": "Верно. Он первый, кто отказался стать моим рабом."
+  },
+  {
+    "id": "local/9h.json:L0008",
+    "source": "For a second there, I hoped he would give YOU a slave offer.",
+    "before": "А я на миг понадеялась, что он предложит стать рабыней ТЕБЕ.",
+    "target": "А я на миг понадеялась, что он предложит стать рабыней ТЕБЕ."
+  },
+  {
+    "id": "local/9h.json:L0010",
+    "source": "Oh, come on. I'm sure you'd enjoy some maid roleplay.",
+    "before": "Да брось. Уверена, тебе бы понравилось поиграть в горничную.",
+    "target": "Да брось. Уверена, тебе бы понравилось поиграть в горничную."
+  },
+  {
+    "id": "local/m.json:L0001",
+    "source": "English version of Helltaker",
+    "before": "Русская версия Helltaker",
+    "target": "Русская версия Helltaker"
+  },
+  {
+    "id": "local/m.json:L0003",
+    "source": "•  RESTART [R or RB]  •",
+    "before": "•  ЗАНОВО [R or RB]  •",
+    "target": "•  ЗАНОВО [R or RB]  •"
+  },
+  {
+    "id": "local/m.json:L0004",
+    "source": "•  LIFE ADVICE [L or LB]  •",
+    "before": "•  ЖИЗНЕННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗНЕННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "local/m.json:L0005",
+    "source": "•  PAUSE MENU  •",
+    "before": "•  МЕНЮ ПАУЗЫ  •",
+    "target": "•  МЕНЮ ПАУЗЫ  •"
+  },
+  {
+    "id": "local/m.json:L0006",
+    "source": "MUSIC",
+    "before": "МУЗЫКА",
+    "target": "МУЗЫКА"
+  },
+  {
+    "id": "local/m.json:L0007",
+    "source": "SOUND",
+    "before": "ЗВУК",
+    "target": "ЗВУК"
+  },
+  {
+    "id": "local/m.json:L0008",
+    "source": "MAIN MENU",
+    "before": "ГЛАВНОЕ МЕНЮ",
+    "target": "ГЛАВНОЕ МЕНЮ"
+  },
+  {
+    "id": "local/m.json:L0009",
+    "source": "RESUME",
+    "before": "ПРОДОЛЖИТЬ",
+    "target": "ПРОДОЛЖИТЬ"
+  },
+  {
+    "id": "local/m.json:L0010",
+    "source": "SKIP PUZZLE",
+    "before": "ПРОПУСТИТЬ ГОЛОВОЛОМКУ",
+    "target": "ПРОПУСТИТЬ ГОЛОВОЛОМКУ"
+  },
+  {
+    "id": "local/m.json:L0014",
+    "source": "THERE IS NO ESCAPE!",
+    "before": "ВЫХОДА НЕТ!",
+    "target": "ВЫХОДА НЕТ!"
+  },
+  {
+    "id": "local/m.json:L0015",
+    "source": "Mute",
+    "before": "Выкл.",
+    "target": "Выкл."
+  },
+  {
+    "id": "local/m.json:L0016",
+    "source": "Low",
+    "before": "Тихо",
+    "target": "Тихо"
+  },
+  {
+    "id": "local/m.json:L0017",
+    "source": "Medium",
+    "before": "Средне",
+    "target": "Средне"
+  },
+  {
+    "id": "local/m.json:L0018",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "local/m.json:L0019",
+    "source": "I. Chains of Superbia",
+    "before": "I. Цепи Superbia",
+    "target": "I. Цепи Superbia"
+  },
+  {
+    "id": "local/m.json:L0020",
+    "source": "II. Chains of Avaritia",
+    "before": "II. Цепи Avaritia",
+    "target": "II. Цепи Avaritia"
+  },
+  {
+    "id": "local/m.json:L0021",
+    "source": "III. Chains of Luxuria",
+    "before": "III. Цепи Luxuria",
+    "target": "III. Цепи Luxuria"
+  },
+  {
+    "id": "local/m.json:L0022",
+    "source": "IV. Chains of Despair",
+    "before": "IV. Цепи отчаяния",
+    "target": "IV. Цепи отчаяния"
+  },
+  {
+    "id": "local/m.json:L0024",
+    "source": "Game by",
+    "before": "Автор игры",
+    "target": "Автор игры"
+  },
+  {
+    "id": "local/m.json:L0025",
+    "source": "Łukasz Piskorz (twitter.com/vanripperart)",
+    "before": "Łukasz Piskorz (twitter.com/vanripperart)",
+    "target": "Łukasz Piskorz (twitter.com/vanripperart)"
+  },
+  {
+    "id": "local/m.json:L0026",
+    "source": "Sound Design by",
+    "before": "Звуковое оформление",
+    "target": "Звуковое оформление"
+  },
+  {
+    "id": "local/m.json:L0027",
+    "source": "Patryk Karwat (pkaudio.info)",
+    "before": "Patryk Karwat (pkaudio.info)",
+    "target": "Patryk Karwat (pkaudio.info)"
+  },
+  {
+    "id": "local/m.json:L0028",
+    "source": "Music Tracks",
+    "before": "Музыкальные композиции",
+    "target": "Музыкальные композиции"
+  },
+  {
+    "id": "local/m.json:L0029",
+    "source": "Apropos, Vitality, Epitomize and Luminescent",
+    "before": "Apropos, Vitality, Epitomize и Luminescent",
+    "target": "Apropos, Vitality, Epitomize и Luminescent"
+  },
+  {
+    "id": "local/m.json:L0030",
+    "source": "from Mittsies (youtube.com/mittsies)",
+    "before": "от Mittsies (youtube.com/mittsies)",
+    "target": "от Mittsies (youtube.com/mittsies)"
+  },
+  {
+    "id": "local/m.json:L0031",
+    "source": "Thanks for playing!",
+    "before": "Спасибо за игру!",
+    "target": "Спасибо за игру!"
+  },
+  {
+    "id": "local/m.json:L0033",
+    "source": "•  Ancient Inscription  •",
+    "before": "•  Древняя надпись  •",
+    "target": "•  Древняя надпись  •"
+  },
+  {
+    "id": "local/m.json:L0034",
+    "source": "Piece of a ritual. Forbidden lore, undoubtedly.",
+    "before": "Часть ритуала. Несомненно, запретное знание.",
+    "target": "Часть ритуала. Несомненно, запретное знание."
+  },
+  {
+    "id": "local/m1.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "before": "•  Вельзевул, Великая Муха  •",
+    "target": "•  Вельзевул, Великая Муха  •"
+  },
+  {
+    "id": "local/m1.json:L0002",
+    "source": "Greetings little one. Please don't mind me.",
+    "before": "Приветствую, малыш. Не обращай на меня внимания.",
+    "target": "Приветствую, малыш. Не обращай на меня внимания."
+  },
+  {
+    "id": "local/m1.json:L0003",
+    "source": "It is just I, good old Beelzebub.",
+    "before": "Это всего лишь я, старая добрая Вельзевул.",
+    "target": "Это всего лишь я, старая добрая Вельзевул."
+  },
+  {
+    "id": "local/m1.json:L0005",
+    "source": "NEW GAME",
+    "before": "НОВАЯ ИГРА",
+    "target": "НОВАЯ ИГРА"
+  },
+  {
+    "id": "local/m1.json:L0006",
+    "source": "CHAPTER SELECT",
+    "before": "ВЫБОР ГЛАВЫ",
+    "target": "ВЫБОР ГЛАВЫ"
+  },
+  {
+    "id": "local/m1.json:L0007",
+    "source": "EXIT",
+    "before": "ВЫХОД",
+    "target": "ВЫХОД"
+  },
+  {
+    "id": "local/m1.json:L0009",
+    "source": "Story of the Helltaker again? Interesting...",
+    "before": "Снова история Хеллтейкера? Любопытно...",
+    "target": "Снова история Хеллтейкера? Любопытно..."
+  },
+  {
+    "id": "local/m1.json:L0010",
+    "source": "Do you, by any chance, need a narrator?",
+    "before": "Тебе случайно не нужна рассказчица?",
+    "target": "Тебе случайно не нужна рассказчица?"
+  },
+  {
+    "id": "local/m1.json:L0011",
+    "source": "Why please, allow me. It will be a pleasure.",
+    "before": "Прошу, позволь мне. Буду рада.",
+    "target": "Прошу, позволь мне. Буду рада."
+  },
+  {
+    "id": "local/m1.json:L0012",
+    "source": "You woke up one day with a dream.",
+    "before": "Однажды ты проснулся с мечтой.",
+    "target": "Однажды ты проснулся с мечтой."
+  },
+  {
+    "id": "local/m1.json:L0013",
+    "source": "Harem full of demon girls.",
+    "before": "О гареме, полном девушек-демонов.",
+    "target": "О гареме, полном девушек-демонов."
+  },
+  {
+    "id": "local/m1.json:L0014",
+    "source": "It was, however, not an easy dream to achieve.",
+    "before": "Но осуществить такую мечту было непросто.",
+    "target": "Но осуществить такую мечту было непросто."
+  },
+  {
+    "id": "local/m1.json:L0015",
+    "source": "It could cost you your life.",
+    "before": "Это могло стоить тебе жизни.",
+    "target": "Это могло стоить тебе жизни."
+  },
+  {
+    "id": "local/m1.json:L0016",
+    "source": "\"When demon girls are involved, no price is high enough.\"",
+    "before": "«Ради девушек-демонов никакая цена не будет слишком высокой».",
+    "target": "«Ради девушек-демонов никакая цена не будет слишком высокой»."
+  },
+  {
+    "id": "local/m1.json:L0017",
+    "source": "You said, as you ventured down to hell.",
+    "before": "Сказал ты и отправился в Ад.",
+    "target": "Сказал ты и отправился в Ад."
+  },
+  {
+    "id": "local/m1.json:L0019",
+    "source": "I've tried many times. Haven't found much success so far.",
+    "before": "Я пробовала много раз. Пока без особого успеха.",
+    "target": "Я пробовала много раз. Пока без особого успеха."
+  },
+  {
+    "id": "local/m1.json:L0020",
+    "source": "You find yourself surrounded by the void.",
+    "before": "Ты оказываешься посреди пустоты.",
+    "target": "Ты оказываешься посреди пустоты."
+  },
+  {
+    "id": "local/m1.json:L0021",
+    "source": "Press [ENTER or A] to continue.",
+    "before": "Нажми [ENTER or A], чтобы продолжить.",
+    "target": "Нажми [ENTER or A], чтобы продолжить."
+  },
+  {
+    "id": "local/m1.json:L0023",
+    "source": "Is there anything else you desire?",
+    "before": "Желаешь чего-нибудь ещё?",
+    "target": "Желаешь чего-нибудь ещё?"
+  },
+  {
+    "id": "local/m2.json:L0001",
+    "source": "Chapter I - The Tired Demon",
+    "before": "Глава I — Усталая демонесса",
+    "target": "Глава I — Усталая демонесса"
+  },
+  {
+    "id": "local/m2.json:L0002",
+    "source": "Chapter II - The Lustful Demon",
+    "before": "Глава II — Похотливая демонесса",
+    "target": "Глава II — Похотливая демонесса"
+  },
+  {
+    "id": "local/m2.json:L0003",
+    "source": "Chapter III - The Triple Demon",
+    "before": "Глава III — Тройная демонесса",
+    "target": "Глава III — Тройная демонесса"
+  },
+  {
+    "id": "local/m2.json:L0004",
+    "source": "Chapter IV - The Sour Demon",
+    "before": "Глава IV — Угрюмая демонесса",
+    "target": "Глава IV — Угрюмая демонесса"
+  },
+  {
+    "id": "local/m2.json:L0005",
+    "source": "Chapter V - The Bitch Demon",
+    "before": "Глава V — Демонесса-сука",
+    "target": "Глава V — Демонесса-сука"
+  },
+  {
+    "id": "local/m2.json:L0006",
+    "source": "Chapter VI - The Curious Angel",
+    "before": "Глава VI — Любознательный ангел",
+    "target": "Глава VI — Любознательный ангел"
+  },
+  {
+    "id": "local/m2.json:L0007",
+    "source": "Chapter VII - The Awesome Demon",
+    "before": "Глава VII — Крутая демонесса",
+    "target": "Глава VII — Крутая демонесса"
+  },
+  {
+    "id": "local/m2.json:L0008",
+    "source": "Chapter VIII - The CEO of Hell",
+    "before": "Глава VIII — Гендиректор Ада",
+    "target": "Глава VIII — Гендиректор Ада"
+  },
+  {
+    "id": "local/m2.json:L0009",
+    "source": "Chapter IX - Judgement",
+    "before": "Глава IX — Джаджмент",
+    "target": "Глава IX — Джаджмент"
+  },
+  {
+    "id": "local/m2.json:L0010",
+    "source": "Chapter X - Epilogue",
+    "before": "Глава X — Эпилог",
+    "target": "Глава X — Эпилог"
+  },
+  {
+    "id": "localHM/hm_1.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "before": "•  Лормастер, демонесса науки  •",
+    "target": "•  Лормастер, демонесса науки  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "before": "•  Люцифер, демонесса-горничная  •",
+    "target": "•  Люцифер, демонесса-горничная  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0003",
+    "source": "•  ???  •",
+    "before": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0008",
+    "source": "Begin phase 2, Lucy.",
+    "before": "Начинай фазу 2, Люси.",
+    "target": "Начинай фазу 2, Люси."
+  },
+  {
+    "id": "localHM/hm_2.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "before": "•  Лормастер, демонесса науки  •",
+    "target": "•  Лормастер, демонесса науки  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "before": "•  Люцифер, демонесса-горничная  •",
+    "target": "•  Люцифер, демонесса-горничная  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0003",
+    "source": "•  ???  •",
+    "before": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0004",
+    "source": "Mortality rate of the next trial is quite brutal. But don't worry, I have high hopes for you.",
+    "before": "Смертность на следующем испытании довольно жуткая. Но не волнуйся, я возлагаю на тебя большие надежды.",
+    "target": "Смертность на следующем испытании довольно жуткая. Но не волнуйся, я возлагаю на тебя большие надежды."
+  },
+  {
+    "id": "localHM/hm_2.json:L0005",
+    "source": "Enough of this! Release me or I'll show you how REAL suffering looks like!",
+    "before": "Хватит! Выпусти меня, или я покажу тебе, что такое НАСТОЯЩИЕ страдания!",
+    "target": "Хватит! Выпусти меня, или я покажу тебе, что такое НАСТОЯЩИЕ страдания!"
+  },
+  {
+    "id": "localHM/hm_2.json:L0006",
+    "source": "According to data, you are Subject 66 of the 6th experimental batch. That's very promising.",
+    "before": "Согласно данным, ты Подопытный 66 из 6-й экспериментальной партии. Весьма многообещающе.",
+    "target": "Согласно данным, ты Подопытный 66 из 6-й экспериментальной партии. Весьма многообещающе."
+  },
+  {
+    "id": "localHM/hm_2.json:L0007",
+    "source": "Triple six. Yes. There is power in such numbers. If anyone can pass my examination, it's you.",
+    "before": "Три шестёрки. Да. В этих числах есть сила. Если кто и пройдёт мой экзамен, то ты.",
+    "target": "Три шестёрки. Да. В этих числах есть сила. Если кто и пройдёт мой экзамен, то ты."
+  },
+  {
+    "id": "localHM/hm_2.json:L0008",
+    "source": "Permission to speak, Loremaster?",
+    "before": "Разрешите обратиться, Лормастер?",
+    "target": "Разрешите обратиться, Лормастер?"
+  },
+  {
+    "id": "localHM/hm_2.json:L0009",
+    "source": "Yes, Lucy? What is it?",
+    "before": "Да, Люси? Что такое?",
+    "target": "Да, Люси? Что такое?"
+  },
+  {
+    "id": "localHM/hm_2.json:L0010",
+    "source": "Subject 66 died yesterday. This is Subject 67.",
+    "before": "Подопытный 66 умер вчера. Это Подопытный 67.",
+    "target": "Подопытный 66 умер вчера. Это Подопытный 67."
+  },
+  {
+    "id": "localHM/hm_2.json:L0011",
+    "source": "Why, thank you for ruining my hopes.",
+    "before": "Что ж, спасибо, что разрушила мои надежды.",
+    "target": "Что ж, спасибо, что разрушила мои надежды."
+  },
+  {
+    "id": "localHM/hm_3.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "before": "•  Лормастер, демонесса науки  •",
+    "target": "•  Лормастер, демонесса науки  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "before": "•  Люцифер, демонесса-горничная  •",
+    "target": "•  Люцифер, демонесса-горничная  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0003",
+    "source": "•  Subject 67  •",
+    "before": "•  Подопытный 67  •",
+    "target": "•  Подопытный 67  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0004",
+    "source": "Still alive, Subject not-66?",
+    "before": "Всё ещё жив, Подопытный не-66?",
+    "target": "Всё ещё жив, Подопытный не-66?"
+  },
+  {
+    "id": "localHM/hm_3.json:L0007",
+    "source": "You see, I'm not a real demon. I'm actually an angel.",
+    "before": "Видишь ли, я не настоящая демонесса. На самом деле я ангел.",
+    "target": "Видишь ли, я не настоящая демонесса. На самом деле я ангел."
+  },
+  {
+    "id": "localHM/hm_4.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "before": "•  Лормастер, демонесса науки  •",
+    "target": "•  Лормастер, демонесса науки  •"
+  },
+  {
+    "id": "localHM/hm_4.json:L0002",
+    "source": "•  Subject 67  •",
+    "before": "•  Подопытный 67  •",
+    "target": "•  Подопытный 67  •"
+  },
+  {
+    "id": "localHM/hm_4.json:L0008",
+    "source": "I'd show you my halo... If only I knew where have I put it.",
+    "before": "Я бы показала тебе свой нимб... Если бы помнила, куда его положила.",
+    "target": "Я бы показала тебе свой нимб... Если бы помнила, куда его положила."
+  },
+  {
+    "id": "localHM/hm_4.json:L0009",
+    "source": "Wait a moment... Didn't I-",
+    "before": "Постой-ка... Разве я не...",
+    "target": "Постой-ка... Разве я не..."
+  },
+  {
+    "id": "localHM/hm_4.json:L0010",
+    "source": "No, no, no! That's impossible. I must have left it in my other coat.",
+    "before": "Нет-нет-нет! Невозможно. Должно быть, я оставила его в другом халате.",
+    "target": "Нет-нет-нет! Невозможно. Должно быть, я оставила его в другом халате."
+  },
+  {
+    "id": "localHM/hm_5.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "before": "•  Лормастер, демонесса науки  •",
+    "target": "•  Лормастер, демонесса науки  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "before": "•  Люцифер, демонесса-горничная  •",
+    "target": "•  Люцифер, демонесса-горничная  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0003",
+    "source": "•  Subject 67  •",
+    "before": "•  Подопытный 67  •",
+    "target": "•  Подопытный 67  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0004",
+    "source": "Well, I'll be damned! You are pretty good for a non-66 number. This is A+ material so far.",
+    "before": "Чтоб меня! Для номера не-66 ты весьма хорош. Пока что это материал на отлично с плюсом.",
+    "target": "Чтоб меня! Для номера не-66 ты весьма хорош. Пока что это материал на отлично с плюсом."
+  },
+  {
+    "id": "localHM/hm_5.json:L0006",
+    "source": "It almost feels like I'm young again. Naive angel student writing a thesis on modern sin.",
+    "before": "Почти чувствую себя снова юной. Наивная студентка-ангел, пишущая диссертацию о современном грехе.",
+    "target": "Почти чувствую себя снова юной. Наивная студентка-ангел, пишущая диссертацию о современном грехе."
+  },
+  {
+    "id": "localHM/hm_5.json:L0008",
+    "source": "Yet, at the sight of anything mildly suggestive, she's still sweating like a thirsty adolescent.",
+    "before": "И всё равно при малейшем намёке на что-нибудь непристойное потеет, как озабоченный подросток.",
+    "target": "И всё равно при малейшем намёке на что-нибудь непристойное потеет, как озабоченный подросток."
+  },
+  {
+    "id": "localHM/hm_6.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "before": "•  Лормастер, демонесса науки  •",
+    "target": "•  Лормастер, демонесса науки  •"
+  },
+  {
+    "id": "localHM/hm_6.json:L0002",
+    "source": "•  Subject 67  •",
+    "before": "•  Подопытный 67  •",
+    "target": "•  Подопытный 67  •"
+  },
+  {
+    "id": "localHM/hm_6.json:L0006",
+    "source": "I'll take from you everything you hold dear. I think I'll start with your smug little demon maid.",
+    "before": "Я отниму у тебя всё, чем ты дорожишь. Начну, пожалуй, с твоей самодовольной демонессы-горничной.",
+    "target": "Я отниму у тебя всё, чем ты дорожишь. Начну, пожалуй, с твоей самодовольной демонессы-горничной."
+  },
+  {
+    "id": "localHM/hm_6.json:L0009",
+    "source": "She's smart, diligent and tries to assassinate me only twice a week.",
+    "before": "Умная, старательная и пытается меня убить всего дважды в неделю.",
+    "target": "Умная, старательная и пытается меня убить всего дважды в неделю."
+  },
+  {
+    "id": "localHM/hm_7.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "before": "•  Лормастер, демонесса науки  •",
+    "target": "•  Лормастер, демонесса науки  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "before": "•  Люцифер, демонесса-горничная  •",
+    "target": "•  Люцифер, демонесса-горничная  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0003",
+    "source": "•  Justice, the Apple Pie Demon  •",
+    "before": "•  Джастис, демонесса яблочных пирогов  •",
+    "target": "•  Джастис, демонесса яблочных пирогов  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0004",
+    "source": "•  Subject 67  •",
+    "before": "•  Подопытный 67  •",
+    "target": "•  Подопытный 67  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0009",
+    "source": "Those apple pies I promised you? We got a bit too excited and already ate them.",
+    "before": "Те яблочные пироги, что я тебе обещала? Мы немного увлеклись и уже их съели.",
+    "target": "Те яблочные пироги, что я тебе обещала? Мы немного увлеклись и уже их съели."
+  },
+  {
+    "id": "localHM/hm_7.json:L0010",
+    "source": "And when I say \"we\", I mean Lucy.",
+    "before": "И под «мы» я имею в виду Люси.",
+    "target": "И под «мы» я имею в виду Люси."
+  },
+  {
+    "id": "localHM/hm_7.json:L0014",
+    "source": "Speak of the devil. Justice is a blessing that keeps on giving.",
+    "before": "Легка на помине. Джастис — дар небес, который не перестаёт радовать.",
+    "target": "Легка на помине. Джастис — дар небес, который не перестаёт радовать."
+  },
+  {
+    "id": "localHM/hm_7.json:L0017",
+    "source": "I hope you choke on them, you crazy witches!",
+    "before": "Чтоб вы ими подавились, чокнутые ведьмы!",
+    "target": "Чтоб вы ими подавились, чокнутые ведьмы!"
+  },
+  {
+    "id": "localHM/hm_7.json:L0020",
+    "source": "Subject 67, you are the first healthy and stable example of a new species of demon.",
+    "before": "Подопытный 67, ты первый здоровый и стабильный представитель нового вида демонов.",
+    "target": "Подопытный 67, ты первый здоровый и стабильный представитель нового вида демонов."
+  },
+  {
+    "id": "localHM/hm_8.json:L0001",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "before": "•  Люцифер, демонесса-горничная  •",
+    "target": "•  Люцифер, демонесса-горничная  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0002",
+    "source": "•  Subject 67  •",
+    "before": "•  Подопытный 67  •",
+    "target": "•  Подопытный 67  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0003",
+    "source": "•  ???  •",
+    "before": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0004",
+    "source": "There you go.",
+    "before": "Вот так.",
+    "target": "Вот так."
+  },
+  {
+    "id": "localHM/hm_8.json:L0005",
+    "source": "Now you look like a proper handsome demon.",
+    "before": "Теперь ты настоящий демон-красавец.",
+    "target": "Теперь ты настоящий демон-красавец."
+  },
+  {
+    "id": "localHM/hm_8.json:L0006",
+    "source": "Do you find my humiliation amusing, wretched imp?",
+    "before": "Тебя забавляет моё унижение, жалкая бесовка?",
+    "target": "Тебя забавляет моё унижение, жалкая бесовка?"
+  },
+  {
+    "id": "localHM/hm_8.json:L0007",
+    "source": "Oh, come now. It looks good on you. Honest.",
+    "before": "Да брось. Тебе идёт. Честно.",
+    "target": "Да брось. Тебе идёт. Честно."
+  },
+  {
+    "id": "localHM/hm_8.json:L0008",
+    "source": "Not like you have much choice in how to dress. You're property of our little \"angel\" now.",
+    "before": "Всё равно особого выбора одежды у тебя нет. Теперь ты собственность нашего маленького «ангела».",
+    "target": "Всё равно особого выбора одежды у тебя нет. Теперь ты собственность нашего маленького «ангела»."
+  },
+  {
+    "id": "localHM/hm_8.json:L0009",
+    "source": "Just like all of hell, actually. It's a bloody disgrace.",
+    "before": "Как, впрочем, и весь Ад. Грёбаный позор.",
+    "target": "Как, впрочем, и весь Ад. Грёбаный позор."
+  },
+  {
+    "id": "localHM/hm_8.json:L0010",
+    "source": "One day I'll have my crown back. Mark my words.",
+    "before": "Однажды я верну свою корону. Попомни мои слова.",
+    "target": "Однажды я верну свою корону. Попомни мои слова."
+  },
+  {
+    "id": "localHM/hm_8.json:L0011",
+    "source": "I wonder, though. When the time comes... Will you side with me, or will you side with her?",
+    "before": "Но вот что мне интересно. Когда придёт время... Ты встанешь на мою сторону или на её?",
+    "target": "Но вот что мне интересно. Когда придёт время... Ты встанешь на мою сторону или на её?"
+  },
+  {
+    "id": "localHM/hm_8.json:L0012",
+    "source": "...",
+    "before": "...",
+    "target": "..."
+  },
+  {
+    "id": "localHM/hm_8.json:L0013",
+    "source": "She knows me well. But she does not know you.",
+    "before": "Меня она хорошо знает. А вот тебя — нет.",
+    "target": "Меня она хорошо знает. А вот тебя — нет."
+  },
+  {
+    "id": "localHM/hm_8.json:L0014",
+    "source": "You can be unpredictable, and therefore, useful.",
+    "before": "Ты можешь быть непредсказуемым, а значит — полезным.",
+    "target": "Ты можешь быть непредсказуемым, а значит — полезным."
+  },
+  {
+    "id": "localHM/hm_8.json:L0015",
+    "source": "Think about what I said, okay?",
+    "before": "Подумай над моими словами, ладно?",
+    "target": "Подумай над моими словами, ладно?"
+  },
+  {
+    "id": "localHM/hm_8.json:L0016",
+    "source": "You remind me of a man I once knew.",
+    "before": "Ты напоминаешь мне одного человека, которого я когда-то знала.",
+    "target": "Ты напоминаешь мне одного человека, которого я когда-то знала."
+  },
+  {
+    "id": "localHM/hm_8.json:L0017",
+    "source": "I wonder how he's doing these days.",
+    "before": "Интересно, как он там сейчас.",
+    "target": "Интересно, как он там сейчас."
+  },
+  {
+    "id": "localHM/hm_8.json:L0018",
+    "source": "THE END",
+    "before": "КОНЕЦ",
+    "target": "КОНЕЦ"
+  },
+  {
+    "id": "localHM/hm_m.json:L0001",
+    "source": "Bonus Chapter - Examtaker",
+    "before": "Бонусная глава — Examtaker",
+    "target": "Бонусная глава — Examtaker"
+  },
+  {
+    "id": "localHM/hm_m.json:L0002",
+    "source": "GOD MODE",
+    "before": "РЕЖИМ БОГА",
+    "target": "РЕЖИМ БОГА"
+  },
+  {
+    "id": "localHM/hm_m.json:L0003",
+    "source": "SKIP SUFFERING",
+    "before": "ПРОПУСТИТЬ СТРАДАНИЯ",
+    "target": "ПРОПУСТИТЬ СТРАДАНИЯ"
+  },
+  {
+    "id": "localHM/hm_m.json:L0004",
+    "source": "Game by",
+    "before": "Автор игры",
+    "target": "Автор игры"
+  },
+  {
+    "id": "localHM/hm_m.json:L0005",
+    "source": "Łukasz Piskorz (twitter.com/vanripperart)",
+    "before": "Łukasz Piskorz (twitter.com/vanripperart)",
+    "target": "Łukasz Piskorz (twitter.com/vanripperart)"
+  },
+  {
+    "id": "localHM/hm_m.json:L0006",
+    "source": "Sound Design by",
+    "before": "Звуковое оформление",
+    "target": "Звуковое оформление"
+  },
+  {
+    "id": "localHM/hm_m.json:L0007",
+    "source": "Patryk Karwat (pkaudio.info)",
+    "before": "Patryk Karwat (pkaudio.info)",
+    "target": "Patryk Karwat (pkaudio.info)"
+  },
+  {
+    "id": "localHM/hm_m.json:L0008",
+    "source": "Music Tracks",
+    "before": "Музыкальные композиции",
+    "target": "Музыкальные композиции"
+  },
+  {
+    "id": "localHM/hm_m.json:L0009",
+    "source": "Alchemy, Titanium and Luminescent",
+    "before": "Alchemy, Titanium и Luminescent",
+    "target": "Alchemy, Titanium и Luminescent"
+  },
+  {
+    "id": "localHM/hm_m.json:L0010",
+    "source": "from Mittsies (youtube.com/mittsies)",
+    "before": "от Mittsies (youtube.com/mittsies)",
+    "target": "от Mittsies (youtube.com/mittsies)"
+  },
+  {
+    "id": "localHM/hm_m.json:L0013",
+    "source": "Thanks for playing!",
+    "before": "Спасибо за игру!",
+    "target": "Спасибо за игру!"
+  },
+  {
+    "id": "level0:392:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "before": "Глава II — Демонесса, жаждущая любви",
+    "target": "Глава II — Демонесса, жаждущая любви"
+  },
+  {
+    "id": "level0:402:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level0:415:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level0:430:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level0:446:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level0:459:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level0:474:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level0:475:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level0:476:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level0:477:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level0:481:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level0:482:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level0:483:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level0:484:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level1:638:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level1:685:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level1:689:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level1:695:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level1:698:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level1:708:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level1:709:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level1:710:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level1:711:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level1:715:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level1:716:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level1:717:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level1:718:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level10:362:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "before": "Глава II — Демонесса, жаждущая любви",
+    "target": "Глава II — Демонесса, жаждущая любви"
+  },
+  {
+    "id": "level10:372:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level10:384:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level10:397:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level10:412:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level10:424:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level10:439:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level10:440:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level10:441:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level10:442:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level10:446:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level10:447:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level10:448:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level10:449:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level11:4101:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level11:4104:m_Text",
+    "source": "XX. Chains of X",
+    "before": "XX. Цепи X",
+    "target": "XX. Цепи X"
+  },
+  {
+    "id": "level11:4146:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level11:4155:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level11:4184:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level11:4267:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level11:4401:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level11:4402:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level11:4403:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level11:4404:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level11:4425:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level11:4426:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level11:4427:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level11:4428:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level12:4099:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level12:4141:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level12:4151:m_Text",
+    "source": "XX. Chains of X",
+    "before": "XX. Цепи X",
+    "target": "XX. Цепи X"
+  },
+  {
+    "id": "level12:4155:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level12:4184:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level12:4267:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level12:4401:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level12:4402:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level12:4403:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level12:4404:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level12:4425:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level12:4426:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level12:4427:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level12:4428:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level13:4099:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level13:4141:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level13:4150:m_Text",
+    "source": "XX. Chains of X",
+    "before": "XX. Цепи X",
+    "target": "XX. Цепи X"
+  },
+  {
+    "id": "level13:4155:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level13:4184:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level13:4267:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level13:4401:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level13:4402:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level13:4403:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level13:4404:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level13:4425:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level13:4426:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level13:4427:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level13:4428:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level14:4121:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level14:4163:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level14:4176:m_Text",
+    "source": "XX. Chains of X",
+    "before": "XX. Цепи X",
+    "target": "XX. Цепи X"
+  },
+  {
+    "id": "level14:4180:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level14:4209:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level14:4293:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level14:4429:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level14:4430:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level14:4431:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level14:4432:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level14:4454:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level14:4455:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level14:4456:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level14:4457:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level15:362:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "before": "Глава II — Демонесса, жаждущая любви",
+    "target": "Глава II — Демонесса, жаждущая любви"
+  },
+  {
+    "id": "level15:372:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level15:384:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level15:397:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level15:412:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level15:424:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level15:439:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level15:440:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level15:441:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level15:442:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level15:446:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level15:447:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level15:448:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level15:449:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level16:1605:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level16:1695:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level16:1721:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level16:1739:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level16:1754:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level16:1778:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level16:1779:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level16:1780:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level16:1781:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level16:1785:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level16:1786:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level16:1787:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level16:1788:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level17:390:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "before": "Глава II — Демонесса, жаждущая любви",
+    "target": "Глава II — Демонесса, жаждущая любви"
+  },
+  {
+    "id": "level17:402:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level17:414:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level17:427:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level17:442:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level17:456:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level17:471:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level17:472:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level17:473:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level17:474:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level17:478:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level17:479:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level17:480:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level17:481:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level18:419:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "before": "Глава II — Демонесса, жаждущая любви",
+    "target": "Глава II — Демонесса, жаждущая любви"
+  },
+  {
+    "id": "level18:434:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level18:450:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level18:467:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level18:482:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level18:498:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level18:519:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level18:520:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level18:521:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level18:522:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level18:526:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level18:527:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level18:528:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level18:529:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level19:389:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "before": "Глава II — Демонесса, жаждущая любви",
+    "target": "Глава II — Демонесса, жаждущая любви"
+  },
+  {
+    "id": "level19:399:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level19:411:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level19:428:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level19:443:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level19:459:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level19:480:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level19:481:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level19:482:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level19:483:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level19:487:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level19:488:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level19:489:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level19:490:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level2:661:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level2:707:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level2:711:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level2:717:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level2:720:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level2:736:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level2:737:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level2:738:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level2:739:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level2:743:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level2:744:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level2:745:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level2:746:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level20:375:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "before": "Глава II — Демонесса, жаждущая любви",
+    "target": "Глава II — Демонесса, жаждущая любви"
+  },
+  {
+    "id": "level20:385:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level20:397:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level20:410:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level20:429:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level20:441:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level20:456:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level20:457:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level20:458:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level20:459:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level20:463:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level20:464:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level20:465:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level20:466:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level21:876:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level21:911:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level21:915:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level21:924:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level21:927:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level21:942:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level21:943:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level21:944:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level21:945:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level21:949:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level21:950:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level21:951:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level21:952:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level22:1125:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level22:1166:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level22:1170:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level22:1182:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level22:1186:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level22:1203:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level22:1204:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level22:1205:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level22:1206:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level22:1210:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level22:1211:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level22:1212:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level22:1213:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level23:1027:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level23:1064:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level23:1068:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level23:1078:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level23:1082:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level23:1103:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level23:1104:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level23:1105:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level23:1106:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level23:1110:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level23:1111:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level23:1112:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level23:1113:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level24:1236:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level24:1276:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level24:1280:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level24:1295:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level24:1300:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level24:1326:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level24:1327:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level24:1328:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level24:1329:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level24:1333:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level24:1334:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level24:1335:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level24:1336:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level25:1045:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level25:1081:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level25:1085:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level25:1095:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level25:1099:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level25:1121:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level25:1122:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level25:1123:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level25:1124:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level25:1128:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level25:1129:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level25:1130:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level25:1131:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level26:1646:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level26:1700:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level26:1704:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level26:1720:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level26:1725:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level26:1754:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level26:1755:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level26:1756:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level26:1757:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level26:1761:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level26:1762:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level26:1763:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level26:1764:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level27:2819:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level27:2889:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level27:2895:m_Text",
+    "source": "XX. Chains of X",
+    "before": "XX. Цепи X",
+    "target": "XX. Цепи X"
+  },
+  {
+    "id": "level27:2899:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level27:3029:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level27:3034:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level27:3055:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level27:3056:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level27:3057:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level27:3058:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level27:3097:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level27:3098:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level27:3099:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level27:3100:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level28:375:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "before": "Глава II — Демонесса, жаждущая любви",
+    "target": "Глава II — Демонесса, жаждущая любви"
+  },
+  {
+    "id": "level28:385:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level28:397:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level28:410:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level28:429:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level28:441:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level28:456:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level28:457:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level28:458:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level28:459:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level28:463:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level28:464:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level28:465:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level28:466:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level29:419:m_Text",
+    "source": "Chapter II - The Love-Starved Demon",
+    "before": "Глава II — Демонесса, жаждущая любви",
+    "target": "Глава II — Демонесса, жаждущая любви"
+  },
+  {
+    "id": "level29:429:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level29:441:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level29:467:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level29:482:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level29:498:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level29:519:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level29:520:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level29:521:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level29:522:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level29:526:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level29:527:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level29:528:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level29:529:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level3:790:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level3:841:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level3:847:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level3:855:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level3:859:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level3:877:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level3:878:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level3:879:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level3:880:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level3:884:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level3:885:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level3:886:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level3:887:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level4:644:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level4:693:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level4:697:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level4:703:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level4:707:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level4:719:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level4:720:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level4:721:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level4:722:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level4:727:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level4:728:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level4:729:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level4:730:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level5:669:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level5:716:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level5:720:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level5:726:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level5:736:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level5:746:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level5:747:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level5:748:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level5:749:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level5:753:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level5:754:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level5:755:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level5:756:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level6:753:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level6:811:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level6:815:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level6:821:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level6:827:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level6:837:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level6:838:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level6:839:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level6:840:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level6:844:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level6:845:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level6:846:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level6:847:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level7:701:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level7:751:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level7:755:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level7:761:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level7:768:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level7:778:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level7:779:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level7:780:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level7:781:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level7:785:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level7:786:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level7:787:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level7:788:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level8:950:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level8:1022:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level8:1026:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level8:1032:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level8:1039:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level8:1049:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level8:1050:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level8:1051:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level8:1052:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level8:1056:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level8:1057:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level8:1058:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level8:1059:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level9:762:m_Text",
+    "source": "•  paus  •",
+    "before": "•  пауза  •",
+    "target": "•  пауза  •"
+  },
+  {
+    "id": "level9:823:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level9:827:m_Text",
+    "source": "res",
+    "before": "прод.",
+    "target": "прод."
+  },
+  {
+    "id": "level9:833:m_Text",
+    "source": "•  REST4RT [R or RB]  •",
+    "before": "•  З4НОВО [R or RB]  •",
+    "target": "•  З4НОВО [R or RB]  •"
+  },
+  {
+    "id": "level9:837:m_Text",
+    "source": "•  LIF3 ADVICE [L or LB]  •",
+    "before": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •",
+    "target": "•  ЖИЗН3ННЫЙ СОВЕТ [L or LB]  •"
+  },
+  {
+    "id": "level9:847:m_Text",
+    "source": "rest",
+    "before": "проп.",
+    "target": "проп."
+  },
+  {
+    "id": "level9:848:m_Text",
+    "source": "ext",
+    "before": "меню",
+    "target": "меню"
+  },
+  {
+    "id": "level9:849:m_Text",
+    "source": "mus",
+    "before": "муз.",
+    "target": "муз."
+  },
+  {
+    "id": "level9:850:m_Text",
+    "source": "snd",
+    "before": "звук",
+    "target": "звук"
+  },
+  {
+    "id": "level9:855:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level9:856:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level9:857:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  },
+  {
+    "id": "level9:858:m_Text",
+    "source": "High",
+    "before": "Громко",
+    "target": "Громко"
+  }
+]

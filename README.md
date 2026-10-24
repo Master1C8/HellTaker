@@ -14,13 +14,23 @@ Independent review, full resource
 composition and native acceptance remain separate pending gates.
 The all-locale build receipt is `evidence/all-locales-draft-build-verification-2026-10-24.json`.
 It compares current table payloads to authored targets and binds native serialization
-receipts to unchanged inputs. Russian retains separate historical table and initial-UI
-review evidence; reconcile its expanded-scope special decisions and immutable editorial
-closure next. Complete draft coverage does not establish full-scope editorial acceptance.
+receipts to unchanged inputs. Russian full-scope author coverage is now reconciled from verified 516-ID dialogue
+evidence and 453 actual UI reads. The new 757-ID independent closure retains all 238
+prior pending IDs. Complete draft coverage does not establish editorial acceptance.
 When producing a locale receipt, verify its declared locale and exact locale-specific
 glossary/input paths against the actual table/native artifact locale as well as hashes.
 Regression: a copied `sr` receipt used for `sw` must fail even if every Serbian hash is
 internally valid. Regenerate the receipt from the verified Swahili artifacts before commit.
+
+The current independent-review queue is `evidence/independent-review-queue-2026-10-24-001.json`:
+all 30 pinned closures, 24,458 pending review occurrences. Twenty earlier generator
+bindings were refreshed using the current command; old immutable files remain. All
+20 ID/component/review-row sets are byte-identical, with only empty native/Credits
+context fields added. See `evidence/all-locales-review-closure-refresh-2026-10-24.json`.
+After a closure-generator change, regenerate dependent sets into new directories,
+compare exact IDs/components and input hashes, then update the queue. Regression:
+old generator hashes must not silently pass as current evidence merely because the
+pending counts match; retain prior evidence and account for every added/removed ID.
 
 Japanese now has complete 969-occurrence author coverage and verified static
 table/native-UI builds. Seven bounded semantic groups produced eight corrections;
