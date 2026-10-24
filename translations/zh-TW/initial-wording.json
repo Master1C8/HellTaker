@@ -1,0 +1,37 @@
+{
+  "locale": "zh-TW",
+  "sourceManifestSha256": "3eccc28b44ffff7ddc34046d25974ea1992fcbafaff345531d986b5310459c9a",
+  "glossarySha256": "84135f91288c1c354f1831c91530248e681a1f68a513f6188732cf78b262bad3",
+  "wording": {
+    "Chapter II - The Love-Starved Demon": "第II章 - 缺愛惡魔",
+    "•  paus  •": "•  暫停  •",
+    "High": "高",
+    "res": "繼續",
+    "•  REST4RT [R or RB]  •": "•  重新開始 [R or RB]  •",
+    "•  LIF3 ADVICE [L or LB]  •": "•  人生建議 [L or LB]  •",
+    "rest": "略過",
+    "ext": "主選單",
+    "mus": "音樂",
+    "snd": "音效",
+    "XX. Chains of X": "XX. X之鏈"
+  },
+  "decisions": {
+    "initialTitle": "Initial Love-Starved becomes lacking affection, explicitly distinct from approved runtime lustful epithet.",
+    "placeholders": "Verified native res/rest/ext consumers become resume/skip/main menu; all 150 High duplicates use the same high-volume label.",
+    "leet": "Only the two classified Latin letter/digit jokes use explicit natural Traditional Chinese target-bound adaptations; controls and real quantities stay exact.",
+    "protected": "All 331 protected fields and Roman II/XX/X retained; font/layout/native acceptance pending."
+  },
+  "leetAdaptations": {
+    "•  REST4RT [R or RB]  •": {
+      "status": "author-reviewed",
+      "target": "•  重新開始 [R or RB]  •",
+      "reason": "Classified Latin letter/digit joke has no natural counterpart in this approved Chinese label. Retain exact reviewed meaning and original controls; this placeholder is not a quantity or puzzle code."
+    },
+    "•  LIF3 ADVICE [L or LB]  •": {
+      "status": "author-reviewed",
+      "target": "•  人生建議 [L or LB]  •",
+      "reason": "Classified Latin letter/digit joke has no natural counterpart in this approved Chinese label. Retain exact reviewed meaning and original controls; this placeholder is not a quantity or puzzle code."
+    }
+  },
+  "editorial": "Author-reviewed wording; independent and native acceptance pending."
+}

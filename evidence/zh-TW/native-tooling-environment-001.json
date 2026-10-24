@@ -1,0 +1,18 @@
+{
+  "reason": "The historical cross-project .venv-localization interpreter was absent; restored pinned UnityPy in the canonical Helltaker project.",
+  "pythonAndUnityPy": [
+    "3.14.6 (main, Aug  4 2026, 19:23:56) [Clang 22.1.3 ]",
+    "1.25.4"
+  ],
+  "requirements": "requirements-native.lock",
+  "requirementsSha256": "0a6035d793f951b0925e39008d13a6fde21739bf894d83d4d5995a046dbf54cb",
+  "installation": "uv venv --python 3.14.6 .venv-localization; uv pip install --python .venv-localization/bin/python -r requirements-native.lock",
+  "validation": {
+    "unitCommand": ".venv-localization/bin/python -m unittest tests.test_initial_text_patch -v",
+    "unitTestsPassed": 2,
+    "boundary": "Exact native text replacement, overlap in both directions, protected prefix and wrong-source rejection; synthetic UI fields, not gameplay.",
+    "realAssets": "build/zh-TW-initial-ui-draft-001/report.json verifies all 735 native fields and byte-exact unselected objects"
+  },
+  "gameLaunched": false,
+  "sourceWrites": false
+}

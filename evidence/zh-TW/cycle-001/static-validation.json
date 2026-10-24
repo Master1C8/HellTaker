@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "tablePack": {
+    "path": "build/zh-TW-full-text-draft-001",
+    "verification": "python3 -m helltaker_localization verify build/zh-TW-full-text-draft-001",
+    "files": 47,
+    "status": "passed",
+    "manifestPath": "build/zh-TW-full-text-draft-001/pack.json",
+    "manifestSha256": "1f091542b435b12ca29179ad1b0f95d39f59569bfe89b6ccbf2614293b74fd6c"
+  },
+  "nativeReceipt": "evidence/zh-TW/initial-ui-draft-001.json",
+  "nativeReceiptSha256": "3c929db392ed3731ea77c24a57599ddf2782f76d226375c7a3a1177e56ee6e1e",
+  "nativeEnvironment": {
+    "path": "evidence/zh-TW/native-tooling-environment-001.json",
+    "sha256": "32310dd52196784495ad8dd4c50267c9ea0114c4aa955aaf5c18ae7800a978c8"
+  },
+  "closure": {
+    "coverage": 969,
+    "changed": 8,
+    "pending": 809,
+    "manifestSha256": "1c73b77fbddf04f8ecb225888635cf523d1db53e9d0ed0fdab95f3121cde7794"
+  },
+  "boundaries": [
+    "Compile complete authored targets against source and approved glossary",
+    "Build and verify 47 UTF-16 tables with protected rows exact",
+    "Roundtrip 404 native display changes and 331 protected values; all unselected objects byte-exact",
+    "Reconcile seven author semantic groups to 969 unique rows and eight exact corrections",
+    "Restored project-local environment passed two native text-replacement tests; synthetic field tests do not establish gameplay"
+  ],
+  "gameLaunched": false,
+  "gameWrites": false,
+  "texturesChanged": false
+}

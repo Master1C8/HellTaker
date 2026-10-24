@@ -1,0 +1,34 @@
+{
+  "locale": "zh-TW",
+  "status": "complete author semantic review for bounded special-preparation group; not independent acceptance",
+  "reviewedCount": 17,
+  "reviewedIds": [
+    "local/m.json:L0001",
+    "local/m.json:L0024",
+    "local/m.json:L0025",
+    "local/m.json:L0026",
+    "local/m.json:L0027",
+    "local/m.json:L0028",
+    "local/m.json:L0029",
+    "local/m.json:L0030",
+    "local/m.json:L0031",
+    "localHM/hm_m.json:L0004",
+    "localHM/hm_m.json:L0005",
+    "localHM/hm_m.json:L0006",
+    "localHM/hm_m.json:L0007",
+    "localHM/hm_m.json:L0008",
+    "localHM/hm_m.json:L0009",
+    "localHM/hm_m.json:L0010",
+    "localHM/hm_m.json:L0013"
+  ],
+  "reviewedRowsSha256": "4d6fc07c84abfb3e76354f249d7599ba770a0ad1c6cb1d9e3ae91ba2995ba781",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "glossarySha256": "84135f91288c1c354f1831c91530248e681a1f68a513f6188732cf78b262bad3",
+  "findings": [],
+  "notes": [
+    "Read all 17 ordinary version/credits/thanks source/target rows after the 15-case gate.",
+    "The version label identifies the Traditional Chinese pack; Latin contributor/work names, precise URLs and every track title remain intact. Only credit roles/connectives/thanks are localized.",
+    "No objective correction found. Complete author semantic coverage remains distinct from independent or release acceptance."
+  ],
+  "finalTargetSha256": "e8daec6baf8aa17b103fb983638266c82eb950da4aecc3213e26a26da4562127"
+}
