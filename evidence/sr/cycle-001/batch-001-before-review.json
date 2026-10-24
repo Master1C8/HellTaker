@@ -1,0 +1,812 @@
+[
+  {
+    "id": "local/1.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Пандемоника, Уморна демонка  •"
+  },
+  {
+    "id": "local/10_az.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  Азазел, Радознали анђео  •"
+  },
+  {
+    "id": "local/10_ce.json:L0001",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  Кербер, Трострука демонка  •"
+  },
+  {
+    "id": "local/10_ed.json:L0001",
+    "source": "•  Police  •",
+    "target": "•  Полиција  •"
+  },
+  {
+    "id": "local/10_ju.json:L0001",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  Џастис, Кул демонка  •"
+  },
+  {
+    "id": "local/10_lu.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  Луцифер, Извршна директорка Пакла  •"
+  },
+  {
+    "id": "local/10_ma.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  Малина, Кисела демонка  •"
+  },
+  {
+    "id": "local/10_mo.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  Модеус, Похотна демонка  •"
+  },
+  {
+    "id": "local/10_pm.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Пандемоника, Уморна демонка  •"
+  },
+  {
+    "id": "local/10_pm.json:L0002",
+    "source": "•  Pandemonica, the Sadistic Demon  •",
+    "target": "•  Пандемоника, Садистичка демонка  •"
+  },
+  {
+    "id": "local/10_xx.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  Џаџмент, Врховна тужитељка  •"
+  },
+  {
+    "id": "local/10_zd.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  Здрада, Демонка Кучка  •"
+  },
+  {
+    "id": "local/11.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  Луцифер, Извршна директорка Пакла  •"
+  },
+  {
+    "id": "local/11.json:L0002",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  Џастис, Кул демонка  •"
+  },
+  {
+    "id": "local/11.json:L0003",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "target": "•  Велзевул, Велика Мува  •"
+  },
+  {
+    "id": "local/11_1.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "target": "•  Велзевул, Велика Мува  •"
+  },
+  {
+    "id": "local/1h.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "target": "•  Велзевул, Велика Мува  •"
+  },
+  {
+    "id": "local/2.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  Модеус, Похотна демонка  •"
+  },
+  {
+    "id": "local/2h.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Пандемоника, Уморна демонка  •"
+  },
+  {
+    "id": "local/3.json:L0001",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  Кербер, Трострука демонка  •"
+  },
+  {
+    "id": "local/3h.json:L0001",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  Модеус, Похотна демонка  •"
+  },
+  {
+    "id": "local/3h.json:L0002",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Пандемоника, Уморна демонка  •"
+  },
+  {
+    "id": "local/4.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  Малина, Кисела демонка  •"
+  },
+  {
+    "id": "local/4h.json:L0001",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Пандемоника, Уморна демонка  •"
+  },
+  {
+    "id": "local/4h.json:L0002",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  Кербер, Трострука демонка  •"
+  },
+  {
+    "id": "local/5.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  Здрада, Демонка Кучка  •"
+  },
+  {
+    "id": "local/5h.json:L0001",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  Малина, Кисела демонка  •"
+  },
+  {
+    "id": "local/5h.json:L0002",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  Кербер, Трострука демонка  •"
+  },
+  {
+    "id": "local/6.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  Азазел, Радознали анђео  •"
+  },
+  {
+    "id": "local/6h.json:L0001",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  Здрада, Демонка Кучка  •"
+  },
+  {
+    "id": "local/6h.json:L0002",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  Малина, Кисела демонка  •"
+  },
+  {
+    "id": "local/6h.json:L0003",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Пандемоника, Уморна демонка  •"
+  },
+  {
+    "id": "local/7.json:L0001",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  Џастис, Кул демонка  •"
+  },
+  {
+    "id": "local/7h.json:L0001",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  Азазел, Радознали анђео  •"
+  },
+  {
+    "id": "local/7h.json:L0002",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  Модеус, Похотна демонка  •"
+  },
+  {
+    "id": "local/8.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  Луцифер, Извршна директорка Пакла  •"
+  },
+  {
+    "id": "local/9.json:L0001",
+    "source": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "local/9.json:L0002",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  Џаџмент, Врховна тужитељка  •"
+  },
+  {
+    "id": "local/9_1.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  Џаџмент, Врховна тужитељка  •"
+  },
+  {
+    "id": "local/9_1.json:L0002",
+    "source": "•  Pandemonica, the Tired Demon  •",
+    "target": "•  Пандемоника, Уморна демонка  •"
+  },
+  {
+    "id": "local/9_1.json:L0003",
+    "source": "•  Cerberus, the Triple Demon  •",
+    "target": "•  Кербер, Трострука демонка  •"
+  },
+  {
+    "id": "local/9_1.json:L0004",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  Луцифер, Извршна директорка Пакла  •"
+  },
+  {
+    "id": "local/9_2.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  Џаџмент, Врховна тужитељка  •"
+  },
+  {
+    "id": "local/9_2.json:L0002",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  Луцифер, Извршна директорка Пакла  •"
+  },
+  {
+    "id": "local/9_2.json:L0003",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  Џастис, Кул демонка  •"
+  },
+  {
+    "id": "local/9_2.json:L0004",
+    "source": "•  Azazel, the Curious Angel  •",
+    "target": "•  Азазел, Радознали анђео  •"
+  },
+  {
+    "id": "local/9_3.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  Џаџмент, Врховна тужитељка  •"
+  },
+  {
+    "id": "local/9_3.json:L0002",
+    "source": "•  Modeus, the Lustful Demon  •",
+    "target": "•  Модеус, Похотна демонка  •"
+  },
+  {
+    "id": "local/9_3.json:L0003",
+    "source": "•  Malina, the Sour Demon  •",
+    "target": "•  Малина, Кисела демонка  •"
+  },
+  {
+    "id": "local/9_3.json:L0004",
+    "source": "•  Zdrada, the Bitch Demon  •",
+    "target": "•  Здрада, Демонка Кучка  •"
+  },
+  {
+    "id": "local/9_4.json:L0001",
+    "source": "•  Judgement, the High Prosecutor  •",
+    "target": "•  Џаџмент, Врховна тужитељка  •"
+  },
+  {
+    "id": "local/9h.json:L0001",
+    "source": "•  Lucifer, the CEO of Hell  •",
+    "target": "•  Луцифер, Извршна директорка Пакла  •"
+  },
+  {
+    "id": "local/9h.json:L0002",
+    "source": "•  Justice, the Awesome Demon  •",
+    "target": "•  Џастис, Кул демонка  •"
+  },
+  {
+    "id": "local/m1.json:L0001",
+    "source": "•  Beelzebub, The Great Fly  •",
+    "target": "•  Велзевул, Велика Мува  •"
+  },
+  {
+    "id": "localHM/hm_0.json:L0001",
+    "source": "Would you prefer to start from the beginning?",
+    "target": "Желиш ли да почнем од почетка?"
+  },
+  {
+    "id": "localHM/hm_0.json:L0002",
+    "source": "Or shall I proceed to the later stages of the story?",
+    "target": "Или да пређем на касније делове приче?"
+  },
+  {
+    "id": "localHM/hm_0.json:L0003",
+    "source": "It starts like most tales do.",
+    "target": "Почиње као већина прича."
+  },
+  {
+    "id": "localHM/hm_0.json:L0004",
+    "source": "The protagonist wakes up one day with a dream.",
+    "target": "Једног дана, главни јунак се буди са сном."
+  },
+  {
+    "id": "localHM/hm_0.json:L0005",
+    "source": "But it is a feverish nightmare.",
+    "target": "Али то је грозничава ноћна мора."
+  },
+  {
+    "id": "localHM/hm_0.json:L0006",
+    "source": "His body and mind are no longer his own.",
+    "target": "Његово тело и ум више му не припадају."
+  },
+  {
+    "id": "localHM/hm_1.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  Лормастер, Демонка науке  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  Луцифер, Демонка служавка  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0003",
+    "source": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_1.json:L0004",
+    "source": "Another one's awake! And such a handsome specimen at that.",
+    "target": "Још један се пробудио! И то какав згодан примерак."
+  },
+  {
+    "id": "localHM/hm_1.json:L0005",
+    "source": "Are you the one who did this to me? Explain yourself at once!",
+    "target": "Ти си ми ово урадила? Одмах да си објаснила!"
+  },
+  {
+    "id": "localHM/hm_1.json:L0006",
+    "source": "I'm trying to create a perfect fusion between human and demon.",
+    "target": "Покушавам да створим савршен спој човека и демона."
+  },
+  {
+    "id": "localHM/hm_1.json:L0007",
+    "source": "Let's put that delicious body through the next trial, shall we?",
+    "target": "Хајде да то сласно тело ставимо на следећу пробу, може?"
+  },
+  {
+    "id": "localHM/hm_1.json:L0008",
+    "source": "Begin phase 2, Lucy.",
+    "target": "Покрени фазу 2, Луси."
+  },
+  {
+    "id": "localHM/hm_1.json:L0009",
+    "source": "As you wish, Loremaster.",
+    "target": "Како желите, Лормастер."
+  },
+  {
+    "id": "localHM/hm_2.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  Лормастер, Демонка науке  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  Луцифер, Демонка служавка  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0003",
+    "source": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_2.json:L0004",
+    "source": "Mortality rate of the next trial is quite brutal. But don't worry, I have high hopes for you.",
+    "target": "Смртност на следећој проби прилично је сурова. Али не брини, полажем велике наде у тебе."
+  },
+  {
+    "id": "localHM/hm_2.json:L0005",
+    "source": "Enough of this! Release me or I'll show you how REAL suffering looks like!",
+    "target": "Доста је било! Ослободи ме или ћу ти показати како изгледа ПРАВА патња!"
+  },
+  {
+    "id": "localHM/hm_2.json:L0006",
+    "source": "According to data, you are Subject 66 of the 6th experimental batch. That's very promising.",
+    "target": "Према подацима, ти си Субјект 66 из 6. експерименталне серије. То много обећава."
+  },
+  {
+    "id": "localHM/hm_2.json:L0007",
+    "source": "Triple six. Yes. There is power in such numbers. If anyone can pass my examination, it's you.",
+    "target": "Три шестице. Да. У таквим бројевима лежи моћ. Ако ико може да положи мој испит, то си ти."
+  },
+  {
+    "id": "localHM/hm_2.json:L0008",
+    "source": "Permission to speak, Loremaster?",
+    "target": "Дозвола да говорим, Лормастер?"
+  },
+  {
+    "id": "localHM/hm_2.json:L0009",
+    "source": "Yes, Lucy? What is it?",
+    "target": "Да, Луси? Шта је било?"
+  },
+  {
+    "id": "localHM/hm_2.json:L0010",
+    "source": "Subject 66 died yesterday. This is Subject 67.",
+    "target": "Субјект 66 је умро јуче. Ово је Субјект 67."
+  },
+  {
+    "id": "localHM/hm_2.json:L0011",
+    "source": "Why, thank you for ruining my hopes.",
+    "target": "Баш ти хвала што си ми срушила све наде."
+  },
+  {
+    "id": "localHM/hm_3.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  Лормастер, Демонка науке  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  Луцифер, Демонка служавка  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0003",
+    "source": "•  Subject 67  •",
+    "target": "•  Субјект 67  •"
+  },
+  {
+    "id": "localHM/hm_3.json:L0004",
+    "source": "Still alive, Subject not-66?",
+    "target": "Још си жив, Субјекте не-66?"
+  },
+  {
+    "id": "localHM/hm_3.json:L0005",
+    "source": "I'm coming for you, and if you think your toys will stop me, you're severely mistaken!",
+    "target": "Долазим по тебе, а ако мислиш да ће ме твоје играчке зауставити, грдно се вараш!"
+  },
+  {
+    "id": "localHM/hm_3.json:L0006",
+    "source": "Sure, whatever. Since your chances of survival are astronomically low, I might as well share with you a secret...",
+    "target": "Да, да, како год. Пошто су ти шансе да преживиш астрономски мале, могу и да ти откријем једну тајну..."
+  },
+  {
+    "id": "localHM/hm_3.json:L0007",
+    "source": "You see, I'm not a real demon. I'm actually an angel.",
+    "target": "Видиш, ја нисам права демонка. Заправо сам анђео."
+  },
+  {
+    "id": "localHM/hm_3.json:L0008",
+    "source": "My research project required me to disguise as a demon and climb to the top of hell's hierarchy.",
+    "target": "Мој истраживачки пројекат захтевао је да се прерушим у демонку и попнем на врх паклене хијерархије."
+  },
+  {
+    "id": "localHM/hm_3.json:L0009",
+    "source": "You'd be surprised how easy taking hell over turned out to be.",
+    "target": "Изненадио би се колико је лако било преузети Пакао."
+  },
+  {
+    "id": "localHM/hm_3.json:L0010",
+    "source": "They've underestimated my curiosity. Isn't that right, Lucy?",
+    "target": "Потцениле су моју радозналост. Зар не, Луси?"
+  },
+  {
+    "id": "localHM/hm_3.json:L0011",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "localHM/hm_4.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  Лормастер, Демонка науке  •"
+  },
+  {
+    "id": "localHM/hm_4.json:L0002",
+    "source": "•  Subject 67  •",
+    "target": "•  Субјект 67  •"
+  },
+  {
+    "id": "localHM/hm_4.json:L0003",
+    "source": "I've committed countless atrocities, true. But it was all in the name of science.",
+    "target": "Починила сам безброј злодела, истина. Али све у име науке."
+  },
+  {
+    "id": "localHM/hm_4.json:L0004",
+    "source": "So that all sin can be analysed, documented and archived... Maybe even cured one day...",
+    "target": "Да би се сваки грех могао анализирати, документовати и архивирати... Можда једног дана и излечити..."
+  },
+  {
+    "id": "localHM/hm_4.json:L0005",
+    "source": "That's what makes angels different from demons. Motivation behind actions.",
+    "target": "По томе се анђели разликују од демона. По мотивима који стоје иза поступака."
+  },
+  {
+    "id": "localHM/hm_4.json:L0006",
+    "source": "Keep talking to yourself, fiend. I'll have my hands around your neck soon enough.",
+    "target": "Само ти причај сама са собом, наказо. Ускоро ћу ти стећи руке око врата."
+  },
+  {
+    "id": "localHM/hm_4.json:L0007",
+    "source": "You don't believe I'm an angel, do you?",
+    "target": "Не верујеш да сам анђео, зар не?"
+  },
+  {
+    "id": "localHM/hm_4.json:L0008",
+    "source": "I'd show you my halo... If only I knew where have I put it.",
+    "target": "Показала бих ти свој ореол... Само кад бих знала где сам га ставила."
+  },
+  {
+    "id": "localHM/hm_4.json:L0009",
+    "source": "Wait a moment... Didn't I-",
+    "target": "Чекај мало... Зар нисам-"
+  },
+  {
+    "id": "localHM/hm_4.json:L0010",
+    "source": "No, no, no! That's impossible. I must have left it in my other coat.",
+    "target": "Не, не, не! То је немогуће. Сигурно ми је остао у другом мантилу."
+  },
+  {
+    "id": "localHM/hm_4.json:L0011",
+    "source": "The next test is particularly sadistic. Have fun.",
+    "target": "Следећи тест је нарочито садистички. Уживај."
+  },
+  {
+    "id": "localHM/hm_5.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  Лормастер, Демонка науке  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  Луцифер, Демонка служавка  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0003",
+    "source": "•  Subject 67  •",
+    "target": "•  Субјект 67  •"
+  },
+  {
+    "id": "localHM/hm_5.json:L0004",
+    "source": "Well, I'll be damned! You are pretty good for a non-66 number. This is A+ material so far.",
+    "target": "Е, нек сам проклета! Прилично си добар за број који није 66. Засад је ово за A+."
+  },
+  {
+    "id": "localHM/hm_5.json:L0005",
+    "source": "You do realise I can always skip puzzles from the menu, right?",
+    "target": "Знаш да увек могу да прескочим загонетке преко менија, зар не?"
+  },
+  {
+    "id": "localHM/hm_5.json:L0006",
+    "source": "It almost feels like I'm young again. Naive angel student writing a thesis on modern sin.",
+    "target": "Скоро да се опет осећам младо. Наивна студенткиња анђео која пише дисертацију о Савременом греху."
+  },
+  {
+    "id": "localHM/hm_5.json:L0007",
+    "source": "Of course, by now, I have completed exhaustive research on all the sins in recorded history. Ten times over.",
+    "target": "Наравно, до сада сам исцрпно истражила све грехе у забележеној историји. Десет пута."
+  },
+  {
+    "id": "localHM/hm_5.json:L0008",
+    "source": "Yet, at the sight of anything mildly suggestive, she's still sweating like a thirsty adolescent.",
+    "target": "А ипак, чим види нешто иоле голицаво, још се зноји као напаљена тинејџерка."
+  },
+  {
+    "id": "localHM/hm_5.json:L0009",
+    "source": "Lucy, please. I told you to ask for permission before you mock me.",
+    "target": "Луси, молим те. Рекла сам ти да тражиш дозволу пре него што ми се ругаш."
+  },
+  {
+    "id": "localHM/hm_6.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  Лормастер, Демонка науке  •"
+  },
+  {
+    "id": "localHM/hm_6.json:L0002",
+    "source": "•  Subject 67  •",
+    "target": "•  Субјект 67  •"
+  },
+  {
+    "id": "localHM/hm_6.json:L0003",
+    "source": "My heavens, I can't believe this. You've actually reached the final phase. No other subject got this far.",
+    "target": "За име небеса, не могу да верујем. Стварно си стигао до завршне фазе. Ниједан други субјект није догурао довде."
+  },
+  {
+    "id": "localHM/hm_6.json:L0004",
+    "source": "We have apple pies. Do you like apple pies? Pass this last trial and you can have all the apple pies!",
+    "target": "Имамо пите од јабука. Волиш ли пите од јабука? Прођи ову последњу пробу и све пите од јабука су твоје!"
+  },
+  {
+    "id": "localHM/hm_6.json:L0005",
+    "source": "Is there any other reward you'd like? Just name it and it's yours!",
+    "target": "Желиш ли још неку награду? Само реци и твоја је!"
+  },
+  {
+    "id": "localHM/hm_6.json:L0006",
+    "source": "I'll take from you everything you hold dear. I think I'll start with your smug little demon maid.",
+    "target": "Одузећу ти све до чега ти је стало. Мислим да ћу почети од твоје самозадовољне мале демонке служавке."
+  },
+  {
+    "id": "localHM/hm_6.json:L0007",
+    "source": "Oh! I can see you know what's good in life!",
+    "target": "О! Видим да знаш шта ваља у животу!"
+  },
+  {
+    "id": "localHM/hm_6.json:L0008",
+    "source": "I can confirm that Lucy is the absolute best there is.",
+    "target": "Могу да потврдим да је Луси најбоља која постоји."
+  },
+  {
+    "id": "localHM/hm_6.json:L0009",
+    "source": "She's smart, diligent and tries to assassinate me only twice a week.",
+    "target": "Паметна је, вредна и покушава да ме убије само двапут недељно."
+  },
+  {
+    "id": "localHM/hm_6.json:L0010",
+    "source": "And don't even get me started on the quality of her pancakes.",
+    "target": "А о квалитету њених палачинки да и не говорим."
+  },
+  {
+    "id": "localHM/hm_6.json:L0011",
+    "source": "But I'm afraid you can't have her. I'd never give away my best girl.",
+    "target": "Али бојим се да њу не можеш добити. Никад не бих дала своју најбољу девојку."
+  },
+  {
+    "id": "localHM/hm_7.json:L0001",
+    "source": "•  Loremaster, the Science Demon  •",
+    "target": "•  Лормастер, Демонка науке  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0002",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  Луцифер, Демонка служавка  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0003",
+    "source": "•  Justice, the Apple Pie Demon  •",
+    "target": "•  Џастис, Демонка пите од јабука  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0004",
+    "source": "•  Subject 67  •",
+    "target": "•  Субјект 67  •"
+  },
+  {
+    "id": "localHM/hm_7.json:L0005",
+    "source": "You passed.",
+    "target": "Положио си."
+  },
+  {
+    "id": "localHM/hm_7.json:L0006",
+    "source": "We've finally done it.",
+    "target": "Коначно смо успеле."
+  },
+  {
+    "id": "localHM/hm_7.json:L0007",
+    "source": "We've successfully committed sin against creation itself.",
+    "target": "Успешно смо починиле грех против самог стварања."
+  },
+  {
+    "id": "localHM/hm_7.json:L0008",
+    "source": "Fantastic. Now move to the part where you surrender the apple pies, will you?",
+    "target": "Фантастично. А сад пређи на део у ком предајеш пите од јабука, хоћеш?"
+  },
+  {
+    "id": "localHM/hm_7.json:L0009",
+    "source": "Those apple pies I promised you? We got a bit too excited and already ate them.",
+    "target": "Оне пите од јабука које сам ти обећала? Мало смо се занеле па смо их већ појеле."
+  },
+  {
+    "id": "localHM/hm_7.json:L0010",
+    "source": "And when I say \"we\", I mean Lucy.",
+    "target": "А кад кажем „ми“, мислим на Луси."
+  },
+  {
+    "id": "localHM/hm_7.json:L0011",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "localHM/hm_7.json:L0012",
+    "source": "You'll have to wait until our chief apple pie scientist makes more.",
+    "target": "Мораћеш да сачекаш да наша главна научница за пите од јабука направи још."
+  },
+  {
+    "id": "localHM/hm_7.json:L0013",
+    "source": "Apple pie's ready!",
+    "target": "Пита од јабука је готова!"
+  },
+  {
+    "id": "localHM/hm_7.json:L0014",
+    "source": "Speak of the devil. Justice is a blessing that keeps on giving.",
+    "target": "Ми о ђаволу. Џастис је благослов који не престаје да дарује."
+  },
+  {
+    "id": "localHM/hm_7.json:L0015",
+    "source": "I couldn't say it better.",
+    "target": "Не бих то могла боље да кажем."
+  },
+  {
+    "id": "localHM/hm_7.json:L0016",
+    "source": "Oh shucks, you guys.",
+    "target": "Ма немојте, људи."
+  },
+  {
+    "id": "localHM/hm_7.json:L0017",
+    "source": "I hope you choke on them, you crazy witches!",
+    "target": "Дабогда се задавиле њима, луде вештице!"
+  },
+  {
+    "id": "localHM/hm_7.json:L0018",
+    "source": "Here's your apple pie. You deserved it.",
+    "target": "Ево твоје пите од јабука. Заслужио си је."
+  },
+  {
+    "id": "localHM/hm_7.json:L0019",
+    "source": "Lucy, be a dear and fetch us some coffee too.",
+    "target": "Луси, буди срце па нам донеси и мало кафе."
+  },
+  {
+    "id": "localHM/hm_7.json:L0020",
+    "source": "Subject 67, you are the first healthy and stable example of a new species of demon.",
+    "target": "Субјекте 67, ти си први здрав и стабилан примерак нове врсте демона."
+  },
+  {
+    "id": "localHM/hm_7.json:L0021",
+    "source": "You have no idea how much we can learn from you.",
+    "target": "Немаш појма колико можемо да научимо од тебе."
+  },
+  {
+    "id": "localHM/hm_7.json:L0022",
+    "source": "And I want to learn EVERYTHING.",
+    "target": "А ја желим да научим СВЕ."
+  },
+  {
+    "id": "localHM/hm_8.json:L0001",
+    "source": "•  Lucifer, the Maid Demon  •",
+    "target": "•  Луцифер, Демонка служавка  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0002",
+    "source": "•  Subject 67  •",
+    "target": "•  Субјект 67  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0003",
+    "source": "•  ???  •",
+    "target": "•  ???  •"
+  },
+  {
+    "id": "localHM/hm_8.json:L0004",
+    "source": "There you go.",
+    "target": "Ето тако."
+  },
+  {
+    "id": "localHM/hm_8.json:L0005",
+    "source": "Now you look like a proper handsome demon.",
+    "target": "Сад изгледаш као прави згодни демон."
+  },
+  {
+    "id": "localHM/hm_8.json:L0006",
+    "source": "Do you find my humiliation amusing, wretched imp?",
+    "target": "Забавља те моје понижење, бедна ђаволице?"
+  },
+  {
+    "id": "localHM/hm_8.json:L0007",
+    "source": "Oh, come now. It looks good on you. Honest.",
+    "target": "Ма хајде. Добро ти стоји. Искрено."
+  },
+  {
+    "id": "localHM/hm_8.json:L0008",
+    "source": "Not like you have much choice in how to dress. You're property of our little \"angel\" now.",
+    "target": "Као да баш имаш избора шта ћеш да обучеш. Сад си власништво нашег малог „анђела“."
+  },
+  {
+    "id": "localHM/hm_8.json:L0009",
+    "source": "Just like all of hell, actually. It's a bloody disgrace.",
+    "target": "Као и цео Пакао, заправо. Јебена срамота."
+  },
+  {
+    "id": "localHM/hm_8.json:L0010",
+    "source": "One day I'll have my crown back. Mark my words.",
+    "target": "Једног дана вратићу своју круну. Запамти шта сам рекла."
+  },
+  {
+    "id": "localHM/hm_8.json:L0011",
+    "source": "I wonder, though. When the time comes... Will you side with me, or will you side with her?",
+    "target": "Али питам се. Кад дође време... Хоћеш ли стати уз мене или уз њу?"
+  },
+  {
+    "id": "localHM/hm_8.json:L0012",
+    "source": "...",
+    "target": "..."
+  },
+  {
+    "id": "localHM/hm_8.json:L0013",
+    "source": "She knows me well. But she does not know you.",
+    "target": "Мене добро познаје. Али тебе не познаје."
+  },
+  {
+    "id": "localHM/hm_8.json:L0014",
+    "source": "You can be unpredictable, and therefore, useful.",
+    "target": "Можеш да будеш непредвидив, а самим тим и користан."
+  },
+  {
+    "id": "localHM/hm_8.json:L0015",
+    "source": "Think about what I said, okay?",
+    "target": "Размисли о ономе што сам рекла, важи?"
+  },
+  {
+    "id": "localHM/hm_8.json:L0016",
+    "source": "You remind me of a man I once knew.",
+    "target": "Подсећаш ме на човека кога сам некад познавала."
+  },
+  {
+    "id": "localHM/hm_8.json:L0017",
+    "source": "I wonder how he's doing these days.",
+    "target": "Питам се како је ових дана."
+  },
+  {
+    "id": "localHM/hm_8.json:L0018",
+    "source": "THE END",
+    "target": "КРАЈ"
+  }
+]
