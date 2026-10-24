@@ -179,7 +179,7 @@
       "/Users/antonkrutov/.codex/skills/vn-localization/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237"
     }
   },
-  "activeWork": "27 locales have complete 969-occurrence author drafts and verified static table/initial-UI components, including Greek. Continue 3 unstarted locales, beginning with bg. Independent review, full font/shaping/layout composition, combined packaging and native acceptance remain pending. No textures or native launches.",
+  "activeWork": "28 locales have complete 969-occurrence author drafts and verified static table/initial-UI components, including Bulgarian. Continue 2 unstarted locales, beginning with sr. Independent review, full font/shaping/layout composition, combined packaging and native acceptance remain pending. No textures or native launches.",
   "glossaryLocaleStatus": {
     "status": "passed",
     "source": "en",
@@ -1915,6 +1915,17 @@
         "editorial": "complete author semantic coverage; independent review pending",
         "runtime": "not-run",
         "release": "not-ready; full Greek glyph/accent/font/style/layout composition pending"
+      },
+      "bg": {
+        "authored": 404,
+        "required": 404,
+        "wording": "translations/bg/initial-wording.json",
+        "target": "translations/bg/initial-translation.json",
+        "staticBuild": "build/bg-initial-ui-draft-001",
+        "evidence": "evidence/bg/initial-ui-draft-001.json",
+        "editorial": "complete author semantic coverage; independent review pending",
+        "runtime": "not-run",
+        "release": "not-ready; full Bulgarian Cyrillic/grave-i/locl/font/layout composition pending"
       }
     }
   },
@@ -1957,11 +1968,11 @@
       "initial": 404,
       "total": 969
     },
-    "currentCoverageReceipt": "evidence/all-locales-static-inventory-2026-10-24-019.json",
+    "currentCoverageReceipt": "evidence/all-locales-static-inventory-2026-10-24-020.json",
     "coverage": {
-      "externalAuthored": 15255,
+      "externalAuthored": 15820,
       "externalRequired": 16950,
-      "initialAuthored": 10908,
+      "initialAuthored": 11312,
       "initialRequired": 12120
     },
     "locales": {
@@ -2666,18 +2677,44 @@
         "independentReviewClosure": "evidence/el/cycle-001/closure/manifest.json",
         "tablePack": "build/el-full-text-draft-001",
         "next": "Continue remaining 3 locales, beginning with bg; finish Greek independent review, full glyph/accent/font/style/layout resources and native acceptance."
+      },
+      "bg": {
+        "processBinding": "processBinding",
+        "stage": "editorial/resources; author draft complete, independent and full Bulgarian resource acceptance pending",
+        "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+        "inventorySha256": "9dce9c641203be08dc3807265e6c4f332f9e937ed12cbad20092bf8d9787e5a8",
+        "glossarySha256": "2bf34c205cdcf159d65bd346909c13d51d52555508c21b7595ed7e94958f6f19",
+        "stages": {
+          "scope": "passed",
+          "probe": "Owner authorized static drafts; prior Bulgarian opening body sample only, no Bulgarian continuation; display role static only, full native acceptance pending",
+          "source": "reuse unchanged shared 969-text-occurrence inventory; original textures preserved",
+          "glossary": "passed author review on matching 72-entry Bulgarian snapshot",
+          "translate-edit": "passed author draft for all 969 visible text occurrences",
+          "editorial": "969-row author semantic coverage; 8 corrections applied; 851-row independent closure pending",
+          "resources": "47-table draft and 30-file initial UI draft verified; all authored text NFC, full Bulgarian Cyrillic/grave-i/locl/font-role/layout composition pending",
+          "package": "separate draft components; final package not ready",
+          "runtime": "not-run for this corpus; authorization withheld",
+          "delivery": "in-progress; no release acceptance"
+        },
+        "wording": "translations/bg/wording.json",
+        "target": "translations/bg/translation.json",
+        "initial": "translations/bg/initial-translation.json",
+        "specialDecisions": "translations/bg/full-text-decisions.json",
+        "semanticReview": "evidence/bg/cycle-001/semantic-review.json",
+        "independentReviewClosure": "evidence/bg/cycle-001/closure/manifest.json",
+        "tablePack": "build/bg-full-text-draft-001",
+        "next": "Continue remaining 2 locales, beginning with sr; finish Bulgarian independent review, full Cyrillic/grave-i/locl/font/layout resources and native acceptance."
       }
     },
     "legacyDialogueEvidence": "dialogueLocalization retains earlier subset-specific evidence; it does not establish menu/settings or full-text release acceptance.",
     "authoringQueue": {
       "existingDialogueNeedingFullScope": [],
       "unstarted": [
-        "bg",
         "sr",
         "sw"
       ],
       "method": "One locale at a time; complete target-bound special decisions before ordinary new UI or dialogue batches.",
-      "nextLocale": "bg"
+      "nextLocale": "sr"
     }
   },
   "validatorRepair": {

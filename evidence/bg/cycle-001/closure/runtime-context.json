@@ -1,0 +1,542 @@
+{
+  "nodes": {
+    "level0:414:dialogueArray[6]": {
+      "talkText": [
+        13,
+        14
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 619
+      },
+      "newSprite": {
+        "fileId": 2,
+        "pathId": 387
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        7
+      ]
+    },
+    "level0:414:dialogueArray[7]": {
+      "talkText": [
+        15,
+        16
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 617
+      },
+      "newSprite": {
+        "fileId": 2,
+        "pathId": 605
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        101
+      ]
+    },
+    "level13:4139:dialogueArray[6]": {
+      "talkText": [
+        10
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 0,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 7,
+        "pathId": 32
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        7
+      ]
+    },
+    "level13:4139:dialogueArray[7]": {
+      "talkText": [
+        -1
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [
+        11,
+        12
+      ],
+      "outcome": [
+        8,
+        8
+      ]
+    },
+    "level13:4139:dialogueArray[8]": {
+      "talkText": [
+        13
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        9
+      ]
+    },
+    "level14:4161:dialogueArray[5]": {
+      "talkText": [
+        8
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        6
+      ]
+    },
+    "level14:4161:dialogueArray[6]": {
+      "talkText": [
+        9
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        7
+      ]
+    },
+    "level14:4161:dialogueArray[7]": {
+      "talkText": [
+        10
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 8,
+        "pathId": 32
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        8
+      ]
+    },
+    "level26:1699:dialogueArray[2]": {
+      "talkText": [
+        4
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        3
+      ]
+    },
+    "level26:1699:dialogueArray[3]": {
+      "talkText": [
+        5
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 1,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 158
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        4
+      ]
+    },
+    "level26:1699:dialogueArray[4]": {
+      "talkText": [
+        6
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 0,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 8,
+        "pathId": 10
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        5
+      ]
+    },
+    "level27:2887:dialogueArray[6]": {
+      "talkText": [
+        10
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 1,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 263
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        7
+      ]
+    },
+    "level27:2887:dialogueArray[7]": {
+      "talkText": [
+        11
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 0,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 8,
+        "pathId": 10
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        8
+      ]
+    },
+    "level27:2887:dialogueArray[8]": {
+      "talkText": [
+        12
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 2,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 247
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        9
+      ]
+    },
+    "level2:706:dialogueArray[2]": {
+      "talkText": [
+        4,
+        5
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        3
+      ]
+    },
+    "level2:706:dialogueArray[3]": {
+      "talkText": [
+        6
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 666,
+      "newChara": {
+        "fileId": 2,
+        "pathId": 170
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        666
+      ]
+    },
+    "level7:749:dialogueArray[1]": {
+      "talkText": [
+        3
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        2
+      ]
+    },
+    "level7:749:dialogueArray[2]": {
+      "talkText": [
+        4
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 1,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 39
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        3
+      ]
+    },
+    "level7:749:dialogueArray[3]": {
+      "talkText": [
+        5
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": 0,
+      "newChara": {
+        "fileId": 3,
+        "pathId": 620
+      },
+      "newSprite": {
+        "fileId": 9,
+        "pathId": 39
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        888
+      ]
+    },
+    "level8:1021:dialogueArray[9]": {
+      "talkText": [
+        12
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        10
+      ]
+    },
+    "level8:1021:dialogueArray[10]": {
+      "talkText": [
+        13
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 7
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 4,
+        "pathId": 41
+      },
+      "animationTime": 0.0,
+      "achiev": "achiev_03",
+      "oneliner": [],
+      "outcome": [
+        11
+      ]
+    },
+    "level8:1021:dialogueArray[11]": {
+      "talkText": [
+        14
+      ],
+      "success": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "name": -1,
+      "newChara": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "newSprite": {
+        "fileId": 0,
+        "pathId": 0
+      },
+      "animationTime": 0.0,
+      "achiev": "",
+      "oneliner": [],
+      "outcome": [
+        777
+      ]
+    }
+  },
+  "fields": {},
+  "credits": {},
+  "note": "Protected original routing/component fields and initial text context; not translated coverage."
+}

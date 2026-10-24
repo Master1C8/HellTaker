@@ -1,0 +1,33 @@
+{
+  "locale": "bg",
+  "status": "complete author semantic review for bounded special-preparation group; not independent acceptance",
+  "reviewedCount": 17,
+  "reviewedIds": [
+    "local/m.json:L0001",
+    "local/m.json:L0024",
+    "local/m.json:L0025",
+    "local/m.json:L0026",
+    "local/m.json:L0027",
+    "local/m.json:L0028",
+    "local/m.json:L0029",
+    "local/m.json:L0030",
+    "local/m.json:L0031",
+    "localHM/hm_m.json:L0004",
+    "localHM/hm_m.json:L0005",
+    "localHM/hm_m.json:L0006",
+    "localHM/hm_m.json:L0007",
+    "localHM/hm_m.json:L0008",
+    "localHM/hm_m.json:L0009",
+    "localHM/hm_m.json:L0010",
+    "localHM/hm_m.json:L0013"
+  ],
+  "reviewedRowsSha256": "b38b63fcea89b38b3dbdd1d31b8b9cf93f4ccfc5d361332ec01c18587202f53d",
+  "sourceFingerprint": "2ee5481875c47c93b55c1a00f4db9c7910ea408ce0a162ede1e2ccc2f08c2e0c",
+  "glossarySha256": "2bf34c205cdcf159d65bd346909c13d51d52555508c21b7595ed7e94958f6f19",
+  "findings": [],
+  "notes": [
+    "Read all 17 English/Bulgarian pairs in full. Locale label identifies the Bulgarian version; contributor roles remain nominal labels without guessing gender.",
+    "Contributor names, handles, URLs and original composition titles remain exact; only conjunctions and credit attribution are localized. Closing thanks retain plural polite player address. No objective correction required."
+  ],
+  "finalTargetSha256": "fb94d08a4e1af855c6d1b453edd5be68b0de3f6d7b541105ce52d0e2ace11189"
+}
