@@ -1,0 +1,111 @@
+{
+  "status": "Four additional requested Russian frames captured, individually reopened and visually reviewed",
+  "runtimeLocale": "ru",
+  "publishingLocale": "ru",
+  "steamBuildId": "6791993",
+  "sourceCodeCommit": "d8f1ff70834b307b3b9579ec9e4e8f1a12f51905",
+  "runtimeArchiveSha256": "c4fc450cab94996e5e6442a190705d532595919f996af3b8e97e3250ffc635ab",
+  "frames": {
+    "ru-09-modeus-post-level-dialogue.png": {
+      "subject": "Modeus post-puzzle dialogue and response choices",
+      "sha256": "e070e049dfb9d4e2b7c4869169ec7abcd73124f8386bc79b07af22c08c7b69aa",
+      "bytes": 124059,
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": {
+        "status": "pass",
+        "russianTextReadable": true,
+        "missingGlyphs": false,
+        "clippedText": false,
+        "notifications": false,
+        "annotationsAdded": false
+      }
+    },
+    "ru-10-malina-post-level-dialogue.png": {
+      "subject": "Malina post-puzzle conversation",
+      "sha256": "cf7523ffc5b9dccebbf4ed22898edd5d5d83fe3d53520954df3facf8698da587",
+      "bytes": 105439,
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": {
+        "status": "pass",
+        "russianTextReadable": true,
+        "missingGlyphs": false,
+        "clippedText": false,
+        "notifications": false,
+        "annotationsAdded": false
+      }
+    },
+    "ru-11-home-lucifer-pancakes.png": {
+      "subject": "Home epilogue: Lucifer with pancakes",
+      "sha256": "664e9086986c585f26a078d727edacdb10598810b20b07c1b7809d90622807a4",
+      "bytes": 119127,
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": {
+        "status": "pass",
+        "russianTextReadable": true,
+        "missingGlyphs": false,
+        "clippedText": false,
+        "notifications": false,
+        "annotationsAdded": false
+      }
+    },
+    "ru-12-home-justice-conversation.png": {
+      "subject": "Home epilogue: Justice asks about sunglasses",
+      "sha256": "b0d3e8db8cadcd022f0731e74582495307a04a60c3846befbe49961e9c108e41",
+      "bytes": 122707,
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": {
+        "status": "pass",
+        "russianTextReadable": true,
+        "missingGlyphs": false,
+        "clippedText": false,
+        "notifications": false,
+        "annotationsAdded": false
+      }
+    }
+  },
+  "automatedResult": "pass",
+  "visualReview": {
+    "status": "pass",
+    "scope": "Exactly four delivered raw native app-window screenshots; original 1280x776 dimensions retained, including title bar. No cropping, resizing, overlays or annotations."
+  },
+  "navigation": "Normal chapter selection: II (Modeus) and IV (Malina), native Skip Puzzle to their real post-puzzle conversations; no choice submitted and no recruitment completed. Chapter X then home corridor Lucifer conversation and Justice conversation in the living room. Stopped on Justice question; no exit ritual, secret branch or game ending triggered.",
+  "saveProtection": {
+    "before": {
+      "dlcProgress": 5,
+      "efxVol": 3,
+      "musicVol": 2
+    },
+    "after": {
+      "dlcProgress": 5,
+      "efxVol": 3,
+      "musicVol": 2
+    },
+    "result": "Known progress and audio settings unchanged after game termination",
+    "limits": "Ordinary Unity window/session metadata may change; no player save file edited or restored."
+  },
+  "cleanup": {
+    "taskGameStopped": true,
+    "previewFilesRestored": 79,
+    "installedRussianFilesUnchanged": 79,
+    "temporaryPluginInstalled": false,
+    "texturesChanged": false
+  },
+  "captureMethod": "Existing preview and PreparedSwap helper reused. CUA native screenshots/input selected exact app path only after live PID and all 79 payload hashes were verified. Existing Oculix cursor incompatibility retained as reason for native fallback.",
+  "sessionRunnerSha256": "6dc34edd58dcab4b7709a204657d996a7690652a499e85068891ef96232a81d3",
+  "combinedDeliveryDirectory": "dist/ru-twelve-screenshots-001",
+  "combinedArchive": "dist/Helltaker-ru-12-screenshots.zip",
+  "combinedArchiveSha256": "b11ed85b4771f2d9db50f697aa99be1d1cb149ca545453c077336d5cb55396fc",
+  "acceptanceLimit": "Four specified screens only; no full-corpus/runtime acceptance or publication claim."
+}

@@ -1124,3 +1124,17 @@ remained V; the first unlocked phase used native Skip Puzzle to reach Loremaster
 without continuing to phase II. Known progress and audio preferences were unchanged
 after termination. All 79 preview files were restored; the installed Russian
 package remained unchanged. No textures were edited and nothing was published.
+
+## Russian post-level and home screenshots (2026-10-24)
+
+`dist/ru-twelve-screenshots-001/` and `dist/Helltaker-ru-12-screenshots.zip`
+retain the previous eight images byte for byte and add four requested frames:
+Modeus and Malina in real post-puzzle conversations, then Lucifer and Justice
+in the home epilogue. Native Skip Puzzle reached the conversations; no dialogue
+choice or recruitment was completed. See
+`evidence/ru/additional-four-screenshots-001/combined-delivery.json` for every
+image hash and the scoped review. All four raw captures were reopened and visually
+reviewed; no text, textures or screenshots were edited. Preview restoration,
+unchanged installed Russian files and unchanged progress/audio values were verified
+after stopping the task-owned process. No publication or full-corpus acceptance
+is implied. The previous eight-frame directory and ZIP remain unchanged.

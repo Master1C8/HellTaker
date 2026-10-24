@@ -3243,12 +3243,14 @@
           "backup": "build/ru-installed-backup-001"
         },
         "screenshotDelivery": {
-          "count": 8,
-          "report": "evidence/ru/eight-screenshots-004/review.json",
-          "directory": "dist/ru-eight-screenshots-004",
-          "archive": "dist/Helltaker-ru-8-screenshots.zip",
-          "archiveSha256": "a486407d2279cd42eb4cacd92abc9def98d785a88d3328ee8facc02d5d026fc5",
-          "status": "Eight exact files visually reviewed; scoped runtime evidence only",
+          "count": 12,
+          "report": "evidence/ru/additional-four-screenshots-001/combined-delivery.json",
+          "additionalReview": "evidence/ru/additional-four-screenshots-001/review.json",
+          "directory": "dist/ru-twelve-screenshots-001",
+          "archive": "dist/Helltaker-ru-12-screenshots.zip",
+          "archiveSha256": "b11ed85b4771f2d9db50f697aa99be1d1cb149ca545453c077336d5cb55396fc",
+          "previousEightReport": "evidence/ru/eight-screenshots-004/review.json",
+          "status": "Twelve unique raw PNGs verified; four additional requested conversation/home frames visually reviewed; scoped runtime evidence only",
           "gameStoppedAfterCapture": true,
           "installedRussianPreserved": true
         }
