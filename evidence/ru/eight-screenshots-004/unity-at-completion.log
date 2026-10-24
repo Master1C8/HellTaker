@@ -1,0 +1,45 @@
+Mono path[0] = '/Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/helltaker_osx.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/helltaker_osx.app/Contents/MonoBleedingEdge/etc'
+Initialize engine version: 2019.2.9f1 (ebce4d76e6e8)
+[XR] Discovering subsystems at path /Users/antonkrutov/Desktop/HellTaker/build/ru-runtime/helltaker_osx.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1
+Initializing Metal device caps: Apple M1
+Begin MonoManager ReloadAssembly
+- Completed reload, in  0.225 seconds
+UnloadTime: 13.092083 ms
+[Steamworks.NET] SteamAPI_Init() failed. Refer to Valve's documentation or the comment above this line for more information.
+ 
+(Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Curl error 7: Failed to connect to config.uca.cloud.unity3d.com port 443: Connection refused
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 13.112209 ms
+
+Unloading 56 unused Assets to reduce memory usage. Loaded Objects now: 2225.
+Total: 4.771542 ms (FindLiveObjects: 0.200542 ms CreateObjectMapping: 0.109959 ms MarkObjects: 3.684125 ms  DeleteObjects: 0.775166 ms)
+
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 1.852000 ms
+
+Unloading 274 unused Assets to reduce memory usage. Loaded Objects now: 1771.
+Total: 1.412584 ms (FindLiveObjects: 0.216542 ms CreateObjectMapping: 0.041459 ms MarkObjects: 0.592500 ms  DeleteObjects: 0.561625 ms)
+
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 1.495667 ms
+
+Unloading 30 unused Assets to reduce memory usage. Loaded Objects now: 1731.
+Total: 0.883375 ms (FindLiveObjects: 0.157709 ms CreateObjectMapping: 0.033542 ms MarkObjects: 0.525166 ms  DeleteObjects: 0.166750 ms)
+
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 1.114708 ms
+
+Unloading 39 unused Assets to reduce memory usage. Loaded Objects now: 2557.
+Total: 1.047125 ms (FindLiveObjects: 0.183208 ms CreateObjectMapping: 0.043250 ms MarkObjects: 0.669042 ms  DeleteObjects: 0.151167 ms)
+
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443: Connection refused

@@ -1101,3 +1101,26 @@ visual acceptance, and a timeout still stops inputs and restores the preview.
 Thirty-four focused display, fitting and guard tests pass. Font 359/settings UI,
 shaped split-record integration and full-corpus acceptance remain open; this
 milestone closes the five dense-body samples only.
+
+## Russian eight-screen capture (2026-10-24)
+
+Eight current Russian native frames are in `dist/ru-eight-screenshots-004/`;
+`dist/Helltaker-ru-8-screenshots.zip` contains exactly those eight unchanged PNGs.
+`evidence/ru/eight-screenshots-004/review.json` binds the current locale ZIP,
+actual dimensions, individual visual reviews, progress and cleanup. Screens include
+main-game and Examtaker dialogue, prologues, chapter selection, puzzle HUD and audio UI.
+This is bounded screen evidence, not full-corpus runtime acceptance.
+
+A detached capture worker must set both the canonical working directory and
+`PYTHONPATH` explicitly. Verify its live game PID and all applied payload hashes
+before `cua.getApp`: on macOS that call can launch an absent app itself.
+Regression: a worker failing to import before preparation must not be followed by
+a CUA-created baseline preview whose old fonts/text are mistaken for current data.
+Reconcile the worker, exact game process and partial writes before retrying; restore
+known before/after bytes only. Retain independent final output from successful runs.
+
+The capture reused the existing preview and swap helper. Saved Examtaker progress
+remained V; the first unlocked phase used native Skip Puzzle to reach Loremaster
+without continuing to phase II. Known progress and audio preferences were unchanged
+after termination. All 79 preview files were restored; the installed Russian
+package remained unchanged. No textures were edited and nothing was published.

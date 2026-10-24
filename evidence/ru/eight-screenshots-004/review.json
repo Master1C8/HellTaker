@@ -1,0 +1,204 @@
+{
+  "status": "Eight requested diverse Russian-text native screenshots captured and individually visually reviewed",
+  "runtimeLocale": "ru",
+  "publishingLocale": "ru",
+  "steamBuildId": "6791993",
+  "sourceCodeCommit": "427027f1b156f9e4a6f1a76ee8b7eaab47a3ef5c",
+  "runtimePayloadSha256": "c4fc450cab94996e5e6442a190705d532595919f996af3b8e97e3250ffc635ab",
+  "screenshots": "dist/ru-eight-screenshots-004",
+  "archive": "dist/Helltaker-ru-8-screenshots.zip",
+  "archiveSha256": "a486407d2279cd42eb4cacd92abc9def98d785a88d3328ee8facc02d5d026fc5",
+  "archiveBytes": 1371129,
+  "frames": {
+    "ru-01-beelzebub-dialogue.png": {
+      "subject": "Beelzebub dialogue",
+      "sha256": "49d003773b15f9b561c2a6d7c8f75d6bebcce502962829323702c255c0239906",
+      "bytes": 233043,
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": {
+        "status": "pass",
+        "readableRussian": true,
+        "missingGlyphs": false,
+        "clippedText": false,
+        "notifications": false,
+        "addedAnnotations": false
+      }
+    },
+    "ru-02-main-menu.png": {
+      "subject": "Main menu",
+      "sha256": "422306b93dd6a02b1883a6e5fd1bd64cdad51397d5a86bba24a16a985598af71",
+      "bytes": 242941,
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": {
+        "status": "pass",
+        "readableRussian": true,
+        "missingGlyphs": false,
+        "clippedText": false,
+        "notifications": false,
+        "addedAnnotations": false
+      }
+    },
+    "ru-03-chapter-selection.png": {
+      "subject": "Chapter selection",
+      "sha256": "985c8a7df2c82dfc0185abc2e36bcb9202ed9469fcccaef6738cf0ca432e6e91",
+      "bytes": 243955,
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": {
+        "status": "pass",
+        "readableRussian": true,
+        "missingGlyphs": false,
+        "clippedText": false,
+        "notifications": false,
+        "addedAnnotations": false
+      }
+    },
+    "ru-04-illustrated-prologue.png": {
+      "subject": "Illustrated main-game prologue",
+      "sha256": "79de3d61d6b14b0f79f613608738463bb15ab8a5a0433500332a79c627eade6a",
+      "bytes": 123304,
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": {
+        "status": "pass",
+        "readableRussian": true,
+        "missingGlyphs": false,
+        "clippedText": false,
+        "notifications": false,
+        "addedAnnotations": false
+      }
+    },
+    "ru-05-puzzle-interface.png": {
+      "subject": "Chapter I puzzle HUD",
+      "sha256": "ff04fbc69b9a19f8f5c5ddc768dd39e942507eb6f6ffbfb99303ad71db8a104f",
+      "bytes": 181058,
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": {
+        "status": "pass",
+        "readableRussian": true,
+        "missingGlyphs": false,
+        "clippedText": false,
+        "notifications": false,
+        "addedAnnotations": false
+      }
+    },
+    "ru-06-pause-and-audio-settings.png": {
+      "subject": "Pause menu and audio settings",
+      "sha256": "a296941106ed648035381d483a1b60a30918590f6741a7d73cabeef50eb9593e",
+      "bytes": 111295,
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": {
+        "status": "pass",
+        "readableRussian": true,
+        "missingGlyphs": false,
+        "clippedText": false,
+        "notifications": false,
+        "addedAnnotations": false
+      }
+    },
+    "ru-07-examtaker-subject-67.png": {
+      "subject": "Examtaker Subject 67 prologue",
+      "sha256": "39db5030d4e853de1f9157918e08b7a3c4b4064090386be225c52daafe749810",
+      "bytes": 173609,
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": {
+        "status": "pass",
+        "readableRussian": true,
+        "missingGlyphs": false,
+        "clippedText": false,
+        "notifications": false,
+        "addedAnnotations": false
+      }
+    },
+    "ru-08-loremaster-dialogue.png": {
+      "subject": "Loremaster dialogue",
+      "sha256": "de82ce287d27d07e43c49e0c65a65ec603659799dc070840b1529656c159d0e8",
+      "bytes": 163879,
+      "dimensions": [
+        1280,
+        776
+      ],
+      "visualReview": {
+        "status": "pass",
+        "readableRussian": true,
+        "missingGlyphs": false,
+        "clippedText": false,
+        "notifications": false,
+        "addedAnnotations": false
+      }
+    }
+  },
+  "automatedResult": "pass",
+  "visualReview": {
+    "status": "pass",
+    "scope": "Exactly the eight delivered files, reopened from disk. Native 1280x776 app-window captures include 56px original title bar; no cropping, resizing, translation overlays or added locale labels."
+  },
+  "runtimeBinding": "Live task-owned PID 1835 was checked before CUA attachment, all 79 applied files matched the current Russian archive. CUA selected exact preview app path; all UI actions used observed screens.",
+  "navigation": "Normal UI chapter selection, Chapter I introduction and life-advice dialogue, pause settings without changing values, Examtaker phase I (within existing unlocked phase V). Native Skip Puzzle then one guarded move reached Loremaster; stopped on her first line, without advancing to phase II.",
+  "progressProtection": {
+    "before": {
+      "dlcProgress": 5,
+      "efxVol": 3,
+      "musicVol": 2
+    },
+    "after": {
+      "dlcProgress": 5,
+      "efxVol": 3,
+      "musicVol": 2
+    },
+    "status": "known progress and audio values unchanged after process termination",
+    "limits": "Ordinary Unity session/window metadata may change. No player save file was edited or restored; no new progress beyond existing phase V was reached."
+  },
+  "cleanup": {
+    "taskGameStopped": true,
+    "previewFilesRestored": 79,
+    "installedRussianFilesUnchanged": 79,
+    "temporaryPluginInstalled": false,
+    "texturesEdited": false
+  },
+  "captureMethod": "CUA app screenshots and guarded native UI input. Existing project swap/restore helper reused. Oculix cursor-startup incompatibility and hardcoded preview guards favor this existing native path; no browser automation.",
+  "attempts": [
+    {
+      "run": "001",
+      "result": "Sandboxed preview could not be selected by CUA; terminated and 79 files restored; no delivered frames"
+    },
+    {
+      "run": "002",
+      "result": "Observer/worker interrupted before all captures; verified absent processes and restored exact 79-file backup in recovery.json; partial one-frame output excluded"
+    },
+    {
+      "run": "003",
+      "result": "Detached worker failed before mutation because PYTHONPATH was missing. CUA auto-started old baseline preview; it was closed; no frame delivered from that run"
+    },
+    {
+      "run": "004",
+      "result": "Explicit import root; live PID and complete payload checked before attachment; all eight final frames delivered and restoration verified"
+    }
+  ],
+  "acceptanceLimit": "Screenshot capture is complete. These eight screens do not establish full Russian-corpus or other-locale runtime acceptance; no publication or deployment performed.",
+  "sessionRunnerSha256": "3a1836068ebb874698f2ab4e0ca2dbcacb9146b440522b13e255d5f2b2678536",
+  "rawRuntimeLog": {
+    "path": "evidence/ru/eight-screenshots-004/unity-at-completion.log",
+    "sha256": "a08919d2b0c02ab412f212714b8bc35c206631cf5f7052171dc936478504956c",
+    "preservation": "Exact raw log bytes retained, including Unity whitespace-only line; excluded only this raw file from Git whitespace style check"
+  }
+}
