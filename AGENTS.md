@@ -59,3 +59,9 @@ Regression: the Italian step-4 replay dialogue rejects for a missing chapter str
 the complete chapter-I strip passes and a complete chapter-II strip rejects for
 its wrong selection. A saved-frame regression does not establish the cause of an
 extra live transition or prove its repair.
+
+Use `tools.prepare_screenshot_continuation` for a new capture/review run. Bind every
+review prompt's final PNG directory to the new manifest, including references to
+older ancestor runs. Regression: an Italian review must inspect the current12
+hash-matched PNGs, not two partial files in an earlier output directory. Reuse a
+complete restored capture for a corrected review; retain the prior failed report.
