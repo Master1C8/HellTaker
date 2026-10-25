@@ -65,3 +65,11 @@ review prompt's final PNG directory to the new manifest, including references to
 older ancestor runs. Regression: an Italian review must inspect the current12
 hash-matched PNGs, not two partial files in an earlier output directory. Reuse a
 complete restored capture for a corrected review; retain the prior failed report.
+
+Screenshot-route key pairs use `tools/screenshot_guarded_key.swift`: private event
+state, zero modifier/autorepeat fields, physical-held-key rejection, and release
+before the post-input foreground/state check. Preserve exact PID/window guards
+and per-state captures. Regression: one Return at the short Justice/Helltaker
+boundary must reach the expected next speaker, without skipping to Justice's
+question. A successful retry or a private event source alone does not establish
+the cause of an earlier extra transition or background-input compatibility.

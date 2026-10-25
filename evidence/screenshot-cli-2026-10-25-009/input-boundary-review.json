@@ -1,0 +1,17 @@
+{
+  "priorRun": "evidence/screenshot-cli-2026-10-25-008",
+  "locale": "th",
+  "firstDivergence": "After guarded action82, step83 shows Justice question (expected step84), rather than Helltaker invitation (expected step83).",
+  "rawFailure": "evidence/screenshot-cli-2026-10-25-008/th/capture/step-083.png",
+  "priorRouteStates": 83,
+  "priorFrames": 11,
+  "priorModelExecution": "not launched",
+  "priorGameStopped": true,
+  "priorRestoration": "passed",
+  "priorCause": "Unknown: pre-action receipts do not measure post-release focus or independent keyboard state.",
+  "changedHypothesis": "Isolate event-source/modifier state and reject held physical keys or post-release focus loss; retain original key hold duration and semantic thresholds.",
+  "sourceReference": "https://developer.apple.com/documentation/coregraphics/cgeventsourcestateid",
+  "nativePilotRequired": true,
+  "staticCompile": "passed",
+  "gameResourcesChanged": false
+}
