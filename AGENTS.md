@@ -54,7 +54,10 @@ only the verified PID and requires an observed Play control before clicking.
 Use `tools.screenshot_startup` for bounded native-window observations before
 capture. Regression: empty inventories followed by the owned window become
 actionable; an identical title from another PID and an ambiguous configuration/game
-pair never permit input.
+pair never permit input. Before a screenshot-route key, use the bounded exact-PID
+window wait in `tools/screenshot_guarded_key_window_wait.swift`; a transient empty
+window-server list must not become immediate input or an unguarded retry. Reject
+ambiguous windows and retain the final foreground check before event creation.
 
 For standard chapter-selection states, require the complete strip and expected
 active index with `tools.screenshot_chapter_readiness`; small corner crops alone
