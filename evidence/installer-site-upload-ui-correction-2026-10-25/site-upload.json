@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "game": "helltaker",
+  "environment": "production",
+  "packageVersion": "0.1.0",
+  "releaseDate": "2026-10-25T00:00:00.000Z",
+  "usageManifest": "evidence/installer-site-upload-ui-correction-2026-10-25/model-usage.json",
+  "usageRecordsApplied": 86,
+  "usageCutoff": "2026-10-25T16:27:48.556218+00:00",
+  "privateProjectLink": "stored and verified by a no-change game-edit dry run",
+  "privateRepository": "created and source main pushed; identity and private visibility verified",
+  "siteGuardRepairCommit": "b899ab52cbb06b0ee12811c09249ca46d087fd8f",
+  "guardTests": "33 distinct tests passed after correcting one stale test assertion",
+  "firstMacAttempt": {
+    "archiveTransferred": true,
+    "attachment": "rejected before commit: missing shared release version/date",
+    "recovery": "Reviewed and applied deterministic release metadata; changed-state retry attached the archive and invalidated the page cache."
+  },
+  "macos": {
+    "status": "attached; server bytes verified; subsequent dry-run SKIP",
+    "sha256": "c5adb8d9432b1c386ea916bc15bad624930eff1cbe259299db280605e2b9cbff",
+    "fileId": "77",
+    "filename": "helltaker-macos-c5adb8d9432b-1.zip",
+    "bytes": 38852474,
+    "updatedAt": "2026-10-25T16:47:54.255Z"
+  },
+  "windows": {
+    "status": "attached; server bytes verified; subsequent dry-run SKIP",
+    "sha256": "5f7e7af31631cc6721ef2db9df08f125b7e10af48a701f5e63f428299d5ea0b3",
+    "fileId": "78",
+    "filename": "helltaker-windows-5f7e7af31631.zip",
+    "bytes": 39745286,
+    "updatedAt": "2026-10-25T16:48:58.176Z"
+  },
+  "applicationDeployment": "not-run",
+  "gameLaunch": "not-run",
+  "usageReproduction": {
+    "status": "passed; exact manifest equality",
+    "command": "python3 tools/collect_installer_model_usage.py --database /Users/antonkrutov/.codex/state_5.sqlite --cutoff 2026-10-25T16:27:48.556218+00:00 --output <new-output-directory>",
+    "limits": "Frozen measured subtotal only; upload work after the build cutoff and platform overhead are excluded."
+  },
+  "productionReleaseCapture": "release-capture.json",
+  "usageAfterBothUploads": "86 records retained; exact-match dry run",
+  "verification": {
+    "releaseTests": 43,
+    "searchStateAndPolicyTests": 67,
+    "allLocaleGuideReuse": 31,
+    "publicNativeUI": "not-run"
+  },
+  "siteRegistryAndGuide": "Committed on canonical SiteForMods main; activation awaits a separately authorized site deployment.",
+  "captureRecovery": "The first capture rejected this task\u2019s uncommitted guide addition before contacting production. Deferred only that addition, captured using committed audit inputs, then restored the exact guide bytes. Retained raw CLI output and parsed its JSON after the logger prefix.",
+  "siteReleaseRegistrationCommit": "341a6ff9f42e5f7cbc8bd5df36addb05e45a06ca"
+}

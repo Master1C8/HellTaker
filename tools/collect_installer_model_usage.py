@@ -6,7 +6,7 @@ No model requests. Cumulative snapshots are not added to per-request usage.
 """
 import argparse
 from collections import defaultdict
-from datetime import datetime, timezone
+from datetime import datetime
 import hashlib
 import json
 from pathlib import Path
@@ -21,11 +21,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--database", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--cutoff", required=True, help="Recorded build cutoff as an ISO timestamp; never inferred from checkout mtimes")
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     archives = sorted(root.glob("dist/*ui-correction*/*.zip"))
     assert len(archives) == 2
-    cutoff = datetime.fromtimestamp(max(p.stat().st_mtime for p in archives), timezone.utc)
+    cutoff = moment(args.cutoff)
+    assert cutoff.tzinfo is not None, "The artifact cutoff must include its timezone"
     db = sqlite3.connect(args.database.resolve().as_uri() + "?mode=ro", uri=True)
     db.row_factory = sqlite3.Row
     sessions = db.execute(
