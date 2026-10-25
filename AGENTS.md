@@ -88,3 +88,10 @@ usage stay explicitly tracked. Regression: three reviewing/finalizing CLIs do
 not prevent a fourth language's native-only capture, and that capture starts no
 fourth model request. Coordinator replacement must verify the old exact PID's
 exit and adopt surviving workers before new dispatch.
+
+The Examtaker phase-I puzzle guard compares the unchanged21 counter and the
+player's grid cell via `tools.screenshot_examtaker_readiness`, not an exact idle
+sprite pose. Regression: the saved Swahili step23 and reference have the same
+counter/player cell but a 6.5px head/pivot shift; both pass. An adjacent66.7px
+cell, missing marker or changed counter rejects. Saved-frame fixtures establish
+recognition only; verify the next native transition separately.
