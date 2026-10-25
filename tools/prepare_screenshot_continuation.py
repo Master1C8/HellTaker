@@ -8,10 +8,12 @@ def write(p,x):p.write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
 
 def main():
  ap=argparse.ArgumentParser(description=__doc__)
- ap.add_argument('previous');ap.add_argument('next');ap.add_argument('--review-only');ap.add_argument('--session')
+ ap.add_argument('previous');ap.add_argument('next');ap.add_argument('--review-only');ap.add_argument('--resume-locale');ap.add_argument('--session')
  args=ap.parse_args();old=ROOT/'evidence'/args.previous;new=ROOT/'evidence'/args.next
  assert old.is_dir() and old.parent==new.parent and not new.exists()
- assert bool(args.review_only)==bool(args.session)
+ assert not (args.review_only and args.resume_locale)
+ context_locale=args.review_only or args.resume_locale
+ assert bool(context_locale)==bool(args.session)
  queues=[read(p) for p in [old/'pilot-queue.json',old/'queue.json'] if p.exists()]
  assert queues and all(q['status'] in ['finished','stopped-on-failure'] and not q.get('active') for q in queues)
  jobs=[read(p) for p in old.glob('*/job.json')]
@@ -29,10 +31,11 @@ def main():
  accepted=manifest['reused']+[l for l in manifest['jobs'] if audit.get(l,{}).get('coordinatorAudit')=='pass']
  assert len(accepted)==len(set(accepted))
  remaining=[l for l in manifest['jobs'] if l not in accepted]
+ if context_locale:
+  assert context_locale in remaining
+  remaining.remove(context_locale);remaining.insert(0,context_locale)
+  prior=read(old/context_locale/'job.json');assert prior['locale']==context_locale and prior['sessionId']==args.session
  if args.review_only:
-  assert args.review_only in remaining
-  remaining.remove(args.review_only);remaining.insert(0,args.review_only)
-  prior=read(old/args.review_only/'job.json');assert prior['sessionId']==args.session
   session=read(old/args.review_only/'capture/session.json')
   assert session['runtimeLocale']==args.review_only and session['status']=='captured-review-pending'
   files=read(old/args.review_only/'capture/files.json');assert len(files)==12
@@ -56,6 +59,9 @@ def main():
   targets=re.findall(re.escape(str(ROOT))+'/dist/site-screenshots-cli-[0-9-]+',prompt)
   assert targets and set(targets)=={str(out)},(locale,'Review output path diverged')
   assignment={'locale':locale,'sessionId':None}
+  if locale==context_locale:
+   assignment['sessionId']=args.session
+   prompt=prompt.replace('This is a fresh isolated language chat, with no inherited coordinator history.','Continue this same bounded language review chat; no coordinator history is inherited.')
   if locale==args.review_only:
    assignment.update(sessionId=args.session,reuseCapture=str((old/locale/'capture').relative_to(ROOT)))
    (d/'capture').symlink_to(os.path.relpath(old/locale/'capture',d),target_is_directory=True)
@@ -63,7 +69,8 @@ def main():
    prompt+='\nCoordinator correction: the prior assignment named an obsolete final output directory. The correct exact final PNG directory is '+str(out)+'. Its12 files match the unchanged authoritative capture/files.json. Reopen each of these12 exact PNGs and report actual visual/metadata results. Preserve prior failure in its original run; do not recapture or modify PNGs.\n'
   (d/'prompt.txt').write_text(prompt);write(d/'assignment.json',assignment)
  # A review-only resume is this locale chat, never inherited coordinator history.
- p=new/'audit-completed.py';s=p.read_text();s=s.replace("assert j['freshSession'] or (locale=='de' and j['sessionId']=='01a17048-e629-72e1-bd28-71cf4d60f392')", "assert j['freshSession'] or (j.get('nativeCaptureReused') and j['sessionId']==read(job/'assignment.json')['sessionId'])")
+ p=new/'audit-completed.py';s=p.read_text();s=s.replace("assert j['freshSession'] or (locale=='de' and j['sessionId']=='01a17048-e629-72e1-bd28-71cf4d60f392')", "assert j['freshSession'] or (read(job/'assignment.json')['locale']==locale and j['sessionId']==read(job/'assignment.json')['sessionId'])")
+ s=s.replace("assert j['freshSession'] or (j.get('nativeCaptureReused') and j['sessionId']==read(job/'assignment.json')['sessionId'])", "assert j['freshSession'] or (read(job/'assignment.json')['locale']==locale and j['sessionId']==read(job/'assignment.json')['sessionId'])")
  p.write_text(s)
  p=new/'finalize.py';s=p.read_text();add={l:str((old/l/'result.json').relative_to(ROOT)) for l in accepted if l not in read(old/'manifest.json')['reused']}
  s=s.replace('accepted={};files={}', 'legacy.update({k:ROOT/v for k,v in '+repr(add)+'.items()})\naccepted={};files={}')
@@ -71,6 +78,6 @@ def main():
  pins={name.replace(old.name,new.name):sha(ROOT/name.replace(old.name,new.name)) for name in read(old/'pins.json')}
  pins['tools/prepare_screenshot_continuation.py']=sha(Path(__file__))
  write(new/'pins.json',pins)
- write(new/'resume-accounting.json',{'previousRun':str(old.relative_to(ROOT)),'previousQueuesTerminal':True,'priorTaskPidsExited':sorted(pids),'acceptedReused':accepted,'acceptedImages':12*len(accepted),'reviewOnlyLocale':args.review_only,'sameLocaleSessionId':args.session,'reviewPathsBoundToManifest':True,'priorEvidencePreserved':True})
+ write(new/'resume-accounting.json',{'previousRun':str(old.relative_to(ROOT)),'previousQueuesTerminal':True,'priorTaskPidsExited':sorted(pids),'acceptedReused':accepted,'acceptedImages':12*len(accepted),'reviewOnlyLocale':args.review_only,'resumedLocale':context_locale,'sameLocaleSessionId':args.session,'reviewPathsBoundToManifest':True,'priorEvidencePreserved':True})
  print(json.dumps({'run':str(new),'output':str(out),'acceptedImages':12*len(accepted),'jobs':remaining}))
 if __name__=='__main__':main()
