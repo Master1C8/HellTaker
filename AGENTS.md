@@ -43,6 +43,10 @@ legacy UI.Text without changing authored wording or font bytes. Regression: the
 Japanese Justice question fits the 960-unit outline model, but its integer glyph
 advances occupy 646 pixels in a 640-pixel native box at scale 2/3. Reflow the
 complete logical text; keep closing punctuation attached and verify native output.
+Also reflow a lone, very narrow trailing whitespace unit within a sentence, while
+preserving intentional complete short sentences. Regression: the Vietnamese
+Loremaster line must not leave “nữa.” alone; the accepted Japanese “どうして？”
+sentence stays separate. Preserve every authored word and all font bytes.
 
 A live Unity PID can precede registration of its native window. An empty initial
 inventory must still enter the existing registered-app launcher guard: it activates

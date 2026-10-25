@@ -142,6 +142,20 @@ def reflow(records, font, locale, model, scale):
     raise ValueError('No permitted plain-text carrier fits the native raster model')
 
 
+
+def is_orphan_tail(block, locale, model, size, scale):
+    """A lone short tail inside one sentence is a greedy-wrap artifact."""
+    if len(block['records']) != 1 or len(block['lines']) != 2:
+        return False
+    first, last = block['lines']
+    if len(last['logical'].strip().split()) != 1:
+        return False
+    if first['endUtf16'] in sentence_breaks(block['records'][0]['text'], locale):
+        return False
+    widths = [model.width(part['logical'], size, scale) for part in (first, last)]
+    return widths[1] < widths[0] * .25
+
+
 def plan(layout_path, font_path, data_root, viewport):
     old = core.read_json(layout_path)
     for name, digest in old['inputs'].items():
@@ -166,11 +180,14 @@ def plan(layout_path, font_path, data_root, viewport):
             contracts[row['id']] = canvas_contract(data_root, row, viewport, cache)
         scale = contracts[row['id']]['scale']
         size = block['budget']['font_size_px']
-        if all(model.width(line['logical'], size, scale) <= 960*scale for line in block['lines']):
+        overflow = any(model.width(line['logical'], size, scale) > 960*scale for line in block['lines'])
+        orphan = is_orphan_tail(block, old['locale'], model, size, scale)
+        if not overflow and not orphan:
             continue
         lines, size = reflow(block['records'], font, old['locale'], model, scale)
         changed[node] = {'oldLines': block['lines'], 'newLines': lines,
-                         'oldSize': block['budget']['font_size_px'], 'newSize': size}
+                         'oldSize': block['budget']['font_size_px'], 'newSize': size,
+                         'reasons': [name for name, applies in [('raster-overflow', overflow), ('single-unit-orphan-tail', orphan)] if applies]}
         block['lines'] = lines
         block['budget']['font_size_px'] = size
         block['usedHeightPx'] = len(lines)*60
