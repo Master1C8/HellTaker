@@ -1,5 +1,11 @@
 # Helltaker runtime ownership
 
+Owner correction, October 25, 2026: do not add internal editorial or validation
+status such as "Draft translations" or "Final in-game validation pending" to
+installer windows or bundled player guides unless explicitly requested. Keep
+actual acceptance status in technical verification records. Regression: both
+macOS and Windows builds and their player guides omit the rejected footer.
+
 Owner instruction, October 23, 2026: do not repeatedly take desktop focus.
 Continue development, builds, static validation and saved-frame review in the
 background. Do not launch or activate the native preview, press its configuration

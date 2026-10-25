@@ -1,4 +1,4 @@
-Helltaker Languages 0.1.0 — macOS draft
+Helltaker Languages 0.1.0 — macOS
 
 For the macOS Steam edition of Helltaker + Examtaker, build 6791993.
 Requires macOS 14 or newer; supports Apple Silicon and Intel.
@@ -20,6 +20,5 @@ do not launch the game until a retry finishes. Unrecognized file changes are
 preserved, and installation stops rather than overwriting other mods.
 Player saves and preferences are never edited.
 
-These are reviewed text drafts. Final in-game rendering and runtime acceptance
-remain pending. Original texture artwork is unchanged. Windows is unsupported
-by this package. The app is locally ad-hoc signed and is not Apple-notarized.
+Original texture artwork is unchanged. Windows is unsupported by this package.
+The app is locally ad-hoc signed and is not Apple-notarized.

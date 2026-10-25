@@ -47,8 +47,6 @@ struct ContentView: View {
             }
             Spacer(minLength: 0)
             controls
-            Text("Draft translations · Final in-game validation pending")
-                .font(.caption).foregroundStyle(.secondary)
         }
         .padding(28)
         .task { state.start() }

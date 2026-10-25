@@ -7,6 +7,20 @@ native selector for this package, so selection is persisted by the installer.
 English restores the exact originals. Success offers a Steam launch button;
 installation never launches or terminates the game.
 
+The corresponding [Windows installer](Windows/README.md) uses Windows-native
+assets and the same all-language selection and restoration flow. Its separate
+distributable is under `dist/helltaker-localization-installer-0.1.0-windows/`.
+
+The October 25 UI correction is packaged under
+`dist/helltaker-localization-installer-0.1.0-ui-correction-macos/` and
+`dist/helltaker-localization-installer-0.1.0-ui-correction-windows/`.
+Both installers and bundled player guides omit the rejected internal status
+label. Their verification receipts bind the corrected ZIP hashes and confirm
+that every bundled resource is byte-identical to the previous platform package.
+Build either platform with `HELLTAKER_RELEASE_OUTPUT` set to a new absolute
+directory to preserve existing releases. These builds add no native UI or
+game-runtime check.
+
 The translations retain their **draft** classification. Existing text/editorial
 receipts are preserved inside each pack. This installer adds no runtime acceptance
 or Windows compatibility claim. It changes no authored wording, font bytes or

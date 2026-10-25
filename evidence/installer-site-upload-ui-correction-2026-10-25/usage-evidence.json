@@ -1,0 +1,1175 @@
+{
+  "format": "helltaker-fixed-artifact-model-usage-v1",
+  "cutoff": "2026-10-25T16:27:48.556218+00:00",
+  "archives": [
+    {
+      "path": "dist/helltaker-localization-installer-0.1.0-ui-correction-macos/Helltaker-Languages-0.1.0-macOS.zip",
+      "sha256": "c5adb8d9432b1c386ea916bc15bad624930eff1cbe259299db280605e2b9cbff"
+    },
+    {
+      "path": "dist/helltaker-localization-installer-0.1.0-ui-correction-windows/Helltaker-Languages-0.1.0-Windows.zip",
+      "sha256": "5f7e7af31631cc6721ef2db9df08f125b7e10af48a701f5e63f428299d5ea0b3"
+    }
+  ],
+  "records": [
+    {
+      "sessionId": "01a16479-30ac-7502-a315-ab61ddc5833c",
+      "model": "gpt-6-astra",
+      "usage": {
+        "input_tokens": 197945790,
+        "output_tokens": 659634,
+        "cached_input_tokens": 195854592,
+        "reasoning_output_tokens": 216371
+      },
+      "source": "/Users/antonkrutov/.codex/archived_sessions/rollout-2026-10-22T23-37-06-01a16479-30ac-7502-a315-ab61ddc5833c.jsonl",
+      "measuredRequests": 1434,
+      "cutoff": "2026-10-23T05:56:00.632Z"
+    },
+    {
+      "sessionId": "01a16756-f5de-7850-befa-3d7254146f97",
+      "model": "gpt-6-astra",
+      "usage": {
+        "input_tokens": 22232488,
+        "output_tokens": 66322,
+        "cached_input_tokens": 21868928,
+        "reasoning_output_tokens": 21530
+      },
+      "source": "/Users/antonkrutov/.codex/archived_sessions/rollout-2026-10-23T12-58-34-01a16756-f5de-7850-befa-3d7254146f97.jsonl",
+      "measuredRequests": 194,
+      "cutoff": "2026-10-23T10:26:23.344Z"
+    },
+    {
+      "sessionId": "01a1678d-52c9-7970-9ff4-496058e593a6",
+      "model": "gpt-6-astra",
+      "usage": {
+        "input_tokens": 23217,
+        "output_tokens": 59,
+        "cached_input_tokens": 12928,
+        "reasoning_output_tokens": 33
+      },
+      "source": "/Users/antonkrutov/.codex/archived_sessions/rollout-2026-10-23T13-57-57-01a1678d-52c9-7970-9ff4-496058e593a6.jsonl",
+      "measuredRequests": 1,
+      "cutoff": "2026-10-23T06:58:26.357Z"
+    },
+    {
+      "sessionId": "01a1678d-52c9-7970-9ff4-496058e593a6",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 339691,
+        "output_tokens": 842,
+        "cached_input_tokens": 315392,
+        "reasoning_output_tokens": 62
+      },
+      "source": "/Users/antonkrutov/.codex/archived_sessions/rollout-2026-10-23T13-57-57-01a1678d-52c9-7970-9ff4-496058e593a6.jsonl",
+      "measuredRequests": 10,
+      "cutoff": "2026-10-23T07:04:27.587Z"
+    },
+    {
+      "sessionId": "01a16852-da32-7493-890b-59773978dda8",
+      "model": "gpt-6-astra",
+      "usage": {
+        "input_tokens": 232241998,
+        "output_tokens": 510778,
+        "cached_input_tokens": 229979520,
+        "reasoning_output_tokens": 91260
+      },
+      "source": "/Users/antonkrutov/.codex/archived_sessions/rollout-2026-10-23T17-33-42-01a16852-da32-7493-890b-59773978dda8.jsonl",
+      "measuredRequests": 1624,
+      "cutoff": "2026-10-23T21:45:25.843Z"
+    },
+    {
+      "sessionId": "01a16aba-9d70-7853-9ccf-4fa4d3106a95",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 270178084,
+        "output_tokens": 1087007,
+        "cached_input_tokens": 265602688,
+        "reasoning_output_tokens": 464051
+      },
+      "source": "/Users/antonkrutov/.codex/archived_sessions/rollout-2026-10-24T04-46-17-01a16aba-9d70-7853-9ccf-4fa4d3106a95.jsonl",
+      "measuredRequests": 1165,
+      "cutoff": "2026-10-24T11:34:36.300Z"
+    },
+    {
+      "sessionId": "01a16ac1-59ac-7b52-9967-1dbeda4e007f",
+      "model": "gpt-6-astra",
+      "usage": {
+        "input_tokens": 494127,
+        "output_tokens": 3325,
+        "cached_input_tokens": 415104,
+        "reasoning_output_tokens": 181
+      },
+      "source": "/Users/antonkrutov/.codex/archived_sessions/rollout-2026-10-24T04-53-38-01a16ac1-59ac-7b52-9967-1dbeda4e007f.jsonl",
+      "measuredRequests": 9,
+      "cutoff": "2026-10-23T21:56:10.206Z"
+    },
+    {
+      "sessionId": "01a16db8-fee9-70d0-8151-0bb947ddd7f0",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 16721606,
+        "output_tokens": 19392,
+        "cached_input_tokens": 16336256,
+        "reasoning_output_tokens": 4901
+      },
+      "source": "/Users/antonkrutov/.codex/archived_sessions/rollout-2026-10-24T18-43-22-01a16db8-fee9-70d0-8151-0bb947ddd7f0.jsonl",
+      "measuredRequests": 122,
+      "cutoff": "2026-10-24T12:39:19.989Z"
+    },
+    {
+      "sessionId": "01a16df0-6d8f-7472-9cb6-de389a9cc498",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 20427023,
+        "output_tokens": 139347,
+        "cached_input_tokens": 20205184,
+        "reasoning_output_tokens": 89606
+      },
+      "source": "/Users/antonkrutov/.codex/archived_sessions/rollout-2026-10-24T19-43-55-01a16df0-6d8f-7472-9cb6-de389a9cc498.jsonl",
+      "measuredRequests": 105,
+      "cutoff": "2026-10-24T15:25:06.714Z"
+    },
+    {
+      "sessionId": "01a16df1-e4d1-7d71-b62c-998d7491c544",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 5874584,
+        "output_tokens": 18910,
+        "cached_input_tokens": 5628160,
+        "reasoning_output_tokens": 7726
+      },
+      "source": "/Users/antonkrutov/.codex/archived_sessions/rollout-2026-10-24T19-45-31-01a16df1-e4d1-7d71-b62c-998d7491c544.jsonl",
+      "measuredRequests": 54,
+      "cutoff": "2026-10-24T13:02:57.886Z"
+    },
+    {
+      "sessionId": "01a16df6-6ac4-76c2-abe9-3d2ad7426948",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 787941,
+        "output_tokens": 7779,
+        "cached_input_tokens": 724480,
+        "reasoning_output_tokens": 955
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/24/rollout-2026-10-24T19-50-28-01a16df6-6ac4-76c2-abe9-3d2ad7426948.jsonl",
+      "measuredRequests": 14,
+      "cutoff": "2026-10-24T12:53:49.001Z"
+    },
+    {
+      "sessionId": "01a16df6-6ac5-7052-b7cf-a929cd3c87d0",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 1046289,
+        "output_tokens": 7369,
+        "cached_input_tokens": 942208,
+        "reasoning_output_tokens": 1616
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/24/rollout-2026-10-24T19-50-28-01a16df6-6ac5-7052-b7cf-a929cd3c87d0.jsonl",
+      "measuredRequests": 21,
+      "cutoff": "2026-10-24T13:10:35.820Z"
+    },
+    {
+      "sessionId": "01a16df6-6ac5-71b3-b200-1874fd337136",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 2790535,
+        "output_tokens": 9263,
+        "cached_input_tokens": 2728704,
+        "reasoning_output_tokens": 1999
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/24/rollout-2026-10-24T19-50-28-01a16df6-6ac5-71b3-b200-1874fd337136.jsonl",
+      "measuredRequests": 42,
+      "cutoff": "2026-10-24T13:05:02.719Z"
+    },
+    {
+      "sessionId": "01a16df9-d4d7-73f3-9b72-7f2220d9588d",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 1950998,
+        "output_tokens": 8356,
+        "cached_input_tokens": 1899776,
+        "reasoning_output_tokens": 1886
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/24/rollout-2026-10-24T19-54-12-01a16df9-d4d7-73f3-9b72-7f2220d9588d.jsonl",
+      "measuredRequests": 34,
+      "cutoff": "2026-10-24T13:06:15.356Z"
+    },
+    {
+      "sessionId": "01a16e1d-e776-7f31-b4b0-e08477a94f41",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 1805168,
+        "output_tokens": 6203,
+        "cached_input_tokens": 1721216,
+        "reasoning_output_tokens": 946
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/24/rollout-2026-10-24T20-33-36-01a16e1d-e776-7f31-b4b0-e08477a94f41.jsonl",
+      "measuredRequests": 28,
+      "cutoff": "2026-10-24T13:47:17.701Z"
+    },
+    {
+      "sessionId": "01a16e3a-dbb1-7fc1-99c0-824c50866538",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 356292,
+        "output_tokens": 972,
+        "cached_input_tokens": 301952,
+        "reasoning_output_tokens": 15
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/24/rollout-2026-10-24T21-05-13-01a16e3a-dbb1-7fc1-99c0-824c50866538.jsonl",
+      "measuredRequests": 8,
+      "cutoff": "2026-10-24T14:06:53.936Z"
+    },
+    {
+      "sessionId": "01a16e47-ae85-78f1-9244-a5a339632d73",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 369464,
+        "output_tokens": 865,
+        "cached_input_tokens": 330880,
+        "reasoning_output_tokens": 26
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/24/rollout-2026-10-24T21-19-15-01a16e47-ae85-78f1-9244-a5a339632d73.jsonl",
+      "measuredRequests": 9,
+      "cutoff": "2026-10-24T14:23:41.520Z"
+    },
+    {
+      "sessionId": "01a16e5b-bbf5-7ca3-891f-7366f75fcfa2",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 233919,
+        "output_tokens": 943,
+        "cached_input_tokens": 189312,
+        "reasoning_output_tokens": 16
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/24/rollout-2026-10-24T21-41-09-01a16e5b-bbf5-7ca3-891f-7366f75fcfa2.jsonl",
+      "measuredRequests": 6,
+      "cutoff": "2026-10-24T14:49:01.413Z"
+    },
+    {
+      "sessionId": "01a16e5b-bbf5-7ca3-891f-7366f75fcfa2",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 1265541,
+        "output_tokens": 5392,
+        "cached_input_tokens": 1130240,
+        "reasoning_output_tokens": 1819
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/24/rollout-2026-10-24T21-41-09-01a16e5b-bbf5-7ca3-891f-7366f75fcfa2.jsonl",
+      "measuredRequests": 19,
+      "cutoff": "2026-10-24T18:46:15.686Z"
+    },
+    {
+      "sessionId": "01a16e8a-78a0-7302-8fe4-c92de01bd60d",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 70651719,
+        "output_tokens": 292159,
+        "cached_input_tokens": 70001664,
+        "reasoning_output_tokens": 174266
+      },
+      "source": "/Users/antonkrutov/.codex/archived_sessions/rollout-2026-10-24T22-32-11-01a16e8a-78a0-7302-8fe4-c92de01bd60d.jsonl",
+      "measuredRequests": 346,
+      "cutoff": "2026-10-25T06:31:58.823Z"
+    },
+    {
+      "sessionId": "01a1700b-528e-7ad2-8a1d-4548768c5034",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 1041922,
+        "output_tokens": 8367,
+        "cached_input_tokens": 957312,
+        "reasoning_output_tokens": 2254
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T05-32-33-01a1700b-528e-7ad2-8a1d-4548768c5034.jsonl",
+      "measuredRequests": 16,
+      "cutoff": "2026-10-24T22:34:45.892Z"
+    },
+    {
+      "sessionId": "01a1700d-6734-7e31-a612-ad6b1f2ef8ae",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 2241062,
+        "output_tokens": 16737,
+        "cached_input_tokens": 2109952,
+        "reasoning_output_tokens": 4956
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T05-34-49-01a1700d-6734-7e31-a612-ad6b1f2ef8ae.jsonl",
+      "measuredRequests": 26,
+      "cutoff": "2026-10-24T23:36:37.091Z"
+    },
+    {
+      "sessionId": "01a17048-e629-72e1-bd28-71cf4d60f392",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 628351,
+        "output_tokens": 8534,
+        "cached_input_tokens": 543488,
+        "reasoning_output_tokens": 2079
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T06-39-48-01a17048-e629-72e1-bd28-71cf4d60f392.jsonl",
+      "measuredRequests": 11,
+      "cutoff": "2026-10-24T23:47:42.753Z"
+    },
+    {
+      "sessionId": "01a17053-1450-7ef3-b89e-b46dcd300ed5",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 389004,
+        "output_tokens": 4805,
+        "cached_input_tokens": 321792,
+        "reasoning_output_tokens": 1238
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T06-50-56-01a17053-1450-7ef3-b89e-b46dcd300ed5.jsonl",
+      "measuredRequests": 8,
+      "cutoff": "2026-10-24T23:52:41.993Z"
+    },
+    {
+      "sessionId": "01a17055-62b5-7780-966a-95edadd5974c",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 461483,
+        "output_tokens": 5190,
+        "cached_input_tokens": 389888,
+        "reasoning_output_tokens": 1838
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T06-53-27-01a17055-62b5-7780-966a-95edadd5974c.jsonl",
+      "measuredRequests": 9,
+      "cutoff": "2026-10-24T23:56:10.207Z"
+    },
+    {
+      "sessionId": "01a17057-b018-7d32-a1c7-239a4b00a854",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 579988,
+        "output_tokens": 4869,
+        "cached_input_tokens": 513152,
+        "reasoning_output_tokens": 954
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T06-55-58-01a17057-b018-7d32-a1c7-239a4b00a854.jsonl",
+      "measuredRequests": 11,
+      "cutoff": "2026-10-24T23:57:39.451Z"
+    },
+    {
+      "sessionId": "01a17059-ffa0-75a1-9d94-c7391698c269",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 626640,
+        "output_tokens": 6887,
+        "cached_input_tokens": 563200,
+        "reasoning_output_tokens": 2152
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T06-58-29-01a17059-ffa0-75a1-9d94-c7391698c269.jsonl",
+      "measuredRequests": 11,
+      "cutoff": "2026-10-25T00:01:48.576Z"
+    },
+    {
+      "sessionId": "01a1705c-50d4-7981-addd-8d7ff5fbc5b4",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 687654,
+        "output_tokens": 6845,
+        "cached_input_tokens": 612608,
+        "reasoning_output_tokens": 2265
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T07-01-01-01a1705c-50d4-7981-addd-8d7ff5fbc5b4.jsonl",
+      "measuredRequests": 13,
+      "cutoff": "2026-10-25T00:03:06.899Z"
+    },
+    {
+      "sessionId": "01a17063-8a67-78f0-bad1-6d2366a07ae5",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 1522422,
+        "output_tokens": 14401,
+        "cached_input_tokens": 1401600,
+        "reasoning_output_tokens": 5415
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T07-08-54-01a17063-8a67-78f0-bad1-6d2366a07ae5.jsonl",
+      "measuredRequests": 18,
+      "cutoff": "2026-10-25T00:21:17.757Z"
+    },
+    {
+      "sessionId": "01a1707a-4c9c-7be0-9e23-0380c101529f",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 622589,
+        "output_tokens": 7056,
+        "cached_input_tokens": 550016,
+        "reasoning_output_tokens": 1168
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T07-33-46-01a1707a-4c9c-7be0-9e23-0380c101529f.jsonl",
+      "measuredRequests": 11,
+      "cutoff": "2026-10-25T00:47:34.785Z"
+    },
+    {
+      "sessionId": "01a1708a-c157-7452-8e60-ed4a259e4550",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 933582,
+        "output_tokens": 9903,
+        "cached_input_tokens": 742400,
+        "reasoning_output_tokens": 2865
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T07-51-44-01a1708a-c157-7452-8e60-ed4a259e4550.jsonl",
+      "measuredRequests": 14,
+      "cutoff": "2026-10-25T04:36:50.444Z"
+    },
+    {
+      "sessionId": "01a1708d-2ea5-7fd2-a44b-d0d7b0ee86c6",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 501851,
+        "output_tokens": 5291,
+        "cached_input_tokens": 432000,
+        "reasoning_output_tokens": 1224
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T07-54-24-01a1708d-2ea5-7fd2-a44b-d0d7b0ee86c6.jsonl",
+      "measuredRequests": 10,
+      "cutoff": "2026-10-25T01:09:37.950Z"
+    },
+    {
+      "sessionId": "01a1708f-9d89-7470-b770-d665eb32d1a0",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 537483,
+        "output_tokens": 5345,
+        "cached_input_tokens": 477952,
+        "reasoning_output_tokens": 1354
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T07-57-03-01a1708f-9d89-7470-b770-d665eb32d1a0.jsonl",
+      "measuredRequests": 11,
+      "cutoff": "2026-10-25T01:16:28.085Z"
+    },
+    {
+      "sessionId": "01a170a4-7b76-7591-b6cd-fa12d6a15358",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 48235,
+        "output_tokens": 93,
+        "cached_input_tokens": 36992,
+        "reasoning_output_tokens": 0
+      },
+      "source": "/Users/antonkrutov/.codex/archived_sessions/rollout-2026-10-25T08-19-50-01a170a4-7b76-7591-b6cd-fa12d6a15358.jsonl",
+      "measuredRequests": 2,
+      "cutoff": "2026-10-25T01:20:08.212Z"
+    },
+    {
+      "sessionId": "01a170ff-ffe3-7f42-b97b-3caf895c3cca",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 758634,
+        "output_tokens": 7002,
+        "cached_input_tokens": 690304,
+        "reasoning_output_tokens": 2215
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T09-59-47-01a170ff-ffe3-7f42-b97b-3caf895c3cca.jsonl",
+      "measuredRequests": 13,
+      "cutoff": "2026-10-25T04:25:44.875Z"
+    },
+    {
+      "sessionId": "01a17102-e3c1-79c2-83b6-a411a412a89e",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 586725,
+        "output_tokens": 5744,
+        "cached_input_tokens": 520960,
+        "reasoning_output_tokens": 1383
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T10-02-58-01a17102-e3c1-79c2-83b6-a411a412a89e.jsonl",
+      "measuredRequests": 11,
+      "cutoff": "2026-10-25T03:42:35.402Z"
+    },
+    {
+      "sessionId": "01a17127-5a16-7950-9e67-678eb21763d7",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 663085,
+        "output_tokens": 6143,
+        "cached_input_tokens": 568576,
+        "reasoning_output_tokens": 1711
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T10-42-47-01a17127-5a16-7950-9e67-678eb21763d7.jsonl",
+      "measuredRequests": 13,
+      "cutoff": "2026-10-25T06:20:20.664Z"
+    },
+    {
+      "sessionId": "01a17161-bab0-7720-9663-d942150d8fff",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 337956,
+        "output_tokens": 2387,
+        "cached_input_tokens": 278016,
+        "reasoning_output_tokens": 548
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T11-46-32-01a17161-bab0-7720-9663-d942150d8fff.jsonl",
+      "measuredRequests": 7,
+      "cutoff": "2026-10-25T06:26:17.004Z"
+    },
+    {
+      "sessionId": "01a17161-bab0-7e53-9f4e-977d3e327011",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 397073,
+        "output_tokens": 6641,
+        "cached_input_tokens": 301824,
+        "reasoning_output_tokens": 1777
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T11-46-32-01a17161-bab0-7e53-9f4e-977d3e327011.jsonl",
+      "measuredRequests": 8,
+      "cutoff": "2026-10-25T06:17:21.246Z"
+    },
+    {
+      "sessionId": "01a171b5-2e10-7872-98ca-c9c4b0922ee8",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 96369,
+        "output_tokens": 1196,
+        "cached_input_tokens": 60544,
+        "reasoning_output_tokens": 195
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T13-17-41-01a171b5-2e10-7872-98ca-c9c4b0922ee8.jsonl",
+      "measuredRequests": 3,
+      "cutoff": "2026-10-25T06:18:36.516Z"
+    },
+    {
+      "sessionId": "01a171b7-d92d-7100-b3e6-5c0532553d9d",
+      "model": "gpt-6-sol",
+      "usage": {
+        "input_tokens": 128672,
+        "output_tokens": 1538,
+        "cached_input_tokens": 93696,
+        "reasoning_output_tokens": 299
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T13-20-37-01a171b7-d92d-7100-b3e6-5c0532553d9d.jsonl",
+      "measuredRequests": 4,
+      "cutoff": "2026-10-25T06:21:40.439Z"
+    },
+    {
+      "sessionId": "01a171c9-d61c-74f2-96cc-f7b9a7020436",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 574033,
+        "output_tokens": 3432,
+        "cached_input_tokens": 487808,
+        "reasoning_output_tokens": 894
+      },
+      "source": "/Users/antonkrutov/.codex/archived_sessions/rollout-2026-10-25T13-40-15-01a171c9-d61c-74f2-96cc-f7b9a7020436.jsonl",
+      "measuredRequests": 11,
+      "cutoff": "2026-10-25T06:58:26.675Z"
+    },
+    {
+      "sessionId": "01a171d8-8c2c-7aa0-b2c6-837f2b438d24",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 30577134,
+        "output_tokens": 68604,
+        "cached_input_tokens": 29938176,
+        "reasoning_output_tokens": 22735
+      },
+      "source": "/Users/antonkrutov/.codex/archived_sessions/rollout-2026-10-25T13-56-19-01a171d8-8c2c-7aa0-b2c6-837f2b438d24.jsonl",
+      "measuredRequests": 203,
+      "cutoff": "2026-10-25T09:43:40.390Z"
+    },
+    {
+      "sessionId": "01a171ee-40e9-7aa3-a23a-1df4da047560",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 24618056,
+        "output_tokens": 136501,
+        "cached_input_tokens": 24377472,
+        "reasoning_output_tokens": 64484
+      },
+      "source": "/Users/antonkrutov/.codex/archived_sessions/rollout-2026-10-25T14-20-02-01a171ee-40e9-7aa3-a23a-1df4da047560.jsonl",
+      "measuredRequests": 135,
+      "cutoff": "2026-10-25T14:45:18.525Z"
+    },
+    {
+      "sessionId": "01a173a1-3740-7303-9870-a85ec25f448b",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 1892375,
+        "output_tokens": 4574,
+        "cached_input_tokens": 1816448,
+        "reasoning_output_tokens": 832
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T22-15-07-01a173a1-3740-7303-9870-a85ec25f448b.jsonl",
+      "measuredRequests": 30,
+      "cutoff": "2026-10-25T16:27:22.294Z"
+    },
+    {
+      "sessionId": "01a173ca-4698-7831-8713-1370734e548f",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 707019,
+        "output_tokens": 2899,
+        "cached_input_tokens": 651392,
+        "reasoning_output_tokens": 1280
+      },
+      "source": "/Users/antonkrutov/.codex/archived_sessions/rollout-2026-10-25T22-59-58-01a173ca-4698-7831-8713-1370734e548f.jsonl",
+      "measuredRequests": 15,
+      "cutoff": "2026-10-25T16:03:05.979Z"
+    },
+    {
+      "sessionId": "01a173e1-a62a-7d91-a69e-66e1209c05ac",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 250251,
+        "output_tokens": 3354,
+        "cached_input_tokens": 202624,
+        "reasoning_output_tokens": 1290
+      },
+      "source": "/Users/antonkrutov/.codex/sessions/2026/10/25/rollout-2026-10-25T23-25-30-01a173e1-a62a-7d91-a69e-66e1209c05ac.jsonl",
+      "measuredRequests": 6,
+      "cutoff": "2026-10-25T16:27:37.267Z"
+    },
+    {
+      "sessionId": "01a16c7e-35c6-74b3-824a-ff0bba27c07f",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 3337683,
+        "cached_input_tokens": 3201280,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7883,
+        "reasoning_output_tokens": 1027
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/ar/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T06:03:55.507144+00:00"
+    },
+    {
+      "sessionId": "01a16c8a-ee41-7283-b137-6199ea7b7754",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 2916906,
+        "cached_input_tokens": 2793216,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10530,
+        "reasoning_output_tokens": 1195
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/bg/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T06:17:24.286077+00:00"
+    },
+    {
+      "sessionId": "01a16c81-b35e-7a40-bc64-e6b8bbafcb01",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 1707766,
+        "cached_input_tokens": 1600000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9906,
+        "reasoning_output_tokens": 1752
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/cs/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T06:07:43.686434+00:00"
+    },
+    {
+      "sessionId": "01a16c60-c26e-7020-a772-85748168f740",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 3752222,
+        "cached_input_tokens": 3590272,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10482,
+        "reasoning_output_tokens": 1143
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/de/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:34:59.609303+00:00"
+    },
+    {
+      "sessionId": "01a16c89-b0d0-7901-bb5c-9b30e88af310",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 2407775,
+        "cached_input_tokens": 2264832,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7307,
+        "reasoning_output_tokens": 996
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/el/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T06:15:46.640441+00:00"
+    },
+    {
+      "sessionId": "01a16c60-c26d-74f3-971e-fe0493956fd4",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 2656385,
+        "cached_input_tokens": 2529920,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9717,
+        "reasoning_output_tokens": 1274
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/es/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:31:42.846151+00:00"
+    },
+    {
+      "sessionId": "01a16c67-c24c-7ef3-af18-2c0cb7775081",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 2714838,
+        "cached_input_tokens": 2582272,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11953,
+        "reasoning_output_tokens": 1231
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/es-419/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:40:08.770281+00:00"
+    },
+    {
+      "sessionId": "01a16c85-bd7e-7223-bbf5-543bbc895ac0",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 2864071,
+        "cached_input_tokens": 2643712,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7668,
+        "reasoning_output_tokens": 517
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/fa/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T06:12:02.979708+00:00"
+    },
+    {
+      "sessionId": "01a16c89-6a0e-7fa1-bcf5-a8e14846a367",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 2822356,
+        "cached_input_tokens": 2642560,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8866,
+        "reasoning_output_tokens": 1864
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/fil/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T06:15:59.596478+00:00"
+    },
+    {
+      "sessionId": "01a16c6c-fc4c-7183-b58f-f7c04d3be032",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 1994888,
+        "cached_input_tokens": 1877120,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11553,
+        "reasoning_output_tokens": 1838
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/fr/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:45:08.757855+00:00"
+    },
+    {
+      "sessionId": "01a16c8e-8f8a-7ed2-86b8-76111917831b",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 3129452,
+        "cached_input_tokens": 3000064,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10887,
+        "reasoning_output_tokens": 1365
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/he/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T06:22:15.269613+00:00"
+    },
+    {
+      "sessionId": "01a16c87-1e1f-7f22-9441-51dee743e1bd",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 1903133,
+        "cached_input_tokens": 1763072,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9653,
+        "reasoning_output_tokens": 1454
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/hi/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T06:13:24.517288+00:00"
+    },
+    {
+      "sessionId": "01a16c82-407e-78a1-b8c9-fe469f016a07",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 2141710,
+        "cached_input_tokens": 2008064,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9891,
+        "reasoning_output_tokens": 992
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/hu/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T06:07:47.556928+00:00"
+    },
+    {
+      "sessionId": "01a16c55-0278-7e71-9fcd-e2b93927ec83",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 2882432,
+        "cached_input_tokens": 2757248,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12382,
+        "reasoning_output_tokens": 1758
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/id/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:19:31.431217+00:00"
+    },
+    {
+      "sessionId": "01a16c72-f9df-7ee2-804a-f890fdd49d23",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 2922284,
+        "cached_input_tokens": 2785664,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11849,
+        "reasoning_output_tokens": 1187
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/it/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:51:23.302292+00:00"
+    },
+    {
+      "sessionId": "01a16c60-c26d-7f71-87d6-a881da052202",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 1916008,
+        "cached_input_tokens": 1786880,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8178,
+        "reasoning_output_tokens": 1188
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/ja/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:31:32.237500+00:00"
+    },
+    {
+      "sessionId": "01a16c68-4a1f-73b1-8a7d-495fcfec30e0",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 3177280,
+        "cached_input_tokens": 3029760,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11075,
+        "reasoning_output_tokens": 1295
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/ko/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:40:00.811688+00:00"
+    },
+    {
+      "sessionId": "01a16c82-aa5e-7b60-a57e-0dc9e00e4a9d",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 3640025,
+        "cached_input_tokens": 3515776,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12399,
+        "reasoning_output_tokens": 1946
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/nl/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T06:09:16.525932+00:00"
+    },
+    {
+      "sessionId": "01a16c6c-fc4c-7153-8947-c9b4691cb204",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 3180075,
+        "cached_input_tokens": 3039360,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12462,
+        "reasoning_output_tokens": 3235
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/pl/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:46:14.409636+00:00"
+    },
+    {
+      "sessionId": "01a16c67-c24c-7ab0-9d0a-78da8aa38827",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 1930931,
+        "cached_input_tokens": 1803008,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12985,
+        "reasoning_output_tokens": 1935
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/pt-BR/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:39:20.961796+00:00"
+    },
+    {
+      "sessionId": "01a16c85-c940-7aa3-b012-d292ed1dda8b",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 1381660,
+        "cached_input_tokens": 1283200,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11668,
+        "reasoning_output_tokens": 1999
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/ro/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T06:11:44.414871+00:00"
+    },
+    {
+      "sessionId": "01a16c54-ba3f-7760-bfd5-6beba1dc81dd",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 3116005,
+        "cached_input_tokens": 2985984,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11682,
+        "reasoning_output_tokens": 1332
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/ru/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:18:42.683490+00:00"
+    },
+    {
+      "sessionId": "01a16c8d-1709-7230-a60a-b10b6fa9ce22",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 1631461,
+        "cached_input_tokens": 1528576,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8800,
+        "reasoning_output_tokens": 677
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/sr/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T06:19:07.135398+00:00"
+    },
+    {
+      "sessionId": "01a16c8d-461c-7d22-a87c-c18b7fc515c0",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 2657643,
+        "cached_input_tokens": 2551680,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8178,
+        "reasoning_output_tokens": 1781
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/sw/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T06:20:16.892058+00:00"
+    },
+    {
+      "sessionId": "01a16c73-1d55-71b2-b4de-0ca63f494c1a",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 2945627,
+        "cached_input_tokens": 2818304,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8528,
+        "reasoning_output_tokens": 1096
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/th/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:52:03.113902+00:00"
+    },
+    {
+      "sessionId": "01a16c6c-fc4d-7f80-bed2-7a206e60a706",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 3074584,
+        "cached_input_tokens": 2940416,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11275,
+        "reasoning_output_tokens": 1688
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/tr/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:45:06.348131+00:00"
+    },
+    {
+      "sessionId": "01a16c7d-ef10-7802-b253-d24c0a9e9d63",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 1854788,
+        "cached_input_tokens": 1728384,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10723,
+        "reasoning_output_tokens": 1616
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/uk/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T06:03:19.446259+00:00"
+    },
+    {
+      "sessionId": "01a16c76-9a2f-7ee1-a59c-6482dfcb6482",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 2198612,
+        "cached_input_tokens": 2074880,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10250,
+        "reasoning_output_tokens": 1265
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/vi/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:55:10.476838+00:00"
+    },
+    {
+      "sessionId": "01a16c55-0278-7d81-943c-03516fb5b387",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 1978104,
+        "cached_input_tokens": 1835136,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12011,
+        "reasoning_output_tokens": 1683
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/zh/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:18:40.580653+00:00"
+    },
+    {
+      "sessionId": "01a16c72-0ef4-7472-8cb7-f7d1d8453856",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 2743835,
+        "cached_input_tokens": 2612224,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10944,
+        "reasoning_output_tokens": 1489
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-001/zh-TW/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:51:13.066000+00:00"
+    },
+    {
+      "sessionId": "01a16c9c-0da6-7e21-b764-587ac730a803",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 1069817,
+        "cached_input_tokens": 969856,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4549,
+        "reasoning_output_tokens": 291
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-002/el/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T06:34:18.595273+00:00"
+    },
+    {
+      "sessionId": "01a16c9c-0da5-74c3-b9c9-704d107ec7c5",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 874506,
+        "cached_input_tokens": 776320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4258,
+        "reasoning_output_tokens": 312
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-002/fil/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T06:34:14.862409+00:00"
+    },
+    {
+      "sessionId": "01a16c7c-0185-7370-9dbc-7c5ee5bd0831",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 965049,
+        "cached_input_tokens": 882560,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5655,
+        "reasoning_output_tokens": 314
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-002/fr/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:59:30.894193+00:00"
+    },
+    {
+      "sessionId": "01a16c99-9654-7dd1-956b-43907a115854",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 830732,
+        "cached_input_tokens": 761600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5084,
+        "reasoning_output_tokens": 487
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-002/hi/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T06:32:03.785850+00:00"
+    },
+    {
+      "sessionId": "01a16c71-0028-7c10-9cfd-9b8774857243",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 903569,
+        "cached_input_tokens": 803072,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4333,
+        "reasoning_output_tokens": 502
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-002/id/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:47:15.326859+00:00"
+    },
+    {
+      "sessionId": "01a16c7c-0185-72b0-8dc7-87e3277b89b2",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 920873,
+        "cached_input_tokens": 836608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4610,
+        "reasoning_output_tokens": 248
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-002/ko/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T06:04:24.243281+00:00"
+    },
+    {
+      "sessionId": "01a16c7c-0185-7af2-b12d-cdb981aebf40",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 900053,
+        "cached_input_tokens": 803968,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4365,
+        "reasoning_output_tokens": 305
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-002/pl/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:59:12.792508+00:00"
+    },
+    {
+      "sessionId": "01a16ca4-3d87-7633-ab29-08f301f21087",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 869263,
+        "cached_input_tokens": 781312,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4026,
+        "reasoning_output_tokens": 317
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-002/sw/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T06:42:40.188126+00:00"
+    },
+    {
+      "sessionId": "01a16c71-0bee-7ca2-831e-296596919ea5",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 887877,
+        "cached_input_tokens": 794368,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5869,
+        "reasoning_output_tokens": 616
+      },
+      "source": "/Users/antonkrutov/Desktop/HellTaker/evidence/cli-editorial-review-002/zh/job.json",
+      "measuredRequests": null,
+      "cutoff": "2026-10-24T05:47:25.523130+00:00"
+    }
+  ],
+  "uniqueSessions": 84,
+  "limits": "Measured subtotal for identified project sessions and completed job receipts through the fixed build cutoff. Not a claim that all historical requests or platform overhead are available. Mixed coordinator work remains mixed; no estimated costs or token splits."
+}

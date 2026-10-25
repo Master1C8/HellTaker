@@ -4,7 +4,7 @@ set -euo pipefail
 project_dir="${0:A:h:h}"
 cd "$project_dir"
 export DEVELOPER_DIR="${DEVELOPER_DIR:-$(xcode-select -p)}"
-output="$project_dir/../dist/helltaker-localization-installer-0.1.0"
+output="${HELLTAKER_RELEASE_OUTPUT:-$project_dir/../dist/helltaker-localization-installer-0.1.0}"
 if [[ -e "$output" ]]; then
   print -u2 "Release directory exists; reconcile it before rebuilding: $output"
   exit 1

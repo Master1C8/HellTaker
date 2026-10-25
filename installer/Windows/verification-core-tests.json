@@ -1,0 +1,65 @@
+{
+    "format":  "helltaker-windows-core-tests-v1",
+    "status":  "passed",
+    "tests":  [
+                  {
+                      "name":  "install-switch-persist-repeat-restore",
+                      "status":  "passed",
+                      "milliseconds":  6269
+                  },
+                  {
+                      "name":  "failure-between-writes-restores-previous-language",
+                      "status":  "passed",
+                      "milliseconds":  1687
+                  },
+                  {
+                      "name":  "restart-recovers-actual-partial-state",
+                      "status":  "passed",
+                      "milliseconds":  3140
+                  },
+                  {
+                      "name":  "external-change-blocks-recovery-and-is-preserved",
+                      "status":  "passed",
+                      "milliseconds":  2229
+                  },
+                  {
+                      "name":  "unsupported-originals-and-unknown-locale-reject-before-state",
+                      "status":  "passed",
+                      "milliseconds":  1613
+                  },
+                  {
+                      "name":  "corrupt-archive-and-backup-reject",
+                      "status":  "passed",
+                      "milliseconds":  2008
+                  },
+                  {
+                      "name":  "foreign-state-folder-preserved",
+                      "status":  "passed",
+                      "milliseconds":  326
+                  },
+                  {
+                      "name":  "junction-rejects-before-mutation",
+                      "status":  "passed",
+                      "milliseconds":  307
+                  },
+                  {
+                      "name":  "new-version-failure-restores-previous-version",
+                      "status":  "passed",
+                      "milliseconds":  3707
+                  },
+                  {
+                      "name":  "exclusive-writer-lock-rejects-duplicate-installation",
+                      "status":  "passed",
+                      "milliseconds":  1445
+                  },
+                  {
+                      "name":  "unsafe-zip-path-rejects-after-valid-checksum",
+                      "status":  "passed",
+                      "milliseconds":  1170
+                  }
+              ],
+    "count":  11,
+    "gameLaunched":  false,
+    "realGameWrites":  false,
+    "moduleSha256":  "a116167424bbf9f6ef4e7945583f5b9ee156594236dc1408b4c6c359e9bb1f5a"
+}

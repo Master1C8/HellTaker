@@ -1,0 +1,16 @@
+{
+    "format":  "helltaker-windows-startup-test-v1",
+    "status":  "passed",
+    "archiveSha256":  "590da23592907e6da0d81c6004b0e7f684de5fda8697e884d5dd2f958a6628b0",
+    "exeSha256":  "e8dee49ad9ccdeedcd1be9c571477681aae8399a36fe72f156f75d0b7e74da0d",
+    "guestArchitecture":  "ARM64",
+    "binaryArchitecture":  "x86_64",
+    "nativeWindow":  "created minimized",
+    "workerDiscovery":  "passed",
+    "ownedProcessId":  3496,
+    "ownedProcessExit":  "verified after worker exit",
+    "installedSourceFilesUnchanged":  82,
+    "installedGameWrites":  false,
+    "gameLaunched":  false,
+    "visualUI":  "not-run"
+}
