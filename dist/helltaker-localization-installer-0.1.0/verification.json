@@ -1,0 +1,23 @@
+{
+  "format": "helltaker-installer-static-verification-v1",
+  "archive": "Helltaker-Languages-0.1.0-macOS.zip",
+  "bytes": 38853105,
+  "sha256": "7bb026aa269562d18a208ba4b10114b68695cfbf0936280290e2048b4e854cbd",
+  "architectures": [
+    "arm64",
+    "x86_64"
+  ],
+  "appBytes": 40834710,
+  "localeCount": 30,
+  "payloadFilesPerLocale": 79,
+  "signature": "ad-hoc signature verified after ZIP extraction",
+  "appAndArchiveParity": "passed",
+  "archiveAndPayloadHashes": "passed",
+  "notarization": "not-run",
+  "realGameInstallation": "not-run",
+  "gameLaunch": "not-run",
+  "nativeUI": "not-run",
+  "finalGameAcceptance": "pending",
+  "releaseReady": false,
+  "originalTexturesChanged": false
+}

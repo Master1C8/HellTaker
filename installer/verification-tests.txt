@@ -1,0 +1,79 @@
+Read-only source check: 81 originals; disposable non-runnable fixture prepared
+[0/1] Planning build
+Building for debugging...
+[0/6] Write sources
+[2/6] Write swift-version--1AB21518FC5DEDBE.txt
+[4/9] Compiling InstallerCore Package.swift
+[5/9] Emitting module InstallerCore
+[6/9] Compiling InstallerCore Installer.swift
+[7/15] Emitting module HelltakerInstaller
+[8/15] Compiling HelltakerInstaller AppState.swift
+[9/15] Compiling HelltakerInstaller InstallerApp.swift
+[9/16] Write Objects.LinkFileList
+[10/16] Linking HelltakerInstaller
+[11/16] Applying HelltakerInstaller
+[13/16] Compiling InstallerCoreTests DeliveredPackageTests.swift
+[14/16] Emitting module InstallerCoreTests
+[15/16] Compiling InstallerCoreTests InstallerTests.swift
+[15/17] Write Objects.LinkFileList
+[16/17] Linking HelltakerInstallerPackageTests
+Build complete! (10.97s)
+warning: '--build-system native' has been deprecated and will be removed in a future release; please report an issue at https://github.com/swiftlang/swift-package-manager/issues if you are unable to adopt the default build system.
+◇ Test run started.
+↳ Testing Library Version: 2084
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test deliveredThirtyLanguagesAndEnglishRoundTrip() started.
+Delivered pack verified: zh, 79 files
+Delivered pack verified: ru, 79 files
+Delivered pack verified: es, 79 files
+Delivered pack verified: es-419, 79 files
+Delivered pack verified: pt-BR, 79 files
+Delivered pack verified: ja, 79 files
+Delivered pack verified: de, 79 files
+Delivered pack verified: ko, 79 files
+Delivered pack verified: fr, 79 files
+Delivered pack verified: tr, 79 files
+Delivered pack verified: pl, 79 files
+Delivered pack verified: zh-TW, 79 files
+Delivered pack verified: it, 79 files
+Delivered pack verified: th, 79 files
+Delivered pack verified: vi, 79 files
+Delivered pack verified: id, 79 files
+Delivered pack verified: uk, 79 files
+Delivered pack verified: ar, 79 files
+Delivered pack verified: cs, 79 files
+Delivered pack verified: hu, 79 files
+Delivered pack verified: nl, 79 files
+Delivered pack verified: fa, 79 files
+Delivered pack verified: ro, 79 files
+Delivered pack verified: hi, 79 files
+Delivered pack verified: fil, 79 files
+Delivered pack verified: el, 79 files
+Delivered pack verified: bg, 79 files
+Delivered pack verified: sr, 79 files
+Delivered pack verified: sw, 79 files
+Delivered pack verified: he, 79 files
+✔ Test deliveredThirtyLanguagesAndEnglishRoundTrip() passed after 98.512 seconds.
+◇ Test installSwitchRestoreAndRepeat() started.
+✔ Test installSwitchRestoreAndRepeat() passed after 0.874 seconds.
+◇ Test failedWriteRollsBackToPreviousLanguage() started.
+✔ Test failedWriteRollsBackToPreviousLanguage() passed after 0.493 seconds.
+◇ Test interruptedProcessRecoversFromActualPartialState() started.
+✔ Test interruptedProcessRecoversFromActualPartialState() passed after 0.582 seconds.
+◇ Test externalChangeDuringRecoveryIsPreserved() started.
+✔ Test externalChangeDuringRecoveryIsPreserved() passed after 0.411 seconds.
+◇ Test wrongBaselineAndRunningGameRejectBeforeMutation() started.
+✔ Test wrongBaselineAndRunningGameRejectBeforeMutation() passed after 0.366 seconds.
+◇ Test corruptArchiveAndBackupReject() started.
+✔ Test corruptArchiveAndBackupReject() passed after 0.341 seconds.
+◇ Test foreignStateSymlinkAndUnknownLocaleReject() started.
+✔ Test foreignStateSymlinkAndUnknownLocaleReject() passed after 0.105 seconds.
+◇ Test gameFileSymlinkRejectsWithoutTouchingTarget() started.
+✔ Test gameFileSymlinkRejectsWithoutTouchingTarget() passed after 0.092 seconds.
+◇ Test packageUpdateKeepsOriginalsAndRollsBackToPreviousVersion() started.
+✔ Test packageUpdateKeepsOriginalsAndRollsBackToPreviousVersion() passed after 0.763 seconds.
+◇ Test exclusiveWriterLockRejectsConcurrentInstallation() started.
+✔ Test exclusiveWriterLockRejectsConcurrentInstallation() passed after 0.319 seconds.
+◇ Test unsupportedInitialFilesRejectBeforeCreatingState() started.
+✔ Test unsupportedInitialFilesRejectBeforeCreatingState() passed after 0.440 seconds.
+✔ Test run with 12 tests in 0 suites passed after 103.308 seconds.

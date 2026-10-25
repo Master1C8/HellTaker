@@ -1,0 +1,48 @@
+Read-only source check: 81 originals; disposable non-runnable fixture prepared
+[0/1] Planning build
+Building for debugging...
+[0/5] Write sources
+[1/5] Write swift-version--1AB21518FC5DEDBE.txt
+[3/6] Compiling HelltakerInstaller InstallerApp.swift
+[4/6] Emitting module HelltakerInstaller
+[4/7] Write Objects.LinkFileList
+[5/7] Linking HelltakerInstaller
+[6/7] Applying HelltakerInstaller
+Build complete! (2.82s)
+warning: '--build-system native' has been deprecated and will be removed in a future release; please report an issue at https://github.com/swiftlang/swift-package-manager/issues if you are unable to adopt the default build system.
+◇ Test run started.
+↳ Testing Library Version: 2084
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test deliveredThirtyLanguagesAndEnglishRoundTrip() started.
+Delivered pack verified: zh, 79 files
+Delivered pack verified: ru, 79 files
+Delivered pack verified: es, 79 files
+Delivered pack verified: es-419, 79 files
+Delivered pack verified: pt-BR, 79 files
+Delivered pack verified: ja, 79 files
+Delivered pack verified: de, 79 files
+Delivered pack verified: ko, 79 files
+Delivered pack verified: fr, 79 files
+Delivered pack verified: tr, 79 files
+Delivered pack verified: pl, 79 files
+Delivered pack verified: zh-TW, 79 files
+Delivered pack verified: it, 79 files
+Delivered pack verified: th, 79 files
+Delivered pack verified: vi, 79 files
+Delivered pack verified: id, 79 files
+Delivered pack verified: uk, 79 files
+Delivered pack verified: ar, 79 files
+Delivered pack verified: cs, 79 files
+Delivered pack verified: hu, 79 files
+Delivered pack verified: nl, 79 files
+Delivered pack verified: fa, 79 files
+Delivered pack verified: ro, 79 files
+Delivered pack verified: hi, 79 files
+Delivered pack verified: fil, 79 files
+Delivered pack verified: el, 79 files
+Delivered pack verified: bg, 79 files
+Delivered pack verified: sr, 79 files
+Delivered pack verified: sw, 79 files
+Delivered pack verified: he, 79 files
+✔ Test deliveredThirtyLanguagesAndEnglishRoundTrip() passed after 148.626 seconds.
+✔ Test run with 1 test in 0 suites passed after 148.629 seconds.

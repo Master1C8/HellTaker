@@ -1,0 +1,59 @@
+{
+  "format": "helltaker-installer-checks-v1",
+  "date": "2026-10-25",
+  "platform": "macos",
+  "steamBuildId": "6791993",
+  "checks": {
+    "unitAndSourcePayloadTests": {
+      "passed": 12,
+      "log": "installer/verification-tests.txt"
+    },
+    "deliveredZipResourceTests": {
+      "passed": 1,
+      "locales": 30,
+      "filesPerLocale": 79,
+      "originalRestore": "passed",
+      "log": "installer/verification-delivered-tests.txt"
+    },
+    "staticDeliveredApp": "dist/helltaker-localization-installer-0.1.0/verification.json",
+    "arm64Build": "passed",
+    "x86_64Build": "passed",
+    "minimumOSBothSlices": "14.0",
+    "resourceVerifier": "passed"
+  },
+  "sourceBindings": {
+    "installer/Resources/PackageConfig.json": "6f3d74f68ab3edffeb494f2b38b142ad176ed6b31d60854b218efaa1f6883b2e",
+    "installer/Scripts/build-app.sh": "15723f80806d136a20d7489dd9ef6ca446e3d97037bd8487a415b077db2b71bc",
+    "installer/Scripts/prepare_payload.py": "c509fe2f396afc155ee75c1ab59486cf81b05dac14c07411c075deffd4f8b060",
+    "installer/Scripts/verify_release.py": "7cf599bb9635aa3e2a1e4ab7a948e062b77fde986815a313b29b6062eee57025",
+    "installer/Sources/HelltakerInstaller/AppState.swift": "e8afc7d76edf40e88a06e73b28f747778556db228f0a0fe8b283de1aaca79207",
+    "installer/Sources/HelltakerInstaller/InstallerApp.swift": "9da1d137b021acb169e318e9b10f3b149fb8eb87229a1fb8f151a9d74c4a1671",
+    "installer/Sources/InstallerCore/Installer.swift": "6aa9d84851ac903fb9a3067ac25ad3fffdb875bd0025465a4732d065389e9200",
+    "installer/Sources/InstallerCore/Package.swift": "207b69427f69fc05fcdf14e9dd697c012aea19b8d2c708322b5ac122e78ff73f",
+    "installer/Tests/InstallerCoreTests/DeliveredPackageTests.swift": "2ce27fd446c1bb9593da01033af29c6f489feb6d90a5c7b958937e26aa084f74",
+    "installer/Tests/InstallerCoreTests/InstallerTests.swift": "7e53160efc162b7221a5bf396610b8397ac33b1f34c30e160272de36d72ea1a0",
+    "installer/payload-provenance.json": "87399d0d933a4b54f61603de747172477894980b5358693e4b15bb98e8c171dc"
+  },
+  "existingWork": {
+    "trackedModificationHashesPreserved": {
+      "CHECKPOINT.json": "655f7a667b57a3461f1fc4eabcb7c363b265296c0994fc6521af2e36af9bba8f",
+      "tools/probe_advance_opening.swift": "4ba5b193a49c7c9e09c40098ddb0527bba6c639882e8a904574ffc5c6da2854b",
+      "tools/run_guarded_renderer_probe.py": "5a1a4bf82a5bf9a259d18a7fa263ab698e6a3386f2adfd7e89a218d0c00631b2"
+    },
+    "preexistingUntrackedPathsRetained": 23133,
+    "existingChangesIncludedInCommit": false
+  },
+  "boundaries": {
+    "fakeGames": "real file IO, ZIP extraction, hashes, selection, rollback, restart recovery and update version tests",
+    "processGuard": "controlled values; live process detection not exercised",
+    "deliveredApp": "static signature, universal architecture, macOS minimum, exact ZIP parity and delivered resources tested; app not opened",
+    "gameInstallation": "not-run",
+    "gameLaunch": "not-run",
+    "nativeUI": "not-run",
+    "finalRuntimeAcceptance": "pending",
+    "notarization": "not-run",
+    "windows": "unsupported by these macOS payloads"
+  },
+  "diagnosticCorrection": "Use POSIX realpath for temporary staging; Foundation normalization reintroduces /var. Nested game symlinks still reject.",
+  "releaseReady": false
+}
