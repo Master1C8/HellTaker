@@ -77,3 +77,14 @@ and per-state captures. Regression: one Return at the short Justice/Helltaker
 boundary must reach the expected next speaker, without skipping to Justice's
 question. A successful retry or a private event source alone does not establish
 the cause of an earlier extra transition or background-input compatibility.
+
+Authorized native capture may proceed while reviewed language CLIs finalize.
+Keep one native owner and at most three live review CLIs. Native-prefetched sets
+remain unaccepted until every PNG is visually reviewed; start their review only
+after the capture owner stops and restores. Preserve separate native/model job
+identities and never duplicate a live request. A completed visual/technical pilot
+receipt can qualify capture progression while CLI finalization and incomplete
+usage stay explicitly tracked. Regression: three reviewing/finalizing CLIs do
+not prevent a fourth language's native-only capture, and that capture starts no
+fourth model request. Coordinator replacement must verify the old exact PID's
+exit and adopt surviving workers before new dispatch.
