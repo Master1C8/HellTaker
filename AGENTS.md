@@ -51,3 +51,11 @@ Use `tools.screenshot_startup` for bounded native-window observations before
 capture. Regression: empty inventories followed by the owned window become
 actionable; an identical title from another PID and an ambiguous configuration/game
 pair never permit input.
+
+For standard chapter-selection states, require the complete strip and expected
+active index with `tools.screenshot_chapter_readiness`; small corner crops alone
+are insufficient. Keep the pre-settle and final native frames plus probe metrics.
+Regression: the Italian step-4 replay dialogue rejects for a missing chapter strip;
+the complete chapter-I strip passes and a complete chapter-II strip rejects for
+its wrong selection. A saved-frame regression does not establish the cause of an
+extra live transition or prove its repair.
