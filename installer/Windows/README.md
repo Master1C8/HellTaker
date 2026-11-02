@@ -67,3 +67,10 @@ only that test-created process after its child exited, and rehashed all 82 files
 in the installed game. No installed file changed and Helltaker was not launched.
 These checks do not certify UI appearance or the game's renderer. Final in-game
 acceptance remains pending. Verification receipts sit beside this README.
+
+## Source-only rebuild
+
+Packaging the retained Windows packs requires Python 3's standard library and the
+declared MinGW/ImageMagick tools. `HELLTAKER_PYTHON` can select the interpreter;
+an old `.venv-localization` directory is not a packaging prerequisite. Regenerating
+Unity object deltas still requires the pinned packages in `requirements-native.lock`.

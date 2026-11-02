@@ -11,8 +11,6 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT))
-import UnityPy
-from tools.verify_unity_roundtrip import metadata
 
 MAC_DATA = 'helltaker_osx.app/Contents/Resources/Data/'
 WIN_DATA = 'Helltaker_Data/'
@@ -28,10 +26,12 @@ def load(path):
 
 
 def asset(raw):
+    import UnityPy
     return next(o.assets_file for o in UnityPy.load(raw).objects)
 
 
 def patch_objects(mac_original, mac_localized, windows_original):
+    from tools.verify_unity_roundtrip import metadata
     before, localized, target = map(asset, (mac_original, mac_localized, windows_original))
     assert set(before.objects) == set(localized.objects) == set(target.objects), 'Platform object inventories differ'
     assert metadata(before) == metadata(localized), 'Mac delta changes metadata'
@@ -87,6 +87,7 @@ def verify_pack(path, row):
 
 
 def build(source_root):
+    import UnityPy
     source_root=source_root.resolve()
     snapshot=load(source_root/'source.json')
     mac_config=load(ROOT/'installer/Resources/PackageConfig.json')

@@ -16,3 +16,7 @@ __pycache__/
 /evidence/**/*.jpeg
 /evidence/**/*.webp
 /.recovery/
+
+# Disposable packaging/recovery verification output
+/.build/
+/installer/.build-app/

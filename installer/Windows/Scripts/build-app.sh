@@ -12,7 +12,8 @@ magick="${MAGICK:-/opt/homebrew/bin/magick}"
 for tool in "$compiler" "$windres" "$magick" /usr/bin/sips; do
   [[ -x "$tool" ]] || { print -u2 "Required build tool is missing: $tool"; exit 1; }
 done
-"$root/.venv-localization/bin/python" Scripts/prepare_payload.py --verify
+python="${HELLTAKER_PYTHON:-python3}"
+"$python" Scripts/prepare_payload.py --verify
 work="$(mktemp -d "$root/installer/.build-app/windows.XXXXXX")"
 trap 'rm -rf "$work"' EXIT
 sips -s format png "$root/installer/App/App.icns" --out "$work/App.png" >/dev/null
