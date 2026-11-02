@@ -6,6 +6,8 @@ ROOT=Path(__file__).resolve().parents[1]
 sha=lambda b:hashlib.sha256(b).hexdigest()
 ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--output',type=Path,required=True)
 ap.add_argument('--allow-foreground',action='store_true',help='Requires explicit current owner authorization; Unity launch can take focus')
+ap.add_argument('--review-session',action='store_true',help='Bounded live session; each input needs a reviewed-frame receipt')
+ap.add_argument('--show-settings-widget',action='store_true',help='Diagnostic only: activate the original settings widget; bypasses navigation')
 ap.add_argument('--capture-backend',choices=['oculix','native-window'],default='oculix')
 ap.add_argument('--probe-pack',type=Path,default=ROOT/'evidence/renderer-probe-01/pack')
 ap.add_argument('--font-patch',type=Path)
@@ -43,6 +45,8 @@ if args.test_failure_after_first_repair and not (args.phase1_repair or args.secr
     ap.error('First-repair failure injection requires a repair candidate')
 if args.test_failure_after_font and not args.font_patch:
     ap.error('Font failure injection requires a font candidate')
+if args.show_settings_widget and not args.font_patch:
+    ap.error('Settings widget requires a settings font candidate')
 if args.composed_bundle and (args.font_patch or args.phase1_repair or args.secret_path_repair):
     raise ValueError('Composed bundle cannot be mixed with individual native layers')
 if args.dialogue_pair and (args.composed_bundle or args.font_patch or args.phase1_repair or args.secret_path_repair or args.advance_to_main_menu or args.advance_reviewed_sample or args.opening_reviewed_sample or args.capture_backend!='native-window' or args.initial_screen!='opening-prompt' or (args.advance_once and not args.dialogue_pair_guard)):
@@ -123,10 +127,22 @@ if args.font_patch:
         core.require(patch['additionalTables']==['local/m.json'] and 'settingsProbe' in patch,
                      'Only the explicit settings-table diagnostic is supported')
         from tools.composed_bundle_runtime import PreparedSwap
+        settings_payload={'local/m.json':(args.probe_pack/'files/local/m.json').read_bytes()}
+        settings_expected={'local/m.json':reference['payloadHashes']['local/m.json']}
+        if args.show_settings_widget:
+            from tools.settings_scene_probe import build as build_settings_scene
+            scene_name='helltaker_osx.app/Contents/Resources/Data/level0'
+            scene_original=(runtime/scene_name).read_bytes()
+            settings_payload[scene_name]=build_settings_scene(scene_original)
+            settings_expected[scene_name]=sha(scene_original)
+            (run/'settings-scene.bin').write_bytes(settings_payload[scene_name])
+            state['settingsScene']='Dormant settings widget and parent activated; null button-array tail removed for initialization. Objects14,24,411 only. Navigation bypassed; diagnostic never shipped.'
+            state['recipes']['settings_scene_probe.py']=sha((ROOT/'tools/settings_scene_probe.py').read_bytes())
         settings_swap=PreparedSwap(runtime,run/'settings-backup',
-            {'local/m.json':(args.probe_pack/'files/local/m.json').read_bytes()},
-            {'local/m.json':reference['payloadHashes']['local/m.json']})
+            settings_payload,settings_expected)
         state['settingsTable']=settings_swap.receipt
+    elif args.show_settings_widget:
+        raise RuntimeError('Settings widget requires the explicit settings diagnostic')
 sample_binding=opening_binding=pair_binding=None
 if args.dialogue_pair_guard:
     from tools.probe_dialogue_pair_guard import binding as bind_pair, inspect as inspect_pair
@@ -164,7 +180,7 @@ for directory,relative in [(args.phase1_repair,'level21'),(args.secret_path_repa
     repairs.append((repair_target,before,after,item))
 state['originalRepairs']=[r[3] for r in repairs]
 advance_helper=run/'advance-helper'
-if args.advance_once:
+if args.advance_once or args.review_session:
     helper_source=ROOT/'tools/probe_advance_opening.swift'
     subprocess.run(['/usr/bin/swiftc',str(helper_source),'-o',str(advance_helper)],check=True,timeout=60)
     state['inputHelper']={'sourceSha256':sha(helper_source.read_bytes()),'executableSha256':sha(advance_helper.read_bytes()),'mode':'one immutable compiled helper per run'}
@@ -325,6 +341,12 @@ try:
             with (run/'oculix.log').open('wb') as log:
                 result=subprocess.run(['/opt/homebrew/opt/openjdk@17/bin/java','-jar','/Users/antonkrutov/Applications/Oculix/oculixide-4.0.0-macos.jar','-c','-r',str(ROOT/'tools/renderer_probe.sikuli'),'--',str(proc.pid),str(run)],stdout=log,stderr=subprocess.STDOUT,timeout=45)
             state['captureExitCode']=result.returncode
+        if args.review_session:
+            core.require(args.capture_backend=='native-window','Review session requires native capture')
+            from tools.review_session import review_session
+            state['recipes']['review_session.py']=sha((ROOT/'tools/review_session.py').read_bytes())
+            record()
+            review_session(run,proc,capture_frame,advance_helper)
         state['status']='capture-pending-review' if state['captureExitCode']==0 and (run/'capture.json').exists() else 'capture-failed'
 except Exception as error:
     state['status']='failed';state['error']=str(error)

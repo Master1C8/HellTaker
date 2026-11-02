@@ -5,3 +5,14 @@ __pycache__/
 /tools/obj/
 /tools/bin/
 /.venv-localization/
+
+# Output storage audit, 2026-11-03: originals are retained in draft Releases.
+/build/
+/dist/*
+!/dist/helltaker-6791993-text-drafts-001/
+/dist/helltaker-6791993-text-drafts-001/Helltaker-6791993-all-30-text-drafts.zip
+/evidence/**/*.png
+/evidence/**/*.jpg
+/evidence/**/*.jpeg
+/evidence/**/*.webp
+/.recovery/
