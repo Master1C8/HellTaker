@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "repository": "Master1C8/HellTaker",
+  "releaseTag": "storage-recovery-2026-11-03",
+  "asset": "Helltaker-Current-Delivery-Screenshots-20261103.zip",
+  "archiveSha256": "4fd045499fa9fb0c1be711487ddd69a9f57e0dc06590e14b52e0418b94c299b0",
+  "inventoryMember": "_SOURCE_MANIFEST.json",
+  "inventorySha256": "78f622d1e505c156ea65318e75262104f31f9ece62f392e390f6cced29c34890",
+  "groups": {
+    "current-screenshots": 27
+  },
+  "private": true,
+  "historicalOriginalEvidence": {
+    "asset": "Helltaker-Original-Screenshot-Evidence.zip",
+    "sha256": "30e6d97911c99290740f014797f3ad64d6e1d0585567977111fafa53b59363c1",
+    "archiveMembers": 935,
+    "scope": "Original raw native/state-regression evidence, retained with actual prior judgments"
+  },
+  "scope": "Current27 delivery screenshot paths with15 distinct originals; historical raw evidence is a separate existing asset; no new review"
+}

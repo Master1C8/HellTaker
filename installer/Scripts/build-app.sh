@@ -9,16 +9,18 @@ if [[ -e "$output" ]]; then
   print -u2 "Release directory exists; reconcile it before rebuilding: $output"
   exit 1
 fi
+python3 "$project_dir/../scripts/restore_archival_inputs.py" --input macos-packs
 python3 Scripts/prepare_payload.py --verify
+scratch="${HELLTAKER_SWIFT_SCRATCH_PATH:-$project_dir/.build-app}"
 for architecture in arm64 x86_64; do
   swift build --build-system native -c release --disable-sandbox \
-    --scratch-path ".build-app/$architecture" --triple "$architecture-apple-macosx14.0"
+    --scratch-path "$scratch/$architecture" --triple "$architecture-apple-macosx14.0"
 done
 mkdir -p "$output"
 app="$output/Helltaker Languages.app"
 mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
-arm_bin=$(swift build --build-system native -c release --disable-sandbox --scratch-path .build-app/arm64 --triple arm64-apple-macosx14.0 --show-bin-path)
-x86_bin=$(swift build --build-system native -c release --disable-sandbox --scratch-path .build-app/x86_64 --triple x86_64-apple-macosx14.0 --show-bin-path)
+arm_bin=$(swift build --build-system native -c release --disable-sandbox --scratch-path "$scratch/arm64" --triple arm64-apple-macosx14.0 --show-bin-path)
+x86_bin=$(swift build --build-system native -c release --disable-sandbox --scratch-path "$scratch/x86_64" --triple x86_64-apple-macosx14.0 --show-bin-path)
 lipo -create "$arm_bin/HelltakerInstaller" "$x86_bin/HelltakerInstaller" \
   -output "$app/Contents/MacOS/HelltakerInstaller"
 cp App/Info.plist "$app/Contents/Info.plist"

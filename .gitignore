@@ -20,3 +20,9 @@ __pycache__/
 # Disposable packaging/recovery verification output
 /.build/
 /installer/.build-app/
+
+# Generated frozen packs restore from pinned GitHub inputs.
+/installer/Resources/Packs/
+/installer/Windows/Resources/Packs/
+/dist/
+/PreservedSaves/

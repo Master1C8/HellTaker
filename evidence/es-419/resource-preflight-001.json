@@ -1,6 +1,0 @@
-{
-  "status": "pre-build attempt stopped before output or preview mutation",
-  "reason": "Coordinator invoked the builder before the live layout jobs had completed; required es-419 layout file did not yet exist.",
-  "recovery": "Wait for the existing layout sessions to finish; then use their completed outputs. No layout job was restarted.",
-  "candidateCreated": false
-}

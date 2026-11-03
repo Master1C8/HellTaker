@@ -112,7 +112,7 @@ def main():
 
 
 def verify_prepared():
-    """Build from committed resources without requiring the old generated dist trees."""
+    """Build from pinned restored resources without old generated dist trees."""
     config = load(APP / "Resources/PackageConfig.json")
     provenance = load(APP / "payload-provenance.json")
     catalog_path = ROOT / "shared/site-locales.json"

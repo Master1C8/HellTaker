@@ -1,9 +1,0 @@
-{
-  "status": "passed",
-  "cases": [
-    "CLI exits between receipt read and PID check: freshly finished receipt accepted",
-    "CLI gone, wrapper alive: submission remains owned and active",
-    "Both PIDs gone with unchanged running receipt: stop for reconciliation, never resubmit"
-  ],
-  "boundary": "Scheduler state decision only, simulated PID liveness and receipt reads; actual model request completion is established by original job/events/report receipts."
-}

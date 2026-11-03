@@ -1,5 +1,9 @@
 # Helltaker localization
 
+Source-only recovery and normal rebuild: [ARCHIVAL.md](ARCHIVAL.md). Owner requested
+archival of the current source on2026-11-03; historical acceptance limits below
+remain attached to their actual artifacts.
+
 Current owner scope (2026-10-24): translate all visible text, including menus and
 settings, for all 30 non-English catalog locales. Preserve every original texture.
 Draft translation and static builds are authorized with native acceptance pending;

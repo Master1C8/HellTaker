@@ -1,3 +1,12 @@
+# Source-only archival
+
+Owner requested source-only archival of the current project on2026-11-03.
+Read ARCHIVAL.md and the canonical workstation protocol at
+/Users/antonkrutov/Desktop/ProjectStorageAudit/policies/SOURCE_ONLY_ARCHIVAL.md.
+Preserve authored text/glossaries, font sources/licenses, source contracts and
+current evidence. No game launch, new review/model request or publication is
+part of archival. Retain actual historical acceptance boundaries below.
+
 # Helltaker runtime ownership
 
 Owner correction, October 25, 2026: do not add internal editorial or validation
@@ -104,3 +113,8 @@ sprite pose. Regression: the saved Swahili step23 and reference have the same
 counter/player cell but a 6.5px head/pivot shift; both pass. An adjacent66.7px
 cell, missing marker or changed counter rejects. Saved-frame fixtures establish
 recognition only; verify the next native transition separately.
+
+Cold Windows rebuild regression: create the task-owned .build-app parent before
+mktemp even when no Mac build has run. Both normal builders restore/verify their
+own pinned pack set; an edited existing pack is preserved and rejected. Mac
+verification can use a fresh explicit HELLTAKER_SWIFT_SCRATCH_PATH.

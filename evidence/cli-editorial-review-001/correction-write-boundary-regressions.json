@@ -1,9 +1,0 @@
-{
-  "status": "passed",
-  "results": [
-    "Injected second-write failure restored both exact originals",
-    "Matching positive control wrote the exact current compiled target"
-  ],
-  "boundary": "Actual complete wording compilation and filesystem write/rollback code on copies of full French artifacts. Prior CLI validation was replaced only to isolate the already-reviewed historical-input boundary; this test proves no model or editorial acceptance.",
-  "hardTermination": "Not a cross-file transaction. Before images retained for interrupted-process reconciliation."
-}

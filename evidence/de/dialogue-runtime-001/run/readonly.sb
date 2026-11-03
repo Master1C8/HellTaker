@@ -1,1 +1,0 @@
-(version 1)(allow default)(deny file-write*)(allow file-write* (literal "/Users/antonkrutov/Desktop/HellTaker/evidence/de/dialogue-runtime-001/run/unity.log"))(deny mach-lookup (global-name "com.apple.cfprefsd.agent") (global-name "com.apple.cfprefsd.daemon"))

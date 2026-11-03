@@ -1,7 +1,0 @@
-2026-10-23 03:39:50.566 Helltaker[40768:418098] (null) preferred device: Apple M1 (high power)
-2026-10-23 03:39:50.566 Helltaker[40768:418098] Metal devices available: 1
-2026-10-23 03:39:50.566 Helltaker[40768:418098] 0: Apple M1 (high power)
-2026-10-23 03:39:50.566 Helltaker[40768:418098] Forcing user selected device: Apple M1 (high power)
-[S_API FAIL] SteamAPI_Init() failed; ipcserver init failed .
-[S_API] SteamAPI_Init(): SteamAPI_IsSteamRunning() did not locate a running instance of Steam.
-[S_API] SteamAPI_Init(): Could not determine Steam client install directory.

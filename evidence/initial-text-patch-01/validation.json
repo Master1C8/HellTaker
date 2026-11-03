@@ -1,8 +1,0 @@
-{
-  "staticNativeRoundTrip": "passed on 30 real scene files, 42039 objects, 735 text fields; 404 synthetic replacements",
-  "reproducibility": "Two independent builds match byte-for-byte, including report",
-  "unitTests": "6 passed: complete preserve-exactly contract and exact UI field replacement including overlap directions, Unicode, wrong expected source and reverse restoration",
-  "boundary": "Unit payloads are synthetic. Native build checks use original assets. No game launch or visual acceptance.",
-  "textures": "Policy now preserves all originals by owner request; every non-selected scene object verified byte-exact.",
-  "negativeIntegration": "Protected field modification rejected at preserve-exactly boundary before output creation; same full target with original protected field passed native build."
-}
