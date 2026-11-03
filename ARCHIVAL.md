@@ -45,8 +45,9 @@ Windows original-input capsule. RECOVERY-STORAGE.md pins historical screenshot
 restoration; archival-inputs.json pins every platform pack and ARCHIVAL-EVIDENCE.json
 records the verified storage set. Restore current delivered originals with
 `python3 -B scripts/restore_private_sources.py --manifest ARCHIVAL-EVIDENCE.json --group current-screenshots`.
-These27 path aliases contain15 distinct original images. Existing duplicate all30-pack ZIPs retire only
-when source is pushed, cold restoration and both normal builds pass.
+These27 path aliases contain15 distinct original images. The redundant all30-pack envelope was retired after
+source was pushed, every one of its32members was matched to unchanged Git history,
+and cold restoration plus both normal builds passed.
 
 All original screenshot evidence remains byte exact, without a new visual review.
 Historical/current technical acceptance limits are in the retained receipts; public
@@ -57,3 +58,23 @@ operation is part of this task.
 After successful cold builds, remove generated Packs, all dist/build/cache/recovery
 output and temporary environments again. Keep source, normal Git metadata and any
 protected owner data only. The final storage verification is recorded separately.
+
+
+## Final verification, 2026-11-03
+
+Source-only finalization passed. Cold Windows-first build passed in36.88s with
+no prior Mac scratch directory. Cold Mac build passed in309.83s with new arm64 and
+x86_64 compiler scratch directories, strict ad-hoc signature checks and complete
+archive readback. All60 packaged platform packs matched their exact recovery pins.
+The standalone Windows native-input capsule restored83files and the current
+screenshot capsule restored27path aliases/15distinct originals. The existing
+historical raw-evidence archive passed its exact SHA and complete CRC recheck,
+retaining the earlier source-blob/cold-restoration proof without new image judgments.
+
+The root-owned retired Windows original copy was removed through the exact verified
+Terminal helper after its remote and cold-input proofs passed. All generated packs,
+compiler caches, old/fresh build output, recovered copies and local raw screenshots
+were then removed again. Only canonical source/normal Git metadata remain; owner
+saves outside the project were untouched. Authored wording, fonts/licenses and
+historical runtime/editorial/visual judgments were preserved. Verification builds
+were not published. See archival-verification.json for the final technical gates.

@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-03",
+  "status": "source-only-complete",
+  "ownerRequest": "Archive current Helltaker source and minimize laptop/GitHub storage without losing assets",
+  "testedBuildSourceHead": "f4e707ac205adc18dcd0febe7d13c615ed35d22c",
+  "laterChanges": "Archival documentation/verification only; compiled app/native/pack inputs unchanged",
+  "coldBuilds": {
+    "windows": {
+      "passed": true,
+      "seconds": 36.88,
+      "withoutPriorMacScratch": true,
+      "packFiles": 30
+    },
+    "macos": {
+      "passed": true,
+      "seconds": 309.83,
+      "architectures": [
+        "arm64",
+        "x86_64"
+      ],
+      "freshCompilerScratch": true,
+      "strictAdhocSignature": true,
+      "packFiles": 30
+    },
+    "completeOutputZipReadback": true,
+    "all60PacksMatchPins": true
+  },
+  "assetRecovery": {
+    "windowsOriginalFilesColdRestored": 83,
+    "currentScreenshotPathAliasesColdRestored": 27,
+    "distinctCurrentScreenshotOriginals": 15,
+    "historicalRawEvidenceArchiveSha256": "30e6d97911c99290740f014797f3ad64d6e1d0585567977111fafa53b59363c1",
+    "historicalEvidenceRegularFiles": 761,
+    "historicalEvidenceArchiveMembers": 935,
+    "historicalArchiveExactShaAndCrcPassed": true,
+    "priorSourceBlobColdProofReused": true,
+    "fontAndAuthoredInputsKeptUnchanged": true
+  },
+  "privateRecovery": {
+    "repository": "Master1C8/HellTaker",
+    "releaseTag": "storage-recovery-2026-11-03",
+    "draft": true,
+    "assetsBytes": 428362679,
+    "verificationBuildsPublished": false,
+    "redundantAll30EnvelopeRetired": true,
+    "everyRetiredEnvelopeMemberPreservedInGitHistory": true
+  },
+  "cleanup": {
+    "rootOwnedOriginalCopyRemovedWithVerifiedNarrowHelper": true,
+    "generatedPacksCachesOutputAndRecoveredInputsRemovedAgain": true,
+    "normalGitHistoryAndVisibilityPreserved": true
+  },
+  "boundaries": [
+    "No new game/installer launch, foreground capture, image/editorial acceptance or external model/agent request",
+    "Preserved actual prior technical/runtime/visual boundaries; public player guides unchanged",
+    "No server/production/publication operation; no owner saves outside project changed"
+  ]
+}
